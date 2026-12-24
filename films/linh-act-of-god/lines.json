@@ -1,0 +1,239 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Em sẽ kiện Ông Trời!",
+  "style": "(shouting furiously up at the sky, brave and loud)",
+  "cap": "Em sẽ kiện Ông Trời!"
+ },
+ {
+  "id": "a2",
+  "who": "troi",
+  "say": "Ngươi... dám kiện ta?",
+  "style": "(booming with anger, thunderous)"
+ },
+ {
+  "id": "b1",
+  "who": "app",
+  "say": "Your order is canceled. Act of God!",
+  "cap": "Đơn hàng đã bị hủy. “Act of God.”",
+  "en": true
+ },
+ {
+  "id": "b2",
+  "who": "linh",
+  "parts": [
+   "en3:Act of God",
+   "vi:là... hành động của Chúa ạ?"
+  ],
+  "cap": "Act of God là… hành động của Chúa ạ?"
+ },
+ {
+  "id": "b3",
+  "who": "khoa",
+  "say": "Tức là... Ông Trời hủy trà sữa của mình á?",
+  "cap": "Tức là… Ông Trời hủy trà sữa của mình á?"
+ },
+ {
+  "id": "b4",
+  "who": "linh",
+  "say": "Vậy thì em kiện Trời luôn!"
+ },
+ {
+  "id": "b5",
+  "who": "thay",
+  "say": "Ờ, đi đi em. Đi nhanh nhanh đi."
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "say": "Cóc kiện Trời còn thắng, em sợ gì!"
+ },
+ {
+  "id": "c2",
+  "who": "troi",
+  "parts": [
+   "en3:Act of God",
+   "vi:không phải là ta làm!"
+  ],
+  "cap": "Act of God không phải là ta làm!"
+ },
+ {
+  "id": "c3",
+  "who": "troi",
+  "say": "Đó là thiên tai. Do tự nhiên gây ra, không có bàn tay con người.",
+  "cap": "Đó là thiên tai. Do tự nhiên gây ra, | không có bàn tay con người."
+ },
+ {
+  "id": "c3b",
+  "who": "troi",
+  "parts": [
+   "en3:Force majeure",
+   "vi:thì rộng hơn nhiều, tùy hợp đồng ghi gì."
+  ],
+  "cap": "Force majeure thì rộng hơn nhiều, | tùy hợp đồng ghi gì."
+ },
+ {
+  "id": "c4",
+  "who": "linh",
+  "say": "Thì bão đó! Bão hủy đơn của em!"
+ },
+ {
+  "id": "c5",
+  "who": "troi",
+  "say": "Đơn bị hủy, lúc mấy giờ?",
+  "cap": "Đơn bị hủy lúc mấy giờ?"
+ },
+ {
+  "id": "c6",
+  "who": "linh",
+  "say": "Dạ... tám giờ mười lăm.",
+  "cap": "Dạ… 8 giờ 15."
+ },
+ {
+  "id": "c7",
+  "who": "troi",
+  "say": "Tám rưỡi... ta mới thả bão.",
+  "cap": "8 giờ rưỡi… ta mới thả bão."
+ },
+ {
+  "id": "c8",
+  "who": "troi",
+  "say": "Có kẻ... mượn danh ta.",
+  "cap": "Có kẻ… mượn danh ta.",
+  "style": "(a dark, slow whisper)"
+ },
+ {
+  "id": "d1",
+  "who": "narrator",
+  "say": "Khoan! Ai đã hủy đơn? Bạn có năm giây."
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Anh ơi, sao quán hủy đơn của tụi em?"
+ },
+ {
+  "id": "e2",
+  "who": "ship",
+  "say": "Đâu có! Bão em vẫn giao. Khách tự bấm hủy mà!",
+  "cap": "Đâu có! Bão em vẫn giao. | Khách tự bấm hủy mà!"
+ },
+ {
+  "id": "e3",
+  "who": "khoa",
+  "say": "Ủa, khách nào vậy anh?",
+  "cap": "Ủa, khách nào vậy anh?"
+ },
+ {
+  "id": "e4",
+  "who": "ship",
+  "say": "Nè, còn nguyên hình luôn."
+ },
+ {
+  "id": "f1",
+  "who": "linh",
+  "say": "Thầy ơi...",
+  "cap": "Thầy ơi…",
+  "style": "(very quiet, slow and cold, a detective who has just understood)"
+ },
+ {
+  "id": "f2",
+  "who": "linh",
+  "say": "Thầy tự bấm hủy. Rồi đổ cho Ông Trời!"
+ },
+ {
+  "id": "f3",
+  "who": "thay",
+  "say": "Thì... có bão thiệt mà em.",
+  "cap": "Thì… có bão thiệt mà em.",
+  "style": "(nervous, stammering, caught red-handed)"
+ },
+ {
+  "id": "f4",
+  "who": "linh",
+  "say": "Muốn là bất khả kháng, phải qua đủ ba cửa!"
+ },
+ {
+  "id": "g1",
+  "who": "linh",
+  "say": "Khách quan? Thầy tự bấm. Trượt!"
+ },
+ {
+  "id": "g2",
+  "who": "khoa",
+  "say": "Không lường trước được? Đài báo bão ba ngày rồi. Trượt!"
+ },
+ {
+  "id": "g3",
+  "who": "linh",
+  "say": "Không khắc phục được? Người ta vẫn giao được mà. Trượt!"
+ },
+ {
+  "id": "g4",
+  "who": "narrator",
+  "say": "Luật Việt Nam cũng vậy: thiếu một cửa, là hết bất khả kháng.",
+  "cap": "Luật Việt Nam cũng vậy: | thiếu một cửa là hết bất khả kháng."
+ },
+ {
+  "id": "h1",
+  "who": "linh",
+  "say": "Sao thầy làm vậy?",
+  "style": "(stunned, voice trembling, almost a whisper)"
+ },
+ {
+  "id": "h2",
+  "who": "thay",
+  "say": "Bài này, thầy giảng bốn lần. Chưa ai hỏi thầy một câu.",
+  "cap": "Bài này thầy giảng bốn lần. | Chưa ai hỏi thầy một câu."
+ },
+ {
+  "id": "h3",
+  "who": "thay",
+  "say": "Vậy mà hôm nay, mất ly trà sữa, các em cãi tới tận Trời.",
+  "cap": "Vậy mà hôm nay, mất ly trà sữa, | các em cãi tới tận Trời."
+ },
+ {
+  "id": "h4",
+  "who": "thay",
+  "say": "Thầy đặt lại rồi đó."
+ },
+ {
+  "id": "i1",
+  "who": "ship",
+  "say": "Ký nhận giúp em, ba chữ ký ạ!"
+ },
+ {
+  "id": "i2",
+  "who": "ship",
+  "say": "Dạ đủ. Bốn ngàn ly!",
+  "cap": "Dạ đủ. 4.000 ly!"
+ },
+ {
+  "id": "i3",
+  "who": "thay",
+  "say": "Bốn... ngàn?",
+  "cap": "Bốn… ngàn?",
+  "style": "(stunned, voice trembling, almost a whisper)"
+ },
+ {
+  "id": "i4",
+  "who": "ship",
+  "say": "Một trăm hai mươi triệu ạ.",
+  "cap": "120 triệu ạ."
+ },
+ {
+  "id": "j1",
+  "who": "linh",
+  "parts": [
+   "en3:Jointly and severally",
+   "vi:là... mỗi người trả một ít thôi ạ?"
+  ],
+  "cap": "Jointly and severally là… | mỗi người trả một ít thôi ạ?"
+ },
+ {
+  "id": "j2",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]
