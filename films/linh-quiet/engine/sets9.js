@@ -45,7 +45,7 @@ const loft = () => { const { lx, w, lz, z, loft: y } = Q; box(lx, w, y - .12, y,
 const rail_ = () => { const { lx, w, lz, loft: y } = Q; for (let i = 0; i <= 7; i++) { const x = lerp(lx + .42, w - .04, i / 7); seg3([x, y, lz], [x, y + .42, lz], INK, 11); seg3([x, y, lz], [x, y + .42, lz], c.woodT, 5); } seg3([lx + .38, y + .43, lz], [w, y + .43, lz], INK, 18); seg3([lx + .38, y + .43, lz], [w, y + .43, lz], c.woodT, 10); };
 const loftStuff = () => { const y = Q.loft; box(1.35, 2.0, y, y + .42, -4.4, -3.6, '#c9a06a', '#93703f', '#b0874f', { lw: 5 }); box(.75, 1.25, y, y + .3, -4.45, -3.95, '#d9b27c', '#a07a48', '#bf9760', { lw: 5 }); };
 export function room9(t, { mode = 'day', items = [], dof, ward = {}, lamp = 1, moon, peach: pe, signK = 1, flip = 0, onTable, noBlanket, noLoftRail, door = 0, cal, sky } = {}) {
-  c = PAL[mode]; t0 = t; const { w, h, z } = Q, L = R.lens(); reset(); fillOnly(rect(0, 0, W, H), c.ceil, no); tiles();
+  c = PAL[mode]; t0 = t; const { w, h, z } = Q, L = R.lens(); reset(); fillOnly(rect(0, 0, W, H), c.ceil, no); if (L.y < .6) fillOnly(rect(0, H * .72, W, H * .3), c.tile, no); tiles();
   face([[-w, h, 1.6], [w, h, 1.6], [w, h, z], [-w, h, z]], c.ceil, no); for (let i = 0; i < 4; i++) seg3([-w, h, -i * 1.3], [w, h, -i * 1.3], c.wallS, 4);
   for (const s of [-1, 1]) { face([[s * w, 0, 1.6], [s * w, h, 1.6], [s * w, h, z], [s * w, 0, z]], c.wallS, { lw: 6 }); face([[s * w * .998, 0, 1.6], [s * w * .998, 1.05, 1.6], [s * w * .998, 1.05, z], [s * w * .998, 0, z]], c.lowS, { lw: 5 }); }
   face([[-w, 0, z], [w, 0, z], [w, h, z], [-w, h, z]], c.wall, { lw: 7 }); face([[-w, 0, z + .005], [w, 0, z + .005], [w, 1.05, z + .005], [-w, 1.05, z + .005]], c.low, { lw: 5 }); windowB(t, { moon: moon ?? mode !== 'day', peach: pe, sky });

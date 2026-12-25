@@ -2,5 +2,4 @@ out/
 _t/
 settest.js
 __pycache__/
-voice/
 *.mp4
