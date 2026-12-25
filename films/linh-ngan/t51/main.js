@@ -18,7 +18,7 @@ D.ask = (t, tq, s) => {   // the person next to her
 D.idea = (t, tq, s) => {   // exhibit A
   const u = t - s.t0, k = eo(seg(u, 0, .3)), g = inV('a3', .42), z = 1 + .05 * Math.exp(-Math.max(0, t - g) * 6) * (t > g ? 1 : 0), a = act(t, [[s.t0, { headTilt: -.04, browUp: .4 }], [g, { headTilt: .08, browUp: .8, brow: -.2 }, .42]]); back_(t0c(t), {});
   F.blurSelf(8); F.lit(() => { nose({ ...linh(t, { ...a, turn: -.25, body: -.2, noGest: true, loud: 1.25, look: [.4, .4], mouth: { sm: .9 }, armL: { h: [-14, 130], pose: 'relax' }, armR: { h: [120, -8], e: [66, 60], pose: 'grip', behind: (x, y) => doc(x + 96, y - 62, lerp(.2, .56, k) * z, .07 + .02 * Math.sin(t * 7), t, { mad: 1, mark: 'FRUSTRATED', look: [t > g ? 0 : -.7, 0] }) } }) }, 330, 1900, 1.95); }, { shade: 'rgba(70,40,90,.25)', dir: 1, from: .6, to: 1.1 });
-  F.grade({ vig: .35 }); shortTitle(t, s.t0 + .1, g + .02, NT, 'FRUSTRATION', 240); if (t > g) card(t, g + .04, 'HỢP ĐỒNG BỰC BỘI?', 540, 300, { size: 78, fill: '#ff8f6b', id: 'bb' });
+  F.grade({ vig: .35 }); shortTitle(t, s.t0 + .1, g + .02, NT, 'FRUSTRATION', 240); if (t > g && !location.search.includes('poster')) card(t, g + .04, 'HỢP ĐỒNG BỰC BỘI?', 540, 300, { size: 78, fill: '#ff8f6b', id: 'bb' });
 };
 const t0c = t => { shoot(t, { p: [3.2, 1.35, 1.4], at: [3.4, 1.2, 6], f: 1000 }, { hh: .5 }); return t; };
 D.dead = (t, tq, s) => {   // the professional opinion
