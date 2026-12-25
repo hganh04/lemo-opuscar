@@ -28,7 +28,7 @@ D.guess = (t, tq, s) => {
 };
 D.def = (t, tq, s) => {
   const u = t - s.t0, c1 = inV('b1', .5), a = act(t, [[s.t0, { headTilt: 0 }], [vo('b1') + .02, { headTilt: .06, armR: { h: [56, -70], pose: 'point', ang: -1.4 }, lid: .1 }, .42], [c1, { armR: { h: [66, 20], pose: 'open' }, headTilt: -.05 }, .5]]); shoot(t, { p: [.5, 1.4, lerp(2.0, 1.8, ss(seg(u, 0, s.d)))], at: [.5, 1.16, 0], f: 1330 }, { hh: .5 }); roof(t, [actor(.5, 0, minh(t, { ...a, dir: PI, noGest: true, mouth: { sm: .2 } }))], { dof: { focus: on(.5, 0), ap: 11 } }); F.grade({ ...DUSK, vig: .4 });
-  if (t < c1) cross(t, vo('b1') + .1, 540, 330, 90); card(t, c1 - .1, 'DEFAULT', 540, 230, { size: 96, fill: '#2b3f9b', ink: '#8df1ff', id: 'df' }); card(t, c1 + .25, 'KHÔNG LÀM ĐÚNG\nNGHĨA VỤ', 540, 420, { size: 78, fill: '#ffd23f', rot: .015, id: 'nv' });
+  if (t < c1 - .12) cross(t, vo('b1') + .1, 540, 330, 90); card(t, c1 - .1, 'DEFAULT', 540, 230, { size: 96, fill: '#2b3f9b', ink: '#8df1ff', id: 'df' }); card(t, c1 + .25, 'KHÔNG LÀM ĐÚNG\nNGHĨA VỤ', 540, 420, { size: 78, fill: '#ffd23f', rot: .015, id: 'nv' });
 };
 const leaf_ = (x, y, d, col, sub, a = 0, k = 1) => { reset(); push(); translate(x, y); rotate(a); scale(k); for (let i = 2; i > 0; i--) shape(rect(-190 + i * 5, -230 + i * 7, 380, 460), { fill: '#e6dcc4', lw: 6 }); shape(rect(-190, -230, 380, 460), { fill: '#fffdf4', lw: 9 }); flat(rect(-186, -226, 372, 96), col); text(sub, 0, -176, { font: BG(44), fill: '#fff' }); text(d, 0, 52, { font: BG(270), fill: col }); pop(); };
 D.cal = (t, tq, s) => {   // the fifth came. The sixth came too
