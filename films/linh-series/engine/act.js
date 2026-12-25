@@ -12,7 +12,8 @@ export function mixP(a, b, k) {
 }
 const REST = { armL: { h: [-12, 140], pose: 'relax' }, armR: { h: [12, 140], pose: 'relax' }, lean: 0, headTilt: 0, look: [0, 0], brow: 0, browUp: 0, lid: 0, turn: .3, bob: 0, eyeS: 1, sq: 1, mouth: { o: 0, sm: .3, w: 1, skew: 0 } };
 // keys: [[time, pose, seconds = .42, ease = 'snap'], …]; every pose is the change against the one before it
-function at(t, keys, rest) { let P = { ...REST, ...rest, ...keys[0][1] }; P.mouth = { ...REST.mouth, ...(rest?.mouth || {}), ...(keys[0][1].mouth || {}) }; for (let i = 1; i < keys.length; i++) { const [t0, K, d = .42, e = 'snap'] = keys[i]; if (t < t0) break; const N = { ...P, ...K, mouth: { ...P.mouth, ...(K.mouth || {}) } }; P = mixP(P, N, EASE[e]((t - t0) / (e === 'snap' ? Math.max(d, .4) : d))); }   // a hand needs three drawings to cross the picture, or it seems to jump return P; }
+// (a hand needs three drawings to cross the picture, or it seems to jump: that is the .4)
+function at(t, keys, rest) { let P = { ...REST, ...rest, ...keys[0][1] }; P.mouth = { ...REST.mouth, ...(rest?.mouth || {}), ...(keys[0][1].mouth || {}) }; for (let i = 1; i < keys.length; i++) { const [t0, K, d = .42, e = 'snap'] = keys[i]; if (t < t0) break; const N = { ...P, ...K, mouth: { ...P.mouth, ...(K.mouth || {}) } }; P = mixP(P, N, EASE[e]((t - t0) / (e === 'snap' ? Math.max(d, .4) : d))); } return P; }
 export function act(t, keys, rest = {}) {
   const T = q(t), b = at(T, keys, rest), e = at(T + .09, keys, rest), h = at(T - .03, keys, rest), a = at(T - .07, keys, rest);
   return { ...b, look: e.look, lid: e.lid, brow: e.brow, browUp: e.browUp, eyeS: e.eyeS, headTilt: h.headTilt - (b.lean - h.lean) * .8, turn: h.turn, armL: a.armL, armR: a.armR };
