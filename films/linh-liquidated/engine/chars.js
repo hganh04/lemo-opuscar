@@ -210,7 +210,8 @@ function headShip(P) {
   stroke(quad([-88, 10], [-60, 96], [0 + fx * .5, 104], 10), 6); stroke(quad([90, 10], [64, 96], [0 + fx * .5, 104], 10), 6);
 }
 function headVy(P) {   // the lawyer: hair scraped back into a whip of a ponytail, red lips, lids that never hurry
-  const fx = T(P), f0 = F0(P), sk = '#ffdcc2', skS = '#eab594', hc = '#16121f', hl = '#3d3658', w = P.hairSwing ?? 0, bk = P.back, sd = (P.turn ?? .35) >= 0 ? -1 : 1;
+  const fx = T(P), f0 = F0(P), sk = '#ffdcc2', skS = '#eab594', hc = '#16121f', hl = '#3d3658', w = P.hairSwing ?? 0, bk = P.back, sd = -Math.tanh((P.turn ?? .35) * 3.4) || .01;   // the ponytail swings across behind the head, it never changes sides at once
+ 
   const tail = () => shape(sp([[sd * 30, -138], [sd * 96, -150 - w * 6], [sd * (150 + w * 16), -70], [sd * (138 + w * 30), 60], [sd * (166 + w * 44), 170], [sd * (112 + w * 36), 130], [sd * (92 + w * 20), 20], [sd * 86, -70]]), { fill: hc, shade: () => st(sp([[sd * 70, -130], [sd * (120 + w * 12), -60], [sd * (118 + w * 26), 60], [sd * (136 + w * 36), 130]], false), hl, 8) });
   if (bk) { shape(sp([[-88, 40], [-96, -50], [-64, -118], [0, -136], [64, -118], [96, -50], [88, 40], [44, 66], [-44, 66]]), { fill: hc }); shape(sp([[-20, -150], [24, -156], [40 + w * 10, -60], [30 + w * 30, 80], [40 + w * 40, 190], [-6 + w * 34, 150], [-26 + w * 18, 40], [-34, -70]]), { fill: hc, shade: () => st(sp([[4, -140], [10 + w * 16, 0], [14 + w * 34, 150]], false), hl, 8) }); shape(ell(2, -138, 24, 13, 16), { fill: '#e0243a', lw: 5 }); return; }
   tail(); shape(ell(sd * 34, -138, 22, 14, 16), { fill: '#e0243a', lw: 5 });
@@ -257,7 +258,7 @@ export const chestX = P => { const v = viewOf(P); return v.b * lerp(9, 17, v.k) 
 // back to where both bones can reach. That is a projection onto two discs, so the elbow never jumps; a folded arm is foreshortened and no arm grows.
 export function solveArm(S, H, l1, l2, side, want) {
   const max = (l1 + l2) * .985; let dx = H[0] - S[0], dy = H[1] - S[1], d = Math.hypot(dx, dy) || 1; if (d > max) { H = [S[0] + dx / d * max, S[1] + dy / d * max]; dx = H[0] - S[0]; dy = H[1] - S[1]; }
-  const up = ss(clamp((.35 - dy / l1) / .8)), out = Math.tanh(side * dx / (l1 * .5)), W = want ? [S[0] + want[0], S[1] + want[1]] : [S[0] + side * l1 * lerp(.3 - .45 * out, 1.0, up), S[1] + l1 * lerp(.93, .5, up)];
+  const up = ss(clamp((.35 - dy / l1) / .8)), out = Math.tanh(side * dx / (l1 * .8)), W = want ? [S[0] + want[0], S[1] + want[1]] : [S[0] + side * l1 * lerp(.3 - .45 * out, 1.0, up), S[1] + l1 * lerp(.93, .5, up)];
   let E = W; const pull = (C, r) => { const a = E[0] - C[0], b = E[1] - C[1], m = Math.hypot(a, b); if (m > r) E = [C[0] + a / m * r, C[1] + b / m * r]; };
   for (let i = 0; i < 40; i++) { pull(H, l2); pull(S, l1); } return { E, H };
 }
@@ -267,7 +268,7 @@ export function solveLeg(A, B, l, d, k, sx) {
   const h = Math.sqrt(Math.max(0, l * l - m * m / 4)), nx = dy / m, ny = -dx / m, s = (nx >= 0 ? 1 : -1), f = lerp(sx * .42, d, k); return { K: [A[0] + dx / 2 + nx * s * h * f, A[1] + dy / 2 + ny * s * h * f], B };
 }
 // one silhouette for a limb: ink both bones, then paint both, so that no line crosses the joint; a sharply folded one keeps its crease
-function limb(A, K, B, w0, w1, w2, col) {
+export function limb(A, K, B, w0, w1, w2, col) {
   const Q = [noodle(A, K, 0, w0, w1), noodle(K, B, 0, w1, w2)], fold = ((K[0] - A[0]) * (B[0] - K[0]) + (K[1] - A[1]) * (B[1] - K[1])) / ((Math.hypot(K[0] - A[0], K[1] - A[1]) || 1) * (Math.hypot(B[0] - K[0], B[1] - K[1]) || 1)) < -.3;
   if (fold) { shape(Q[0], { fill: col, boil: .4 }); shape(Q[1], { fill: col, boil: .4 }); fillOnly(ell(K[0], K[1], w1 * .5 - 4, w1 * .5 - 4, 16), col, { boil: 0 }); return Q; }
   for (const q of Q) shape(q, { fill: col, lw: S.lw * 1.75, boil: .4 }); for (const q of Q) fillOnly(q, col, { boil: .4 }); return Q;
@@ -314,7 +315,7 @@ export function person(P) {
   }
   push(); translate(0, hipY); rotate(P.lean ?? 0); translate(0, -hipY);
   const shx = sx => lerp(sx * D.sh * .92, sx === order[1] ? -4 * v.d : 13 * v.d, v.k), shB = [shx(-1), shY + 34], shF = [shx(1), shY + 34], rest = D.a1 + D.a2 - 12, slv = P.sleeveLong;
-  const armB = P.armL || { h: [-12, rest], pose: 'relax' }, armF = P.armR || { h: [12, rest], pose: 'relax' };
+  const armB = { h: [-12, rest], ...(P.armL || { pose: 'relax' }) }, armF = { h: [12, rest], ...(P.armR || { pose: 'relax' }) };
   // the mouth, seen from the body: the cup is placed from here so that the straw always ends between the lips
   const headAt = [5 + (P.headX || 0), shY - D.neck * D.head + (P.headDy || 0)], hr = P.headTilt ?? 0, hsc = D.head * (P.headS ?? 1), mo = (MOUTH[who] ?? MOUTH.extra)(P), mouthAt = [headAt[0] + (mo[0] * Math.cos(hr) - mo[1] * Math.sin(hr)) * hsc, headAt[1] + (mo[0] * Math.sin(hr) + mo[1] * Math.cos(hr)) * hsc];
   // short sleeve: orange with a green cuff for the students, cream for thầy; it covers a bit more than half of the upper arm
@@ -327,6 +328,7 @@ export function person(P) {
       const c = a.cup, k = c.k ?? 0, s = c.s ?? .92, ca = lerp(.07, .02, k) * side, off = strawTip(0, 0, s, ca, side), low = [sh[0] + side * 42 + (c.dx || 0), sh[1] + (isT ? 84 : 70) + (c.dy || 0)], sip = [mouthAt[0] - off[0], mouthAt[1] - off[1]], at = [lerp(low[0], sip[0], k), lerp(low[1], sip[1], k)]; cup = { at, s, ca, c, k }; hp = [at[0] + side * 13, at[1] + 20]; }
     return { hp, cup }; };
   const arm = (sh, a, side) => {
+    if (a.hide) return;   // this arm is drawn by the shot itself (a hand close to the lens)
     const w = 32, z = a.s ?? 1, { hp, cup } = place(sh, a, side), L = isT && !cup ? 1.25 : 1, { E, H } = solveArm(sh, hp, D.a1, D.a2, side, a.e ? [a.e[0] * L, a.e[1] * L] : null);
     if (globalThis.RIG) RIG.push([who + (P.seed ?? ''), side < 0 ? 'armL' : 'armR', E[0] - sh[0], E[1] - sh[1], H[0] - sh[0], H[1] - sh[1], v.b, !!P.back]);
     const ang = a.ang ?? Math.atan2(H[1] - E[1], H[0] - E[0]), tx_ = Math.sin(ang), ty_ = -Math.cos(ang), flip = a.flip ?? (-side * tx_ - ty_ * .6 >= 0 ? 1 : -1), r = (isT ? 25 : 22) * z;

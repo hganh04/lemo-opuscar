@@ -21,6 +21,8 @@
 
 **Milk tea**: `armR: CUP({ level })` in front of the chest, `SIP({ level })` with the straw between the lips. Go from one to the other inside `act()` and the arm travels. Never draw a cup in a hand by yourself.
 
-**Faces**: the outline is still, only the features travel. The mouth has four shapes chosen from the voice. `mouth: { sm, o, w, skew }`, `loud` for a wide mouth. A true profile (nose, lips at the edge, chin) is drawn by hand for a close-up: see `profile()` in `sets8.js`.
+**Faces**: the outline is still, only the features travel. The mouth has four shapes chosen from the voice. `mouth: { sm, o, w, skew }`, `loud` for a wide mouth. A true profile (nose, lips at the edge, chin) is drawn by hand for a close-up: use `profile({ o, sm, lid, look })` from `profile.js`.
 
 **Check**: `node films/linh-series/tools/bones.mjs films/X` lists joints that jump and bodies that flip. Then look at `strip.sh` with step .083.
+
+**Added after episode 6 and 7 were repaired**: `armR: { hide: true }` leaves an arm out when the shot draws it itself close to the lens (use the exported `limb(shoulder, elbow, hand, w0, w1, w2, skin)` and `hand(...)`, never a bent noodle). Move an arm with `ss()` over at least .3 s, not with `popS()`: a spring makes the elbow jump. A phone or a rope someone holds is drawn by that arm (`hold`, `behind`, `under`), never by the shot, so that the two cannot come apart. A long wall is drawn first (`bias: 60` in its item) or cut into pieces, otherwise it paints over people who stand in front of it.
