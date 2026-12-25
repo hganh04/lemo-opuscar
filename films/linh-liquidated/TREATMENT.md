@@ -23,9 +23,9 @@ Linh is one minute late for work twelve times in a row and pays a cup of milk te
 - Turn 5: they are standing under it. He is brave for four seconds.
 - Turn 6: the tag for Khoa has a blank. "Cái này không có giá." So she stops paying and claims: the clock is the office's fault, no breach, money back.
 - Turn 7: 1.012 cups come back at once. The guess was right after all: the damages are liquid, and they catch him.
-- Last beat: the counter, by itself, goes from 0 to 1.
+- Last beat: four fingers on four lips, then a cat, straight into the lens, with one more.
 
-Theme: agree on a number for what can be counted, so that nobody has to fight while it hurts; do not put a number on what cannot. Opening image: a hand reaching up, alone. Ending image: everybody with a finger on the lips.
+Theme: agree on a number for what can be counted, so that nobody has to fight while it hurts; do not put a number on what cannot. Opening image: a hand reaching up, alone. Ending image: a cat with a finger on its lips (asked for by the owner).
 
 **Clues for a second viewing.** She jumps over the wreck of the clock in every loop; its hands stand at eight. The sleeve behind each trap is orange with a green cuff. The "1 ly" in the contract is in somebody else's hand, beside a milk-tea stain. Khoa's stain. The wall of cups is behind Vy from the start.
 

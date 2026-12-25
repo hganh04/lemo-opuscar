@@ -39,5 +39,5 @@ export const PLAN = [
   ['prof', 'sea', { pre: .7, vo: ['i1'], post: .5 }],
   ['lease', 'sea', { pre: .3, vo: ['j1'], post: .2 }],
   ['quiet', 'sea', { pre: .3, vo: ['j2'], post: .3 }],
-  ['end', 'hush', { pre: .7, vo: ['j3'], post: 3.1 }],
+  ['end', 'hush', { pre: 1.95, vo: ['j3'], post: 2.7 }],
 ];
