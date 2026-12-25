@@ -24,7 +24,7 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 5 | Act of God | Linh sues the Sky; Heaven | lion-dance drums, đàn tranh, trap, 144 |
 | 6 | Jointly and severally | corridor horror, cliff, night roof, vault | drift phonk, western, music box |
 | 7 | Power of attorney | a second Linh, clock tower, falling set | synthwave, crooked waltz |
-| 8 | Liquidated damages (Linh: "thiệt hại hóa lỏng ạ?") | to be made | new |
+| 8 | Liquidated damages | time loop at Vy's office, a machine that takes cups, a sea of milk tea | Jersey club 140, office bell, felt piano |
 | 9 | Quiet enjoyment (Linh: "hưởng thụ trong im lặng ạ?") | to be made | new |
 | 10 | Grace period (Linh: "thời kỳ duyên dáng ạ?") | Tết special | new |
 
