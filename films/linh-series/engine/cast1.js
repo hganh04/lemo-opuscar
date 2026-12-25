@@ -127,8 +127,9 @@ export function thu(x, y, s = 1, t = 0, { sh = 1, planks, o = 0, sm = .6, look =
   for (const k of [-1, 1]) flat(ell(fx + k * 82, y0 + 34, 17, 10, 12), '#f9a48f'); mouth(fx + 1, y0 + 62, 62, { o, sm });
   if (!hatOff) { shape(sp([[-150, -280], [-60, -300], [0, -400], [60, -300], [150, -280], [0, -262]], true, 3), { fill: '#e9eef6', lw: 7, shade: () => { flat([[0, -410], [160, -270], [0, -262]], '#c3cbdc'); for (let i = 0; i < 4; i++) st([[-90 + i * 14, -290 + i * 2 - i * 22], [-20 + i * 4, -286 - i * 24]], '#9aa3b8', 4); } }); shape(ell(0, -318, 17, 17, 14), { fill: '#e0341f', lw: 5 }); }
   // the shield: six planks, a boss, two words
-  const pl = planks ?? [1, 1, 1, 1, 1, 1].map(() => sh); if (pl.some(p => p > .01)) { push(); translate(aL[0] + 24, aL[1] - 6); rotate(shA); shield(0, 0, 1, pl); pop(); }
+  // held from behind: the arm first, the words stay free
   shape(noodle([-124, -176], aL, -10, 20, 17), { fill: '#fff8e4', lw: 5.5 }); shape(ell(aL[0], aL[1], 18, 17, 14), { fill: '#fff8e4', lw: 5.5 });
+  const pl = planks ?? [1, 1, 1, 1, 1, 1].map(() => sh); if (pl.some(p => p > .01)) { push(); translate(aL[0] + 24, aL[1] - 6); rotate(shA); shield(0, 0, 1, pl); pop(); }
   if (badge) { shape(ell(94, -118, 24, 24, 18), { fill: '#ffd23f', lw: 5 }); star5(94, -118, 14, '#e0341f', 3); }
   pop();
 }
