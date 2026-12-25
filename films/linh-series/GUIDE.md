@@ -4,7 +4,7 @@ A vertical cartoon series about legal English for Vietnamese law students. 1080�
 
 ## 1. What every episode must have
 
-1. **Hook in the first second**: a picture that needs an explanation, a line under two seconds. Then "x giờ/ngày trước".
+1. **Hook in the first second**: a picture that needs an explanation, a line under two seconds. **It must be understood at once**: show the thing, the English word and Linh's guess together within ten seconds; a riddle that only makes sense later goes second (the owner's note on 13). Then "x giờ/ngày trước".
 2. **One English legal term**, guessed wrong by Linh at the end of the previous episode. The story is the wrong guess taken seriously, then turned over by the right meaning.
 3. **A deeper script than the last one, with several real shocks**: a clue shown in plain sight, a reversal about every 20 seconds, one reversal of who the villain is, and a feeling under the joke. A second viewing must show something new.
 4. **A quiz in the middle** (three answers, five seconds, "bình luận đáp án"), then the rule with its Vietnamese counterpart (article number on screen) for a few seconds.

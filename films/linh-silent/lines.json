@@ -1,5 +1,34 @@
 [
  {
+  "id": "b0",
+  "who": "linh",
+  "say": "Trời ơi! Thầy có người yêu rồi!",
+  "cap": "Trời ơi! | Thầy có người yêu rồi!"
+ },
+ {
+  "id": "b4",
+  "who": "khoa",
+  "say": "Ủa, sao Linh biết hay vậy?"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "parts": [
+   "vi:Thầy pha tới hai ly trà. Ly này ghi là, dành cho",
+   "en3:Silent partner"
+  ],
+  "cap": "Thầy pha tới hai ly trà. | Ly này ghi là… dành cho | Silent partner!"
+ },
+ {
+  "id": "b5",
+  "who": "linh",
+  "parts": [
+   "en3:Silent partner",
+   "vi:là người yêu im lặng đó!"
+  ],
+  "cap": "Silent partner | là người yêu im lặng đó!"
+ },
+ {
   "id": "a1",
   "who": "na",
   "say": "Chị ơi, sao chị không nói gì hết vậy?",
@@ -15,16 +44,6 @@
   "who": "na",
   "say": "Dạ, em nói với chị này nè!",
   "cap": "Dạ, với chị này nè!"
- },
- {
-  "id": "b1",
-  "who": "linh",
-  "parts": [
-   "vi:Ủa, sao có tới hai ly trà?",
-   "en3:Silent partner",
-   "vi:là người yêu im lặng đó! Thầy có người yêu rồi!"
-  ],
-  "cap": "Ủa, sao có tới hai ly trà? | Silent partner | là người yêu im lặng đó! | Thầy có người yêu rồi!"
  },
  {
   "id": "b2",
@@ -124,8 +143,8 @@
  {
   "id": "f3",
   "who": "thay",
-  "say": "Ba chục năm rồi, thầy vẫn không biết là ai.",
-  "cap": "Ba chục năm rồi… | thầy vẫn không biết là ai.",
+  "say": "Ba chục năm rồi, thầy vẫn không biết là ai. Tết nào, thầy cũng rót thêm một ly, để mời người đó.",
+  "cap": "Ba chục năm rồi… | thầy vẫn không biết là ai. | Tết nào thầy cũng rót thêm một ly… | để mời người đó.",
   "style": "(quiet, wistful)"
  },
  {
