@@ -9,15 +9,17 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 | Tập | Lỗi đã thấy và sửa | Trạng thái |
 |---|---|---|
-| 4 Consideration | đang soi | |
-| 5 Act of God | ngón tay rời quanh điện thoại (2 cảnh), tay cụt cầm cuộn giấy, tay trong phim góc máy 2, tay cầm bút, tờ giấy và bảng tên tự đứng, tay áo Ông Trời | sửa xong, chờ dựng |
-| 6 Jointly and severally | ngón tay rời quanh điện thoại, tay cầm bút, Khoa ba tay trong kho, giấy của Minh, ví của Thầy, heo đất lơ lửng, tay cô Vy | sửa xong, chờ dựng |
-| 7 Power of attorney | tay cầm bút (2 cảnh), tay đưa giấy, ngón bấm nút, tay thừa trên tay lái xe, kính lúp không ai cầm | sửa xong, chờ dựng |
-| 8 Liquidated damages | tay cầm bút hở cổ tay, cánh tay thò vào khung, Khoa mất tay khi gãi đầu | sửa xong, chờ dựng |
-| 9 Quiet enjoyment | cảnh ảnh 2 (tay Linh, tay Khoa cầm snack), ngón tay rời (5 cảnh), Linh nằm chống cằm, giấy 1996 | đã dựng |
-| 10 Grace period | tay áo Ông Trời, bàn tay Ba cầm pin, Linh ôm nón bảo hiểm, tay lái xe máy, tay xé lịch, tay lắp pin | sửa xong, chờ dựng |
-| 11 Golden parachute | tay Sếp Tài cầm quyết định, tay xách cặp, Ba mất chân, tay vẫy "đưa mẹ giữ cho" | sửa xong, đang dựng |
-| 12 Blind trust | hai mẹ con nắm tay, tay mở hộp bánh, ly trà của Yên | sửa xong, đang dựng |
-| 13 Silent partner | tay Yên đỡ ly, tay Thầy cầm ly, tay bé Na cầm máy quay | sửa xong, đang dựng |
-| Ngoại truyện (7) | cảnh ảnh 1 (t81 Remedy) đã hết lỗi khi thay khung | chưa soi hết |
-| 1, 2, 3 | dựng bằng rig 3 ở nhánh `claude/loving-franklin-dcz7ft` | chưa soi |
+| 1, 2, 3 | Linh cầm từ điển bằng hai tay, Sếp giữ mép đơn đòi bồi thường; phần còn lại đã dựng bằng rig 3 từ trước | sửa xong, chờ dựng |
+| 4 Consideration | bàn tay cầm hạt tiêu, hai cánh tay trao đổi, tay người ngoài hành tinh, bàn tay cầm điện thoại, mảng đen sau lâu đài; người chuyển động 24 hình/giây | dựng xong, rà bản cuối sạch |
+| 5 Act of God | ngón tay rời quanh điện thoại (2 cảnh), tay cụt cầm cuộn giấy, tay trong cảnh góc máy 2, tay cầm bút, tờ giấy và bảng tên không ai cầm, tay áo Ông Trời | dựng lại lần 2 (tay áo cảnh góc máy 2) |
+| 6 Jointly and severally | ngón tay rời quanh điện thoại, tay cầm bút, Khoa ba tay trong kho, giấy của Minh, ví của Thầy, heo đất lơ lửng, tay cô Vy, ghế trạm xe cắt ngang người Linh | dựng lại lần 2 (ghế trạm xe) |
+| 7 Power of attorney | tay cầm bút (2 cảnh), tay đưa giấy, ngón bấm nút, tay thừa trên tay lái xe, kính lúp không ai cầm | dựng xong, rà bản cuối sạch |
+| 8 Liquidated damages | tay cầm bút hở cổ tay, cánh tay thò vào khung, Khoa mất tay khi gãi đầu | dựng xong, rà bản cuối sạch |
+| 9 Quiet enjoyment | cảnh ảnh 2 (tay Linh, tay Khoa cầm snack), ngón tay rời (5 cảnh), Linh nằm chống cằm, giấy 1996 | dựng xong, rà bản cuối sạch |
+| 10 Grace period | tay áo Ông Trời, bàn tay Ba cầm pin, Linh ôm nón bảo hiểm, tay lái xe máy, tay xé lịch, tay lắp pin, cây pháo Tết bị che | dựng lại lần 2 (cây pháo) |
+| 11 Golden parachute | tay Sếp Tài cầm quyết định, tay xách cặp, Ba mất chân, bàn tay "đưa mẹ giữ cho", tay Ba trên ghế đá | dựng xong, rà bản cuối sạch |
+| 12 Blind trust | hai mẹ con nắm tay, tay mở hộp bánh, ly trà của Yên, máy tính của Minh không tay cầm, hộp bánh lơ lửng dưới tay cô Vy | dựng lại lần 2 (hai lỗi cuối) |
+| 13 Silent partner | tay Yên đỡ ly, tay Thầy cầm ly, tay bé Na cầm máy quay | dựng lại lần 2 (tay bé Na) |
+| Ngoại truyện (7) | cảnh ảnh 1 (Remedy) hết lỗi khi thay khung; hóa đơn ở Invitation to treat, ngón bấm nút và tay cầm điện thoại ở Default | sửa xong, chờ dựng |
+
+Ảnh bìa: cả 20 bìa một kiểu (`tools/cover.sh`), bìa tập 4 đến 8 làm mới. Trang quản lý: `trang/` (xem `trang/README.md`), đăng bản riêng tư trên claude.ai.

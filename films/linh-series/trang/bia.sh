@@ -1,0 +1,3 @@
+#!/bin/bash
+# bia.sh: covers (bia/) and small covers (nho/) for the page, from every film's poster.jpg
+cd "$(dirname "$0")"; for x in 1:linh-dau/t1 2:linh-dau/t2 3:linh-dau/t3 4:linh-consideration 4-1:linh-ngan/t41 5:linh-act-of-god 5-1:linh-ngan/t51 6:linh-jointly 6-1:linh-ngan/t61 7:linh-attorney 7-1:linh-ngan/t71 8:linh-liquidated 8-1:linh-ngan/t81 9:linh-quiet 9-1:linh-ngan/t91 10:linh-tet 10-1:linh-ngan/t101 11:linh-parachute 12:linh-blindtrust 13:linh-silent; do n=${x%%:*}; f=${x#*:}; cp ../../$f/poster.jpg bia/$n.jpg; convert bia/$n.jpg -resize 300x -quality 82 nho/$n.jpg; done; du -sh bia nho | tr '\n' ' '
