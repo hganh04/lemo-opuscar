@@ -1,7 +1,7 @@
 // sets7.js — the rented room on the second floor, the flight over the city, the chase, the clock-tower office, a set that falls down
 import { clamp, lerp, hash, vnoise, seg, ss, eo, ei, back, TAU } from '/core/lib.js';
 import { W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha } from './toon.js';
-import * as Tn from './toon.js'; import * as F from './film.js'; import { C, hand, milktea, person } from './chars.js'; import * as R from './room.js'; import { rain } from './sets5.js';
+import * as Tn from './toon.js'; import * as F from './film.js'; import { C, hand, milktea, person, chestX } from './chars.js'; import * as R from './room.js'; import { rain } from './sets5.js';
 const { face, box, seg3, putFn, decal, P3, depth, sorted } = R, no = { stroke: false, boil: 0 };
 const mk = () => { const c = document.createElement('canvas'); c.width = W; c.height = H; return c.getContext('2d'); }, PL = {};
 const raw = c => { c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; c.filter = 'none'; return c; };
@@ -64,7 +64,7 @@ export function cityFly(t, { cz = 0, items = [], dof, sky = ['#0b1035', '#1a1c5c
 }
 // a cape made of the contract itself
 export const paperCape = (k = 1, wind = 1) => (P, D) => { const y = -(D.leg + D.tor), t = P.t || 0, w = i => Math.sin(t * 9 - i * 1.1) * 16 * wind, L = 330 * k; const pts = [[-46, y + 6], [-96 - 30 * wind, y + 70], [-140 - 70 * wind + w(1), y + L * .6], [-170 - 110 * wind + w(2), y + L], [-60 - 60 * wind + w(3), y + L + 26], [40 - 20 * wind + w(4), y + L + 8], [70, y + L * .5], [52, y + 6]]; shape(sp(pts), { fill: '#fff8e6', lw: 7, shade: () => { flat(sp([[-60, y], [-120 - 40 * wind, y + 90], [-190 - 110 * wind, y + L + 30], [-110 - 80 * wind, y + L + 40], [-60, y + 120]]), '#e2d6b8'); for (let i = 0; i < 7; i++) st([[-110 - i * 9 * wind + w(1) * .5, y + 80 + i * 34], [52, y + 74 + i * 32]], '#b9ad92', 5); shape(ell(-20 - 30 * wind, y + L * .86, 34, 34, 24), { fill: '#e0243a', lw: 5 }); } }); };
-export const heroSuit = { tunic: '#2b3f9b', tunicS: '#1f2e78', sleeveLong: '#2b3f9b', pants: '#2b3f9b', pantsS: '#1f2e78', boots: '#f47a20', emblem: (P, D) => { if (P.back) return; const y = -(D.leg + D.tor) + 74, bx = clamp((P.turn ?? .35) - .35, -1.6, 1.4) * 11; push(); translate(bx + 2, y); shape(sp([[-44, -36], [0, -48], [44, -36], [40, 14], [0, 52], [-40, 14]]), { fill: '#ffd23f', lw: 6 }); text('§', 0, 0, { font: '800 74px "Baloo 2"', fill: '#e0341f' }); pop(); flat(rect(-70, -D.leg + 6, 140, 18), '#ffd23f'); } };
+export const heroSuit = { tunic: '#2b3f9b', tunicS: '#1f2e78', sleeveLong: '#2b3f9b', pants: '#2b3f9b', pantsS: '#1f2e78', boots: '#f47a20', emblem: (P, D) => { if (P.back) return; const y = -(D.leg + D.tor) + 74, bx = chestX(P); push(); translate(bx + 2, y); shape(sp([[-44, -36], [0, -48], [44, -36], [40, 14], [0, 52], [-40, 14]]), { fill: '#ffd23f', lw: 6 }); text('§', 0, 0, { font: '800 74px "Baloo 2"', fill: '#e0341f' }); pop(); flat(rect(-70, -D.leg + 6, 140, 18), '#ffd23f'); } };
 
 // ———— the night street, runs along z; we fly down the middle ————
 const NEON = [['PHỞ', '#ff5a6a'], ['KARAOKE', '#ff4fd0'], ['NET 24H', '#36e0d0'], ['CẦM ĐỒ', '#ffd23f'], ['TRÀ SỮA', '#ff8a3a'], ['SPA', '#b07aff'], ['BÁNH MÌ', '#ffd23f'], ['GYM', '#7af05a'], ['NHÀ THUỐC', '#5af0a0'], ['PHOTO', '#5ac8ff']];
@@ -108,7 +108,7 @@ export function sideWall(x0, dir, a, { z0 = .05, z1 = 2.4, h = 5.2 } = {}) { con
 // a mask of Linh: paint, elastic, no eyes behind it. origin: middle of the face
 export function maskL(x, y, s = 1, a = 0, sm = .8) { group(x, y, a, s, s, () => { stroke(sp([[-96, -10], [-150, 10], [-176, 60]], false), 5); stroke(sp([[96, -10], [150, 10], [170, 70]], false), 5); shape(sp([[-100, 60], [-120, -40], [-80, -120], [0, -142], [84, -118], [120, -40], [102, 60], [56, 104], [0, 116], [-56, 104]]), { fill: C.skinL, lw: 8, shade: () => { flat(sp([[-140, -40], [-70, -20], [-60, 60], [-20, 130], [-140, 130]]), C.skinLs); flat(ell(-58, 42, 18, 11, 14), C.blush); flat(ell(60, 42, 18, 11, 14), C.blush); } }); shape(sp([[-108, 40], [-124, -50], [-80, -128], [6, -146], [88, -122], [124, -40], [110, 40], [92, -30], [50, -76], [-10, -66], [-80, -48], [-96, 0]]), { fill: C.hairL, lw: 7 }); for (const k of [-1, 1]) shape(ell(k * 34, 0, 27, 31, 26), { fill: '#0d0914', lw: 7 }); st(quad([-34, 58], [0, 58 + 34 * sm], [36, 56], 12), INK, 7); }); }
 export const badge = (x, y, s = 1, a = 0) => group(x, y, a, s, s, () => { shape(rr(-46, -18, 92, 40, 7), { fill: '#fffef9', lw: 5 }); flat(rr(-42, -15, 84, 11, 4), '#e0341f'); text('LINH', 0, 9, { font: '800 27px "Baloo 2"', fill: INK }); });
-export const badgeOn = (P, D) => { if (P.back) return; const y = -(D.leg + D.tor), bx = clamp((P.turn ?? .35) - .35, -1.6, 1.4) * 11; badge(-34 + bx, y + 72, .62, -.04); };
+export const badgeOn = (P, D) => { if (P.back) return; const y = -(D.leg + D.tor), bx = chestX(P); badge(-34 + bx, y + 72, .62, -.04); };
 
 // a face that breaks like porcelain: plate `front` is cut in shards that fly off plate `back` underneath
 export function shatter(front, k, c = [540, 800], R0 = 420) {   // k(i) 0 whole … 1 gone

@@ -1,7 +1,7 @@
 // core.js — what every episode shares: voices to mouths, figures that live, cameras on rails, captions word by word, titles, the frame itself
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, track, TAU } from '/core/lib.js';
 import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js';
-import { person, milktea } from './chars.js'; import { act, q, mixP, EASE } from './act.js';
+import { person } from './chars.js'; import { act, q, mixP, EASE } from './act.js';
 const { W, H, INK, push, pop, translate, rotate, scale, reset, shape, fillOnly, text, rr, st, sp } = Tn;
 export { q };
 export const BG = z => `400 ${z}px Bungee`, BA = z => `800 ${z}px "Baloo 2"`, VT = z => `400 ${z}px VT323`;
@@ -26,28 +26,33 @@ const ALIAS = {}; export const alias = (a, b) => { ALIAS[a] = b; };
 export function talk(who, t) {
   const tq = q(t);
   for (const [id, t0] of Object.entries(X.VO)) { const w = X.LINE[id].who; if ((ALIAS[w] || w) !== who) continue; const D = X.DURS[id];
-    if (tq >= t0 - .02 && tq < t0 + D) { const k = Math.max(0, Math.floor((tq - t0) * 24)), L = X.LIPS[id], o = L ? (L.o[k] ?? 0) : .5 + .5 * Math.sin(tq * 21), b = L ? (L.b[k] ?? .5) : .5; return { on: true, id, o, w: .82 + .42 * b - .2 * o, k: ss(clamp(Math.min((tq - t0) / .25, (t0 + D - tq) / .25))) }; } }
+    if (tq >= t0 - .02 && tq < t0 + D) { const k = Math.max(0, Math.floor((tq - t0) * 24)), L = X.LIPS[id], av = (A, r) => { let s = 0, n = 0; for (let i = -r; i <= r; i++) { s += A[k + i] ?? 0; n++; } return s / n; };
+      // four clean mouth shapes, chosen from the smoothed voice: a mouth that follows every wobble of the signal looks broken
+      const v = L ? av(L.o, 1) : .5 + .5 * Math.sin(tq * 21), o = v < .13 ? 0 : v < .4 ? .3 : v < .72 ? .62 : 1, b = L ? av(L.b, 3) : .5; return { on: true, id, o, w: (b > .4 ? 1.1 : .86) - (o === 1 ? .06 : 0), t0, k: ss(clamp(Math.min((tq - t0) / .25, (t0 + D - tq) / .25))) }; } }
   return { on: false, o: 0, w: 1, k: 0 };
 }
 const SEED = { linh: 3, khoa: 17, minh: 26, thay: 9, ship: 33, extra: 5 }, BL = { linh: 34, khoa: 41, minh: 37, thay: 46, ship: 39 };
+// free hands move from pose to pose and rest there; they never wave about on a sine
+const GEST = [[34, 92], [60, 36], [44, 70], [68, 8], [40, 84], [62, 46]], HANG = [12, 140];
+function gesture(tq, t0, off, side, k) { const P = .82, i = Math.floor((tq - t0) / P), u = ss(clamp(((tq - t0) / P - i) / .36)), g_ = n => n < 0 ? HANG : GEST[(n + off) % GEST.length], a = mixP(g_(i - 1), g_(i), u), r = mixP(HANG, a, k); return { h: [side * r[0], r[1]], pose: k > .4 ? 'open' : 'relax' }; }
 // o: a pose (often from act()). still: a deliberate freeze. loud: how wide the mouth goes. mute: do not speak even if there is a line
 export function fig(who, t, o = {}) {
   const off = SEED[who] ?? 5, tq = q(t), m = o.mute ? { on: false, o: 0, w: 1, k: 0 } : talk(who, t), live = o.still ? 0 : 1, M = o.mouth || {}, k = Math.floor(t * 12) + off, n = BL[who] ?? 40;
-  const w1 = Math.sin(tq * 5.1 + off), w2 = Math.sin(tq * 3.3 + off * 2), P = { who, t, ...o }, G = m.on && live && !o.noGest ? m.k : 0;
+  const w1 = Math.sin(tq * 1.4 + off), w3 = Math.sin(tq * .9 + off), P = { who, t, ...o }, G = m.on && live && !o.noGest && !o.gait ? m.k : 0;
   P.blink = !o.happy && !o.noBlink && !o.still && (k % n === 0 || k % n === 1);
-  const free = a => !a || (Math.abs(a.h[0]) < 24 && a.h[1] > 112 && !a.hold && !a.behind);
-  if (G > 0 && !o.back && !o.sit) { if (free(o.armL)) P.armL = { h: [lerp(o.armL?.h[0] ?? -16, -54 - 14 * w2, G), lerp(o.armL?.h[1] ?? 128, 40 - 36 * w1, G)], bend: lerp(-12, -30, G), pose: 'open' }; if (free(o.armR)) P.armR = { h: [lerp(o.armR?.h[0] ?? 16, 56 + 14 * w1, G), lerp(o.armR?.h[1] ?? 128, 36 + 32 * w2, G)], bend: lerp(12, 30, G), pose: 'open' }; }
-  P.sq = (o.sq ?? 1) * (1 + live * .009 * Math.sin(tq * 2.4 + off)); P.lean = (o.lean || 0) + live * (.012 * Math.sin(tq * 1.4 + off) + (m.on ? .022 * w2 : 0)); P.turnHead = (o.turnHead || 0) + live * .05 * Math.sin(tq * .9 + off); P.turn = (o.turn ?? .3) + live * .05 * Math.sin(tq * .9 + off);
-  P.bob = (o.bob || 0) - (m.on && live ? m.o * 5 : 0); P.headTilt = (o.headTilt || 0) + (m.on ? (m.o - .35) * .1 + live * .035 * w2 : 0);
-  P.mouth = m.on ? { o: m.o * (o.loud ?? 1.1), w: m.w * (M.w ?? 1), sm: M.sm ?? .3, skew: M.skew || 0 } : M; return P;
+  const free = a => !a || (a.h && !a.hide && Math.abs(a.h[0]) < 26 && a.h[1] > 108 && !a.hold && !a.behind && !a.cup && !a.back);
+  if (G > 0 && !o.back && !o.sit && !o.kneel) { if (free(o.armL)) P.armL = gesture(tq, m.t0, off, -1, G); if (free(o.armR)) P.armR = gesture(tq, m.t0 - .3, off + 2, 1, G); }
+  P.sq = (o.sq ?? 1) * (1 + live * .006 * Math.sin(tq * 2.4 + off)); P.lean = (o.lean || 0) + live * .01 * w1; P.turnHead = (o.turnHead || 0) + live * .035 * w3; P.turn = (o.turn ?? .3) + live * .035 * w3; if (o.dir == null) P.body = o.body ?? o.turn ?? .3;
+  P.headTilt = (o.headTilt || 0) + (m.on ? live * m.k * .024 * Math.sin(tq * 2.6 + off) : 0);
+  P.mouth = m.on ? { o: Math.min(1.2, m.o * (o.loud ?? 1.1)), w: m.w * (M.w && M.w > 1 ? M.w : 1), sm: (M.sm ?? .3) * (m.o > .5 ? .5 : .8), skew: (M.skew || 0) * .5 } : M; return P;
 }
-export const cup = (o = {}) => (x, y) => milktea(x + (o.x ?? 6), y + (o.y ?? -22), o.s ?? .92, { a: o.a ?? .04, level: o.level ?? .7 });
-export const CUP = (o = {}) => ({ h: [48, 34], bend: -42, pose: 'grip', behind: cup(o) }), SIP = (o = {}) => ({ h: [-4, -8], bend: -58, pose: 'grip', behind: cup({ a: -.16, x: 4, y: -18, ...o }) });
+// the milk tea in somebody's hand. k 0: in front of the chest, 1: the straw between the lips (person() works out where that is). act() may go from CUP() to SIP(): the arm travels
+export const CUP = (o = {}) => ({ h: [0, 0], pose: 'grip', cup: { k: 0, suck: 0, level: .7, ...o } }), SIP = (o = {}) => CUP({ k: 1, suck: 1, ...o });
 export const seatOf = (who, P, y = 0) => { const [x, z] = R.SEAT(...R.MAIN[who]); return P.desk ? [R.actor(x, z, { ...P, sit: true, noArms: true }, y), { x, z: R.ROWS[0] + .1, draw: () => R.put(x, z, { ...P, sit: true, only: 'arms' }, y) }] : [R.actor(x, z, { ...P, sit: true }, y)]; };
 export const mood = {   // the class
   idle: t => n => ({ look: [Math.sin(q(t) * .7 + n) * .3, 0] }), storm: t => n => ({ brow: .8, eyeS: 1.06, look: [-.8, 0], mouth: { sm: -.5 } }),
   gasp: (t, t0) => n => { const k = eo(seg(q(t), t0 + hash(n) * .12, t0 + .2 + hash(n) * .12)); return { eyeS: 1 + .2 * k, pupil: 5.5 - 1.5 * k, brow: k, browUp: k, mouth: { o: .75 * k, sm: -.2, w: .75 }, y: .05 * k * Math.exp(-seg(t, t0, t0 + 1) * 3), headTilt: (hash(n + 3) - .5) * .12 * k }; },
-  cheer: t => n => { const a = Math.abs(Math.sin(q(t) * 8 + n)); return { happy: true, mouth: { o: 1, sm: 1, w: 1.2 }, y: .03 + a * .17, armR: { h: [34, -132], bend: 22, pose: hash(n) > .5 ? 'fist' : 'open' }, armL: { h: [-34, -128 - a * 14], bend: -22, pose: 'open' }, sq: 1 + a * .04 }; },
+  cheer: t => n => { const a = Math.abs(Math.sin(q(t) * 8 + n)); return { happy: true, mouth: { o: 1, sm: 1, w: 1.2 }, y: .03 + a * .17, armR: { h: [84, -92 - a * 18], pose: hash(n) > .5 ? 'fist' : 'open' }, armL: { h: [-84, -96 - a * 14], pose: hash(n + 5) > .5 ? 'fist' : 'open' }, sq: 1 + a * .04 }; },
 };
 
 // ———————————————— cameras ————————————————
@@ -89,7 +94,7 @@ export function layCaptions(cut = {}) {   // cut: {line: time} clears a caption 
     const at = u => { if (!W_ || !W_.length) return t0 + d * u; const x = u * W_.at(-1)[1]; let p = [0, 0, 0]; for (const w of W_) { if (x <= w[1] + 1e-6) return t0 + lerp(w[2] ?? p[2], w[3], clamp((x - p[1]) / Math.max(1e-6, w[1] - p[1]))); p = [0, w[1], w[3]]; } return t0 + W_.at(-1)[3]; };   // word timings: [_, share of letters so far, start, end]
     all.forEach((ws, j) => { const a = j ? at(c / n) : t0, w = ws.map(x => { const s = at(c / n); c += x.length; return { x, s }; }), last = j === all.length - 1, e = last ? Math.min(Math.max(t0 + d + .4, a + Math.max(.9, ws.join(' ').length / 18)), next - .02, cut[id] ?? 1e9) : at(c / n); SUBS.push({ id: id + (all.length > 1 ? '.' + j : ''), who: L.who, t0: a, t1: e, words: w, text: ws.join(' ') }); }); });
 }
-const EN = /^(act|of|god|god!|force|majeure|jointly|and|severally|power|attorney|attorney,|liable)$/i;
+const EN = /^(act|of|god|god!|force|majeure|jointly|and|severally|power|attorney|attorney,|liable|liquidated|damages)$/i;
 export function captions(t, { y = 1500, size = 66, max = 940 } = {}) {
   const s = SUBS.find(x => t >= x.t0 && t < x.t1); if (!s) return; const g = Tn.g; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BA(size); const sp_ = g.measureText(' ').width, wd = s.words.map(w => g.measureText(w.x).width), tot = wd.reduce((a, b) => a + b, 0) + sp_ * (wd.length - 1), lines = [];
   if (tot <= max) lines.push([0, wd.length]); else { let best = null; for (let i = 1; i < wd.length; i++) { const a = wd.slice(0, i).reduce((x, y) => x + y + sp_, -sp_), b = wd.slice(i).reduce((x, y) => x + y + sp_, -sp_), m = Math.max(a, b); if (!best || m < best[0]) best = [m, i]; } lines.push([0, best[1]], [best[1], wd.length]); }

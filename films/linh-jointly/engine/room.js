@@ -70,7 +70,7 @@ export function put(x, z, P, y = 0) {
   if (depth(x, .8, z) < .45) return;
   const [sx, sy, k] = P3(x, y, z), s = k / U; if (sx < -400 * s || sx > W + 400 * s) return;
   if (P.dir != null) {   // dir: where the figure faces in the world, same convention as the camera's yaw (0 = towards the board, PI = towards the back)
-    const v = Math.atan2(x - K.x, -(z - K.z)), a = P.dir - v, sn = Math.sin(a), back = Math.cos(a) > .22; P = { ...P, face: 1, back: P.back ?? back, turn: clamp(sn * 1.45 + (P.turnHead ?? 0), -1.5, 1.5) };
+    const v = Math.atan2(x - K.x, -(z - K.z)), a = P.dir - v, sn = Math.sin(a), back = Math.cos(a) > .22; P = { ...P, face: 1, back: P.back ?? back, body: P.body ?? clamp(sn * 1.45, -1.5, 1.5), turn: clamp(sn * 1.45 + (P.turnHead ?? 0), -1.5, 1.5) };
   }
   if (P.shadow !== false && y < .8 && P.only !== 'arms' && !P.sit) shadow(x, z, .3 * (P.s ?? 1) * (1 - y * .8));
   reset(); const o = S.lwScale; S.lwScale = clamp(s * 1.25, .38, 1); if (K.roll) { translate(sx, sy); rotate(K.roll); translate(-sx, -sy); }
