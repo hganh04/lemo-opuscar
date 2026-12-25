@@ -14,8 +14,11 @@ def fbass(d, m, v=1.): n = int((d+.05)*SR); t = np.arange(n)/SR; f = float(mf(m)
 def bau(d, m, v=1., bend=-2):
     n = int((d+.5)*SR); t = np.arange(n)/SR; f = float(mf(m))*2**((bend*np.exp(-t/.07)+.22*np.sin(2*np.pi*5.2*t)*np.clip((t-.25)/.3, 0, 1))/12); p = 2*np.pi*np.cumsum(f)/SR; return (np.sin(p)+.32*np.sin(2*p)*np.exp(-t/.5)+.12*np.sin(3*p)*np.exp(-t/.25))*np.clip(t/.012, 0, 1)*np.exp(-t/(.6+d*.7))*np.clip((d+.5-t)/.35, 0, 1)*v*.55
 def tr(d, m, v=.75): return note("dan_tranh", m, max(d, .5), v)
-def drums(c, a, e, g=1., kick=1., clap=1., hats=1., lion=1.):
-    for q in np.arange(a, e-.01, 1): kick and c.p(I.kick(1), q, .95*g*kick); hats and c.p(hat(1, True), q+.5, .24*g*hats, .15) if q+.5 < e else 0
+def tkick(m, v=1.):   # a kick that lands on the root of the chord, so that it is in tune with the bass
+    t = T(.36); m = m-12 if m > 45 else m; m = m+12 if m < 30 else m; f = float(mf(m)); return (np.sin(2*np.pi*np.cumsum(f+95*np.exp(-t/.032))/SR)*np.exp(-t/.16)+.3*hp(I.nz(len(t)), 2000)*np.exp(-t/.003))*v
+def drums(c, a, e, g=1., kick=1., clap=1., hats=1., lion=1., ch=None):
+    ch = ch or CH
+    for q in np.arange(a, e-.01, 1): kick and c.p(tkick(ch[int((q-a)//4) % 4][0]), q, .95*g*kick); hats and c.p(hat(1, True), q+.5, .24*g*hats, .15) if q+.5 < e else 0
     for q in np.arange(a+1, e-.01, 2): clap and c.p(I.clap(1), q, .55*g*clap, .05); clap and c.p(I.snare(.6), q, .3*g*clap)
     for q in np.arange(a, e-.01, .25): hats and c.p(hat(1), q, (.07 if q % .5 else .1)*g*hats, .25)
     for x in np.arange(a, e-.01, 4):      # the lion's drummer plays the rim
@@ -42,7 +45,7 @@ def tune(c, a, e, T_=HOOK, ins=tr, g=.5, tp=0, sp=1., skip=0, pan=0.):
             c.p(ins(min(d*sp, e-x-q)*c.b, m+tp), x+q, g, pan)
         x += (16-skip)*sp
 S_ = lambda i, v=.75, a=0.: (lambda d, m: note(i, m, d+.05, v, a))
-def full(c, a, e, g=1., off=0, lead=True, ch=CH): drums(c, a, e, g); bassl(c, a, e, .7*g, ch, off); comp_(c, a, e, .3*g, ch, off); pads(c, a, e, .17*g, ch, off); lead and (tune(c, a, e, HOOK, tr, .62*g), tune(c, a, e, HOOK, S_("flute", .7), .24*g, 0, pan=.2))
+def full(c, a, e, g=1., off=0, lead=True, ch=CH): drums(c, a, e, g, ch=ch); bassl(c, a, e, .7*g, ch, off); comp_(c, a, e, .3*g, ch, off); pads(c, a, e, .17*g, ch, off); lead and (tune(c, a, e, HOOK, tr, .62*g), tune(c, a, e, HOOK, S_("flute", .7), .24*g, 0, pan=.2))
 def fall(c, sec, g=.35, up=False): P_ = [62, 64, 66, 69, 71, 74, 76, 78, 81, 83, 86, 88, 90]; P_ = P_ if up else P_[::-1]; [c.at(tr(.7, m, .6), sec+i*.03, g, -.4+.06*i) for i, m in enumerate(P_)]
 # 1 · a child talks to nobody: a clock of plucks, no floor under it
 c = Cue(N, 0, A("through")+1.5, B, .3, .6); n = c.n; bassl(c, 4, n, .4); [c.p(clav(.2, m), q+j, .34, .2) for q in np.arange(0, n-.3, 2) for j, m in ((0, 78), (.75, 81), (1.5, 83))]; [c.p(I.wood(79), q, .22, -.3) for q in np.arange(1, n, 2)]; tune(c, 4, n, HOOK, S_("glockenspiel", .5), .16); c.at(riser(1.1, 400, 8000), c.t1-c.t0-1.12, .3); c.out(M, -25.5, .02)
@@ -54,7 +57,7 @@ c = Cue(N, V["b2"]-.05, X("b3", .5), B, .2, .5); n = c.n; bassl(c, 0, n, .45); [
 c = Cue(N, X("b3", .45), A("slide")+.2, 60, .8, 2.); d = c.t1-c.t0; c.at(note("upright", 69, 2., .4), .1, .5); c.at(note("upright", 66, 2.2, .38), .75, .5); c.at(note("violas", 59, d, .35, .4), 0, .18); c.out(M, -28.5, .5)
 # 3 · the notebook, one em at a time: the beat adds a part with every year
 c = Cue(N, A("slide")+.3, A("disco"), B, .16, .35); n = c.n; k1, k2, k3, k4 = [(x-c.t0)/c.b for x in (V["c1"], X("c1", .42), V["c2"], X("c3", .45))]
-[c.p(I.kick(1), q, .8) for q in np.arange(0, k3, 1)]; [c.p(note("violins_pizz", m, .2, .7), q+j, .28, .2) for q in np.arange(0, k3-1, 4) for j, m in ((1.5, 71), (2.5, 74), (3, 73))]; bassl(c, k1, k3-.3, .5); [c.p(hat(1, True), q+.5, .2, .2) for q in np.arange(np.ceil(k2), k3-.5, 1)]; drums(c, k3, n, .85); bassl(c, k3, n, .65); comp_(c, k3, n, .3); [c.p(I.snare(1), q, .12+.35*(q-k4)/max(.1, n-k4)) for q in np.arange(k4, n, .25)]; c.at(riser(1.1, 400, 9000), (n-.02)*c.b-1.1, .35); c.out(M, -24, .01)
+[c.p(tkick(43), q, .8) for q in np.arange(0, k3, 1)]; [c.p(note("violins_pizz", m, .2, .7), q+j, .28, .2) for q in np.arange(0, k3-1, 4) for j, m in ((1.5, 71), (2.5, 74), (3, 73))]; bassl(c, k1, k3-.3, .5); [c.p(hat(1, True), q+.5, .2, .2) for q in np.arange(np.ceil(k2), k3-.5, 1)]; drums(c, k3, n, .85); bassl(c, k3, n, .65); comp_(c, k3, n, .3); [c.p(I.snare(1), q, .12+.35*(q-k4)/max(.1, n-k4)) for q in np.arange(k4, n, .25)]; c.at(riser(1.1, 400, 9000), (n-.02)*c.b-1.1, .35); c.out(M, -24, .01)
 # 4 · thirty-one girlfriends: everybody on the floor
 c = Cue(N, A("disco"), Z("disco"), B, .16, .35); n = c.n; full(c, 0, n, 1.); tune(c, 0, n, HOOK, S_("violins", .85), .3, 0); [c.at(I.brass(.16, ms, 1, 4200), q*b, .35) for q, ms in ((0, (67, 71, 74)), (.75, (67, 71, 74)), (4, (69, 73, 76)), (4.75, (69, 73, 76)), (7.5, (69, 73, 76)))]; c.at(hit("clash", None, .9, 2.), 0, .4); fall(c, 0, .4); c.out(M, -19.3, .003)
 # 5 · caught: the needle is off; a bass that pretends not to be there
@@ -62,12 +65,12 @@ c = Cue(N, A("caught")+.75, V["d2"]-.1, B, .25, .6); n = c.n; [c.p(note("jazz_ba
 c = Cue(N, V["d2"]-.1, A("quiz"), B, .18, .4); n = c.n; k = (X("d2", .3)-c.t0)/b; bassl(c, 0, k, .45); drums(c, k, n, .5, lion=.7); bassl(c, k, n, .5); comp_(c, k, n, .28); tune(c, k, n, HOOK, S_("kalimba", .7), .4); c.out(M, -25.5, .03)
 # 6 · five seconds
 q0 = A("quiz"); go = X("q1")+.15; c = Cue(N, q0, Z("quiz"), B, .12); gg = (go-q0)/b; drums(c, 0, gg-1, .5); bassl(c, 0, gg-1, .5)
-for i in range(5): t_ = go-q0+i; m = 74+(0, 2, 4, 7, 9)[i]; c.at(I.kick(1), t_, .8); c.at(I.clap(1), t_+.5, .4); c.at(tr(.5, m), t_, .6); c.at(tr(.4, m+12), t_+.5, .35); c.at(fbass(.35, 38+(0, 2, 4, 7, 9)[i]), t_, .6); [c.at(hat(1), t_+j*(.25 if i < 3 else .125), .12+.03*i, .2) for j in range(4 if i < 3 else 8)]
+for i in range(5): t_ = go-q0+i; m = 74+(0, 2, 4, 7, 9)[i]; c.at(tkick(38+(0, 2, 4, 7, 9)[i]), t_, .8); c.at(I.clap(1), t_+.5, .4); c.at(tr(.5, m), t_, .6); c.at(tr(.4, m+12), t_+.5, .35); c.at(fbass(.35, 38+(0, 2, 4, 7, 9)[i]), t_, .6); [c.at(hat(1), t_+j*(.25 if i < 3 else .125), .12+.03*i, .2) for j in range(4 if i < 3 else 8)]
 c.at(riser(2., 500, 9000), c.t1-c.t0-2.02, .3); c.out(M, -22.8, .03)
 c = Cue(N, A("rule"), A("whoem")-.02, B, .18, .4); n = c.n; drums(c, 0, n, .55); bassl(c, 0, n, .5); comp_(c, 0, n, .28); tune(c, 0, n, HOOK, tr, .45); c.out(M, -25, .1)
 # 7 · whose receipts: a slow build out of one note
 c = Cue(N, X("e1")+.1, V["e2"], 60, .4, 1.); d = c.t1-c.t0; c.at(note("violins_trem", 74, d, .4), 0, .15); c.at(note("contrabass", 35, d, .5, .4), 0, .3); c.out(M, -30, .2)
-c = Cue(N, V["e2"], A("crowd"), B, .25, .6); n = c.n; [c.p(I.kick(1), q, .6) for q in np.arange(0, n, 1)]; bassl(c, 0, n, .5, CH); pads(c, 0, n, .22, CH, 0, .6, .5); [c.p(I.snare(1), q, .06+.32*(q-(n-5))/5) for q in np.arange(max(0, n-5), n, .25)]; c.at(riser(1.6, 300, 9000), n*b-1.62, .35); c.out(M, -25.5, .01)
+c = Cue(N, V["e2"], A("crowd"), B, .25, .6); n = c.n; [c.p(tkick(CH[int(q//4) % 4][0]), q, .6) for q in np.arange(0, n, 1)]; bassl(c, 0, n, .5, CH); pads(c, 0, n, .22, CH, 0, .6, .5); [c.p(I.snare(1), q, .06+.32*(q-(n-5))/5) for q in np.arange(max(0, n-5), n, .25)]; c.at(riser(1.6, 300, 9000), n*b-1.62, .35); c.out(M, -25.5, .01)
 c = Cue(N, A("crowd"), V["f1"]-.15, B, .18, .4); n = c.n; full(c, 0, n, 1.); tune(c, 0, n, HOOK, S_("violins", .85), .34); c.at(hit("clash", None, .9, 2.), 0, .4); fall(c, 0, .4, True); c.out(M, -21, .02)
 # 8 · not he: 1996
 c = Cue(N, X("f1", .45), A("past"), 60, .6, 1.4); d = c.t1-c.t0; c.at(note("upright", 47, 2., .45), 0, .5); c.at(note("upright", 66, 2., .45), .5, .5); c.at(note("violas", 62, d, .35, .4), 0, .15); c.out(M, -28, .5)
@@ -80,7 +83,7 @@ p0 = X("g2")+.35; c = Cue(N, p0, A("share")+.2, 72, .75, 2.); n = c.n; tune(c, .
 c = Cue(N, A("share")+.3, V["h2"]-.1, 80, .6, 1.6); n = c.n; [c.p(note("upright", m, 1.6, .45), q, .5) for i in range(int(n//4)+1) for q, m in ((i*4, CD[i % 4][0]), (i*4+1, CD[i % 4][1]), (i*4+2, CD[i % 4][2]), (i*4+3, CD[i % 4][3])) if q < n-.3]; tune(c, 0, n, YEN, S_("violin", .5, .08), .26, 0, skip=4); c.at(note("violas", 57, c.t1-c.t0, .35, .8), 0, .12); c.out(M, -26, .3)
 # 11 · cô Yên: the same notes, with a floor under them
 g0 = X("h2", .5); c = Cue(N, V["h2"]-.1, g0, 60, .5, 1.); d = c.t1-c.t0; c.at(riser(min(1.3, d), 300, 7000), max(0, d-1.32), .3); c.at(note("violins", 81, d, .4, .6), 0, .14); c.out(M, -28, .02)
-c = Cue(N, g0, X("h3")+.7, B, .28, .7); n = c.n; h3 = (V["h3"]-.1-c.t0)/b; c.at(hit("clash", None, .9, 2.4), 0, .4); fall(c, 0, .4, True); drums(c, 0, h3, .9); drums(c, h3, n, .45, clap=.5, lion=.5); bassl(c, 0, n, .62, CD); comp_(c, 0, h3, .26, CD); pads(c, 0, n, .24, CD); tune(c, 0, n, YEN, S_("violins", .85, .03), .5, 12); tune(c, 0, n, YEN, tr, .55, 12); tune(c, 0, n, YEN, S_("flute", .7), .24, 12, pan=.2); c.out(M, -21.3, .6)
+c = Cue(N, g0, X("h3")+.7, B, .28, .7); n = c.n; h3 = (V["h3"]-.1-c.t0)/b; c.at(hit("clash", None, .9, 2.4), 0, .4); fall(c, 0, .4, True); drums(c, 0, h3, .9, ch=CD); drums(c, h3, n, .45, clap=.5, lion=.5, ch=CD[int(h3//4) % 4:]+CD[:int(h3//4) % 4]); bassl(c, 0, n, .62, CD); comp_(c, 0, h3, .26, CD); pads(c, 0, n, .24, CD); tune(c, 0, n, YEN, S_("violins", .85, .03), .5, 12); tune(c, 0, n, YEN, tr, .55, 12); tune(c, 0, n, YEN, S_("flute", .7), .24, 12, pan=.2); c.out(M, -21.3, .6)
 # 12 · the players leave one by one
 c = Cue(N, A("ember")+.1, Z("leave")-.1, 76, .65, 1.8); n = c.n; e2 = (X("i2")-c.t0)/c.b
 [c.p(note("upright", m, 1.7, .45), q, .5) for i in range(int(n//4)+1) for q, m in ((i*4, CD[i % 4][0]), (i*4+1, CD[i % 4][1]), (i*4+2, CD[i % 4][2]), (i*4+3, CD[i % 4][3])) if q < e2]; pads(c, 2, e2+2, .2, CD, 0, .45, .7, 0); tune(c, 4, n-1, YEN, lambda d, m: bau(d, m), .55); tune(c, e2-.5, n-.5, YEN, S_("violin", .5, .1), .3, 12); c.at(note("violins", 86, max(1., (n-e2)*c.b-1), .3, 1.2), e2*c.b+.6, .12); c.out(M, -23.5, .7)
