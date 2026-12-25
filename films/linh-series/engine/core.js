@@ -112,7 +112,7 @@ const isEn = (s, i) => { const L = X.LINE[s.id.split('.')[0]]; return !!(L.parts
 let FILM = null;
 export function roll(film) {
   FILM = film; const draw = t => { t = clamp(t, 0, X.DUR - 1e-4); X.TX = []; const s = shotAt(t), b = (film.blur?.() || []).find(b => t >= b[0] && t < b[1]);
-    F.exposure(t, b ? b[2] : 1, b ? (b[3] ?? 1 / 24) : 0, u => { u = clamp(u, s.t0, s.t1 - 1e-4); X.TX = []; Tn.frame(t); R.setPal(R.DAY); film.shots[s.id](u, q(u), s); }); reset(); film.over?.(t, s); reset(); if (!film.noCap?.(t)) captions(t, film.cap?.(t, s)); reset(); film.top?.(t, s); };
+    F.exposure(t, b ? b[2] : 1, b ? (b[3] ?? 1 / 24) : 0, u => { u = clamp(u, s.t0, s.t1 - 1e-4); X.TX = []; Tn.frame(t); R.setPal(R.DAY); film.shots[s.id](u, q(u), s); }); reset(); film.over?.(t, s); reset(); if (!film.noCap?.(t) && !location.search.includes('poster')) captions(t, film.cap?.(t, s)); reset(); film.top?.(t, s); };
   window.render = draw; window.DUR = +X.DUR.toFixed(3); window.SH = X.SH; window.TEXTS = t => { draw(t); return X.TX.map(x => ({ ...x })); };
   window.EV = film.events(); draw(parseFloat(new URLSearchParams(location.search).get('t') ?? '1')); window.READY = true;
 }

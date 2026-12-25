@@ -2,7 +2,7 @@
 import { clamp, lerp, hash, ss, TAU } from '/core/lib.js';
 import { INK, S, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, st, flat, sp, group } from './toon.js';
 import { C, HEAD, SKIN, DIM, MOUTH, viewOf, chestX, limb, foot, brows, eyesOf, mouthOf, eye } from './chars.js';
-const T = (P, k = 22) => (P.turn ?? .35) * k, F0 = (P, k = 22) => { const t = P.turn ?? .35; return lerp(7, t * k, ss(clamp((Math.abs(t) - .75) / .5))); };
+export const T = (P, k = 22) => (P.turn ?? .35) * k, F0 = (P, k = 22) => { const t = P.turn ?? .35; return lerp(7, t * k, ss(clamp((Math.abs(t) - .75) / .5))); };
 
 // ———————————————— profile, facing right (mirrored for left) ————————————————
 export const isProf = P => !P.back && !P.noProf && Math.abs(P.turn ?? 0) > 1.12;
@@ -26,9 +26,9 @@ function prof(P, K) {
   if (K.lashes && !shut && !P.happy) { st([[ex + 14, -28], [ex + 25, -39]], INK, 5); }
   shape(ell(-28, 14, 14, 20, 18), { fill: K.skin, lw: 5.5, shade: () => flat(ell(-26, 17, 6, 10, 12), K.shade) });
   { const br = P.brow ?? 0, bu = P.browUp ?? 0, y = -47 - bu * 14, w = K.browW ?? 7; st(quad([ex - 25, y + 4 + br * 7], [ex + 2, y - 9], [ex + 24, y + 2 - br * 9], 10), K.brow ?? K.hair, w); }
-  K.hairFront?.(P); K.extra?.(P, dp); pop();
+  K.hairFront?.(P); K.extra?.(P, dp); P.ear?.(-30, 36, 0); pop();
 }
-const PROF = {
+export const PROF = {
   linh: { skin: C.skinL, shade: C.skinLs, hair: '#1a1428', eye: [45, 24, 33], lashes: true, nose: [9, -1], chin: [54, 88],
     hairBack: P => { const h = P.hairSwing ?? 0; shape(sp([[60, -110], [0, -142], [-74, -120], [-116, -50], [-120 - h * 8, 30], [-104 - h * 14, 98], [-40 - h * 10, 108], [2 - h * 6, 96], [-6, 20], [20, -60]]), { fill: C.hairL }); },
     hairFront: P => { const h = P.hairSwing ?? 0; shape(sp([[90, -66], [72, -118], [10, -142], [-62, -126], [-112, -56], [-116 - h * 6, 30], [-100 - h * 12, 96], [-44 - h * 8, 100], [-10 - h * 4, 66], [-2, 16], [4, -34], [44, -62], [70, -58], [86, -40]]), { fill: C.hairL }); st(sp([[-70, -70], [-30, -106], [26, -112]], false), C.hairLs, 9); st(sp([[-78, 30], [-76 - h * 6, 66], [-70 - h * 8, 88]], false), C.hairLs, 5); } },
@@ -45,31 +45,31 @@ const PROF = {
   ship: { skin: '#e2a878', shade: '#bf8354', hair: '#2a1f22', browW: 9, noBlush: true, nose: [14, 3], chin: [58, 96], eye: [45, 21, 29],
     hairFront: () => { shape(sp([[96, -44], [92, -100], [30, -148], [-50, -142], [-108, -84], [-112, -10], [-60, -4], [0, -40], [60, -52]]), { fill: '#f47a20', lw: 7, shade: () => flat(sp([[-120, -80], [0, -118], [100, -92], [100, -76], [0, -100], [-120, -62]]), '#fff') }); shape(sp([[66, -56], [122, -50], [118, -38], [64, -42]]), { fill: '#2a2d3b', lw: 5.5 }); stroke(quad([-20, -10], [-6, 78], [54, 106], 10), 6); } },
 };
-const wrap = (who, front) => { HEAD[who] = P => isProf(P) ? prof(P, PROF[who]) : front(P); const m = MOUTH[who]; MOUTH[who] = P => isProf(P) ? [PMOUTH[0] * Math.sign(P.turn), PMOUTH[1]] : m(P); };
+export const wrap = (who, front) => { HEAD[who] = P => isProf(P) ? prof(P, PROF[who]) : front(P); const m = MOUTH[who]; MOUTH[who] = P => isProf(P) ? [PMOUTH[0] * Math.sign(P.turn), PMOUTH[1]] : m(P); };
 
 // ———————————————— new heads, front and three quarters ————————————————
 MOUTH.me = P => [T(P) + 4, 60]; MOUTH.ba = P => [T(P) + 4, 72]; MOUTH.tao = P => [T(P) + 4, 72];
 function headMe(P) {   // a bun, two grey strands, eyes that smile before the mouth does
-  const fx = T(P), f0 = F0(P), sk = '#f6c39a', sS = '#d89a6c', h = P.old ? '#e6e2e8' : '#3a3138', sd = (P.turn ?? .3) >= 0 ? -1 : 1;
+  const fx = T(P), f0 = F0(P), sk = '#f6c39a', sS = '#d89a6c', yg = P.young, h = P.old ? '#e6e2e8' : '#3a3138', sd = (P.turn ?? .3) >= 0 ? -1 : 1;
   if (P.back) { shape(ell(0, -18, 102, 100, 34), { fill: h }); shape(ell(0, 40, 48, 42, 24), { fill: h }); st(arc(0, 40, 24, 20, .2, 4.6, 12), '#6b5d66', 6); st(sp([[-60, -70], [-10, -104], [50, -90]], false), '#8f8691', 8); return; }
   shape(ell(sd * 92, 46, 34, 32, 22), { fill: h }); shape(sp([[-98, 20], [-108, -60], [-60, -124], [10, -136], [78, -118], [108, -56], [98, 20], [60, -30], [-60, -30]]), { fill: h });
-  for (const s of [-1, 1]) shape(ell(s * 86 - fx * .2, 14, 12, 19, 14), { fill: sk, lw: 5 });
+  for (const s of [-1, 1]) { shape(ell(s * 86 - fx * .2, 14, 12, 19, 14), { fill: sk, lw: 5 }); P.ear?.(s * 88 - fx * .2, 36, s); }
   shape(sp([[-82 + f0 * .3, -44], [-86 + f0 * .4, 24], [-54 + f0 * .6, 78], [4 + f0 * .8, 96], [60 + f0 * .6, 76], [90 + f0 * .4, 22], [84 + f0 * .3, -44], [4, -108]]), { fill: sk, shade: () => flat(sp([[-100, -60], [-66 + f0, -40], [-74 + f0, 40], [-40 + f0, 104], [-110, 100]]), sS) });
   for (const s of [-1, 1]) flat(ell(fx + 2 + s * 58, 40, 15, 8, 14), '#f2a083'); eyesOf(P, fx + 3, 0, 31, 26, 28, sk, { lidCol: '#e8ae84' });
-  for (const s of [-1, 1]) { const x = fx + 3 + s * 31; if (s * (P.turn ?? 0) < .8) { st([[x + s * 30, 6], [x + s * 40, 2]], '#c98a5c', 4); st([[x + s * 29, 14], [x + s * 39, 16]], '#c98a5c', 4); } st(quad([x - 14, 34], [x, 39], [x + 14, 34], 6), '#dca176', 4); }
-  st(quad([fx + 4, 26], [fx + 15, 34], [fx + 5, 38], 6), '#c07f52', 5); mouthOf(P, fx + 4, 62, 46); for (const s of [-1, 1]) st(quad([fx + 4 + s * 34, 46], [fx + 4 + s * 40, 56], [fx + 4 + s * 36, 66], 6), '#d3966a', 4);
-  shape(sp([[-100, 14], [-110, -60], [-62, -126], [8, -138], [78, -120], [110, -58], [100, 14], [92, -34], [60, -74], [4, -104], [-54, -70], [-90, -34]]), { fill: h }); st(sp([[4, -134], [2, -118], [4, -104]], false), '#6b5d66', 4); st(sp([[-76, -60], [-46, -96], [-8, -116]], false), '#8f8691', 8); st(sp([[80, -62], [56, -92], [20, -114]], false), '#b9b2bb', 5);
+  for (const s of [-1, 1]) { const x = fx + 3 + s * 31; if (!yg && s * (P.turn ?? 0) < .8) { st([[x + s * 30, 6], [x + s * 40, 2]], '#c98a5c', 4); st([[x + s * 29, 14], [x + s * 39, 16]], '#c98a5c', 4); } if (!yg) st(quad([x - 14, 34], [x, 39], [x + 14, 34], 6), '#dca176', 4); }
+  st(quad([fx + 4, 26], [fx + 15, 34], [fx + 5, 38], 6), '#c07f52', 5); mouthOf(P, fx + 4, 62, 46); if (!yg) for (const s of [-1, 1]) st(quad([fx + 4 + s * 34, 46], [fx + 4 + s * 40, 56], [fx + 4 + s * 36, 66], 6), '#d3966a', 4);
+  shape(sp([[-100, 14], [-110, -60], [-62, -126], [8, -138], [78, -120], [110, -58], [100, 14], [92, -34], [60, -74], [4, -104], [-54, -70], [-90, -34]]), { fill: h }); st(sp([[4, -134], [2, -118], [4, -104]], false), '#6b5d66', 4); st(sp([[-76, -60], [-46, -96], [-8, -116]], false), yg ? '#6b5d66' : '#8f8691', 8); if (!yg) st(sp([[80, -62], [56, -92], [20, -114]], false), '#b9b2bb', 5);
   brows(P, fx + 3, -42, 14, 28, '#4a3d40', 6);
 }
 function headBa(P) {   // sun-dark, a high forehead, few words
-  const fx = T(P), f0 = F0(P), sk = '#d9a173', sS = '#b57c4e', h = '#6d6872';
+  const fx = T(P), f0 = F0(P), sk = '#d9a173', sS = '#b57c4e', yg = P.young, h = yg ? '#2a2228' : '#6d6872';
   for (const s of [-1, 1]) shape(ell(s * 86, 10, 16, 24, 16), { fill: sk, lw: 5.5, shade: P.back ? undefined : () => flat(ell(s * 86, 13, 7, 12, 10), sS) });
   shape(sp([[-82, -44], [-86, 26], [-60 + f0 * .4, 80], [2 + f0 * .7, 102], [62 + f0 * .5, 80], [88, 26], [84, -44], [50, -110], [0, -122], [-50, -110]]), { fill: sk, shade: () => { if (P.back) { flat(sp([[-110, -60], [0, -92], [110, -60], [100, 60], [40, 74], [-40, 74], [-100, 60]]), h); return; } flat(sp([[-100, -90], [-64 + f0, -60], [-72 + f0, 40], [-36 + f0, 108], [-110, 106]]), sS); } }); if (P.back) return;
-  for (const s of [-1, 1]) shape(sp([[s * 90, 4], [s * 102, -40], [s * 84, -92], [s * 48, -118], [s * 60, -78], [s * 78, -40]]), { fill: h, shade: () => flat(rect(s > 0 ? 60 : -110, -30, 50, 50), '#a5a1a9') });
-  for (const [a, b] of [[-30, -122], [0, -128], [28, -124]]) st(quad([a, b + 4], [a + 10, b - 12], [a + 30, b + 2], 8), h, 6);
-  for (const y of [-74, -62]) st(quad([fx - 26, y], [fx + 4, y - 5], [fx + 34, y], 8), '#b57c4e', 4);
-  eyesOf(P, fx + 3, 0, 32, 24, 25, sk, { lidCol: '#c58d5f' }); for (const s of [-1, 1]) { const x = fx + 3 + s * 32; if (s * (P.turn ?? 0) < .8) { st([[x + s * 28, 4], [x + s * 40, -2]], '#a56d40', 4.5); st([[x + s * 28, 12], [x + s * 40, 14]], '#a56d40', 4.5); } }
-  shape(sp([[fx + 2, 10], [fx + 24, 36], [fx + 10, 46], [fx - 12, 42], [fx - 8, 26]]), { fill: sk, lw: 5 }); mouthOf(P, fx + 4, 72, 48); for (const s of [-1, 1]) st(quad([fx + 4 + s * 34, 50], [fx + 4 + s * 44, 62], [fx + 4 + s * 38, 78], 6), '#a56d40', 4.5); brows(P, fx + 3, -38, 12, 38, '#55505a', 11);
+  for (const s of [-1, 1]) shape(sp([[s * 90, 4], [s * 102, -40], [s * 84, -92], [s * 48, -118], [s * 60, -78], [s * 78, -40]]), { fill: h, shade: () => { if (!yg) flat(rect(s > 0 ? 60 : -110, -30, 50, 50), '#a5a1a9'); } });
+  if (yg) { shape(sp([[-92, -20], [-100, -74], [-66, -124], [0, -140], [70, -122], [102, -70], [92, -20], [78, -62], [40, -84], [-10, -92], [-56, -74], [-80, -50]]), { fill: h }); st(sp([[-60, -92], [-10, -116], [46, -110]], false), '#5a4e58', 7); } else for (const [a, b] of [[-30, -122], [0, -128], [28, -124]]) st(quad([a, b + 4], [a + 10, b - 12], [a + 30, b + 2], 8), h, 6);
+  if (!yg) for (const y of [-74, -62]) st(quad([fx - 26, y], [fx + 4, y - 5], [fx + 34, y], 8), '#b57c4e', 4);
+  eyesOf(P, fx + 3, 0, 32, 24, 25, sk, { lidCol: '#c58d5f' }); for (const s of [-1, 1]) { const x = fx + 3 + s * 32; if (!yg && s * (P.turn ?? 0) < .8) { st([[x + s * 28, 4], [x + s * 40, -2]], '#a56d40', 4.5); st([[x + s * 28, 12], [x + s * 40, 14]], '#a56d40', 4.5); } }
+  shape(sp([[fx + 2, 10], [fx + 24, 36], [fx + 10, 46], [fx - 12, 42], [fx - 8, 26]]), { fill: sk, lw: 5 }); mouthOf(P, fx + 4, 72, 48); if (!yg) for (const s of [-1, 1]) st(quad([fx + 4 + s * 34, 50], [fx + 4 + s * 44, 62], [fx + 4 + s * 38, 78], 6), '#a56d40', 4.5); brows(P, fx + 3, -38, 12, 38, yg ? '#2a2228' : '#55505a', 11);
 }
 function headTao(P) {   // the clerk of the kitchen: black hat with wings, a moustache in two needles, soot on the nose
   const fx = T(P), f0 = F0(P), sk = '#e59a72', sS = '#bf6f4a', w = Math.sin((P.t || 0) * 22) * .1;
@@ -95,7 +95,7 @@ export const aodai = (col = '#d8232f', colS = '#a5152c', o = {}) => ({ tunic: co
   shape(rr(-27, y0 - 17, 58, 27, 9), { fill: col, lw: 5.5 }); st([[-24, y0 - 12], [28, y0 - 12]], '#f3bf3f', 4);
 }, ...o.more });
 // flowered house clothes: a short-sleeved top and trousers of the same cloth
-const cloth = (P, D, cols, n = 11) => { const y0 = -(D.leg + D.tor); if (P.back && 0) return; for (let i = 0; i < n; i++) { const x = (hash(i * 3.7) - .5) * (D.sh * 1.55), y = y0 + 22 + hash(i * 7.1) * (D.tor - 20); blossom(x, y, 7 + 4 * hash(i), cols[i % cols.length], '#fff6dd'); } };
+export const cloth = (P, D, cols, n = 11) => { const y0 = -(D.leg + D.tor); if (P.back && 0) return; for (let i = 0; i < n; i++) { const x = (hash(i * 3.7) - .5) * (D.sh * 1.55), y = y0 + 22 + hash(i * 7.1) * (D.tor - 20); blossom(x, y, 7 + 4 * hash(i), cols[i % cols.length], '#fff6dd'); } };
 export const ME = { tunic: '#8a5fb0', tunicS: '#6a4490', sleeve: '#8a5fb0', cuff: '#e9d3f5', pants: '#8a5fb0', pantsS: '#6a4490', boots: '#e06a8a', emblem: (P, D) => { cloth(P, D, ['#f7c6de', '#ffe27a', '#f7c6de']); if (!P.back) { const bx = chestX(P), y = -(D.leg + D.tor); shape([[-24 + bx * .5, y - 8], [30 + bx * .5, y - 8], [4 + bx, y + 26]], { fill: '#f6c39a', lw: 4.5 }); for (const k of [48, 78, 108]) dot(6 + bx, y + k, 4, '#fff'); } } };
 export const BA = { tunic: '#dfe8ee', tunicS: '#b4c4d2', sleeve: '#dfe8ee', cuff: '#b4c4d2', pants: '#4a5568', pantsS: '#363f50', boots: '#7a4a2a', emblem: (P, D) => { if (P.back) return; const bx = chestX(P), y = -(D.leg + D.tor); shape([[-34 + bx * .6, y - 10], [0 + bx * .8, y + 12], [-16 + bx * .8, y + 32], [-44 + bx * .6, y + 8]], { fill: '#f1f6f9', lw: 5 }); shape([[40 + bx * .6, y - 10], [8 + bx * .8, y + 12], [22 + bx * .8, y + 32], [50 + bx * .6, y + 8]], { fill: '#f1f6f9', lw: 5 }); stroke([[4 + bx, y + 14], [4 + bx, y + D.tor + 10]], 4); for (const k of [44, 78, 112]) dot(12 + bx, y + k, 3.6, INK); shape(rr(-44 + bx * .5, y + 52, 30, 32, 4), { fill: '#cfdbe4', lw: 4 }); } };
 export const TAO = { tunic: '#c22a2a', tunicS: '#8e1a1f', sleeveLong: '#c22a2a', pants: '#e59a72', pantsS: '#bf6f4a', boots: '#241f2b', emblem: (P, D) => { const y = -(D.leg + D.tor), h = -D.leg, w = D.hip + 26, f = Math.sin((P.t || 0) * 6) * 4; shape(sp([[-w + 14, h - 14], [-w - 8, h + 34 + f], [0, h + 44], [w + 8, h + 34 - f], [w - 14, h - 14]]), { fill: '#c22a2a', shade: () => flat(rect(-200, h + 22, 400, 40), '#f3bf3f') }); fillOnly(rect(-w + 16, h - 18, w * 2 - 32, 16), '#c22a2a', { boil: 0 }); if (!P.back) { const bx = chestX(P); shape(rr(-34 + bx, y + 40, 72, 66, 8), { fill: '#f3bf3f', lw: 5 }); shape(sp([[2 + bx, y + 94], [-20 + bx, y + 76], [-8 + bx, y + 62], [0 + bx, y + 48], [12 + bx, y + 64], [22 + bx, y + 78]]), { fill: '#ff7a2a', lw: 4 }); } shape(rr(-D.hip - 14, h - 30, D.hip * 2 + 28, 20, 8), { fill: '#241f2b', lw: 5 }); } };

@@ -2,7 +2,7 @@
 import { clamp, lerp, hash, vnoise, seg, ss, eo, ei, eio, back, TAU } from '/core/lib.js';
 import { W, H, INK, S, g, tx, zoom, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha, target } from './toon.js';
 import { face, seg3, box, plane, decal, P3, depth, sorted, putFn, shadow, lens, U } from './room.js';
-import { milktea, C, hand, DIMS, sweat } from './chars.js'; import * as F from './film.js';
+import { milktea, C, hand, bigArm, DIMS, sweat } from './chars.js'; import * as F from './film.js';
 const PI = Math.PI, no = { stroke: false, boil: 0 }, BG = z => `400 ${z}px Bungee`, BA = z => `800 ${z}px "Baloo 2"`, VT = z => `400 ${z}px VT323`;
 export const TEA = '#d79a5e', TEAS = '#b87a42', TEAD = '#7d4a2a', CREAM = '#fff0d6', GLOW = '#4ff0e0';
 
@@ -151,7 +151,7 @@ export function touch(who, x, z, dir, w, side, y0 = 0) { const K = lens(), D = D
 // an arm that comes into the picture from outside: orange sleeve, green cuff. (x, y) is the hand, a the direction it points, s its size
 export function sleeveArm(x, y, a, s = 1, pose = 'grip', o = {}) {
   const ux = Math.cos(a), uy = Math.sin(a), q = (d, w) => [x - ux * d * s - uy * w * s, y - uy * d * s + ux * w * s]; if (o.under) o.under();
-  shape([q(-2, -17), q(190, -26), q(190, 26), q(-2, 17)], { fill: C.skinK, lw: 7 }); shape([q(150, -42), q(620, -58), q(620, 58), q(150, 42)], { fill: C.orange, lw: 8, shade: () => { flat([q(150, 14), q(620, 20), q(620, 70), q(150, 60)], C.orangeS); flat([q(140, -80), q(188, -80), q(188, 80), q(140, 80)], C.green); } }); hand(x, y, a, 27 * s, C.skinK, pose, 7, o.flip ?? 1); if (o.hold) o.hold();
+bigArm(q(330, 0), x, y, a, 27 * s, C.skinK, pose, 7, o.flip ?? 1, 2.1, 1.0); shape([q(150, -40), q(620, -58), q(620, 58), q(150, 40)], { fill: C.orange, lw: 8, shade: () => { flat([q(150, 14), q(620, 20), q(620, 70), q(150, 60)], C.orangeS); flat([q(140, -80), q(188, -80), q(188, 80), q(140, 80)], C.green); } }); if (o.hold) o.hold();
 }
 export const leaf = (x, y, a, s, col = '#2f8a55') => group(x, y, a, s, s, () => { shape(sp([[0, 0], [-90, -190], [-70, -420], [0, -560], [70, -420], [90, -190]]), { fill: col, lw: 9, shade: () => flat(sp([[0, 0], [90, -190], [70, -420], [0, -560]]), '#23704a') }); st([[0, -20], [0, -500]], '#1d5c3c', 7); });
 export const magnifier = (x, y, a = .25, s = 1, crack = 0, big = 0) => group(x, y, a, s, s, () => { shape(rr(-10, -10, 20, 76, 8), { fill: '#7a4a2a', lw: 5 }); shape(ell(0, -62, 56, 56, 34), { fill: 'rgba(220,244,255,.5)', lw: 15 }); if (big) { shape(ell(0, -62, 52, 52, 34), { fill: '#fff', stroke: false }); dot(4, -58, 11); for (const q of [.5, .9, 1.3]) stroke([[Math.cos(-q) * 50, -62 + Math.sin(-q) * 50], [Math.cos(-q) * 38, -62 + Math.sin(-q) * 38]], 4); } st(ell(0, -62, 56, 56, 34).concat([[56, -62]]), '#e8c06a', 7); if (crack) for (const P of [[[-40, -90], [-6, -66], [10, -30], [30, -16]], [[-6, -66], [34, -92]], [[10, -30], [-30, -24]]]) stroke(P, 4); });

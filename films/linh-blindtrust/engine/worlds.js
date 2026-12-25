@@ -106,7 +106,7 @@ export function halfMap(x, y, s = 1, a = 0) {
 // ———— 2 · the castle that costs a peppercorn ————
 const CA = { sky: ['#ffc83d', '#ffd45e', '#ffe085', '#ffebad', '#fff4d0'], hill: '#a6c04a', hillS: '#87a336', hill2: '#c6d670', path: '#ecd9a0', stone: '#8fa3c4', stoneS: '#6f84a8', roof: '#d9542b', roofS: '#b23e1b', wood: '#9a6238' };
 export function valley(t) {
-  flat(rect(X0 - 600, 900, X1 - X0 + 1200, 2200), CA.hill2, no);   // nothing black behind the hills when the camera tilts
+  flat(rect(X0 - 900, -3000, X1 - X0 + 1800, 6000), CA.sky.at(-1), no); flat(rect(X0 - 600, 1420, X1 - X0 + 1200, 2200), CA.hill2, no);   // nothing black behind the hills when the camera tilts
   layer(.2, () => { bands(CA.sky, -900, 1080, X0, X1); shape(ell(860, 250, 92, 92, 40), { fill: '#fff8e0', lw: 6 }); });
   layer(.35, () => { for (const [x, y, s, v] of [[150, 330, 1, 9], [720, 500, .75, 14], [1300, 260, 1.1, 7]]) { const cx = ((x + t * v + 700) % 2700) - 700; shape(sp([[cx - 110 * s, y], [cx - 90 * s, y - 40 * s], [cx - 40 * s, y - 50 * s], [cx, y - 86 * s], [cx + 56 * s, y - 54 * s], [cx + 108 * s, y - 40 * s], [cx + 120 * s, y]]), { fill: '#fff', lw: 6 }); } });
   layer(.6, () => { shape(sp([[X0, 1500], [X0, 1040], [-200, 960], [200, 1040], [640, 900], [1100, 1010], [1500, 930], [X1, 1040], [X1, 1500]]), { fill: CA.hill2, lw: 6 }); for (let i = 0; i < 9; i++) { const x = -300 + i * 210 + hash(i) * 80, y = 1010 + hash(i + 5) * 40; shape(ell(x, y - 40, 34, 46, 18), { fill: CA.hillS, lw: 5 }); stroke([[x, y - 10], [x, y + 20]], 7); } });

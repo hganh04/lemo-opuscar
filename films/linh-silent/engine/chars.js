@@ -69,6 +69,22 @@ export function sleevedArm(from, x, y, ang, r, col, pose, slv, { lw = 11, flip =
   const a = Math.cos(d), b = Math.sin(d), p = (P, s, w) => [P[0] + a * s - b * w, P[1] + b * s + a * w], w9 = w0 * r * 1.1; shape([p(from, 0, -w9 / 2), p(e, 0, -we / 2), p(e, 0, we / 2), p(from, 0, w9 / 2)], { fill: slv, lw, boil: .4, shade: () => { if (slvS) flat([p(from, 0, w9 * .16), p(e, 0, we * .16), p(e, 0, we), p(from, 0, w9)], slvS); } });
   if (cuff) shape([p(e, -r * .26, -we * .53), p(e, 0, -we * .53), p(e, 0, we * .53), p(e, -r * .26, we * .53)], { fill: cuff, lw, boil: .4 });
 }
+// a hand round a big telephone (or a card, a tablet): called twice. The first time the palm and the fore-arm, before the thing is drawn; the second time what lies over its edges: four finger ends on one side, the thumb on the other.
+// In the space of the thing: w, h half its size; side −1: the thumb on the left (a left hand seen from the palm); y where the fingers are; from: where the arm comes from
+export function holdBig(part, w, h, col, { side = -1, y = h * .3, k = 1, from = [side * -90, h + 1100], lw = 11, sleeve, sleeveK = .5, thumbTo } = {}) {
+  const s = side, F_ = 118 * k; if (part === 'back') { const palm = sp([[s * (w + 74 * k), y + 60 * k], [s * (w + 40 * k), y + 250 * k], [s * w * .55, h + 120 * k], [-s * w * .35, h + 130 * k], [-s * (w + 20 * k), y + 330 * k], [-s * (w + 56 * k), y + 40 * k], [-s * w * .6, y - 60 * k], [s * w * .6, y - 40 * k]]), arm = noodle(from, [s * w * .1, h + 10 * k], 0, 400 * k, 330 * k);
+    for (const q of [arm, palm]) shape(q, { fill: col, lw: lw * 1.7, boil: .3 }); for (const q of [arm, palm]) fillOnly(q, col, { boil: .3 });
+    if (sleeve) { const e = [lerp(from[0], s * w * .1, sleeveK), lerp(from[1], h, sleeveK)], d = Math.atan2(h - from[1], s * w * .1 - from[0]), a = Math.cos(d), b = Math.sin(d), P = (q, u, v) => [q[0] + a * u - b * v, q[1] + b * u + a * v]; shape([P(from, 0, -240 * k), P(e, 0, -215 * k), P(e, 0, 215 * k), P(from, 0, 240 * k)], { fill: sleeve, lw, boil: .3 }); }
+    return; }
+  for (let i = 3; i >= 0; i--) { const yy = y + (i - .4) * F_ * .84, q = noodle([-s * (w + 58 * k), yy + 26 * k], [-s * (w - (i === 3 ? 26 : 40) * k), yy], 8 * k * s, F_ * .92, (i === 3 ? .72 : .84) * F_); fillOnly(q, col, { boil: .3 }); stroke(q.slice(3, 36), lw, { boil: .3 }); }
+  const q = noodle([s * (w + 40 * k), y + 200 * k], thumbTo ?? [s * (w - 34 * k), y - 96 * k], s * -22 * k, 150 * k, 104 * k); fillOnly(q, col, { boil: .3 }); stroke(q.slice(4, 35), lw, { boil: .3 });
+}
+// somebody facing us who shows a sheet, a board, a poster: both hands on its edges, elbows out, the fore-arms behind it and the fingers over it. Spread it into the person: ...holdSheet(who, { y, w, h }, draw)
+// y: middle of the sheet below the shoulders; draw() works in the sheet's own space, origin in its middle
+export function holdSheet(who, { y = 60, w = 150, h = 180, at = .1, up = 1, r = 25, tilt = 0 } = {}, draw) {
+  const D = DIM[who], L = who === 'thay' ? 1.25 : 1, hx = w / 2 + 3, hy = y + h * at, S0 = D.sh * 1.02, rest = D.a1 + D.a2 - 12, arm = s => ({ h: [lerp(s * 12, (s * hx - s * S0) / L, up), lerp(rest, hy / L, up)], pose: 'grip', exact: 1, ang: s < 0 ? .12 : Math.PI - .12, back: false });
+  return { armL: arm(-1), armR: arm(1), noGest: true, over: P => { const sy = -(D.leg + D.tor) + 34, dy = (1 - up) * 160; push(); translate(0, sy + y + dy); rotate(tilt); draw(); pop(); if (up > .85) for (const s of [-1, 1]) hand(s * hx, sy + hy + dy, s < 0 ? .12 : Math.PI - .12, who === 'thay' ? 28 : r, (P.skinCol ?? SKIN[who])[0], 'grip', 5.5, s < 0 ? 1 : -1); } };
+}
 // a finger that presses or points: its tip lands on tx, ty, the arm comes from `from`. nail: a painted finger nail
 export function fingerAt(from, tx, ty, r, col, { lw = 11, flip, nail, w0 = 1.75, w1 = .98, bend = 0, a = 0 } = {}) {
   const ang = Math.atan2(ty - from[1], tx - from[0]) + a, f = flip ?? (tx < from[0] ? -1 : 1), c = Math.cos(ang), s = Math.sin(ang), lx = 2.16 * r, ly = -.62 * r * f, x = tx - c * lx + s * ly, y = ty - s * lx - c * ly;

@@ -97,13 +97,15 @@ export const marketGate = z => ({ x: 0, z, dy: 4, draw: () => { for (const s of 
 const wheel = (k, spin) => { shape(ell(k, -52, 54, 54, 32), { fill: '#16161f', lw: 7 }); shape(ell(k, -52, 24, 24, 20), { fill: '#c9ced8', lw: 5 }); for (let i = 0; i < 4; i++) st([[k, -52], [k + Math.cos(spin + i * 1.57) * 22, -52 + Math.sin(spin + i * 1.57) * 22]], INK, 4); };
 // side view, facing right. Bones: seated() for both; hands on the bars, hers on his shoulder and round the pot
 export function rideSide(drv, pax, { rot = 0, spin = 0, col = '#36a0c0', colS = '#22708c', tree = 0, t = 0, box: bx_ = false } = {}) {
-  push(); rotate(rot); const isT = drv.who === 'thay', sy = -58, hd = isT ? 150 : 140;
+  let DRV = null; push(); rotate(rot); const isT = drv.who === 'thay', sy = -58, hd = isT ? 150 : 140;
   if (tree) { push(); translate(-232, -196); rotate(-.1 + .02 * Math.sin(t * 9)); maiTree(1.0, 7, { t, sway: -26 }); pop(); }
   for (const k of [-165, 165]) wheel(k, spin); stroke([[160, -266], [168, -90]], 16);
   shape(sp([[-226, -84], [-206, -176], [-110, -196], [-6, -186], [6, -92], [92, -70], [122, -92], [142, -250], [176, -276], [204, -250], [196, -110], [150, -66], [-130, -58]]), { fill: col, lw: 9, shade: () => flat(rect(-260, -104, 520, 80), colS) }); shape(rr(-196, -222, 196, 36, 15), { fill: '#2a2d3b', lw: 7 }); shape(ell(198, -222, 22, 28, 20), { fill: '#fff6c9', lw: 6 }); shape(ell(-222, -140, 13, 18, 14), { fill: '#ff5a4e', lw: 5 }); shape(rr(-262, -206, 60, 14, 6), { fill: '#8d98bd', lw: 5 });
   if (pax) { const q = seated({ body: 1.45, turn: 1.4, ...pax }, 118); person({ ...q, x: -146, y: sy - 26 + q.dy, s: 1 }); }
-  if (!drv.none) { const reach = isT ? [96, 62] : [112, 46], q = seated({ body: 1.45, turn: 1.4, ...drv, armR: drv.armR ?? { h: reach, pose: 'grip' }, armL: { h: isT ? [92, 60] : [120, 44], pose: 'grip' } }, hd, { tuck: -8 }); person({ ...q, x: -26, y: sy + q.dy - 8, s: 1 }); }
-  stroke([[160, -266], [140, -338], [92, -350]], 14); if (!drv.none) for (const s of [0]) hand(94, -352, .2, isT ? 25 : 22, isT ? C.skinT : '#e2a878', 'fist'); shape(rr(70, -362, 48, 20, 8), { fill: '#2a2d3b', lw: 5 }); stroke([[134, -330], [122, -404]], 6); shape(ell(120, -420, 26, 20, 18), { fill: '#bfe6ff', lw: 6 }); pop();
+  if (!drv.none) { // both hands on the grip at (96, -352): how far that is from each shoulder
+    const D0 = DIMS[drv.who], L0 = isT ? 1.25 : 1, q0 = seated({ who: drv.who }, hd, { tuck: -8 }), top = sy + q0.dy - 8 - (D0.leg + D0.tor) + 34, to = sx => ({ h: [(100 + 26 - sx) / L0, (-350 - top) / L0], pose: 'grip', exact: 1, front: true, e: [30, 70] });
+    DRV = { ...seated({ body: 1.45, turn: 1.4, ...drv, armR: drv.armR ?? to(-4), armL: to(13) }, hd, { tuck: -8 }) }; DRV = { ...DRV, x: -26, y: sy + DRV.dy - 8, s: 1 }; person(DRV); }
+  stroke([[160, -266], [140, -338], [92, -350]], 14); shape(rr(66, -362, 62, 20, 8), { fill: '#2a2d3b', lw: 5 }); if (DRV) person({ ...DRV, under: null, over: null, only: 'hands' }); stroke([[134, -330], [122, -404]], 6); shape(ell(120, -420, 26, 20, 18), { fill: '#bfe6ff', lw: 6 }); pop();
 }
 // front view, coming at us: she looks round him
 export function rideFront(drv, pax, { ln = 0, col = '#36a0c0', colS = '#22708c', tree = 0, t = 0, peek = 1, plate: pl = '43-T1', light = 1 } = {}) {

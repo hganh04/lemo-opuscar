@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas><script type="module">
+// the cover of an episode over one frame of it, in the look of all the others: cover.html?img=<path>&l=<line,y,size,colour|…>&ep=TẬP 5&term=ACT OF GOD
+import * as Tn from './engine/toon.js';
+const { INK, push, pop, translate, rotate, reset, shape, rr, text } = Tn, q = new URLSearchParams(location.search), BG = z => `400 ${z}px Bungee`, c = document.getElementById('c'), g = Tn.init(c) || c.getContext('2d'); await document.fonts.load('400 60px Bungee', 'Ắếợ');
+const im = new Image(); im.src = q.get('img'); await im.decode(); Tn.frame(1); const x = c.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); const z0 = +(q.get('z') || 1), cx = +(q.get('cx') || 540), cy = +(q.get('cy') || 960); x.drawImage(im, cx - cx * z0, cy - cy * z0, 1080 * z0, 1920 * z0);
+const sh = x.createLinearGradient(0, 0, 0, 520); sh.addColorStop(0, 'rgba(16,10,40,.5)'); sh.addColorStop(1, 'rgba(16,10,40,0)'); x.fillStyle = sh; x.fillRect(0, 0, 1080, 520);
+for (const l of q.get('l').split('|')) { const [s, y, z, f] = l.split('~'); let k = +z; x.setTransform(1, 0, 0, 1, 0, 0); x.font = BG(k); while (x.measureText(s).width > 960) { k -= 2; x.font = BG(k); } for (const [d, col] of [[9, INK], [0, f]]) { reset(); text(s, 540, +y + d, { font: BG(k), fill: col, outlineW: 26 }); } }
+const term = q.get('term'); let z = 90; x.setTransform(1, 0, 0, 1, 0, 0); x.font = BG(z); while (x.measureText(term).width > 840) { z -= 2; x.font = BG(z); }
+reset(); push(); translate(540, 1690); rotate(-.02); shape(rr(-470, -112, 940, 224, 34), { fill: q.get('col') || '#2b3f9b', lw: 12 }); text('LINH ĐI THỰC TẬP · ' + q.get('ep'), 0, -46, { font: BG(45), fill: '#fff6dd' }); text(term, 0, 44, { font: BG(z), fill: '#ffd23f' }); pop(); window.READY = true;
+</script></body></html>

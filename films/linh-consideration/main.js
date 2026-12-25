@@ -1,10 +1,10 @@
 // Linh đi thực tập · Tập 4: Consideration — acting, cameras, titles, subtitles and sound events for every shot
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, TAU } from '/core/lib.js';
 import { W, H, INK, S, init, frame, g, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha, screenRect } from './engine/toon.js';
-import { person, snail, milktea, hand, C, DIMS } from './engine/chars.js';
+import { person, snail, milktea, hand, sleevedArm, holdBig, C, DIMS } from './engine/chars.js';
 import * as R from './engine/room.js';
 import * as Wd from './engine/worlds.js';
-import { q, PLAN, build, WIPES, TAGS } from './story.js';
+import { q, q12, PLAN, build, WIPES, TAGS } from './story.js';
 
 init(document.getElementById('c'));
 const J = async (f, d) => { try { const r = await fetch(f); if (r.ok) return await r.json(); } catch (e) { } return d; };
@@ -16,7 +16,7 @@ const vEnd = id => VO[id] + DURS[id], inV = (id, u) => VO[id] + DURS[id] * u;
 
 // ———————————————— helpers ————————————————
 function talk(who, t) {
-  const tq = q(t);
+  const tq = q12(t);
   for (const [id, t0] of Object.entries(VO)) { const w = LINE[id].who; if (w !== who && !(who === 'thay' && w === 'vua')) continue;
     if (tq >= t0 - .02 && tq < t0 + DURS[id]) { const k = Math.max(0, Math.floor((tq - t0) * 24)), L = LIPS[id]; const av = (A, r) => { let s = 0, n = 0; for (let i = -r; i <= r; i++) { s += A[k + i] ?? 0; n++; } return s / n; };
       // four clean mouth shapes, chosen from the smoothed voice: a mouth that follows every wobble of the signal looks broken
@@ -257,12 +257,11 @@ D_.cCorn = (t, tq, s) => {
   const u = t - s.t0; reset(); flat(rect(-10, -10, 1100, 1940), '#ffd45e', { boil: 0 }); for (let i = 0; i < 16; i++) { const a = i / 16 * TAU + t * .25; flat([[540, 900], [540 + Math.cos(a) * 1600, 900 + Math.sin(a) * 1600], [540 + Math.cos(a + .2) * 1600, 900 + Math.sin(a + .2) * 1600]], '#ffe695', { boil: 0 }); }
   translate(540, 960); scale(lerp(1.5, 1, eo(seg(u, 0, .3)))); translate(-540, -960); const w = Math.sin(tq * 6) * 6;
   // one hand, the grain between thumb and index, the other fingers fanned out
-  push(); translate(0, w); const col = C.skinL, fing = (a, b, c, w0, w1) => { const Q = [noodle(a, b, 0, w0, (w0 + w1) / 2 + 4), noodle(b, c, 0, (w0 + w1) / 2 + 4, w1)]; for (const q of Q) shape(q, { fill: col, lw: 17, boil: .4 }); for (const q of Q) fillOnly(q, col, { boil: .4 }); };
-  fing([760, 1400], [930, 1240], [985, 1120], 118, 88); fing([720, 1330], [880, 1100], [925, 950], 126, 96); fing([660, 1290], [780, 1010], [800, 830], 130, 100);
-  shape(noodle([690, 2080], [640, 1640], 0, 310, 280), { fill: col, lw: 9 }); shape(sp([[470, 1300], [560, 1230], [700, 1240], [820, 1330], [840, 1480], [780, 1660], [640, 1720], [510, 1660], [440, 1480]]), { fill: col, lw: 9, shade: () => flat(ell(800, 1600, 150, 220), C.skinLs) });
-  fillOnly(noodle([680, 1900], [645, 1640], 0, 268, 250), col, { boil: 0 }); st(quad([560, 1470], [640, 1400], [760, 1440], 10), C.skinLs, 8);
-  Wd.peppercorn(530, 860, 92, 1, t);
-  fing([520, 1370], [400, 1140], [440, 950], 132, 104); fing([760, 1420], [720, 1170], [625, 965], 146, 112); pop();
+  push(); translate(0, w); const col = C.skinL, ink = q => shape(q, { fill: col, lw: 19, boil: .3 }), paint = q => fillOnly(q, col, { boil: .3 }), edge = (q, a = 3, b = 36) => { paint(q); stroke(q.slice(a, b), 10, { boil: .3 }); };
+  const arm = noodle([700, 2160], [640, 1620], 0, 330, 262), palm = sp([[452, 1330], [560, 1250], [690, 1262], [830, 1330], [846, 1480], [776, 1660], [640, 1712], [512, 1650], [440, 1480]]), back_ = [noodle([780, 1430], [1000, 1130], 30, 124, 90), noodle([740, 1370], [930, 930], 34, 132, 98), noodle([680, 1330], [796, 800], 26, 136, 102)];
+  for (const q of [arm, palm, ...back_]) ink(q); paint(arm); for (const q of back_) edge(q, 2, 37); paint(palm); fillOnly(noodle([670, 1900], [640, 1600], 0, 292, 252), col, { boil: 0 });
+  st(quad([770, 1500], [806, 1560], [770, 1640], 10), C.skinLs, 9); Wd.peppercorn(530, 868, 92, 1, t);
+  edge(noodle([742, 1440], [622, 960], 74, 156, 112), 3, 36); edge(noodle([524, 1470], [446, 958], -78, 160, 108), 3, 36); st(quad([560, 1478], [620, 1530], [690, 1482], 10), C.skinLs, 9); pop();
   reset(); const p = popS(t, s.t0 + .3, .25); if (p > 0) { translate(540, 400); scale(p); rotate(-.04); lbl('corn', '1 HẠT TIÊU', 0, 0, { font: BG(130), fill: '#fff6dd', outlineW: 26 }); fixTX('corn', 540, 400); TX.find(x => x.id === 'corn').pass = true; }
 };
 D_.cTrade = (t, tq, s) => {
@@ -311,7 +310,7 @@ D_.sea = (t, tq, s) => {
 D_.orbit = (t, tq, s) => {
   Wd.cam2(540, 990, 1.04); Wd.orbit(t); const fl = Math.sin(t * 1.7) * 12;
   person(Khoa(t, { x: 270, y: 1470 + fl, s: 1.25, turn: .4, look: [.7, 0], flat: true, ...Wd.spaceSuit, hat: Wd.divingHelm, mouth: { sm: 1, o: .2 }, armR: { h: [142, 4], pose: 'fist' } }));
-  Wd.alien(840, 1500 - fl, 1.4, t, { arm: [-252, -100 - fl * 1.4], look: [-.6, 0], o: .3 }); group(544, 1112 + fl, 0, 1.15, null, () => { shape(noodle([-26, 0], [14, -12], -10, 15, 13), { fill: '#f3f5fa', lw: 5 }); shape(noodle([26, 6], [-10, -4], -12, 16, 13), { fill: '#7f5be0', lw: 5 }); });
+  Wd.alien(840, 1500 - fl, 1.4, t, { arm: [-252, -100 - fl * 1.4], look: [-.6, 0], o: .3 }); hand(556, 1116 + fl * .2, Math.PI + .3, 34, '#7f5be0', 'relax', 5.5, -1);
   const a = popS(t, inV('f3', .05), .22), b = popS(t, inV('f3', .38), .22); if (a > 0) group(250, 700, 0, a, null, () => Wd.bubbleSay(-200, -80, 400, 150, 20, 160, ['HỨA', 'SỬA TÀU'], 56)); if (b > 0) group(800, 770, 0, b, null, () => Wd.bubbleSay(-210, -80, 420, 150, 30, 140, ['HỨA', 'CHỈ ĐƯỜNG'], 56));
   chip('k3', 'LỜI HỨA', t, VO.f3 + .05, 330); tick(t, vEnd('f3') + .02, 540, 1010, .95);
 };
@@ -321,8 +320,8 @@ D_.def = (t, tq, s) => {
   const hx = lerp(-300, 0, in_), y0 = 1230;
   // two arms trade: the student gives work (the eraser), thầy gives tea
   const La = lerp(330, 640, x), Rb = lerp(750, 440, x), ar = Math.sin(x * Math.PI) * 90;
-  shape(noodle([-120 + hx, y0 + 230], [La + hx, y0 - ar], 0, 120, 92), { fill: C.skinL, lw: 8 }); shape(noodle([-160 + hx, y0 + 250], [La * .45 + hx, y0 + 130 - ar * .4], 0, 190, 170), { fill: C.orange, lw: 8 }); Wd.eraser(La + 40 + hx, y0 - 60 - ar, 1.7, -.12); hand(La + hx, y0 - ar, -.35, 62, C.skinL, 'grip', 7);
-  shape(noodle([1200 - hx, y0 + 260], [Rb - hx, y0 + 90 + ar * .7], 0, 120, 92), { fill: C.skinT, lw: 8 }); shape(noodle([1240 - hx, y0 + 280], [1080 - (1080 - Rb) * .45 - hx, y0 + 200 + ar * .4], 0, 190, 170), { fill: C.shirtT, lw: 8 }); milktea(Rb - 30 - hx, y0 + 20 + ar * .7, 2, { a: -.05, level: .85 }); hand(Rb - hx, y0 + 90 + ar * .7, Math.PI + .25, 62, C.skinT, 'grip', 7, -1);
+  Wd.eraser(La + 44 + hx, y0 - 60 - ar, 1.7, -.12); sleevedArm([-260 + hx, y0 + 300], La + hx, y0 - ar, -.35, 70, C.skinL, 'grip', C.orange, { flip: 1, k: .5, w0: 2.2, slvS: C.orangeS, cuff: C.green, lw: 9 });
+  milktea(Rb - 30 - hx, y0 + 20 + ar * .7, 2, { a: -.05, level: .85 }); sleevedArm([1340 - hx, y0 + 330], Rb - hx, y0 + 90 + ar * .7, Math.PI + .25, 70, C.skinT, 'grip', C.shirtT, { flip: -1, k: .5, w0: 2.2, slvS: C.shirtTs, lw: 9 });
   reset(); if (a > 0) { push(); translate(540, 330); scale(a); rotate(-.03); lbl('def1', 'CONSIDERATION', 0, 0, { font: BG(112), fill: '#fff6dd', outlineW: 26 }); pop(); fixTX('def1', 540, 330); }
   if (b > 0) { push(); translate(540, 510); scale(b); shape(rr(-455, -78, 910, 156, 26), { fill: '#fff6dd', lw: 9 }); lbl('def2', 'thứ mỗi bên đưa ra', 0, 6, { font: BA(94), fill: INK }); pop(); fixTX('def2', 540, 510); }
   if (c > 0) { push(); translate(540, 700); scale(c); shape(rr(-455, -78, 910, 156, 26), { fill: '#ffd23f', lw: 9 }); lbl('def3', 'để đổi lấy lời hứa', 0, 6, { font: BA(94), fill: INK }); pop(); fixTX('def3', 540, 700); }
@@ -430,12 +429,12 @@ const FLASH = [SH.phone.t0 + .12, SH.window.t0 + .55, SH.end.t0 + .2];
 D_.phone = (t, tq, s) => {
   R.setPal(R.STORM); const u = t - s.t0; reset(); flat(rect(-10, -10, 1100, 1940), '#3c6b7d', { boil: 0 }); flat(rect(-10, 1180, 1100, 800), '#77889a', { boil: 0 }); rain(t, 34, .22); const fl = flashAt(t); if (fl > .3) screenRect('#fff', fl * .6);
   const bz = u < .5 ? Math.sin(t * 90) * 9 : 0, k = eo(seg(u, 0, .28)); reset(); translate(540 + bz, 900 + (1 - k) * 900); rotate(-.05); 
-  shape(noodle([560, 1300], [220, 430], 0, 250, 190), { fill: C.skinK, lw: 9 }); shape(rr(-330, -640, 660, 1240, 76), { fill: '#23263a', lw: 10 }); shape(rr(-292, -592, 584, 1144, 44), { fill: '#fdfcf7', lw: 7, shade: () => { flat(rect(-300, -600, 600, 190), '#f47a20'); } });
+  holdBig('back', 330, 600, C.skinK, { side: 1, y: 130, from: [360, 1700] }); shape(rr(-330, -640, 660, 1240, 76), { fill: '#23263a', lw: 10 }); shape(rr(-292, -592, 584, 1144, 44), { fill: '#fdfcf7', lw: 7, shade: () => { flat(rect(-300, -600, 600, 190), '#f47a20'); } });
   text('TRÀ SỮA 24H', 0, -500, { font: BG(56), fill: '#fff' }); milktea(-150, -260, 1.35, { level: .85 }); text('× 40 ly', 80, -270, { font: BA(92), fill: INK });
   st([[-240, -150], [240, -150]], '#d9d5cb', 6); const c = popS(t, s.t0 + .5, .24); if (c > 0) { push(); translate(0, -40); scale(c); shape(rr(-262, -76, 524, 152, 22), { fill: '#e0341f', lw: 8 }); text('CANCELLED', 0, 6, { font: BG(74), fill: '#fff' }); pop(); }
   const d = popS(t, inV('j1', .5), .24); text('Reason:', 0, 120, { font: BA(56), fill: '#7a7486' }); if (d > 0) { push(); translate(0, 232); scale(d); shape(rr(-262, -78, 524, 156, 22), { fill: '#ffd23f', lw: 8 }); text('ACT OF GOD', 0, 6, { font: BG(72), fill: INK }); pop(); TX.push({ id: 'ph', text: 'ACT OF GOD', x0: 280, y0: 1050, x1: 800, y1: 1210 }); }
   shape(rr(-150, 400, 300, 76, 38), { fill: '#e6e2d8', lw: 6 }); text('OK :(', 0, 441, { font: BA(46), fill: '#7a7486' });
-  for (let i = 0; i < 4; i++) shape(noodle([-392, 50 + i * 150], [-268, 60 + i * 146], 0, 96, 86), { fill: C.skinK, lw: 8 });
+  holdBig('front', 330, 600, C.skinK, { side: 1, y: 130 });
 };
 const cupFly = (t, t0, y0, k = 1, z = 1) => { const v = (t - t0) * k; if (v < 0 || v > 1.1) return; reset(); group(1220 - v * 1500, y0 + Math.sin(v * 8) * 80, -v * 13, z, z, () => milktea(0, 0, 1, { level: .8 })); };
 D_.window = (t, tq, s) => {
@@ -486,7 +485,7 @@ function wipes(t) { for (const [id, hw] of Object.entries(WIPES)) { const d = Ma
 const shotAt = t => Object.values(SH).find(s => t >= s.t0 && t < s.t1) || SH.end;
 
 function render(t) {
-  t = Math.min(t, DUR - 1e-4); frame(t); TX = []; R.setPal(R.DAY); LEVEL = .8; screenRect('#000'); const s = shotAt(t); D_[s.id](t, q(t), s); wipes(t); tag(t); subs(t);
+  t = Math.min(t, DUR - 1e-4); frame(t); TX = []; R.setPal(R.DAY); LEVEL = .8; screenRect('#000'); const s = shotAt(t); D_[s.id](t, q(t), s); wipes(t); if (!location.search.includes('poster')) { tag(t); subs(t); }
 }
 
 // ———————————————— sound events ————————————————

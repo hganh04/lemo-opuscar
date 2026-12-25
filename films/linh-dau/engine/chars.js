@@ -29,12 +29,12 @@ export function eye(cx, cy, rx, ry, { lid = 0, look = [0, 0], pupil = 5, skin = 
   });
 }
 // o open 0..1 (screams go above 1), w width, sm smile/frown. Both corners are always level with each other; skew only leans the whole mouth.
-export function mouth(cx, cy, mw, { o = 0, w = 1, sm = 0, skew = 0, lw = 5.5, teeth = true } = {}) {
+export function mouth(cx, cy, mw, { o = 0, w = 1, sm = 0, skew = 0, lw = 5.5, teeth = true, gap = 0 } = {}) {
   const hw = mw * w / 2, k = mw * .2; push(); translate(cx, cy); if (skew) rotate(-skew * .16);
   if (o < .1) { stroke(quad([-hw, -sm * k * .6], [0, sm * k * 1.1], [hw, -sm * k * .6], 14), lw); pop(); return; }
   const h = mw * (.16 + .55 * o), c = -sm * k * .55, up = -h * .16 + Math.max(0, -sm) * k * -.5;   // a soft bean: flat-ish upper lip, round lower lip
   shape(spline([[-hw, c], [-hw * .55, up - h * .05], [0, up + Math.max(0, sm) * k * .25], [hw * .55, up - h * .05], [hw, c], [hw * .82, h * .46], [hw * .38, h * .84], [0, h * .92], [-hw * .38, h * .84], [-hw * .82, h * .46]], true, 7), {
-    fill: C.mouthIn, lw, shade: () => { flat(ell(0, h * .86, hw * .62, h * .34, 20), C.tongue); if (teeth && o > .34) flat(rect(-hw * 1.3, -h, hw * 2.6, h * 1.14), C.white); },
+    fill: C.mouthIn, lw, shade: () => { flat(ell(0, h * .86, hw * .62, h * .34, 20), C.tongue); if (teeth && o > .34) { if (!gap) flat(rect(-hw * 1.3, -h, hw * 2.6, h * 1.14), C.white); else { const l = hw * .04, r = l + hw * gap; flat(rect(-hw * 1.3, -h, hw * 1.3 + l, h * 1.14), C.white, { boil: 0 }); flat(rect(r, -h, hw * 1.3 - r, h * 1.14), C.white, { boil: 0 }); } } },
   });
   pop();
 }
@@ -62,6 +62,46 @@ export function hand(x, y, ang, r = 20, col = C.skinL, pose = 'open', lw = 5.5, 
 export function bigArm(from, x, y, ang, r, col, pose, lw = 11, flip = 1, w0 = 1.75, w1 = .98, bend = 0) {
   const wr = [x - Math.cos(ang) * r * .82, y - Math.sin(ang) * r * .82], q = noodle(from, wr, bend, r * w0, r * w1);
   hand(x, y, ang, r, col, pose, lw, flip, { ink: () => shape(q, { fill: col, lw: lw * 1.7, boil: .4 }), paint: () => fillOnly(q, col, { boil: .4 }) });
+}
+// the same arm in a long sleeve that ends at `k` of the way to the wrist
+export function sleevedArm(from, x, y, ang, r, col, pose, slv, { lw = 11, flip = 1, w0 = 2.3, w1 = .98, k = .62, slvS, cuff } = {}) {
+  bigArm(from, x, y, ang, r, col, pose, lw, flip, w0 * .8, w1); const wr = [x - Math.cos(ang) * r * .82, y - Math.sin(ang) * r * .82], e = [lerp(from[0], wr[0], k), lerp(from[1], wr[1], k)], d = Math.atan2(e[1] - from[1], e[0] - from[0]), we = lerp(w0, w1, k) * r * 1.24;
+  const a = Math.cos(d), b = Math.sin(d), p = (P, s, w) => [P[0] + a * s - b * w, P[1] + b * s + a * w], w9 = w0 * r * 1.1; shape([p(from, 0, -w9 / 2), p(e, 0, -we / 2), p(e, 0, we / 2), p(from, 0, w9 / 2)], { fill: slv, lw, boil: .4, shade: () => { if (slvS) flat([p(from, 0, w9 * .16), p(e, 0, we * .16), p(e, 0, we), p(from, 0, w9)], slvS); } });
+  if (cuff) shape([p(e, -r * .26, -we * .53), p(e, 0, -we * .53), p(e, 0, we * .53), p(e, -r * .26, we * .53)], { fill: cuff, lw, boil: .4 });
+}
+// a hand round a big telephone (or a card, a tablet): called twice. The first time the palm and the fore-arm, before the thing is drawn; the second time what lies over its edges: four finger ends on one side, the thumb on the other.
+// In the space of the thing: w, h half its size; side −1: the thumb on the left (a left hand seen from the palm); y where the fingers are; from: where the arm comes from
+export function holdBig(part, w, h, col, { side = -1, y = h * .3, k = 1, from = [side * -90, h + 1100], lw = 11, sleeve, sleeveK = .5, thumbTo } = {}) {
+  const s = side, F_ = 118 * k; if (part === 'back') { const palm = sp([[s * (w + 74 * k), y + 60 * k], [s * (w + 40 * k), y + 250 * k], [s * w * .55, h + 120 * k], [-s * w * .35, h + 130 * k], [-s * (w + 20 * k), y + 330 * k], [-s * (w + 56 * k), y + 40 * k], [-s * w * .6, y - 60 * k], [s * w * .6, y - 40 * k]]), arm = noodle(from, [s * w * .1, h + 10 * k], 0, 400 * k, 330 * k);
+    for (const q of [arm, palm]) shape(q, { fill: col, lw: lw * 1.7, boil: .3 }); for (const q of [arm, palm]) fillOnly(q, col, { boil: .3 });
+    if (sleeve) { const e = [lerp(from[0], s * w * .1, sleeveK), lerp(from[1], h, sleeveK)], d = Math.atan2(h - from[1], s * w * .1 - from[0]), a = Math.cos(d), b = Math.sin(d), P = (q, u, v) => [q[0] + a * u - b * v, q[1] + b * u + a * v]; shape([P(from, 0, -240 * k), P(e, 0, -215 * k), P(e, 0, 215 * k), P(from, 0, 240 * k)], { fill: sleeve, lw, boil: .3 }); }
+    return; }
+  for (let i = 3; i >= 0; i--) { const yy = y + (i - .4) * F_ * .84, q = noodle([-s * (w + 58 * k), yy + 26 * k], [-s * (w - (i === 3 ? 26 : 40) * k), yy], 8 * k * s, F_ * .92, (i === 3 ? .72 : .84) * F_); fillOnly(q, col, { boil: .3 }); stroke(q.slice(3, 36), lw, { boil: .3 }); }
+  const q = noodle([s * (w + 40 * k), y + 200 * k], thumbTo ?? [s * (w - 34 * k), y - 96 * k], s * -22 * k, 150 * k, 104 * k); fillOnly(q, col, { boil: .3 }); stroke(q.slice(4, 35), lw, { boil: .3 });
+}
+// somebody facing us who shows a sheet, a board, a poster: both hands on its edges, elbows out, the fore-arms behind it and the fingers over it. Spread it into the person: ...holdSheet(who, { y, w, h }, draw)
+// y: middle of the sheet below the shoulders; draw() works in the sheet's own space, origin in its middle
+export function holdSheet(who, { y = 60, w = 150, h = 180, at = .1, up = 1, r = 25, tilt = 0 } = {}, draw) {
+  const D = DIM[who], L = who === 'thay' ? 1.25 : 1, hx = w / 2 + 3, hy = y + h * at, S0 = D.sh * 1.02, rest = D.a1 + D.a2 - 12, arm = s => ({ h: [lerp(s * 12, (s * hx - s * S0) / L, up), lerp(rest, hy / L, up)], pose: 'grip', exact: 1, ang: s < 0 ? .12 : Math.PI - .12, back: false });
+  return { armL: arm(-1), armR: arm(1), noGest: true, over: P => { const sy = -(D.leg + D.tor) + 34, dy = (1 - up) * 160; push(); translate(0, sy + y + dy); rotate(tilt); draw(); pop(); if (up > .85) for (const s of [-1, 1]) hand(s * hx, sy + hy + dy, s < 0 ? .12 : Math.PI - .12, who === 'thay' ? 28 : r, (P.skinCol ?? SKIN[who])[0], 'grip', 5.5, s < 0 ? 1 : -1); } };
+}
+// a finger that presses or points: its tip lands on tx, ty, the arm comes from `from`. nail: a painted finger nail
+export function fingerAt(from, tx, ty, r, col, { lw = 11, flip, nail, w0 = 1.75, w1 = .98, bend = 0, a = 0 } = {}) {
+  const ang = Math.atan2(ty - from[1], tx - from[0]) + a, f = flip ?? (tx < from[0] ? -1 : 1), c = Math.cos(ang), s = Math.sin(ang), lx = 2.16 * r, ly = -.62 * r * f, x = tx - c * lx + s * ly, y = ty - s * lx - c * ly;
+  bigArm(from, x, y, ang, r, col, 'point', lw, f, w0, w1, bend);
+  if (nail) { push(); translate(tx, ty); rotate(ang); shape(sp([[-.02 * r, 0], [-.12 * r, -.17 * r], [-.46 * r, -.18 * r], [-.52 * r, 0], [-.46 * r, .18 * r], [-.12 * r, .17 * r]]), { fill: nail, lw: lw * .6, boil: .3 }); pop(); }
+}
+// somebody flat on the floor who looks at us, chin on both hands: x, y the middle of the face. All in one: shirt, sleeves, fore-arms, hands, then the head
+export function prone(P, x, y, s = 1, { shirt = C.polo, shirtS = C.poloS, sleeve = C.orange, cuff = C.green, collar = C.blue, a = 0 } = {}) {
+  const [skin, skinS] = P.skinCol ?? SKIN[P.who], amp0 = S.amp; S.amp = amp0 * .5; push(); translate(x, y); scale(s);
+  shape(sp([[-96, 214], [-104, 150], [-70, 92], [0, 74], [70, 92], [104, 150], [96, 214], [0, 226]]), { fill: shirt, shade: () => flat(sp([[-130, 230], [-120, 70], [-52, 80], [-58, 230]]), shirtS) });
+  shape(sp([[-46, 96], [0, 128], [46, 96], [40, 82], [0, 100], [-40, 82]]), { fill: collar, lw: 5 });
+  for (const k of [-1, 1]) {
+    const sh = [k * 82, 122], E = [k * 132, 214], H = [k * 40, 112], ang = Math.atan2(H[1] - E[1], H[0] - E[0]) + k * .12, r = 25, W0 = [H[0] - Math.cos(ang) * r * .82, H[1] - Math.sin(ang) * r * .82], up = noodle(sh, E, k * -6, 52, 40), fore = noodle(E, W0, 0, 34, 23);
+    shape(up, { fill: sleeve, shade: () => { const m = [lerp(sh[0], E[0], .74), lerp(sh[1], E[1], .74)], d = [E[0] - sh[0], E[1] - sh[1]], l = Math.hypot(...d), u = [d[0] / l, d[1] / l]; flat([[m[0] - u[1] * 50, m[1] + u[0] * 50], [m[0] + u[1] * 50, m[1] - u[0] * 50], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11]], cuff); flat([[m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 90, m[1] - u[0] * 50 + u[1] * 90], [m[0] - u[1] * 50 + u[0] * 90, m[1] + u[0] * 50 + u[1] * 90]], skin); } });
+    hand(H[0], H[1], ang, r, skin, 'relax', 5.5, k, { ink: () => shape(fore, { fill: skin, lw: S.lw * 1.75, boil: .4 }), paint: () => fillOnly(fore, skin, { boil: .4 }) });
+  }
+  push(); rotate(a + (P.headTilt || 0)); scale(DIM[P.who]?.head ?? 1); HEAD[P.who](P); if (P.hat) P.hat(P); if (P.sweat != null) { const u = P.sweat % 1; sweat(-104, -40 + u * 46, 1.1); } pop(); pop(); S.amp = amp0;
 }
 export const sweat = (x, y, s = 1) => shape(sp([[x, y - 17 * s], [x + 9 * s, y + 4 * s], [x, y + 13 * s], [x - 9 * s, y + 4 * s]]), { fill: '#c9f0ff', lw: 4.5 });
 
@@ -328,7 +368,7 @@ export const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
 const inside = (p, Q) => { let c = false; for (let i = 0, j = Q.length - 1; i < Q.length; j = i++) if ((Q[i][1] > p[1]) !== (Q[j][1] > p[1]) && p[0] < (Q[j][0] - Q[i][0]) * (p[1] - Q[i][1]) / (Q[j][1] - Q[i][1]) + Q[i][0]) c = !c; return c; };
 const mix2 = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k)];
 export function person(P) {
-  const who = P.who, D = P.dim ? { ...DIM[who], ...P.dim } : DIM[who], [skin, skinS] = SKIN[who], isT = who === 'thay', f = P.face ?? 1, v = viewOf(P), amp0 = S.amp;
+  const who = P.who, D = P.dim ? { ...DIM[who], ...P.dim } : DIM[who], [skin, skinS] = P.skinCol ?? SKIN[who], isT = who === 'thay', f = P.face ?? 1, v = viewOf(P), amp0 = S.amp;
   if (P.gait) { const G = gaitOf(P, v, D, isT); P = { ...P, gL: G.L, gR: G.R, armL: P.armL && !P.armL.auto ? P.armL : G.armL, armR: P.armR && !P.armR.auto ? P.armR : G.armR, lean: (P.lean || 0) + G.lean, headTilt: (P.headTilt || 0) + G.headTilt }; }
   S.amp = amp0 * .5;   // people keep a calmer line than the scenery: a face must not wobble
   push(); translate(P.x, P.y + (P.bob || 0)); if (P.rot) rotate(P.rot); scale((P.s ?? 1) * f, (P.s ?? 1) * (P.sq ?? 1));
@@ -360,10 +400,14 @@ export function person(P) {
     stroke([...cap.slice(i1), c1, c2, ...cap.slice(0, i0 + 1)], S.lw, { boil: .4 }); stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
   };
   const place = (sh, a, side) => { const L = isT ? 1.25 : 1; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;
+    // a hand thrown up goes past the head on the outside, never into the hair behind it (front: true or exact: 1 keep it where it was said)
+    if (!a.front && !a.exact && !a.back && !P.back && !P.only) { const u = ss(clamp((-a.h[1] * L - 96) / 34)) * (1 - v.k * .7), min = (isT ? 104 : 118) * D.head + 22 - D.sh; if (u > 0 && side * a.h[0] * L < min) hp[0] = sh[0] + side * lerp(side * a.h[0] * L, min, u); }
     if (a.cup) {   // k 0: held in front of the chest … 1: at the lips
       const c = a.cup, k = c.k ?? 0, s = c.s ?? .92, ca = lerp(.07, .02, k) * side, off = strawTip(0, 0, s, ca, side), low = [sh[0] + side * 42 + (c.dx || 0), sh[1] + (isT ? 84 : 70) + (c.dy || 0)], sip = [mouthAt[0] - off[0], mouthAt[1] - off[1]], at = [lerp(low[0], sip[0], k), lerp(low[1], sip[1], k)]; cup = { at, s, ca, c, k }; hp = [at[0] + side * 13, at[1] + 20]; }
     return { hp, cup }; };
   const arm = (sh, a, side, over) => {
+    // a closed hand closes round what it holds: the thing is drawn first and the fingers over it (cover: true for something that really hides the hand)
+    if (a.hold && !a.behind && !a.cover && (a.pose === 'grip' || a.pose === 'fist')) a = { ...a, behind: a.hold, hold: null };
     const z = a.s ?? 1, { hp, cup } = place(sh, a, side), L = isT && !cup ? 1.25 : 1, r = (isT ? 28 : 25) * z, wr = r * .95;
     let E, H, Wr, ang; ({ sh, E, H, Wr, ang } = armIK(sh, hp, side, { a1: D.a1, a2: D.a2, r0: isT ? 28 : 25, wr, k: v.k, a, L, cup }));
     if (globalThis.RIG) RIG.push([who + (P.seed ?? ''), side < 0 ? 'armL' : 'armR', E[0] - sh[0], E[1] - sh[1], H[0] - sh[0], H[1] - sh[1], v.b, !!P.back]);
@@ -373,9 +417,13 @@ export function person(P) {
     if (a.under) a.under(H[0], H[1], aA);
     const lb = armLimb(sh, E, Wr, 31, slv ? 31 : 28, (slv ? 28 : 21) * wz, slv ?? skin, slv ? P.sleeveLongS ?? P.tunicS : skinS);
     if (slv) {   // a long sleeve: the hand comes out of a cuff
-      lb.ink(); lb.paint(); if (a.behind) a.behind(H[0], H[1], aA); hand(H[0], H[1], ang, r, skin, pose, 5.5, flip);
+      lb.ink(); lb.paint();
+      if (over) {   // sewn on: over the jacket the round end of the arm is a seam, not a heavy line
+        const R0 = 19.5, l = Math.hypot(E[0] - sh[0], E[1] - sh[1]) || 1, ux = (E[0] - sh[0]) / l, uy = (E[1] - sh[1]) / l, a0 = Math.atan2(uy, ux) + Math.PI * .44, cap = arc(sh[0], sh[1], R0, R0, a0, a0 + Math.PI * 1.12, 40).filter(p => inside([sh[0] + (p[0] - sh[0]) * 1.22, sh[1] + (p[1] - sh[1]) * 1.22], tor));
+        if (cap.length > 5) { fillOnly([...cap, sh], slv, { boil: 0 }); stroke(cap, S.lw * .5, { boil: .4 }); } }
+      if (a.behind) a.behind(H[0], H[1], aA); hand(H[0], H[1], ang, r, skin, pose, 5.5, flip);
       push(); translate(Wr[0], Wr[1]); rotate(Math.atan2(Wr[1] - E[1], Wr[0] - E[0])); shape(rr(-9, -17 * wz, 15, 34 * wz, 5), { fill: P.cuffLong ?? slv, lw: 5, boil: .4 }); pop();
-    } else if (a.behind) { lb.ink(); lb.paint(); if (!P.noSleeve) sleeve(sh, E, over); a.behind(H[0], H[1], aA); hand(H[0], H[1], ang, r, skin, pose, 5.5, flip, { ink() {}, paint: () => fillOnly(noodle(mix2(Wr, E, .3), Wr, 0, 23 * wz, 21 * wz), skin, { boil: .3 }) }); }
+    } else if (a.behind) { lb.ink(); lb.paint(); if (!P.noSleeve) sleeve(sh, E, over); a.behind(H[0], H[1], aA); hand(H[0], H[1], ang, r, skin, pose, 5.5, flip, { ink() {}, paint: () => fillOnly(noodle(mix2(Wr, E, .1), Wr, 0, 20 * wz, 19 * wz), skin, { boil: .3 }) }); }
     else {   // a hand folded back over its own sleeve lies on top of it
       const ux = E[0] - sh[0], uy = E[1] - sh[1], lu = ux * ux + uy * uy || 1, q = clamp(((H[0] - sh[0]) * ux + (H[1] - sh[1]) * uy) / lu, -.2, .66), over_ = !P.noSleeve && Math.hypot(H[0] - sh[0] - ux * q, H[1] - sh[1] - uy * q) < r + 34, sl = over_ ? () => sleeve(sh, E, over) : null;
       hand(H[0], H[1], ang, r, skin, pose, 5.5, flip, { ink: () => lb.ink(sl), paint: () => lb.paint(sl) }); if (!over_ && !P.noSleeve) sleeve(sh, E, over);

@@ -1,5 +1,5 @@
 // story.js — the single timeline. Shots are laid end to end from the lengths of the recorded lines; picture, subtitles, score and foley all read it.
-export const q = t => Math.floor(t * 12 + 1e-6) / 12;
+export const q = t => Math.floor(t * 24 + 1e-6) / 24, q12 = t => Math.floor(t * 12 + 1e-6) / 12;   // bodies on ones, lips on twos
 // [shot, world, { pre: seconds before the first line, vo: [lines], gap, post, min }]
 export const PLAN = [
   ['slam', 'class', { pre: .34, vo: ['a1'], post: .18 }],
