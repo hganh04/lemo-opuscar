@@ -1,2 +1,2 @@
-NAME=linh-tap-10-1-good-faith
-TITLE="TẬP 10.1: GOOD FAITH"
+NAME=linh-ngoai-truyen-good-faith
+TITLE="NGOẠI TRUYỆN: GOOD FAITH"

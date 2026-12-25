@@ -1,2 +1,2 @@
-NAME=linh-tap-4-1-invitation-to-treat
-TITLE="TẬP 4.1: INVITATION TO TREAT"
+NAME=linh-ngoai-truyen-invitation-to-treat
+TITLE="NGOẠI TRUYỆN: INVITATION TO TREAT"

@@ -1,2 +1,2 @@
-NAME=linh-tap-5-1-frustration
-TITLE="TẬP 5.1: FRUSTRATION"
+NAME=linh-ngoai-truyen-frustration
+TITLE="NGOẠI TRUYỆN: FRUSTRATION"
