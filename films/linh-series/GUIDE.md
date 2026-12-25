@@ -40,6 +40,8 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 
 **English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`).
 
+**The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`.
+
 **Covers**: `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
 
 ## 2. The cast

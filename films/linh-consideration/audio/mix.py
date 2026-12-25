@@ -64,7 +64,7 @@ for e in E["ev"]:
     elif ty in LONG: f, g = LONG[ty]; sfx.add(norm(f(e["d"])), t, g*v, pan if e["d"] < 3 else 0)
 # the class: a few recorded shouts, spread over many seats by pitch, delay and pan
 def take(n):
-    x, sr = sf.read(H/"out/takes"/f"{n}.wav"); r = np.flatnonzero(np.abs(x) > .03*np.abs(x).max()); return norm(x[r[0]:r[-1]])
+    x, sr = sf.read(H/"crowd"/f"{n}.flac"); r = np.flatnonzero(np.abs(x) > .03*np.abs(x).max()); return norm(x[r[0]:r[-1]])
 def crowd(names, n, spread, st=(-3.5, 3.5)):
     out = Bus(int(6*SR)); src = [take(k) for k in names]
     for i in range(n): x = src[i % len(src)]; k = 2**(rng.uniform(*st)/12); y = soxr.resample(x, SR*k, SR); out.add(hp(lp(y, 6500), 160), abs(rng.normal(0, spread)), .5+.5*rng.random(), rng.uniform(-.85, .85))
@@ -72,12 +72,12 @@ def crowd(names, n, spread, st=(-3.5, 3.5)):
 CR = {"laugh": (["x1-1", "x2-1", "x3-1", "x1-2", "x2-2"], 16, .35, .5), "gasp": (["x4-1", "x5-1", "x4-2", "x5-2"], 14, .05, .55), "cheer": (["x6-1", "x7-1", "x8-1", "x6-2", "x7-2"], 18, .22, .6), "scream": (["x9-1", "x10-1"], 5, .25, .4)}
 for e in E["ev"]:
     if e["type"] in CR:
-        names, n, sp, g = CR[e["type"]]; names = [k for k in names if (H/"out/takes"/f"{k}.wav").exists()]
-        if not names: print("no crowd takes yet:", e["type"]); continue
+        names, n, sp, g = CR[e["type"]]; names = [k for k in names if (H/"crowd"/f"{k}.flac").exists()]
+        if not names: raise SystemExit(f"no crowd recordings for {e['type']}: crowd/ is empty (tools/takes.py --lines crowd.json)")
         b = crowd(names, n, sp); k = min(len(b), int(e.get("d", 1.4)*SR)); b = b[:k].copy(); q = min(k, int(.5*SR)); b[-q:] *= np.linspace(1, 0, q)[:, None]
         if e["type"] == "scream": b *= np.linspace(1, .1, k)[:, None]
         room.add(b, e["t"], g)
-    if e["type"] == "cough" and (H/"out/takes/x11-1.wav").exists(): room.add(take("x11-1")[:int(.8*SR)], e["t"], .16*e.get("v", 1.), .5)
+    if e["type"] == "cough" and (H/"crowd/x11-1.flac").exists(): room.add(take("x11-1")[:int(.8*SR)], e["t"], .16*e.get("v", 1.), .5)
 # room tone per world; nothing but the tubes when they land back in A203
 def bed(w, d):
     t = T(d)
