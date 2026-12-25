@@ -335,7 +335,7 @@ export function person(P) {
     limb(sh, E, H, w, w - 1, w * .8 * (z > 1 ? .4 + .6 * z : z), slv ?? skin); if (!slv && !P.noSleeve) sleeve(sh, E);
     if (a.behind) a.behind(H[0], H[1], ang); hand(H[0], H[1], ang, r, skin, a.pose ?? 'open', 5.5, flip); if (a.hold) a.hold(H[0], H[1], ang);
   };
-  const both = sx => sx < 0 ? arm(shB, armB, -1) : arm(shF, armF, 1);
+  const both = sx => { if ((sx < 0 ? armB : armF).hide) return; sx < 0 ? arm(shB, armB, -1) : arm(shF, armF, 1); };
   if (P.only === 'arms') { both(-1); both(1); pop(); pop(); S.amp = amp0; return; }
   // an arm goes behind the body only if it is the far one and its hand is not in front of the chest (or if it says so)
   const front = sx => { const a = sx < 0 ? armB : armF; if (a.back) return false; if (sx === order[1]) return true; if (a.front || a.cup) return true; const { hp } = place(sx < 0 ? shB : shF, a, sx); return Math.abs(hp[0]) < D.sh * .9 && hp[1] < hipY - 10 || a.h[1] < 20 && a.h[0] * sx < 40; };

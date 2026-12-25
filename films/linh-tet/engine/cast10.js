@@ -6,42 +6,43 @@ const T = (P, k = 22) => (P.turn ?? .35) * k, F0 = (P, k = 22) => { const t = P.
 
 // ———————————————— profile, facing right (mirrored for left) ————————————————
 export const isProf = P => !P.back && !P.noProf && Math.abs(P.turn ?? 0) > 1.12;
-const PMOUTH = [98, 53];
-// K: { skin, shade, nose, eye: [x, rx, ry], lips, hairBack(P), hairFront(P), brow, extra(P, drop) }
+const PMOUTH = [85, 50];
+// the same round head as from the front, only seen from the side: a full forehead, a small soft nose, lips that just stand out, a round chin
+// K: { skin, shade, nose: [length, drop], eye: [x, rx, ry], chin: [x, y], jaw, hairBack(P), hairFront(P), brow, extra(P, drop) }
 function prof(P, K) {
-  const m = P.mouth || {}, o = P.sipping ? 0 : m.o || 0, sm = m.sm ?? .3, dp = o * 25, n = K.nose ?? 0, d = (P.turn ?? 1) < 0 ? -1 : 1, lp = K.lips; push(); scale(d, 1);
+  const m = P.mouth || {}, o = P.sipping ? 0 : m.o || 0, sm = m.sm ?? .3, dp = o * 20, [nl, nd] = K.nose ?? [11, 0], d = (P.turn ?? 1) < 0 ? -1 : 1, [cx, cy] = K.chin ?? [60, 92], pk = P.sipping ? 4 : 0, fl = K.fore ?? 0; push(); scale(d, 1);
   K.hairBack?.(P);
-  const pk = P.sipping ? 5 : 0, up = [[-46, -52], [-8, -108], [44, -106], [76, -74], [82, -42], [75, -16], [90 + n * .7, 4], [108 + n, 18], [102 + n * .6, 29], [83, 31], [94 + pk, 40], [98 + pk, 47], [86, 52]], lo = [[86, 52 + dp * .8], [95 + pk, 57 + dp], [89 + pk, 66 + dp], [80, 72 + dp], [86, 86 + dp], [74, 101 + dp], [48, 104 + dp * .7], [2, 86 + dp * .2], [-42, 50], [-54, 0]];
-  if (o > .1) shape(sp([[50, 46], [90, 46], [92, 60 + dp], [52, 58 + dp * .6]]), { fill: C.mouthIn, stroke: false });
-  // the head in one line; the open mouth is a wedge cut into it
-  const U = sp(up, false, 6), L = sp(lo, false, 6), notch = o > .1 ? [[56 + (1 - o) * 14, 51 + dp * .35]] : [];
-  shape([...U, ...notch, ...L], { fill: K.skin, shade: () => { flat(sp([[-80, -90], [-22, -70], [-20, 30], [16, 96], [52, 122], [-80, 120]]), K.shade); if (K.chin) flat(sp([[40, 66 + dp], [96, 62 + dp], [104, 110 + dp], [30, 110 + dp]]), K.chin); } });
-  if (o > .1) { shape([[86, 51], [56 + (1 - o) * 14, 51 + dp * .35], [86, 53 + dp * .8]], { fill: C.mouthIn, lw: 4.5, shade: () => { if (o > .34) flat(rect(60, 44, 40, 13), C.white); flat(ell(74, 60 + dp, 14, 7), C.tongue); } }); }
-  else if (!P.sipping) stroke(quad([86, 52], [74, 53 + sm * 2], [63, 52 - sm * 9], 8), 5);
-  if (lp) { shape(sp([[83, 36], [94 + pk, 40], [99 + pk, 47], [86, 51], [72, 48]]), { fill: lp, lw: 4 }); shape(sp([[74, 53 + dp * .7], [86, 52 + dp * .8], [96 + pk, 57 + dp], [89 + pk, 67 + dp], [78, 62 + dp]]), { fill: lp, lw: 4 }); }
-  st(quad([88 + n * .4, 27], [84 + n * .3, 20], [90 + n * .6, 16], 6), K.shade, 4.5);
-  if (!K.noBlush) flat(ell(50, 38, 15, 9, 14), C.blush);
-  const [ex, rx, ry] = K.eye ?? [48, 19, 31], lk = P.look || [0, 0]; eye(ex, -4, rx * (P.eyeS ?? 1), ry * (P.eyeS ?? 1), { lid: P.blink ? 1 : P.lid ?? 0, look: [clamp(.35 + lk[0] * d * .5, -.8, .8), lk[1]], pupil: P.pupil ?? 5.5, skin: K.skin, happy: P.happy, closed: P.closed, lidCol: K.lidCol });
-  K.lash?.(P, ex, ry);
-  shape(ell(-24, 12, 14, 21, 16), { fill: K.skin, lw: 5.5, shade: () => flat(ell(-22, 15, 6, 11, 10), K.shade) });
-  { const br = P.brow ?? 0, bu = P.browUp ?? 0, y = -47 - bu * 14, w = K.browW ?? 7; st([[ex - 26, y + 6 + br * 8], [ex, y - 5], [ex + 26, y - br * 10]], K.brow ?? K.hair, w); }
+  const up = [[-60, -40], [-30, -104], [24, -112 - fl], [62, -88 - fl], [80 + fl * .3, -50], [82, -18], [79, 0], [81 + nl * .5, 9 + nd * .6], [80 + nl * .96, 16 + nd], [80 + nl * .96, 23 + nd], [80 + nl * .5, 29 + nd], [79, 34 + nd * .6], [84 + pk, 41], [84 + pk, 47], [78, 50]], lo = [[78, 50 + dp * .7], [82 + pk, 55 + dp], [80 + pk, 61 + dp], [75, 66 + dp], [cx + 15, cy - 13 + dp], [cx + 3, cy + 1 + dp], [cx - 22, cy + 8 + dp * .7], [6, cy + 4 + dp * .25], [-34, 76], [-58, 40], [-64, 0]];
+  const U = sp(up, false, 7), Lw = sp(lo, false, 7), wedge = [54 + (1 - o) * 12, 48 + dp * .32];
+  shape([...U, ...(o > .1 ? [wedge] : []), ...Lw], { fill: K.skin, boil: .5, shade: () => { flat(sp([[-90, -110], [-26, -80], [-24, 30], [-4, 78], [30, 112 + dp], [-90, 130]]), K.shade); if (K.beard) flat(sp([[36, 72 + dp], [84, 64 + dp], [90, 110 + dp], [20, 116 + dp]]), K.beard); } });
+  if (o > .1) shape([[80, 49], wedge, [80, 51 + dp * .7]], { fill: C.mouthIn, lw: 4.5, shade: () => { if (o > .34) flat(rect(56, 42, 40, 13), C.white); flat(ell(70, 56 + dp, 13, 7), C.tongue); } });
+  else if (!P.sipping) stroke(quad([79, 50], [68, 52 + sm * 5], [56, 49 - sm * 8], 9), 4.5);
+  if (o > .1 && sm > 0) stroke(quad([wedge[0], wedge[1]], [wedge[0] - 4, wedge[1] - 2], [wedge[0] - 7, wedge[1] - 6], 5), 4.5);
+  st(quad([80, 28 + nd], [74, 25 + nd], [75, 19 + nd], 6), K.shade, 4.5);
+  if (!K.noBlush) flat(ell(38, 38, 15, 9, 16), C.blush);
+  const [ex, rx, ry] = K.eye ?? [46, 23, 33], lk = P.look || [0, 0], shut = P.closed || P.blink;
+  if (shut && !P.happy) { st(quad([ex - 20, -2], [ex, 13], [ex + 19, 0], 12), INK, 6.5); if (K.lashes) { st([[ex + 15, 4], [ex + 24, 11]], INK, 4.5); st([[ex + 5, 8], [ex + 9, 18]], INK, 4.5); } }
+  else eye(ex, -2, rx * (P.eyeS ?? 1), ry * (P.eyeS ?? 1), { lid: P.lid ?? 0, look: [clamp(.35 + lk[0] * d * .5, -.8, .8), lk[1]], pupil: P.pupil ?? 5.5, skin: K.skin, happy: P.happy, lidCol: K.lidCol });
+  if (K.lashes && !shut && !P.happy) { st([[ex + 14, -28], [ex + 25, -39]], INK, 5); }
+  shape(ell(-28, 14, 14, 20, 18), { fill: K.skin, lw: 5.5, shade: () => flat(ell(-26, 17, 6, 10, 12), K.shade) });
+  { const br = P.brow ?? 0, bu = P.browUp ?? 0, y = -47 - bu * 14, w = K.browW ?? 7; st(quad([ex - 25, y + 4 + br * 7], [ex + 2, y - 9], [ex + 24, y + 2 - br * 9], 10), K.brow ?? K.hair, w); }
   K.hairFront?.(P); K.extra?.(P, dp); pop();
 }
 const PROF = {
-  linh: { skin: C.skinL, shade: C.skinLs, hair: '#1a1428', eye: [47, 21, 33], lash: (P, ex) => { if (!P.happy && !P.closed && !P.blink) { st([[ex + 14, -26], [ex + 27, -38]], INK, 5); } },
+  linh: { skin: C.skinL, shade: C.skinLs, hair: '#1a1428', eye: [45, 24, 33], lashes: true, nose: [9, -1], chin: [54, 88],
     hairBack: P => { const h = P.hairSwing ?? 0; shape(sp([[60, -110], [0, -142], [-74, -120], [-116, -50], [-120 - h * 8, 30], [-104 - h * 14, 98], [-40 - h * 10, 108], [2 - h * 6, 96], [-6, 20], [20, -60]]), { fill: C.hairL }); },
     hairFront: P => { const h = P.hairSwing ?? 0; shape(sp([[90, -66], [72, -118], [10, -142], [-62, -126], [-112, -56], [-116 - h * 6, 30], [-100 - h * 12, 96], [-44 - h * 8, 100], [-10 - h * 4, 66], [-2, 16], [4, -34], [44, -62], [70, -58], [86, -40]]), { fill: C.hairL }); st(sp([[-70, -70], [-30, -106], [26, -112]], false), C.hairLs, 9); st(sp([[-78, 30], [-76 - h * 6, 66], [-70 - h * 8, 88]], false), C.hairLs, 5); } },
-  thay: { skin: C.skinT, shade: C.skinTs, nose: 12, hair: C.hairT, browW: 11, noBlush: true, chin: '#dfaa82', eye: [46, 17, 25], lidCol: '#d99f74',
+  thay: { skin: C.skinT, shade: C.skinTs, nose: [23, 10], hair: C.hairT, browW: 11, noBlush: true, beard: '#dfaa82', chin: [58, 112], eye: [44, 19, 25], lidCol: '#d99f74',
     hairFront: () => { shape(sp([[78, -72], [82, -104], [40, -138], [-30, -142], [-76, -104], [-84, -30], [-70, 26], [-48, 34], [-38, -8], [-26, -30], [10, -50], [30, -84]]), { fill: C.hairT, shade: () => flat(sp([[-60, -20], [-20, -40], [-26, 40], [-70, 50]]), C.hairTg) }); for (const c of [0, 1, 2]) st(sp([[-40 + c * 14, -96 - c * 10], [10 + c * 8, -114 - c * 8], [60, -100 - c * 6]], false), '#6a6778', 5); st(sp([[-20, -138], [-30, -160], [-14, -172]], false), INK, 5); },
-    extra: (P, dp) => { shape(rr(22, -32, 52, 58, 13), { fill: P.glare > 0 ? '#eefaff' : null, alpha: 1, line: INK, lw: 8 }); stroke([[22, -10], [-22, -4]], 7); stroke([[74, -8], [82, -6]], 7); shape(sp([[70, 36], [88, 29], [103, 33], [105, 41], [88, 43]]), { fill: C.hairT, lw: 5 }); } },
-  khoa: { skin: C.skinK, shade: C.skinKs, hair: C.hairK, browW: 10, nose: 4, noBlush: true,
+    extra: (P, dp) => { shape(rr(17, -30, 58, 56, 14), { fill: P.glare > 0 ? '#eefaff' : null, line: INK, lw: 8 }); stroke([[17, -8], [-24, -2]], 7); stroke([[75, -6], [83, -3]], 7); shape(sp([[60, 43], [72, 36], [88, 35], [96, 40], [90, 47], [74, 47]]), { fill: C.hairT, lw: 5 }); } },
+  khoa: { skin: C.skinK, shade: C.skinKs, hair: C.hairK, browW: 10, nose: [14, 2], chin: [60, 96], eye: [45, 22, 31], noBlush: true,
     hairFront: () => { shape(sp([[80, -66], [112, -104], [118, -150], [70, -180], [10, -164], [-56, -148], [-98, -104], [-100, -30], [-74, 30], [-48, 34], [-40, -20], [-10, -46], [30, -62]]), { fill: C.hairK }); st(sp([[-56, -108], [-8, -134], [44, -146], [84, -146]], false), C.hairKs, 9); } },
-  me: { skin: '#f6c39a', shade: '#d89a6c', hair: '#3a3138', nose: -3, eye: [47, 18, 27], lidCol: '#e8ae84',
+  me: { skin: '#f6c39a', shade: '#d89a6c', hair: '#4a3d40', browW: 6, nose: [11, 1], chin: [57, 92], eye: [45, 22, 28], lidCol: '#e8ae84',
     hairBack: () => { shape(ell(-104, 34, 42, 38, 24), { fill: '#3a3138', shade: () => flat(ell(-112, 50, 40, 30), '#2a232a') }); st(arc(-104, 34, 20, 18, .4, 4.6, 12), '#6b5d66', 6); },
-    hairFront: () => { shape(sp([[74, -76], [50, -124], [-20, -138], [-84, -98], [-104, -30], [-92, 40], [-58, 52], [-40, 10], [-20, -34], [30, -72]]), { fill: '#3a3138' }); st(sp([[-70, -60], [-30, -104], [28, -112]], false), '#8f8691', 8); st(sp([[-76, -20], [-56, -58], [-10, -90]], false), '#b9b2bb', 5); st(quad([26, 30], [20, 38], [24, 46], 6), '#c98a5c', 4); } },
-  ba: { skin: '#d9a173', shade: '#b57c4e', nose: 9, hair: '#55505a', browW: 11, noBlush: true, eye: [46, 16, 24], lidCol: '#c58d5f',
+    hairFront: () => { shape(sp([[74, -76], [50, -124], [-20, -138], [-84, -98], [-104, -30], [-92, 40], [-58, 52], [-40, 10], [-20, -34], [30, -72]]), { fill: '#3a3138' }); st(sp([[-70, -60], [-30, -104], [28, -112]], false), '#8f8691', 8); st(sp([[-76, -20], [-56, -58], [-10, -90]], false), '#b9b2bb', 5); st(quad([44, 42], [37, 50], [41, 60], 6), '#d3966a', 4); st([[16, 6], [7, 2]], '#d3966a', 4); st([[16, 13], [7, 15]], '#d3966a', 4); } },
+  ba: { skin: '#d9a173', shade: '#b57c4e', nose: [19, 6], chin: [60, 98], hair: '#55505a', browW: 11, noBlush: true, eye: [44, 19, 25], lidCol: '#c58d5f',
     hairFront: () => { shape(sp([[10, -112], [-40, -128], [-86, -84], [-88, -10], [-66, 34], [-46, 30], [-40, -20], [-30, -60], [0, -84]]), { fill: '#6d6872', shade: () => flat(rect(-100, -30, 80, 90), '#a5a1a9') }); st(quad([24, 28], [17, 38], [22, 48], 6), '#a56d40', 4.5); st(quad([20, -4], [12, -8], [8, -14], 6), '#a56d40', 4); } },
-  ship: { skin: '#e2a878', shade: '#bf8354', hair: '#2a1f22', browW: 9, noBlush: true, nose: 3,
+  ship: { skin: '#e2a878', shade: '#bf8354', hair: '#2a1f22', browW: 9, noBlush: true, nose: [14, 3], chin: [58, 96], eye: [45, 21, 29],
     hairFront: () => { shape(sp([[96, -44], [92, -100], [30, -148], [-50, -142], [-108, -84], [-112, -10], [-60, -4], [0, -40], [60, -52]]), { fill: '#f47a20', lw: 7, shade: () => flat(sp([[-120, -80], [0, -118], [100, -92], [100, -76], [0, -100], [-120, -62]]), '#fff') }); shape(sp([[66, -56], [122, -50], [118, -38], [64, -42]]), { fill: '#2a2d3b', lw: 5.5 }); stroke(quad([-20, -10], [-6, 78], [54, 106], 10), 6); } },
 };
 const wrap = (who, front) => { HEAD[who] = P => isProf(P) ? prof(P, PROF[who]) : front(P); const m = MOUTH[who]; MOUTH[who] = P => isProf(P) ? [PMOUTH[0] * Math.sign(P.turn), PMOUTH[1]] : m(P); };
