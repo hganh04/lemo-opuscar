@@ -1,0 +1,1 @@
+Shared parts of the series "Linh đi thực tập": [`GUIDE.md`](GUIDE.md) how an episode is made · `engine/` the newest drawing engine ([`RIG.md`](engine/RIG.md) the characters) · `tools/` recording, looking, checking, building · `test.html` test sheets of the characters.

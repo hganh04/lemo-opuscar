@@ -1,0 +1,203 @@
+[
+ {
+  "id": "h1",
+  "who": "linh",
+  "say": "Khoa ơi, đừng có nhai!",
+  "cap": "Khoa ơi… đừng nhai!",
+  "style": "(urgent terrified whisper)"
+ },
+ {
+  "id": "a1",
+  "who": "linh",
+  "parts": [
+   "en3:Quiet enjoyment",
+   "vi:là hưởng thụ trong im lặng ạ?"
+  ],
+  "cap": "Quiet enjoyment là… hưởng thụ trong im lặng ạ?"
+ },
+ {
+  "id": "a2",
+  "who": "sau",
+  "say": "Ừa, đúng rồi đó con! Im lặng tuyệt đối nghen!",
+  "cap": "Ừa, đúng rồi đó con! | Im lặng tuyệt đối nghen!"
+ },
+ {
+  "id": "a3",
+  "who": "sau",
+  "say": "Ồn một cái... là nó về.",
+  "cap": "Ồn một cái… | là NÓ về.",
+  "style": "(slow, sinister whisper)"
+ },
+ {
+  "id": "a4",
+  "who": "sau",
+  "say": "Còn bỏ đi giữa chừng, là mất tiền cọc nghen con!",
+  "cap": "Bỏ đi giữa chừng | là mất tiền cọc nghen con!"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "say": "Dạ... em cảm ơn ạ.",
+  "cap": "Dạ… em cảm ơn ạ.",
+  "style": "(tiny frightened polite whisper)"
+ },
+ {
+  "id": "c1",
+  "who": "khoa",
+  "say": "Có ma hả? Cứ để đó cho Khoa!",
+  "cap": "Có ma hả? Cứ để đó cho Khoa!",
+  "style": "(loud, brave, boasting)"
+ },
+ {
+  "id": "c2",
+  "who": "minh",
+  "say": "Nhai một miếng, là tám mươi đề xi ben đó!",
+  "cap": "Nhai một miếng là 80 đê-xi-ben đó!",
+  "style": "(nervous whisper)"
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Khoan đã. Ma... mà mang dép hả?",
+  "cap": "Khoan đã. | Ma… mà mang dép hả?",
+  "style": "(whispering, suspicious)"
+ },
+ {
+  "id": "d2",
+  "who": "linh",
+  "say": "Im lặng như vậy, đủ rồi nha!",
+  "cap": "Im lặng vậy đủ rồi nha!",
+  "style": "(fierce, triumphant)"
+ },
+ {
+  "id": "d3",
+  "who": "linh",
+  "say": "Thầy ơi! Em biết ngay là thầy mà!",
+  "cap": "Thầy! Em biết ngay là thầy mà!",
+  "style": "(triumphant)"
+ },
+ {
+  "id": "d4",
+  "who": "thay",
+  "say": "Lần này, không phải thầy đâu.",
+  "cap": "Lần này… không phải thầy đâu."
+ },
+ {
+  "id": "d5",
+  "who": "sau",
+  "say": "Tụi nó sợ, tụi nó chạy, thì tui giữ tiền cọc! Hai mươi ba đứa rồi đó!",
+  "cap": "Tụi nó sợ, tụi nó chạy, thì tui giữ tiền cọc! | Hai mươi ba đứa rồi đó!",
+  "style": "(caught, defiant, shameless)"
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Vậy còn cái ly bay, cô làm sao mà hay vậy?",
+  "cap": "Vậy còn cái ly bay, cô làm sao hay vậy?",
+  "style": "(curious, impressed)"
+ },
+ {
+  "id": "e2",
+  "who": "sau",
+  "say": "Ly... Ly nào hả con?",
+  "cap": "Ly… ly nào hả con?",
+  "style": "(confused, suddenly afraid)"
+ },
+ {
+  "id": "e3",
+  "who": "yen",
+  "say": "Mọi người ơi, ồn quá à.",
+  "cap": "Mọi người ơi… ồn quá à."
+ },
+ {
+  "id": "e4",
+  "who": "yen",
+  "say": "Phòng này, em thuê trước mà.",
+  "cap": "Phòng này, em thuê trước mà."
+ },
+ {
+  "id": "f1",
+  "who": "thay",
+  "say": "Yên đó hả? Ba chục năm rồi, cậu vẫn ở đây sao?",
+  "cap": "Yên đó hả? | Ba chục năm rồi, cậu vẫn ở đây sao?",
+  "style": "(stunned, voice trembling)"
+ },
+ {
+  "id": "f2",
+  "who": "yen",
+  "say": "Thì có ai báo chấm dứt hợp đồng đâu.",
+  "cap": "Thì có ai báo chấm dứt hợp đồng đâu."
+ },
+ {
+  "id": "q1",
+  "who": "thay",
+  "parts": [
+   "vi:Vậy thi nốt câu cuối nha.",
+   "en3:Quiet enjoyment",
+   "vi:nghĩa là gì hả Yên?"
+  ],
+  "cap": "Vậy thi nốt câu cuối nha. | Quiet enjoyment nghĩa là gì hả Yên?"
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "say": "Trả lời giúp Yên đi! Bạn có năm giây.",
+  "cap": "Trả lời giúp Yên đi! Bạn có 5 giây."
+ },
+ {
+  "id": "q3",
+  "who": "yen",
+  "say": "Là quyền được ở yên. Không ai được tự ý xông vào, hay dọa cho mình bỏ đi.",
+  "cap": "Là quyền được ở yên. | Không ai được tự ý xông vào, | hay dọa cho mình bỏ đi.",
+  "style": "(gentle, moved)"
+ },
+ {
+  "id": "r1",
+  "who": "narrator",
+  "say": "Luật Việt Nam cũng vậy. Bên cho thuê phải bảo đảm cho bên thuê sử dụng ổn định. Vi phạm mà gây thiệt hại, thì phải bồi thường.",
+  "cap": "Luật Việt Nam cũng vậy: | bên cho thuê phải bảo đảm cho bên thuê sử dụng ổn định. | Vi phạm mà gây thiệt hại thì phải bồi thường."
+ },
+ {
+  "id": "g1",
+  "who": "thay",
+  "say": "Đậu rồi đó Yên! Cậu tốt nghiệp rồi đó.",
+  "cap": "Đậu rồi đó Yên! | Cậu tốt nghiệp rồi đó.",
+  "style": "(soft, moved, smiling)"
+ },
+ {
+  "id": "g2",
+  "who": "linh",
+  "say": "Vậy là... Yên đi luôn hả?",
+  "cap": "Vậy là… Yên đi luôn hả?",
+  "style": "(tearful)"
+ },
+ {
+  "id": "g3",
+  "who": "yen",
+  "say": "Đi đâu? Hợp đồng còn tới Tết lận mà!",
+  "cap": "Đi đâu? | Hợp đồng còn tới Tết lận mà!",
+  "style": "(cheerful, matter-of-fact)"
+ },
+ {
+  "id": "g4",
+  "who": "sau",
+  "say": "Cô gõ cửa rồi nghen! Cô trả tiền cọc nè!",
+  "cap": "Cô gõ cửa rồi nghen! | Cô trả tiền cọc nè!",
+  "style": "(meek, frightened)"
+ },
+ {
+  "id": "i1",
+  "who": "linh",
+  "parts": [
+   "en3:Grace period",
+   "vi:là thời kỳ duyên dáng ạ?"
+  ],
+  "cap": "Grace period là… thời kỳ duyên dáng ạ?"
+ },
+ {
+  "id": "i2",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!",
+  "cap": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]
