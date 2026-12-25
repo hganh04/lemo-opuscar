@@ -1,0 +1,260 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Ủa? Ngày ba mươi đâu rồi?!",
+  "cap": "Ủa? Ngày 30 đâu rồi?!",
+  "style": "(shocked, voice rising)"
+ },
+ {
+  "id": "a2",
+  "who": "linh",
+  "parts": [
+   "en3:Grace period",
+   "vi:là thời kỳ duyên dáng ạ!"
+  ],
+  "cap": "Grace period là… | thời kỳ duyên dáng ạ!"
+ },
+ {
+  "id": "a3",
+  "who": "vy",
+  "say": "Là thời gian ân hạn. Hạn đã qua rồi, nhưng người ta vẫn chờ em thêm một chút.",
+  "cap": "Là thời gian ân hạn. | Hạn đã qua rồi, | nhưng người ta vẫn chờ em thêm một chút."
+ },
+ {
+  "id": "a4",
+  "who": "linh",
+  "say": "Em cần gì ân hạn! Em hứa ba mươi Tết về với mẹ. Mai mới ba mươi mà!",
+  "cap": "Em cần gì ân hạn! | Em hứa 30 Tết về với mẹ. | Mai mới 30 mà!"
+ },
+ {
+  "id": "a5",
+  "who": "minh",
+  "say": "Linh ơi... Năm nay làm gì có ba mươi Tết.",
+  "cap": "Linh ơi… | Năm nay làm gì có 30 Tết."
+ },
+ {
+  "id": "a6",
+  "who": "khoa",
+  "say": "Tối nay là giao thừa đó! Chuyến xe cuối, sáu giờ chạy!",
+  "cap": "Tối nay là giao thừa đó! | Chuyến xe cuối, 6 giờ chạy!"
+ },
+ {
+  "id": "b1",
+  "who": "ship",
+  "say": "Lên xe đi em! Giao chậu mai này xong là tới bến liền!",
+  "cap": "Lên xe đi em! | Giao chậu mai này xong là tới bến liền!"
+ },
+ {
+  "id": "b2",
+  "who": "linh",
+  "say": "Cho con qua với! Con về quê ăn Tết!"
+ },
+ {
+  "id": "b3",
+  "who": "linh",
+  "say": "Bác tài ơi! Chờ con với!"
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "say": "Ông Trời ơi! Cho con xin thêm một ngày thôi!",
+  "cap": "Ông Trời ơi! | Cho con xin thêm một ngày thôi!"
+ },
+ {
+  "id": "c2",
+  "who": "troi",
+  "say": "Không được. Giao thừa là hạn chót của cả nước!",
+  "cap": "Không được. | Giao thừa là hạn chót của cả nước!"
+ },
+ {
+  "id": "c3",
+  "who": "tao",
+  "say": "Biên bản đây! Ba cái Tết, ba lần hứa mai con về, ba lần trễ!",
+  "cap": "Biên bản đây! Ba cái Tết, | ba lần hứa “mai con về”, | ba lần trễ!"
+ },
+ {
+  "id": "c5",
+  "who": "troi",
+  "say": "Nợ ai, thì xin người đó."
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Mẹ ơi... con trễ xe rồi.",
+  "cap": "Mẹ ơi… con trễ xe rồi."
+ },
+ {
+  "id": "d2",
+  "who": "me",
+  "say": "Trời, không sao đâu con! Cả nhà ăn cơm rồi. Con cứ lo làm việc đi.",
+  "cap": "Trời, không sao đâu con! | Cả nhà ăn cơm rồi. | Con cứ lo làm việc đi."
+ },
+ {
+  "id": "d3",
+  "who": "me",
+  "say": "Mẹ chờ được mà.",
+  "style": "(softly, smiling, a little tired)"
+ },
+ {
+  "id": "e1",
+  "who": "narrator",
+  "say": "Khoan! Sắp trễ hạn, việc đầu tiên phải làm là gì? Bạn có năm giây.",
+  "cap": "Khoan! Sắp trễ hạn, | việc đầu tiên phải làm là gì? | Bạn có năm giây."
+ },
+ {
+  "id": "e2",
+  "who": "narrator",
+  "say": "Phải báo ngay, và xin hoãn. Bên kia đồng ý chờ, thì bạn vẫn đúng hạn.",
+  "cap": "Phải báo ngay, và xin hoãn. | Bên kia đồng ý chờ, | thì bạn vẫn đúng hạn."
+ },
+ {
+  "id": "f1",
+  "who": "thay",
+  "say": "Em báo mẹ chưa?"
+ },
+ {
+  "id": "f2",
+  "who": "linh",
+  "say": "Mẹ nói cả nhà ăn rồi. Chắc không ai chờ em đâu thầy.",
+  "cap": "Mẹ nói cả nhà ăn rồi. | Chắc không ai chờ em đâu thầy.",
+  "style": "(sad, quiet)"
+ },
+ {
+  "id": "f3",
+  "who": "thay",
+  "say": "Hồi đó, mẹ thầy cũng nói y vậy."
+ },
+ {
+  "id": "f5",
+  "who": "thay",
+  "say": "Năm sau, thầy về đúng hạn. Mà trong nhà... không còn ai chờ nữa.",
+  "cap": "Năm sau, thầy về đúng hạn. | Mà trong nhà… | không còn ai chờ nữa."
+ },
+ {
+  "id": "f6",
+  "who": "thay",
+  "say": "Mà ân hạn nào cũng có ngày cuối, em à.",
+  "cap": "Mà ân hạn nào | cũng có ngày cuối, em à."
+ },
+ {
+  "id": "f7",
+  "who": "thay",
+  "say": "Đội nón vô. Lên xe, thầy chở về."
+ },
+ {
+  "id": "g1",
+  "who": "linh",
+  "say": "Thầy ơi, thầy chạy nhanh lên!"
+ },
+ {
+  "id": "g2",
+  "who": "thay",
+  "say": "Bốn mươi cây số giờ. Đúng luật.",
+  "cap": "Bốn mươi cây số giờ. | Đúng luật."
+ },
+ {
+  "id": "g3",
+  "who": "linh",
+  "say": "Con trễ mất rồi... mẹ ơi.",
+  "cap": "Con trễ mất rồi… mẹ ơi.",
+  "style": "(almost a whisper, about to cry)"
+ },
+ {
+  "id": "h1",
+  "who": "linh",
+  "say": "Mẹ nói... cả nhà ăn rồi mà.",
+  "cap": "Mẹ nói… cả nhà ăn rồi mà.",
+  "style": "(whispering, voice trembling)"
+ },
+ {
+  "id": "h2",
+  "who": "me",
+  "say": "Ờ thì... tại ba con ăn chậm.",
+  "cap": "Ờ thì… tại ba con ăn chậm."
+ },
+ {
+  "id": "h3",
+  "who": "linh",
+  "say": "Con trễ rồi. Qua giao thừa mất rồi mẹ ơi!",
+  "cap": "Con trễ rồi. | Qua giao thừa mất rồi mẹ ơi!",
+  "style": "(crying)"
+ },
+ {
+  "id": "h4",
+  "who": "me",
+  "say": "Đâu có. Con nhìn đồng hồ kìa.",
+  "cap": "Đâu có. | Con nhìn đồng hồ kìa."
+ },
+ {
+  "id": "h5",
+  "who": "ba",
+  "say": "Nhà mình... chưa tới giao thừa đâu con.",
+  "cap": "Nhà mình… | chưa tới giao thừa đâu con."
+ },
+ {
+  "id": "h6",
+  "who": "me",
+  "say": "Mẹ còn chờ... thì con chưa trễ đâu.",
+  "cap": "Mẹ còn chờ… | thì con chưa trễ đâu."
+ },
+ {
+  "id": "i1",
+  "who": "troi",
+  "say": "Chùm này... ta để dành cho nhà nó.",
+  "cap": "Chùm này… | ta để dành cho nhà nó."
+ },
+ {
+  "id": "i2",
+  "who": "me",
+  "say": "Thầy ơi! Nhà còn dư một cái chén nè!",
+  "cap": "Thầy ơi! | Nhà còn dư một cái chén nè!"
+ },
+ {
+  "id": "i3",
+  "who": "thay",
+  "say": "Dạ... con về liền.",
+  "cap": "Dạ… con về liền."
+ },
+ {
+  "id": "j1",
+  "who": "linh",
+  "say": "Thầy ơi, bài tập Tết... em chưa có làm.",
+  "cap": "Thầy ơi, bài tập Tết… | em chưa có làm."
+ },
+ {
+  "id": "j2",
+  "who": "thay",
+  "parts": [
+   "en3:Grace period",
+   "vi:Rằm tháng Giêng nộp nha em."
+  ],
+  "cap": "Grace period. | Rằm tháng Giêng nộp nha em."
+ },
+ {
+  "id": "j3",
+  "who": "narrator",
+  "say": "Nếu vẫn còn người chờ bạn, thì bạn chưa trễ đâu.",
+  "cap": "Nếu vẫn còn người chờ bạn, | thì bạn chưa trễ đâu."
+ },
+ {
+  "id": "j4",
+  "who": "linh",
+  "say": "Chúc mừng năm mới! Về nhà đi nha!",
+  "cap": "Chúc mừng năm mới! | Về nhà đi nha!"
+ },
+ {
+  "id": "k1",
+  "who": "linh",
+  "parts": [
+   "en3:Golden parachute",
+   "vi:là cái dù bằng vàng ạ?"
+  ],
+  "cap": "Golden parachute là… | cái dù bằng vàng ạ?"
+ },
+ {
+  "id": "k2",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở mùa sau!"
+ }
+]

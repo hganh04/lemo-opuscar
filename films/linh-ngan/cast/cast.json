@@ -1,0 +1,38 @@
+{
+ "linh": {
+  "ref_text": "Em chào anh chị ạ! Em là Linh, thực tập sinh mới của công ty. Em rất vui vì được làm việc cùng mọi người. Có việc gì anh chị cứ giao cho em nhé, em làm được hết ạ!",
+  "design": "Cô gái trẻ 21 tuổi, giọng Hà Nội chuẩn, trong trẻo, tươi vui, nhanh nhẹn, hồn nhiên, thu âm phòng thu"
+ },
+ "khoa": {
+  "ref_text": "Chào mọi người, mình là Khoa, sinh viên năm hai. Hôm nay tụi mình có nhiều việc lắm nha. Ai rảnh thì qua phụ mình một tay, xong sớm rồi cùng đi ăn!",
+  "design": "A twenty-year-old male university student with a bright, energetic, friendly young male voice, upbeat, clean studio recording"
+ },
+ "thay": {
+  "ref_text": "Chào cả lớp. Hôm nay chúng ta học về hợp đồng. Các em cất điện thoại đi nhé. Thầy chỉ giảng một lần thôi, ai không nghe thì ráng chịu.",
+  "design": "A fifty-year-old Vietnamese male university lecturer, dry deadpan humour, slightly nasal, unhurried mid-low voice, clean studio recording"
+ },
+ "narrator": {
+  "ref_text": "Hôm nay chúng ta sẽ cùng tìm hiểu một câu chuyện rất thú vị trong nghề luật. Chỉ một từ thôi, nhưng hiểu sai là mất cả tỷ đồng đấy. Các bạn đã sẵn sàng chưa?",
+  "design": "A thirty-five-year-old man with a warm, deep, clear male voice, engaging documentary narrator, clean studio recording"
+ },
+ "vy": {
+  "design": "A forty-year-old woman with a cool, sharp, confident female voice, a shrewd lawyer, clean studio recording",
+  "ref_text": "Chào anh, tôi là luật sư của bên nguyên đơn. Tôi đã đọc rất kỹ hồ sơ rồi. Nếu bên anh không đưa ra được chứng cứ, thì chúng ta sẽ gặp nhau ở tòa."
+ },
+ "minh": {
+  "ref_text": "Xin chào, mình là Minh, học cùng lớp với Linh và Khoa. Mình không nói nhiều, nhưng mình đọc rất kỹ. Ai cần tài liệu gì thì cứ hỏi mình nhé.",
+  "design": "A nineteen-year-old male student, soft-spoken, nerdy, calm and slightly nasal young male voice, higher pitched, clean studio recording"
+ },
+ "ship": {
+  "ref_text": "Alo, em nghe nè! Dạ em tới cổng rồi, mình xuống lấy hàng giúp em nha. Trời mưa quá trời luôn, mà không sao, đơn nào em cũng giao hết!",
+  "design": "A cheerful fast-talking twenty-five-year-old male delivery rider, bright, slightly breathless, friendly young male voice, clean studio recording"
+ },
+ "sau": {
+  "ref_text": "Trời ơi, vô đây con, vô coi phòng đi con! Phòng này mát lắm, giá rẻ nhất xóm luôn đó. Con ở ngoan, thì cô thương. Có gì cứ kêu cô Sáu nghen!",
+  "design": "Người phụ nữ miền Nam 55 tuổi, chủ nhà trọ, giọng Sài Gòn ngọt xớt, chua ngoa, hơi the thé, đon đả nhưng gian xảo, thu âm phòng thu"
+ },
+ "yen": {
+  "ref_text": "Chào bạn, mình là Yên. Mình ở phòng này lâu lắm rồi. Buổi tối mình hay ngồi đọc sách bên cửa sổ. Bạn cứ ở lại nhé, mình không làm phiền đâu.",
+  "design": "Cô gái 20 tuổi, giọng nhỏ nhẹ, êm, thì thầm, hơi thở nhiều, chậm rãi, buồn mà ấm, thu âm phòng thu"
+ }
+}

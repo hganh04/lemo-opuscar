@@ -1,0 +1,239 @@
+[
+ {
+  "id": "b0",
+  "who": "linh",
+  "say": "Trời ơi! Thầy có người yêu rồi!",
+  "cap": "Trời ơi! | Thầy có người yêu rồi!"
+ },
+ {
+  "id": "b4",
+  "who": "khoa",
+  "say": "Ủa, sao Linh biết hay vậy?"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "parts": [
+   "vi:Thầy pha tới hai ly trà. Ly này ghi là, dành cho",
+   "en3:Silent partner"
+  ],
+  "cap": "Thầy pha tới hai ly trà. | Ly này ghi là… dành cho | Silent partner!"
+ },
+ {
+  "id": "b5",
+  "who": "linh",
+  "parts": [
+   "en3:Silent partner",
+   "vi:là người yêu im lặng đó!"
+  ],
+  "cap": "Silent partner | là người yêu im lặng đó!"
+ },
+ {
+  "id": "a1",
+  "who": "na",
+  "say": "Chị ơi, sao chị không nói gì hết vậy?",
+  "cap": "Chị ơi… | sao chị không nói gì hết vậy?"
+ },
+ {
+  "id": "a2",
+  "who": "linh",
+  "say": "Na ơi, em nói chuyện với ai vậy?"
+ },
+ {
+  "id": "a3",
+  "who": "na",
+  "say": "Dạ, em nói với chị này nè!",
+  "cap": "Dạ, với chị này nè!"
+ },
+ {
+  "id": "b2",
+  "who": "khoa",
+  "say": "Hay là chị Yên, con ma ở phòng số chín?",
+  "cap": "Hay là chị Yên, | con ma ở phòng số 9?"
+ },
+ {
+  "id": "b3",
+  "who": "linh",
+  "say": "Hết Tết là chị ấy hết hợp đồng, chắc đi rồi.",
+  "cap": "Hết Tết là chị ấy hết hợp đồng… | chắc đi rồi.",
+  "style": "(a little sad)"
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "say": "Chia lời cho người im lặng. Năm chín bảy, một em. Năm chín tám, một em.",
+  "cap": "“Chia lời cho người im lặng.” | 1997: một em. | 1998: một em…"
+ },
+ {
+  "id": "c2",
+  "who": "khoa",
+  "say": "Năm chín chín, tới hai em lận!",
+  "cap": "1999… | tới HAI em lận!",
+  "style": "(shocked, loud)"
+ },
+ {
+  "id": "c3",
+  "who": "minh",
+  "say": "Cộng lại là ba mươi mốt em luôn đó!",
+  "cap": "Cộng lại… | là 31 em luôn đó!"
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Thầy ơi! Ba mươi mốt em, mà em nào cũng im lặng hết hả?",
+  "cap": "Thầy ơi! 31 em… | mà em nào cũng im lặng hết hả?"
+ },
+ {
+  "id": "d2",
+  "who": "thay",
+  "parts": [
+   "en3:Silent partner",
+   "vi:là người góp vốn, mà không đứng ra làm, cũng không ai biết mặt."
+  ],
+  "cap": "Silent partner | là người góp vốn, | mà không đứng ra làm, | cũng không ai biết mặt."
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "say": "Khoan! Công ty hợp danh bị lỗ nặng. Thành viên góp vốn mất nhiều nhất là bao nhiêu? Bạn có năm giây.",
+  "cap": "Khoan! Công ty hợp danh bị lỗ nặng. | Thành viên góp vốn | mất nhiều nhất là bao nhiêu? | Bạn có năm giây."
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "say": "Chỉ trong phần vốn đã hứa góp. Được chia lời, nhưng không được quản lý công ty.",
+  "cap": "Chỉ trong phần vốn đã hứa góp. | Được chia lời, | nhưng không được quản lý công ty."
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Vậy ba mươi mốt em này, là ai hả thầy?",
+  "cap": "Vậy 31 em này… | là ai hả thầy?"
+ },
+ {
+  "id": "e2",
+  "who": "khoa",
+  "say": "Khoan! Biên lai học phí của em nè. Người đóng, không ghi tên.",
+  "cap": "Khoan! Biên lai học phí của em nè. | Người đóng: KHÔNG GHI TÊN."
+ },
+ {
+  "id": "e3",
+  "who": "vy",
+  "say": "Mười năm trước, học phí của tôi cũng vậy.",
+  "cap": "Mười năm trước… | học phí của tôi cũng vậy."
+ },
+ {
+  "id": "e4",
+  "who": "linh",
+  "say": "Ba mươi mốt em, là ba mươi mốt học trò! Người im lặng là thầy đó!",
+  "cap": "31 em… | là 31 học trò! | Người im lặng là THẦY đó!"
+ },
+ {
+  "id": "f1",
+  "who": "thay",
+  "say": "Không phải thầy đâu. Thầy chỉ chia lời giùm thôi.",
+  "cap": "Không phải thầy đâu. | Thầy chỉ chia lời giùm thôi."
+ },
+ {
+  "id": "f2",
+  "who": "thay",
+  "say": "Năm chín sáu, thầy hết tiền, định bỏ học. Có người đóng giùm, mà không ghi tên.",
+  "cap": "Năm 96, thầy hết tiền, định bỏ học. | Có người đóng giùm… | mà không ghi tên."
+ },
+ {
+  "id": "f3",
+  "who": "thay",
+  "say": "Ba chục năm rồi, thầy vẫn không biết là ai. Tết nào, thầy cũng rót thêm một ly, để mời người đó.",
+  "cap": "Ba chục năm rồi… | thầy vẫn không biết là ai. | Tết nào thầy cũng rót thêm một ly… | để mời người đó.",
+  "style": "(quiet, wistful)"
+ },
+ {
+  "id": "g1",
+  "who": "na",
+  "say": "Là chị này nè! Chị đứng đây từ đầu tới giờ luôn!",
+  "cap": "Là chị này nè! | Chị đứng đây từ đầu tới giờ luôn!"
+ },
+ {
+  "id": "g2",
+  "who": "thay",
+  "say": "Yên ơi... là cậu hả? Sao cậu không nói?",
+  "cap": "Yên ơi… | là cậu hả? | Sao cậu không nói?",
+  "style": "(stunned, voice trembling)"
+ },
+ {
+  "id": "g3",
+  "who": "yen",
+  "say": "Nói ra, thì cậu đâu có chịu nhận.",
+  "cap": "Nói ra… | thì cậu đâu có chịu nhận."
+ },
+ {
+  "id": "h1",
+  "who": "thay",
+  "say": "Phần lời của cậu đây. Ba mươi mốt em.",
+  "cap": "Phần lời của cậu đây. | 31 em.",
+  "style": "(soft, moved)"
+ },
+ {
+  "id": "h2",
+  "who": "linh",
+  "say": "Mùng ba Tết thầy. Tụi em chúc Tết cô Yên ạ!",
+  "cap": "Mùng Ba Tết thầy… | tụi em chúc Tết CÔ YÊN ạ!"
+ },
+ {
+  "id": "h3",
+  "who": "yen",
+  "say": "Cô hả? Lần đầu tiên, có người gọi mình là cô.",
+  "cap": "Cô hả? | Lần đầu tiên… | có người gọi mình là cô."
+ },
+ {
+  "id": "i1",
+  "who": "yen",
+  "say": "Hết Tết rồi đó. Hợp đồng của mình, tới đây thôi nha.",
+  "cap": "Hết Tết rồi đó. | Hợp đồng của mình… | tới đây thôi nha.",
+  "style": "(gentle, moved)"
+ },
+ {
+  "id": "i2",
+  "who": "thay",
+  "say": "Năm sau, mình vẫn rót hai ly nghen.",
+  "cap": "Năm sau… | mình vẫn rót hai ly nghen.",
+  "style": "(soft, moved, smiling)"
+ },
+ {
+  "id": "n1",
+  "who": "narrator",
+  "say": "Có người góp cho bạn, mà không ghi tên. Viết tên người đó xuống đây đi.",
+  "cap": "Có người góp cho bạn, | mà không ghi tên. | Viết tên người đó xuống đây đi."
+ },
+ {
+  "id": "j1",
+  "who": "linh",
+  "say": "Ủa, vậy giờ ai quay phim đây?",
+  "cap": "Ủa… vậy giờ ai quay phim đây?"
+ },
+ {
+  "id": "j2",
+  "who": "na",
+  "say": "Dạ, để em quay cho!"
+ },
+ {
+  "id": "j3",
+  "who": "ship",
+  "say": "Linh ơi, có quà nè! Mà người gửi không ghi tên!",
+  "cap": "Linh ơi, có quà nè! | Mà người gửi… KHÔNG GHI TÊN!"
+ },
+ {
+  "id": "j4",
+  "who": "linh",
+  "parts": [
+   "en3:Cooling-off period",
+   "vi:là chiến tranh lạnh ạ?"
+  ],
+  "cap": "Cooling-off period là… | chiến tranh lạnh ạ?"
+ },
+ {
+  "id": "j5",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

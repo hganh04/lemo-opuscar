@@ -1,0 +1,103 @@
+# Linh đi thực tập: how an episode is made
+
+A vertical cartoon series about legal English for Vietnamese law students. 1080×1920, 24 fps, about two minutes, everything drawn in code in the style `styles/scifi-toon/STYLE.md`. This guide is for whoever makes the next episode. It replaces nothing in `AGENTS.md` / `DIRECTOR.md`; it adds what the series has settled.
+
+## 1. What every episode must have
+
+1. **Hook in the first second**: a picture that needs an explanation, a line under two seconds. Then "x giờ/ngày trước".
+2. **One English legal term**, guessed wrong by Linh at the end of the previous episode. The story is the wrong guess taken seriously, then turned over by the right meaning.
+3. **A deeper script than the last one, with several real shocks**: a clue shown in plain sight, a reversal about every 20 seconds, one reversal of who the villain is, and a feeling under the joke. A second viewing must show something new.
+4. **A quiz in the middle** (three answers, five seconds, "bình luận đáp án"), then the rule with its Vietnamese counterpart (article number on screen) for a few seconds.
+5. **Real camera work**, each move with a reason: dolly zoom, split diopter, match cut, one-take, whip, orbit, bullet time, rack focus, low wide, snorricam, silhouettes. Never the same signature shot as an earlier episode.
+6. **Acting before talking**: anticipation, action, overshoot, settle; eyes lead, head follows, body last.
+7. **New music and new sound effects, in a style that is current**, never one used before (table below).
+8. **The end**: the next English term, Linh's confident wrong guess, narrator: "Đúng hay sai? Hẹn bạn ở tập sau!", a card "XEM Ở TẬP n NHÉ!", and a last image worth a comment.
+
+Vietnamese lines in Vietnamese voices, English terms in English pronunciation. No school logo on the shirts. No library credit or watermark in the films. Never repeat a term:
+
+| Tập | Term | World | Music |
+|---|---|---|---|
+| 1 | Execute | a law office, a scaffold in her head, ten thousand ducks | electro swing 128 |
+| 2 | Without prejudice | a paper battlefield: the letter without his shield | UK garage 132, harpsichord, war drums |
+| 3 | Time is of the essence | an empty finish line, a perfume commercial, a children's ward | afrobeats 104, kalimba |
+| 4 | Consideration | lecture hall, five imagined worlds | – |
+| 5 | Act of God | Linh sues the Sky; Heaven | lion-dance drums, đàn tranh, trap, 144 |
+| 6 | Jointly and severally | corridor horror, cliff, night roof, vault | drift phonk, western, music box |
+| 7 | Power of attorney | a second Linh, clock tower, falling set | synthwave, crooked waltz |
+| 8 | Liquidated damages | a time loop of late minutes, a wall of milk tea | Jersey club, felt piano |
+| 9 | Quiet enjoyment | a haunted room for rent; Yên, the ghost with a lease | the room's own noises, vinahouse |
+| 10 | Grace period | Tết: no 30th this year, home at 00:49 | light vinahouse, đàn tranh, monochord |
+| 11 | Golden parachute | Mùng Một Tết cha: the sacked director, Dad's paper | amapiano, moon lute, nylon guitar |
+| 12 | Blind trust | Mùng Hai Tết mẹ: the heist of a biscuit tin | drum and bass, toy piano |
+| 13 | Silent partner | Mùng Ba Tết thầy: the whole film seen through Yên's eyes; 31 "em" | nu-disco Tết 118, đàn tranh, upright, đàn bầu |
+| 14 | Cooling-off period (Linh: "chiến tranh lạnh ạ?") | a heart-shaped present, sender: no name, a milk-tea ring on the lid (Khoa); Valentine, 14/2/2027 | to be made |
+
+Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith.
+
+**Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
+
+**Arms, hands and English were settled again there** (the owner's notes of 2026-12-25: arms that came apart at the shoulder and the wrist, unfinished hands, English terms read with an accent). Take these for the next episode and for repairs of the older ones:
+- `films/linh-dau/engine/chars.js`, `act.js`, `core.js`, `RIG.md`: **character rig 3**. Poses keep their meaning, so an old `main.js` runs on it; look at every shot again (`tools/big.sh`), above all at props held in two hands and at hands drawn with `hand()` in a close-up (use `bigArm`).
+- `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py`: an English term is recorded by a voice described as native American, then given the character's own voice (OpenVoice V2 converter, MIT). `putenglish.py` lists the files that `timbre.py` needs; if a reading sits more than two semitones above the character, bring it down (`PITCH`).
+
+## 2. The cast
+
+- **Linh**: law student at DUE, sure of herself, always guesses from the dictionary. Black bob. Since episode 7 she reads before she signs, and Vy has offered her an internship.
+- **Khoa**: likes Linh and has not said so (13, last shot); tall quiff, milk-tea stain on his polo, brave for four seconds. **Minh**: curls, round glasses, finds things.
+- **Thầy**: tall, thin, moustache, tie and vest, honeycomb slippers, always a milk tea. Never raises his voice; usually behind it all, always teaching.
+- **Luật sư Vy**: white suit, red heels, ponytail. Frightening in 6, unmasked in 7: ten years ago she also signed without reading. Now Linh's mentor.
+- **Anh shipper**: orange helmet, cheerful, delivers the bad news. **Người dẫn**: narrator.
+- **Mẹ, Ba** (episode 10 on; `cast10.js`): Mum has no earrings since 2024, she sold them for Linh's enrolment (12). Ba, Trần Văn Hai, 30 years at May Sao Hôm (11). `young: true` for both, `ear` draws earrings.
+- **Sếp Tài** (`cast11.js`): the sacked director, once Ba's apprentice; a mole beside the mouth, a gold tooth. **Bé Na** (`cast11.js`): six, the brain of the gang. **Yên** (`cast12.js`): Thầy's classmate, a ghost since 1996. In 13 she is called "cô" by thirty-one pupils, and leaves at the end of Tết; Thầy will pour two cups every year. It was she who paid his last school fee.
+- **Thầy's house**, his notebook, the receipts, 1996 and young Thầy: `sets13.js` (episode 13).
+- **Sếp** (round, bald, braces), **anh khách** (moustache, trusts everybody), **anh Tám** (conical hat, ducks), **Mr Carter**, **bé Bin** (seven, yellow cap), **lá thư** (an envelope with a paper hat and a shield), **the duck** that turns like a real one (`vit`), the guard's uniform: `films/linh-dau/engine/cast1.js`.
+- Voices are in `cast/` (synthetic, designed from text). Keep them; design new ones for new people with `tools/design_cast.py`.
+
+## 3. Starting
+
+Copy `films/linh-attorney` to `films/linh-<term>` without `out/`, `voice/`, `events.json`, `poster.jpg`, `subtitles_vi.srt`, `CREDITS`, and take the newest `engine/` from `films/linh-series/engine` once `films/linh-series/engine/RIG.md` exists (character rig 2: arms and legs with bones, bodies that face where they go, a straw that reaches the lips). **Do not animate people on the old rig**: hands and faces came out bent. Until rig 2 is there, write, record, compose and build sets. `git fetch origin claude/gracious-davinci-18ec9a` shows whether it has landed.
+
+`films/` is ignored by git: `git add -f`, without `out/` and without mp4 files.
+
+Files of a film: `story.js` (one timeline: shots, lines, pauses), `lines.json`, `picks.json` (takes used), `main.js` (one function per shot, captions, sound events), `engine/`, `audio/` (`score.py`, `foley.py`, `mix.py`, `mix.json`), `tools/`, `TREATMENT.md`, `FACTS.md`.
+
+| Step | Command |
+|---|---|
+| Once per machine | `sh plugin/skills/lemo-opuscar/scripts/setup.sh deps music`, `npm i` if needed, then `films/linh-series/tools/setup.sh` in the background (10–20 min, 16 GB) |
+| Sound library | clone `hganh04/stickman-video-director` (attach it with read access) and set `SFXLIB=<clone>/skills/directing-stickman-videos/assets/b-audio-library`. Without it, use the `sfx/` folders of episodes 5–7 and synthesis. Keep to CC0 sounds |
+| Record | `. films/linh-series/tools/env.sh; cd films/X/tools; $TTSPY takes.py --seeds 1` (about 20 s a line; one process only, two run out of memory) |
+| Hear | `$TTSPY $T/hear.py $WORK/tts/wm out/takes/*.wav`: retake what comes back wrong with other seeds, or reword it. Lines under three syllables come out garbled: add words. English terms: a part `"en3:Term"` says it three times; pick with `"id-1#1"` |
+| Voice | `$T/prov.py <film dir>` → `out/prov.json` → `picks.json`; `tools/voice.py`; delete `voice/words.json`, then `$TTSPY tools/words.py $WORK/tts/wm` |
+| Look | `$T/shots.sh X .55 a.jpg`, `W=300 $T/strip.sh X b.jpg shot:0:2:.083` |
+| Text | `node $T/read.mjs films/X .125 4` (reading time) |
+| Build | `$T/make.sh X` in the background, about 5 min |
+| Hear the mix | `$TTSPY $T/mixhear.py $WORK/tts/wm out/mix.wav 0 60` |
+
+Never record and render at the same time. Voice at least 7 dB over the music; no big hit on the key word of a line. −14 LUFS.
+
+## 4. Motion and direction: check this on every shot, at one drawing per step
+
+Viewers notice a broken body before anything else. For every shot, step through at 1/12 s and look at each person:
+
+1. **Bones**: upper arm, forearm, thigh and shin keep their length. Elbows and knees bend one way only. Nothing curves like a noodle, no hand grows out of a sleeve, no arm crosses the face unless it means to.
+2. **One direction**: feet, knees, hips, chest, arms and face agree. Somebody who walks left has feet, knees and nose pointing left. A turn starts with the eyes and passes down to the feet.
+3. **Faces**: both corners of the mouth level unless it is a smirk; four clean mouth shapes; features stay inside the outline; a face in profile is drawn as a profile (nose, then lips that stand out from the edge, then chin).
+4. **Contact**: a straw ends between the lips, a pen on the line, a hand on the handle, feet on the floor, fists on the wood. Weight goes down before it goes up.
+5. **Depth**: nobody stands inside a wall, a table or another person. Long walls are cut into pieces so that they sort properly.
+6. **Hands** in front of the chest or beside the body when they do nothing; they move from pose to pose and rest there, never on a sine wave.
+7. **Smoothness**: no limb jumps between two drawings unless there is a cut or a smear.
+8. **Composition**: heads are not cut by the frame, nobody hides behind a subtitle or somebody's back, the subject is large enough for a phone.
+
+**Times of day**: `setTod('night' | 'dawn' | 'day')` in `sets10.js` changes everything outside Linh's house. A shot that calls `stars()` or `horizon()` needs a camera first (`R.cam3`), or it fails when it is drawn alone.
+
+**A child's or a parent's lone English word**: record it with `en3:`, then hear every utterance by itself in English; a take that falls apart into two words is joined with `"x-2#0-1~0.05"`.
+
+**Frames of drawn figures**: `person({ y, s })` puts the feet at `y`; the head is at `y - s × (leg + torso + neck)`: about 360 (Linh), 390 (Khoa, Minh), 550 (Thầy), 380 (Yên), 290 (Na). Aim the head at y 750–950, so that the captions at 1500 fall on the chest.
+
+## 5. Law
+
+Check every claim. Vietnamese law sites may be blocked: use search results, cite the article number, keep sources in `FACTS.md`, and tell the owner that a lawyer should compare with the official text. Simplify, but never teach a false rule; put the exceptions in `FACTS.md`.
+
+## 6. Delivering
+
+Watch the finished file frame by frame (contact sheet, no black frames, length, −14 LUFS), then send the mp4, the subtitles and a poster made from the strongest frame. Commit the sources to your own branch and push. Report in Vietnamese, briefly: what to check by ear, which articles to verify, which credit line must be pasted (anything that is not CC0).

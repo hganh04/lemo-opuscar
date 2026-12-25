@@ -1,0 +1,67 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Minh ơi! Khoa bị lỗi rồi!",
+  "style": "(alarmed, calling out loudly)"
+ },
+ {
+  "id": "a2",
+  "who": "minh",
+  "say": "Cứ tới hạn trả tiền là nó đứng im vậy đó."
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "parts": [
+   "en3:Default",
+   "vi:là mặc định! Nó về cài đặt gốc rồi!"
+  ],
+  "cap": "Default là… mặc định! | Nó về cài đặt gốc rồi!"
+ },
+ {
+  "id": "b1",
+  "who": "minh",
+  "parts": [
+   "vi:Sai rồi nha.",
+   "en3:Default",
+   "vi:là không làm đúng nghĩa vụ."
+  ],
+  "cap": "Sai rồi. | Default là không làm đúng nghĩa vụ."
+ },
+ {
+  "id": "b2",
+  "who": "minh",
+  "say": "Hẹn mùng năm trả nợ. Mùng sáu vẫn chưa trả.",
+  "cap": "Hẹn mùng 5 trả nợ. | Mùng 6 vẫn chưa trả."
+ },
+ {
+  "id": "b3",
+  "who": "linh",
+  "say": "À! Vậy là nó giả bộ!"
+ },
+ {
+  "id": "c1",
+  "who": "minh",
+  "say": "Cài đặt gốc hả? Vậy tao xóa hết trò chơi của nó nha.",
+  "cap": "Cài đặt gốc hả? | Vậy tao xóa hết game của nó nha."
+ },
+ {
+  "id": "c2",
+  "who": "khoa",
+  "say": "Đừng! Đừng xóa! Tao trả liền nè!",
+  "style": "(shouting in panic)"
+ },
+ {
+  "id": "d1",
+  "who": "minh",
+  "say": "Còn Linh. Cây bút mượn từ năm nhất đâu?",
+  "cap": "Còn Linh… | Cây bút mượn từ năm nhất đâu?"
+ },
+ {
+  "id": "d2",
+  "who": "linh",
+  "say": "Linh đã trở về mặc định.",
+  "style": "(flat monotone robot voice)"
+ }
+]

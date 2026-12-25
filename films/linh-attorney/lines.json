@@ -1,0 +1,209 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Mở cửa ra! Nhà của em mà!",
+  "style": "(banging on a door, angry and breathless)"
+ },
+ {
+  "id": "a2",
+  "who": "linh2",
+  "say": "Xin lỗi, em tìm ai?",
+  "style": "(ice-cold, smooth, slow, almost smiling)"
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "say": "Em tìm... em.",
+  "cap": "Em tìm… em.",
+  "style": "(confused and frightened, almost a whisper)"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "parts": [
+   "en3:Power of attorney",
+   "vi:Quyền lực luật sư, kích hoạt!"
+  ],
+  "cap": "Power of attorney! | Quyền lực luật sư, kích hoạt!"
+ },
+ {
+  "id": "b2",
+  "who": "vy",
+  "say": "Em hiểu sai rồi."
+ },
+ {
+  "id": "b3",
+  "who": "vy",
+  "parts": [
+   "en3:Power of attorney",
+   "vi:là giấy ủy quyền."
+  ],
+  "cap": "Power of attorney là giấy ủy quyền."
+ },
+ {
+  "id": "b4",
+  "who": "vy",
+  "say": "Attorney ở đây không phải luật sư. Mà là người thay mặt em.",
+  "cap": "“Attorney” ở đây không phải luật sư. | Mà là người thay mặt em."
+ },
+ {
+  "id": "b5",
+  "who": "vy",
+  "say": "Từ giờ, chị ký... là coi như em ký.",
+  "cap": "Từ giờ, chị ký… | là coi như em ký."
+ },
+ {
+  "id": "c1",
+  "who": "ship",
+  "say": "Chị Linh ơi! Xe chị bán rồi nha, em tới lấy!",
+  "cap": "Chị Linh ơi! | Xe chị bán rồi nha, em tới lấy!"
+ },
+ {
+  "id": "c2",
+  "who": "linh",
+  "say": "Em có ký gì đâu!",
+  "style": "(panicking, very fast)"
+ },
+ {
+  "id": "c3",
+  "who": "ship",
+  "say": "Chữ ký chị rành rành đây nè!"
+ },
+ {
+  "id": "c4",
+  "who": "linh",
+  "say": "Vậy thì em xé giấy!",
+  "style": "(triumphant)"
+ },
+ {
+  "id": "c5",
+  "who": "linh",
+  "say": "Em xé giấy rồi mà?!",
+  "style": "(stunned, voice breaking)"
+ },
+ {
+  "id": "c6",
+  "who": "thay",
+  "say": "Em xé giấy, thì chỉ mình em biết. Người ta đâu có biết.",
+  "cap": "Em xé giấy thì chỉ mình em biết. | Người ta đâu có biết."
+ },
+ {
+  "id": "d1",
+  "who": "narrator",
+  "say": "Khoan! Vậy làm sao để chấm dứt ủy quyền? Bạn có năm giây.",
+  "cap": "Khoan! Vậy làm sao để chấm dứt ủy quyền? | Bạn có năm giây."
+ },
+ {
+  "id": "d2",
+  "who": "narrator",
+  "say": "Phải báo bằng văn bản cho bên thứ ba. Chưa báo, thì giấy tờ ký sau đó vẫn có hiệu lực.",
+  "cap": "Phải báo bằng văn bản cho bên thứ ba. | Chưa báo thì giấy tờ ký sau đó | vẫn có hiệu lực."
+ },
+ {
+  "id": "e1",
+  "who": "minh",
+  "say": "Linh! Đúng nửa đêm, cô ta bán luôn tên của mày!",
+  "cap": "Linh! Đúng nửa đêm, | cô ta bán luôn tên của mày!",
+  "style": "(urgent, out of breath)"
+ },
+ {
+  "id": "e2",
+  "who": "thay",
+  "say": "Lên xe! Nhanh lên!"
+ },
+ {
+  "id": "e3",
+  "who": "linh",
+  "say": "Tôi là Linh! Tôi chấm dứt ủy quyền, ngay bây giờ!",
+  "cap": "Tôi là Linh! | Tôi chấm dứt ủy quyền, ngay bây giờ!",
+  "style": "(shouting a public declaration through a loudspeaker, brave and clear)"
+ },
+ {
+  "id": "e4",
+  "who": "linh2",
+  "say": "Quá muộn rồi.",
+  "style": "(ice-cold, smooth, slow, almost smiling)"
+ },
+ {
+  "id": "e5",
+  "who": "linh",
+  "say": "Chưa đâu. Họ biết hết rồi.",
+  "style": "(calm, confident, a small smile)"
+ },
+ {
+  "id": "f1",
+  "who": "vy",
+  "say": "Cuối cùng... cũng có đứa chịu đọc.",
+  "cap": "Cuối cùng… cũng có đứa chịu đọc."
+ },
+ {
+  "id": "f2",
+  "who": "vy",
+  "say": "Mười năm trước, chị cũng ký mà không đọc.",
+  "style": "(quiet, tired, warm, remembering something painful)"
+ },
+ {
+  "id": "f3",
+  "who": "vy",
+  "say": "Chị mất mười năm, mới đòi lại được tên mình.",
+  "style": "(quiet, tired, warm, remembering something painful)"
+ },
+ {
+  "id": "f4",
+  "who": "linh",
+  "say": "Vậy sao chị còn làm vậy với em?",
+  "style": "(stunned, voice breaking)"
+ },
+ {
+  "id": "f5",
+  "who": "vy",
+  "say": "Để em chỉ mất một tuần... thay vì mười năm.",
+  "cap": "Để em chỉ mất một tuần… | thay vì mười năm.",
+  "style": "(quiet, tired, warm, remembering something painful)"
+ },
+ {
+  "id": "g1",
+  "who": "thay",
+  "say": "Bài thi thực hành cuối kỳ. Em đậu rồi.",
+  "style": "(deadpan but proud)"
+ },
+ {
+  "id": "g2",
+  "who": "linh",
+  "say": "Thầy ơi... thầy ác quá trời luôn!",
+  "cap": "Thầy ơi… thầy ác quá trời luôn!",
+  "style": "(laughing and crying at the same time)"
+ },
+ {
+  "id": "g3",
+  "who": "thay",
+  "say": "Lần sau ủy quyền, nhớ ghi rõ phạm vi, với thời hạn.",
+  "cap": "Lần sau ủy quyền, | nhớ ghi rõ phạm vi, với thời hạn."
+ },
+ {
+  "id": "h1",
+  "who": "vy",
+  "say": "Văn phòng chị cần một thực tập sinh. Ký không?"
+ },
+ {
+  "id": "h2",
+  "who": "linh",
+  "say": "Khoan. Để em đọc đã.",
+  "style": "(calm, confident, a small smile)"
+ },
+ {
+  "id": "i1",
+  "who": "linh",
+  "parts": [
+   "en3:Liquidated damages",
+   "vi:là... thiệt hại hóa lỏng ạ?"
+  ],
+  "cap": "Liquidated damages là… | thiệt hại hóa lỏng ạ?"
+ },
+ {
+  "id": "i2",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

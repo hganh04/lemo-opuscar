@@ -1,0 +1,233 @@
+[
+ {
+  "id": "a1",
+  "who": "khach",
+  "say": "Nhanh tay giùm anh nha em! Ba giờ anh còn họp.",
+  "cap": "Nhanh tay giùm anh nha em! | 3 giờ anh còn họp."
+ },
+ {
+  "id": "a2",
+  "who": "linh",
+  "say": "Sếp ơi… em không làm được đâu!"
+ },
+ {
+  "id": "b1",
+  "who": "sep",
+  "say": "Linh! Ngày đầu đi làm, sếp giao việc lớn luôn nè!",
+  "cap": "Linh! Ngày đầu đi làm, | sếp giao việc lớn luôn nè!"
+ },
+ {
+  "id": "b2",
+  "who": "sep",
+  "say": "Have the client execute the agreement. Today!",
+  "cap": "Have the client execute | the agreement. Today!",
+  "en": [
+   "execute"
+  ]
+ },
+ {
+  "id": "b3",
+  "who": "linh",
+  "parts": [
+   "vi:Khoan khoan sếp ơi!",
+   "en3:Execute",
+   "vi:là gì vậy sếp ơi?"
+  ],
+  "cap": "Khoan khoan sếp ơi! | “Execute” là gì vậy sếp?"
+ },
+ {
+  "id": "b4",
+  "who": "app",
+  "say": "Thuê bao quý khách vừa gọi, hiện đang bay.",
+  "cap": "Thuê bao quý khách vừa gọi, | hiện đang bay."
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "parts": [
+   "en3:Execute",
+   "vi:là hành quyết. Là xử tử á?!"
+  ],
+  "cap": "“Execute” là hành quyết. | Là xử tử á?!"
+ },
+ {
+  "id": "c2",
+  "who": "linh",
+  "say": "Sếp bắt em xử tử khách hàng?!"
+ },
+ {
+  "id": "c3",
+  "who": "khach",
+  "say": "Em ơi, có cần anh tháo cà vạt không?"
+ },
+ {
+  "id": "c4",
+  "who": "bv",
+  "say": "Từ điển còn trang sau nữa kìa con."
+ },
+ {
+  "id": "c5",
+  "who": "linh",
+  "say": "À! Nghĩa hai là thực hiện! Trời ơi, hết hồn à!",
+  "cap": "À! Nghĩa 2 là thực hiện! | Trời ơi, hết hồn à!"
+ },
+ {
+  "id": "c6",
+  "who": "bv",
+  "say": "Ấy, còn nghĩa thứ ba nữa mà con…"
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Anh ơi, mình thực hiện hợp đồng luôn nha!"
+ },
+ {
+  "id": "d2",
+  "who": "khach",
+  "say": "Ô kê em! Anh chuyển hai tỷ liền!",
+  "cap": "OK em! Anh chuyển 2 tỷ liền!"
+ },
+ {
+  "id": "d3",
+  "who": "linh",
+  "say": "Ngày đầu đi làm, năm phút là xong việc!",
+  "cap": "Ngày đầu đi làm, | 5 phút là xong việc!"
+ },
+ {
+  "id": "e1",
+  "who": "sep",
+  "say": "Linh! Khách ký hợp đồng chưa em?"
+ },
+ {
+  "id": "e2",
+  "who": "linh",
+  "say": "Dạ… ký cái gì ạ?"
+ },
+ {
+  "id": "e3",
+  "who": "sep",
+  "say": "Trời ơi! Hai tỷ bay rồi, mà chưa có chữ ký nào hết!",
+  "cap": "Trời ơi! 2 tỷ bay rồi, | mà chưa có chữ ký nào hết!"
+ },
+ {
+  "id": "e4",
+  "who": "sep",
+  "say": "Lỡ người ta ôm tiền chạy mất thì sao?!"
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "parts": [
+   "vi:Khoan! Vậy",
+   "en3:Execute the agreement",
+   "vi:là gì? Bạn có năm giây."
+  ],
+  "cap": "Khoan! Vậy “execute the agreement” | là gì? Bạn có 5 giây."
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "parts": [
+   "en3:Execute",
+   "vi:một hợp đồng, là ký kết. Còn thực hiện, thì dùng",
+   "en3:Perform"
+  ],
+  "cap": "“Execute” một hợp đồng là ký kết. | Còn thực hiện thì dùng “perform”."
+ },
+ {
+  "id": "q3",
+  "who": "narrator",
+  "say": "Luật Việt Nam cũng vậy: hợp đồng bằng văn bản, thường tính từ lúc bên cuối cùng ký vào.",
+  "cap": "Luật Việt Nam cũng vậy: | hợp đồng bằng văn bản, thường tính | từ lúc bên cuối cùng ký vào."
+ },
+ {
+  "id": "f1",
+  "who": "tam",
+  "say": "Hai tỷ tiền vịt tới rồi đây bà con ơi!",
+  "cap": "2 tỷ tiền vịt tới rồi đây bà con ơi!"
+ },
+ {
+  "id": "f2",
+  "who": "khach",
+  "say": "Trời đất ơi! Anh đặt vịt quay mà!"
+ },
+ {
+  "id": "f3",
+  "who": "tam",
+  "say": "Thì vịt quay nè! Quay đi tụi con!"
+ },
+ {
+  "id": "g1",
+  "who": "tam",
+  "say": "Có ký giấy tờ gì đâu, mà đòi trả lại!"
+ },
+ {
+  "id": "g2",
+  "who": "linh",
+  "say": "Sao anh chuyển tiền, mà không hỏi em câu nào hết vậy?",
+  "cap": "Sao anh chuyển tiền, | mà không hỏi em câu nào hết vậy?"
+ },
+ {
+  "id": "g3",
+  "who": "khach",
+  "say": "Thì em nói… nên anh tin."
+ },
+ {
+  "id": "h1",
+  "who": "linh",
+  "say": "Em xin lỗi. Tại em đọc có hai trang.",
+  "cap": "Em xin lỗi. | Tại em đọc có 2 trang."
+ },
+ {
+  "id": "h2",
+  "who": "linh",
+  "parts": [
+   "vi:Giờ mình làm lại cho đúng. Mời hai anh…",
+   "en3:Execute"
+  ],
+  "cap": "Giờ mình làm lại cho đúng. | Mời hai anh… “execute”!"
+ },
+ {
+  "id": "h3",
+  "who": "linh",
+  "say": "Không không không! Là ký tên thôi ạ!"
+ },
+ {
+  "id": "h4",
+  "who": "linh",
+  "say": "Điều một: đổi vịt quay thành trứng vịt. Không ai bị xử tử hết!",
+  "cap": "Điều 1: đổi vịt quay thành trứng vịt. | Không ai bị xử tử hết!"
+ },
+ {
+  "id": "i1",
+  "who": "bv",
+  "say": "Nghĩa thứ ba đó con: ký kết."
+ },
+ {
+  "id": "i2",
+  "who": "linh",
+  "say": "Ủa… sao bác bảo vệ mà rành quá vậy?"
+ },
+ {
+  "id": "j1",
+  "who": "sep",
+  "say": "This offer is made without prejudice.",
+  "en": [
+   "without prejudice"
+  ]
+ },
+ {
+  "id": "j2",
+  "who": "linh",
+  "parts": [
+   "en3:Without prejudice",
+   "vi:là… không định kiến ạ?"
+  ],
+  "cap": "Without prejudice là… | không định kiến ạ?"
+ },
+ {
+  "id": "j3",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

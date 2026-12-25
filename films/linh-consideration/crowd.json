@@ -1,0 +1,13 @@
+[
+ {"id":"x1","who":"linh","say":"Ha ha ha ha ha! Ha ha ha!"},
+ {"id":"x2","who":"khoa","say":"Ha ha ha ha ha! Ha ha ha!"},
+ {"id":"x3","who":"narrator","say":"Ha ha ha ha! Ha ha!"},
+ {"id":"x4","who":"linh","say":"Hả?!"},
+ {"id":"x5","who":"khoa","say":"Hả?!"},
+ {"id":"x6","who":"linh","say":"Hoan hô! Trà sữa! Trà sữa!"},
+ {"id":"x7","who":"khoa","say":"Hoan hô! Trà sữa! Trà sữa!"},
+ {"id":"x8","who":"narrator","say":"Hoan hô! Trà sữa!"},
+ {"id":"x9","who":"linh","say":"Á á á á!"},
+ {"id":"x10","who":"khoa","say":"Á á á á!"},
+ {"id":"x11","who":"khoa","say":"Khụ khụ khụ!"}
+]

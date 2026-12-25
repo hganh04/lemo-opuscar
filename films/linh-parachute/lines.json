@@ -1,0 +1,205 @@
+[
+ {
+  "id": "a1",
+  "who": "tai",
+  "say": "Trời ơi! Dù vàng gì mà nặng dữ vậy trời!",
+  "cap": "Trời ơi! Dù vàng gì | mà nặng dữ vậy trời?!",
+  "style": "(screaming in panic while falling)"
+ },
+ {
+  "id": "a2",
+  "who": "tai",
+  "say": "Chúc mừng năm mới! Tôi vừa bị đuổi việc!",
+  "cap": "Chúc mừng năm mới! | Tôi vừa bị đuổi việc!"
+ },
+ {
+  "id": "a3",
+  "who": "me",
+  "say": "Trời đất ơi! Người xông đất nhà mình, mà bị đuổi việc hả?",
+  "cap": "Trời đất ơi! | Người xông đất nhà mình… | mà bị đuổi việc hả?"
+ },
+ {
+  "id": "a4",
+  "who": "linh",
+  "parts": [
+   "en3:Golden parachute",
+   "vi:là cái dù bằng vàng thiệt nè thầy!"
+  ],
+  "cap": "Golden parachute… | là cái dù bằng vàng thiệt nè thầy!"
+ },
+ {
+  "id": "a5",
+  "who": "tai",
+  "say": "Vàng này là tám tỷ đồng! Công ty đền cho tôi, vì tôi mất ghế!",
+  "cap": "Vàng này là 8 tỷ đồng! | Công ty đền cho tôi, | vì tôi mất ghế!"
+ },
+ {
+  "id": "a6",
+  "who": "thay",
+  "parts": [
+   "en3:Golden parachute",
+   "vi:là điều khoản dành cho sếp. Công ty đổi chủ, sếp mất ghế, thì được đền thật lớn."
+  ],
+  "cap": "Golden parachute | là điều khoản dành cho sếp. | Công ty đổi chủ, | sếp mất ghế, | thì được đền thật lớn."
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "say": "Vậy còn thợ mất việc thì sao hả chú?",
+  "cap": "Vậy còn thợ mất việc | thì sao hả chú?"
+ },
+ {
+  "id": "b2",
+  "who": "tai",
+  "say": "Thợ hả? Thợ thì lấy lá chuối mà che! Ha ha ha!",
+  "cap": "Thợ hả? | Thợ thì… lấy lá chuối mà che! Ha ha!"
+ },
+ {
+  "id": "b3",
+  "who": "ba",
+  "say": "Không sao... Ba trượt tay thôi.",
+  "cap": "Không sao… | Ba trượt tay thôi."
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "say": "Khoan! Công ty đổi chủ, cho thợ lâu năm nghỉ việc. Thợ được gì? Bạn có năm giây.",
+  "cap": "Khoan! Công ty đổi chủ, | cho thợ lâu năm nghỉ việc. | Thợ được gì? | Bạn có năm giây."
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "say": "Ba ơi... đây là công ty của ba mà?",
+  "cap": "Ba ơi… | đây là công ty của ba mà?",
+  "style": "(quiet, slowly realising)"
+ },
+ {
+  "id": "c2",
+  "who": "ba",
+  "say": "Ba nghỉ... hai tháng rồi con.",
+  "cap": "Ba nghỉ… hai tháng rồi con."
+ },
+ {
+  "id": "c3",
+  "who": "me",
+  "say": "Hai tháng? Sáng nào ông cũng xách cơm đi làm mà!",
+  "cap": "Hai tháng? | Sáng nào ông cũng | xách cơm đi làm mà!"
+ },
+ {
+  "id": "d1",
+  "who": "tai",
+  "say": "Ba trăm người... tôi chỉ ký thôi. Tôi đâu có đọc tên.",
+  "cap": "Ba trăm người… | tôi chỉ ký thôi. | Tôi đâu có đọc tên.",
+  "style": "(low, shaken, almost whispering)"
+ },
+ {
+  "id": "d2",
+  "who": "linh",
+  "say": "Chú đi ra khỏi nhà con đi!",
+  "style": "(angry, shouting, about to cry)"
+ },
+ {
+  "id": "d3",
+  "who": "ba",
+  "say": "Linh. Mùng một, người ta tới nhà mình, là khách.",
+  "cap": "Linh. | Mùng Một, người ta tới nhà mình… | là khách."
+ },
+ {
+  "id": "d4",
+  "who": "ba",
+  "say": "Ăn đi con. Bụng đói, máy chạy không đều đâu.",
+  "cap": "Ăn đi con. | Bụng đói, | máy chạy không đều đâu."
+ },
+ {
+  "id": "e1",
+  "who": "tai",
+  "say": "Thầy... thầy Hai? Sao thầy không nói con biết?",
+  "cap": "Thầy… thầy Hai?! | Sao thầy không nói con biết?",
+  "style": "(voice breaking, stunned)"
+ },
+ {
+  "id": "e2",
+  "who": "thay",
+  "say": "Ủa, kêu thầy hả?"
+ },
+ {
+  "id": "e3",
+  "who": "ba",
+  "say": "Chú nhận ra con... từ lúc con rớt xuống rồi.",
+  "cap": "Chú nhận ra con… | từ lúc con rớt xuống rồi."
+ },
+ {
+  "id": "f1",
+  "who": "ba",
+  "say": "Họ biểu ba ký tờ này. Ba chờ con về, đọc giùm ba.",
+  "cap": "Họ biểu ba ký tờ này. | Ba chờ con về… | đọc giùm ba."
+ },
+ {
+  "id": "f2",
+  "who": "linh",
+  "say": "Đơn tự nguyện nghỉ việc? Ba có tự nguyện đâu!",
+  "cap": "Đơn tự nguyện nghỉ việc? | Ba có tự nguyện đâu!"
+ },
+ {
+  "id": "f3",
+  "who": "linh",
+  "say": "Ba đừng ký! Ký là mất dù đó ba!",
+  "cap": "Ba đừng ký! | Ký là mất dù đó ba!",
+  "style": "(shouting urgently)"
+ },
+ {
+  "id": "f4",
+  "who": "linh",
+  "say": "Công ty đổi chủ mà cho nghỉ, thì mỗi năm làm, ba được một tháng lương!",
+  "cap": "Công ty đổi chủ mà cho nghỉ, | thì mỗi năm làm, | ba được một tháng lương!"
+ },
+ {
+  "id": "g1",
+  "who": "tai",
+  "say": "Quyết định cắt giảm là con ký. Con làm chứng, cho cả ba trăm người.",
+  "cap": "Quyết định cắt giảm là con ký. | Con làm chứng… | cho cả ba trăm người."
+ },
+ {
+  "id": "g2",
+  "who": "ba",
+  "say": "Để đó đã. Ăn cơm đi con.",
+  "cap": "Để đó đã. | Ăn cơm đi con."
+ },
+ {
+  "id": "g3",
+  "who": "narrator",
+  "say": "Dù vàng chỉ dành cho sếp. Nhưng thợ cũng có dù. Nhớ đọc kỹ, trước khi ký.",
+  "cap": "Dù vàng chỉ dành cho sếp. | Nhưng thợ cũng có dù. | Nhớ đọc kỹ, trước khi ký."
+ },
+ {
+  "id": "h1",
+  "who": "linh",
+  "say": "Mùng một Tết cha. Con mừng tuổi ba nè.",
+  "cap": "Mùng Một Tết cha. | Con mừng tuổi ba nè."
+ },
+ {
+  "id": "h2",
+  "who": "ba",
+  "say": "Ba cũng có nè. Không nhiều đâu con.",
+  "cap": "Ba cũng có nè. | Không nhiều đâu con."
+ },
+ {
+  "id": "i1",
+  "who": "me",
+  "say": "Đưa đây! Mẹ giữ cho!"
+ },
+ {
+  "id": "i2",
+  "who": "linh",
+  "parts": [
+   "en3:Blind trust",
+   "vi:là tin mù quáng ạ?"
+  ],
+  "cap": "Blind trust là… | tin mù quáng ạ?"
+ },
+ {
+  "id": "i3",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

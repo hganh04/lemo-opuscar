@@ -1,0 +1,77 @@
+[
+ {
+  "id": "a1",
+  "who": "khoa",
+  "say": "Linh ơi, tao thở không nổi!",
+  "style": "(choking, breathless, struggling)"
+ },
+ {
+  "id": "a2",
+  "who": "linh",
+  "parts": [
+   "vi:Hợp đồng ghi có",
+   "en3:Remedy",
+   "vi:nè!"
+  ],
+  "cap": "Hợp đồng ghi có remedy nè!"
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "parts": [
+   "en3:Remedy",
+   "vi:là thuốc chữa bệnh! Há miệng ra!"
+  ],
+  "cap": "Remedy là… thuốc chữa bệnh! | Há miệng ra!"
+ },
+ {
+  "id": "b1",
+  "who": "thay",
+  "say": "Khoan. Cái áo này, ai may?"
+ },
+ {
+  "id": "b2",
+  "who": "khoa",
+  "say": "Dạ, em đặt cỡ lớn. Tiệm giao cỡ em bé!",
+  "cap": "Dạ, em đặt cỡ lớn. | Tiệm giao cỡ em bé!"
+ },
+ {
+  "id": "b3",
+  "who": "thay",
+  "parts": [
+   "vi:Vậy là tiệm vi phạm.",
+   "en3:Remedy",
+   "vi:là biện pháp khắc phục cho em."
+  ],
+  "cap": "Vậy là tiệm vi phạm. | Remedy là biện pháp khắc phục cho em."
+ },
+ {
+  "id": "b4",
+  "who": "thay",
+  "say": "Một, bồi thường. Hai, buộc làm đúng. Ba, chấm dứt hợp đồng.",
+  "cap": "Một, bồi thường. | Hai, buộc làm đúng. | Ba, chấm dứt hợp đồng."
+ },
+ {
+  "id": "c1",
+  "who": "khoa",
+  "say": "Cho em uống hết cả ba!"
+ },
+ {
+  "id": "c2",
+  "who": "thay",
+  "say": "Đâu có được. Bắt may lại, mà còn chấm dứt, là đá nhau.",
+  "cap": "Đâu có được. | Bắt may lại, mà còn chấm dứt, | là đá nhau."
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Khoa! Coi chừng cái nút áo!",
+  "style": "(shouting a warning)"
+ },
+ {
+  "id": "d2",
+  "who": "thay",
+  "say": "Ly này, thầy chọn bồi thường.",
+  "cap": "Ly này… | thầy chọn bồi thường."
+ }
+]

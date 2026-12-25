@@ -1,0 +1,5 @@
+out/
+_t/
+settest.js
+__pycache__/
+*.mp4

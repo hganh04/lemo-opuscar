@@ -1,0 +1,74 @@
+[
+ {
+  "id": "a1",
+  "who": "ship",
+  "say": "Của chị hết sáu trăm ngàn ạ!",
+  "cap": "Của chị hết 600 ngàn ạ!"
+ },
+ {
+  "id": "a2",
+  "who": "linh",
+  "say": "Ủa? Quán mời em mà?"
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "parts": [
+   "en3:Invitation to treat",
+   "vi:là lời mời đãi trà sữa ạ!"
+  ],
+  "cap": "Invitation to treat là… | lời mời đãi trà sữa ạ!"
+ },
+ {
+  "id": "b1",
+  "who": "ship",
+  "say": "Dạ đâu có! Là mời chị ra giá.",
+  "cap": "Dạ đâu có! | Là mời chị ra giá."
+ },
+ {
+  "id": "b2",
+  "who": "ship",
+  "say": "Hàng trên kệ thường chưa phải lời đề nghị bán.",
+  "cap": "Hàng trên kệ, | thường chưa phải lời đề nghị bán."
+ },
+ {
+  "id": "b3",
+  "who": "ship",
+  "say": "Chị cầm ra quầy, là chị đề nghị mua. Quán gật đầu, mới thành hợp đồng.",
+  "cap": "Chị cầm ra quầy, là chị đề nghị mua. | Quán gật đầu, mới thành hợp đồng."
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "say": "Em đâu có ra quầy. Chưa có hợp đồng, khỏi trả tiền nha!",
+  "cap": "Em đâu có ra quầy. | Chưa có hợp đồng, khỏi trả tiền nha!"
+ },
+ {
+  "id": "c2",
+  "who": "ship",
+  "say": "Dạ đúng, chưa có hợp đồng. Nên chị vừa uống đồ của người ta đó.",
+  "cap": "Dạ đúng, chưa có hợp đồng. | Nên chị vừa uống… đồ của người ta đó."
+ },
+ {
+  "id": "c3",
+  "who": "linh",
+  "say": "Vậy em xin đề nghị, rửa ly một tuần!",
+  "cap": "Vậy em xin đề nghị… | rửa ly một tuần!"
+ },
+ {
+  "id": "c4",
+  "who": "ship",
+  "say": "Dạ, quán chốt luôn!"
+ },
+ {
+  "id": "d1",
+  "who": "khoa",
+  "say": "Ủa Linh, ở đây mời trà sữa hả?"
+ },
+ {
+  "id": "d2",
+  "who": "linh",
+  "say": "Khoa! Đừng có uống!",
+  "style": "(shouting in panic from far away)"
+ }
+]

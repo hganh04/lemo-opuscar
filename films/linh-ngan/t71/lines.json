@@ -1,0 +1,79 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Bữa tiệc tới rồi đây!",
+  "style": "(cheering, very excited)"
+ },
+ {
+  "id": "a2",
+  "who": "vy",
+  "say": "Linh. Đây là buổi ký hợp đồng.",
+  "cap": "Linh. | Đây là buổi ký hợp đồng."
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "parts": [
+   "vi:Thì ghi",
+   "en3:Third party",
+   "vi:nè chị! Bữa tiệc thứ ba!"
+  ],
+  "cap": "Thì ghi third party nè chị! | Bữa tiệc thứ ba!"
+ },
+ {
+  "id": "b1",
+  "who": "ship",
+  "say": "Ủa, vậy hai tiệc trước em lỡ rồi hả?"
+ },
+ {
+  "id": "b2",
+  "who": "vy",
+  "parts": [
+   "en3:Party",
+   "vi:ở đây là một bên của hợp đồng. Chị là một bên. Anh này là một bên."
+  ],
+  "cap": "Party ở đây là một bên của hợp đồng. | Chị là một bên. Anh này là một bên."
+ },
+ {
+  "id": "b3",
+  "who": "vy",
+  "say": "Còn em, là người thứ ba. Người ngoài hợp đồng.",
+  "cap": "Còn em… là người thứ ba. | Người ngoài hợp đồng."
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "say": "Dạ, vậy em về ạ.",
+  "cap": "Dạ… vậy em về ạ.",
+  "style": "(sad, quiet, disappointed)"
+ },
+ {
+  "id": "c2",
+  "who": "ship",
+  "say": "Khoan! Chị Linh đọc dòng cuối đi!"
+ },
+ {
+  "id": "c3",
+  "who": "linh",
+  "say": "Mỗi ngày giao một ly trà sữa, cho Linh?",
+  "cap": "Mỗi ngày giao một ly trà sữa… | cho Linh?"
+ },
+ {
+  "id": "c4",
+  "who": "vy",
+  "say": "Người thứ ba, vẫn có thể được hưởng lợi.",
+  "cap": "Người thứ ba… | vẫn có thể được hưởng lợi."
+ },
+ {
+  "id": "c5",
+  "who": "linh",
+  "say": "Vậy mình mở tiệc thiệt nha chị!"
+ },
+ {
+  "id": "d1",
+  "who": "vy",
+  "say": "Được. Năm phút thôi đó.",
+  "cap": "Được. | Năm phút thôi đó."
+ }
+]

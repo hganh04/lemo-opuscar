@@ -1,0 +1,24 @@
+# FACTS · tập 1, 2, 3
+
+Checked against search results and general legal knowledge; the official texts could not be opened from the machine that made the films. **A lawyer or lecturer should compare the article numbers and wording before the films are published.**
+
+## Tập 1 · Execute
+
+- *Execute an agreement / contract / deed*: to sign it (and do what else is needed) so that it is valid. In legal writing it does not usually mean "carry out"; for that, *perform* (*performance of obligations*). *Execute a plan / an order / a judgment* does mean to carry out; *execute a person*: to put to death. The film says so on screen ("Nhưng “execute a plan” là thực hiện kế hoạch").
+- **Bộ luật Dân sự 2015, Điều 400 khoản 4**: hợp đồng bằng văn bản được giao kết khi bên sau cùng ký vào văn bản, *hoặc* bằng hình thức chấp nhận khác được thể hiện trên văn bản. The film says "thường tính từ lúc bên cuối cùng ký vào".
+- Simplified: a contract may also come about by words or conduct, and money paid for nothing can be claimed back. The point of the film is narrower: without the signed paper nobody can show what was agreed (roast ducks or ducks).
+
+## Tập 2 · Without prejudice
+
+- In England, Australia and many other common-law countries a genuine offer of settlement marked (or meant) "without prejudice" is generally not admissible as evidence of an admission. The label alone is not enough: the content must be a real attempt to settle; and there are exceptions (for example to prove that a settlement was reached; "without prejudice save as to costs"). The film: "thường", "phải thật sự là thương lượng".
+- "Không làm mất quyền của bên gửi": a short form of "không làm phương hại đến quyền của bên đưa ra đề nghị".
+- In a court order, *dismissed without prejudice* means that the claim may be brought again. Not in the film; it can go into the description.
+- **Việt Nam**: there is no general rule that gives these words the same effect. What is said in mediation is protected where a statute says so (commercial mediation: Nghị định 22/2017/NĐ-CP; mediation at court: Luật Hòa giải, đối thoại tại Tòa án 2020). The film: "Ở Việt Nam, đừng mặc định cụm này có tác dụng."
+- Whether an offer to pay is an admission of fault is a question of its wording. The other lawyer's jump ("chịu trả tiền, vậy là có lỗi rồi") is an argument, not a rule; the film lets Linh use the same argument against her.
+
+## Tập 3 · Time is of the essence
+
+- *Time is of the essence*: punctual performance is a condition of the contract. In many common-law countries a breach, even by a day, usually lets the other side terminate and claim damages. Without such words a short delay is often not enough. The film: "thường được chấm dứt hợp đồng".
+- **Bộ luật Dân sự 2015, Điều 424**: normally the other side must first allow a reasonable further time (khoản 1); if, by the nature of the contract or the parties' will, its purpose cannot be reached once the time has passed, it may be cancelled without that (khoản 2). The film: "trễ tới mức hợp đồng mất hết ý nghĩa, thì bên kia được hủy bỏ".
+- *Due date*: the day on which something falls due. DUE is the school's abbreviation (Trường Đại học Kinh tế, Đại học Đà Nẵng); the crest in the film is drawn by hand.
+- The run, the hospital and all people are invented.

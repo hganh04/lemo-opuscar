@@ -1,0 +1,212 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Cứu em! Em chết đuối trong trà sữa!",
+  "cap": "Cứu em! | Em chết đuối trong trà sữa!",
+  "style": "(screaming for help, panicking, out of breath)"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "say": "Thiệt hại hóa lỏng, đúng không chị?",
+  "style": "(proud, sure of herself, bright)"
+ },
+ {
+  "id": "b2",
+  "who": "vy",
+  "parts": [
+   "en3:Liquidated damages",
+   "vi:là khoản bồi thường, hai bên chốt trước con số."
+  ],
+  "cap": "Liquidated damages là khoản bồi thường | hai bên chốt trước con số."
+ },
+ {
+  "id": "b3",
+  "who": "vy",
+  "say": "Trễ một phút, đền một ly. Đền xong, coi như chưa có phút đó.",
+  "cap": "Trễ một phút, đền một ly. | Đền xong, coi như chưa có phút đó."
+ },
+ {
+  "id": "b4",
+  "who": "linh",
+  "say": "Có một ly thôi hả chị? Em ký liền!",
+  "cap": "Có một ly thôi hả chị? | Em ký liền!",
+  "style": "(delighted, laughing)"
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "say": "Kịp mà, kịp mà, kịp mà!",
+  "style": "(running, panting, talking to herself very fast)"
+ },
+ {
+  "id": "c2",
+  "who": "vy",
+  "say": "Tám giờ, lẻ một phút.",
+  "cap": "Tám giờ lẻ một phút."
+ },
+ {
+  "id": "c3",
+  "who": "linh",
+  "say": "Ủa? Sao em lại ở ngoài đường?",
+  "cap": "Ủa? | Sao em lại ở ngoài đường?",
+  "style": "(completely confused)"
+ },
+ {
+  "id": "c4",
+  "who": "linh",
+  "say": "Trời ơi, ai mà xui dữ vậy nè!",
+  "style": "(frustrated, shouting at the sky)"
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Khoan. Em mới trễ có mười hai lần. Sao máy ghi một nghìn lẻ mười hai?",
+  "cap": "Khoan. Em mới trễ có mười hai lần. | Sao máy ghi một nghìn lẻ mười hai?",
+  "style": "(suspicious, slow, lowering her voice)"
+ },
+ {
+  "id": "d2",
+  "who": "vy",
+  "say": "Một nghìn ly kia, có người trả rồi.",
+  "cap": "Một nghìn ly kia… | có người trả rồi."
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "say": "Khoan! Nếu hợp đồng chốt sẵn một tỷ cho một phút trễ thì sao? Bạn có năm giây.",
+  "cap": "Khoan! Nếu hợp đồng chốt sẵn | một tỷ cho một phút trễ thì sao? | Bạn có năm giây."
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "say": "Con số phải hợp lý. Đặt ra chỉ để trừng phạt, thì tòa ở Anh, ở Mỹ không cho.",
+  "cap": "Con số phải hợp lý. | Đặt ra chỉ để trừng phạt | thì tòa ở Anh, ở Mỹ không cho."
+ },
+ {
+  "id": "q3",
+  "who": "narrator",
+  "say": "Còn Việt Nam có phạt vi phạm. Trong thương mại, tối đa tám phần trăm.",
+  "cap": "Còn Việt Nam có phạt vi phạm. | Trong thương mại, tối đa tám phần trăm."
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Bắt được mày rồi nha!",
+  "style": "(triumphant, pouncing)"
+ },
+ {
+  "id": "e2",
+  "who": "linh",
+  "say": "Khoa? Là mày phá tao hả?",
+  "cap": "Khoa?! | Là mày phá tao hả?",
+  "style": "(shocked and hurt)"
+ },
+ {
+  "id": "e3",
+  "who": "khoa",
+  "say": "Đừng bước vô đó! Đừng tới đúng giờ!",
+  "cap": "Đừng bước vô đó! | Đừng tới đúng giờ!",
+  "style": "(desperate, shouting, voice cracking)"
+ },
+ {
+  "id": "e4",
+  "who": "khoa",
+  "say": "Vì lần đầu tiên, mày tới đúng giờ.",
+  "cap": "Vì lần đầu tiên… | mày tới đúng giờ.",
+  "style": "(quiet, trembling, holding back tears)"
+ },
+ {
+  "id": "f1",
+  "who": "khoa",
+  "say": "Tao ghi một ly, vì trong túi tao chỉ đủ một ly.",
+  "cap": "Tao ghi một ly… | vì trong túi tao chỉ đủ một ly.",
+  "style": "(quiet, trembling, holding back tears)"
+ },
+ {
+  "id": "f2",
+  "who": "khoa",
+  "say": "Mày trễ một phút, tao mất một ly. Mày đúng giờ, tao mất mày.",
+  "cap": "Mày trễ một phút, tao mất một ly. | Mày đúng giờ… tao mất mày.",
+  "style": "(quiet, trembling, holding back tears)"
+ },
+ {
+  "id": "f3",
+  "who": "linh",
+  "say": "Mày dũng cảm được có bốn giây mà.",
+  "style": "(crying and smiling, almost a whisper)"
+ },
+ {
+  "id": "f4",
+  "who": "khoa",
+  "say": "Ừ. Thì bốn giây, một nghìn lần.",
+  "cap": "Ừ. Thì bốn giây… | một nghìn lần.",
+  "style": "(shy, warm, a small tired laugh)"
+ },
+ {
+  "id": "g1",
+  "who": "vy",
+  "say": "Phút này, em định giá bao nhiêu?"
+ },
+ {
+  "id": "g2",
+  "who": "linh",
+  "say": "Không. Cái này không có giá.",
+  "cap": "Không. | Cái này không có giá.",
+  "style": "(quiet, broken, then firm)"
+ },
+ {
+  "id": "g3",
+  "who": "linh",
+  "say": "Đồng hồ của chị rơi, là lỗi bên chị. Em không vi phạm gì hết. Trả lại đây!",
+  "cap": "Đồng hồ của chị rơi, là lỗi bên chị. | Em không vi phạm gì hết. | Trả lại đây!",
+  "style": "(angry, strong, shouting the last words)"
+ },
+ {
+  "id": "g4",
+  "who": "vy",
+  "say": "Cãi hay lắm. Đúng luật.",
+  "style": "(impressed, a slow smile)"
+ },
+ {
+  "id": "h1",
+  "who": "khoa",
+  "say": "Trà này, ba mươi phần trăm đường.",
+  "cap": "Trà này… | ba mươi phần trăm đường.",
+  "style": "(dazed, coughing, coming back to life)"
+ },
+ {
+  "id": "h2",
+  "who": "linh",
+  "say": "Đồ khùng! Lần sau để tao trả một nửa!",
+  "cap": "Đồ khùng! | Lần sau để tao trả một nửa!",
+  "style": "(laughing and crying at the same time)"
+ },
+ {
+  "id": "i1",
+  "who": "thay",
+  "say": "Chốt trước một con số, để khỏi cãi nhau lúc đang đau.",
+  "cap": "Chốt trước một con số… | để khỏi cãi nhau lúc đang đau."
+ },
+ {
+  "id": "j1",
+  "who": "vy",
+  "say": "Văn phòng ngập rồi. Đọc hợp đồng thuê chỗ mới đi em.",
+  "cap": "Văn phòng ngập rồi. | Đọc hợp đồng thuê chỗ mới đi em."
+ },
+ {
+  "id": "j2",
+  "who": "linh",
+  "parts": [
+   "en3:Quiet enjoyment",
+   "vi:là... hưởng thụ trong im lặng ạ?"
+  ],
+  "cap": "Quiet enjoyment là… | hưởng thụ trong im lặng ạ?"
+ },
+ {
+  "id": "j3",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

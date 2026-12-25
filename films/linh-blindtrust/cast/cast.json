@@ -1,0 +1,54 @@
+{
+ "linh": {
+  "ref_text": "Em chào anh chị ạ! Em là Linh, thực tập sinh mới của công ty. Em rất vui vì được làm việc cùng mọi người. Có việc gì anh chị cứ giao cho em nhé, em làm được hết ạ!",
+  "design": "Cô gái trẻ 21 tuổi, giọng Hà Nội chuẩn, trong trẻo, tươi vui, nhanh nhẹn, hồn nhiên, thu âm phòng thu"
+ },
+ "khoa": {
+  "ref_text": "Chào mọi người, mình là Khoa, sinh viên năm hai. Hôm nay tụi mình có nhiều việc lắm nha. Ai rảnh thì qua phụ mình một tay, xong sớm rồi cùng đi ăn!",
+  "design": "A twenty-year-old male university student with a bright, energetic, friendly young male voice, upbeat, clean studio recording"
+ },
+ "thay": {
+  "ref_text": "Chào cả lớp. Hôm nay chúng ta học về hợp đồng. Các em cất điện thoại đi nhé. Thầy chỉ giảng một lần thôi, ai không nghe thì ráng chịu.",
+  "design": "A fifty-year-old Vietnamese male university lecturer, dry deadpan humour, slightly nasal, unhurried mid-low voice, clean studio recording"
+ },
+ "narrator": {
+  "ref_text": "Hôm nay chúng ta sẽ cùng tìm hiểu một câu chuyện rất thú vị trong nghề luật. Chỉ một từ thôi, nhưng hiểu sai là mất cả tỷ đồng đấy. Các bạn đã sẵn sàng chưa?",
+  "design": "A thirty-five-year-old man with a warm, deep, clear male voice, engaging documentary narrator, clean studio recording"
+ },
+ "vy": {
+  "design": "A forty-year-old woman with a cool, sharp, confident female voice, a shrewd lawyer, clean studio recording",
+  "ref_text": "Chào anh, tôi là luật sư của bên nguyên đơn. Tôi đã đọc rất kỹ hồ sơ rồi. Nếu bên anh không đưa ra được chứng cứ, thì chúng ta sẽ gặp nhau ở tòa."
+ },
+ "minh": {
+  "ref_text": "Xin chào, mình là Minh, học cùng lớp với Linh và Khoa. Mình không nói nhiều, nhưng mình đọc rất kỹ. Ai cần tài liệu gì thì cứ hỏi mình nhé.",
+  "design": "A nineteen-year-old male student, soft-spoken, nerdy, calm and slightly nasal young male voice, higher pitched, clean studio recording"
+ },
+ "ship": {
+  "ref_text": "Alo, em nghe nè! Dạ em tới cổng rồi, mình xuống lấy hàng giúp em nha. Trời mưa quá trời luôn, mà không sao, đơn nào em cũng giao hết!",
+  "design": "A cheerful fast-talking twenty-five-year-old male delivery rider, bright, slightly breathless, friendly young male voice, clean studio recording"
+ },
+ "troi": {
+  "ref_text": "Ta là Ông Trời. Mưa thuận gió hòa, sấm chớp bão bùng, đều do một tay ta sắp đặt. Kẻ nào dám tới đây quấy rầy giấc ngủ của ta?",
+  "design": "An ancient colossal male sky deity with an extremely deep, booming, resonant bass voice, slow, majestic and grumpy, clean studio recording"
+ },
+ "me": {
+  "ref_text": "Con về hồi nào đó? Vô nhà đi con, ngoài trời lạnh lắm. Mẹ nấu cơm xong hết rồi, chờ con về là dọn ra ăn thôi.",
+  "design": "A fifty-year-old Vietnamese mother from the countryside, a warm, gentle, slightly husky female voice, tender and smiling, clean studio recording"
+ },
+ "ba": {
+  "ref_text": "Con cứ ngồi xuống đây uống nước đã. Ba có làm gì nhiều đâu, ba chỉ sửa lại cái cổng với cái đèn ngoài sân thôi.",
+  "design": "A fifty-five-year-old Vietnamese father, a man of few words, a low, soft, slow, kind and slightly rough male voice, clean studio recording"
+ },
+ "tao": {
+  "ref_text": "Bẩm Ngọc Hoàng, thần là Ông Táo! Cả năm qua, chuyện bếp núc nhà nào thần cũng ghi chép đầy đủ, không sót một dòng!",
+  "design": "A fussy middle-aged male clerk with a high, nasal, rapid, comically indignant voice, clean studio recording"
+ },
+ "tai": {
+  "ref_text": "Xin chào tất cả mọi người! Tôi là giám đốc Tài. Hôm nay là một ngày rất vui, vì tôi vừa nhận được một món quà thật lớn!",
+  "design": "A forty-five-year-old man with a smooth, deep, rich baritone voice, a charming and self-satisfied businessman, relaxed, clean studio recording"
+ },
+ "na": {
+  "ref_text": "Dạ em tên là Na, em sáu tuổi. Em học lớp một rồi đó. Ai lấy kẹo của em là em biết liền à nha!",
+  "design": "A six-year-old little girl, a tiny, high-pitched, clear, cute child voice, speaking very seriously, clean studio recording"
+ }
+}

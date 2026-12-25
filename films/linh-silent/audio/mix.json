@@ -1,0 +1,44 @@
+{
+ "music": 0.95,
+ "duck": 0.5,
+ "sfx": 0.62,
+ "drive": 1.15,
+ "giant": "troi",
+ "voice": {
+  "narrator": 1.05,
+  "minh": 1.02,
+  "na": 0.98
+ },
+ "line": {},
+ "pan": {
+  "linh": -0.05,
+  "khoa": 0.12,
+  "thay": 0.08,
+  "minh": -0.12,
+  "na": 0.04,
+  "vy": 0.06,
+  "ship": -0.1,
+  "yen": 0
+ },
+ "wet": {
+  "yard": 0.06,
+  "home": 0.08,
+  "book": 0.05,
+  "disco": 0.1,
+  "stall": 0.05,
+  "quiz": 0.05,
+  "past": 0.16,
+  "hush": 0.14,
+  "dusk": 0.09,
+  "night": 0.08,
+  "black": 0.04
+ },
+ "air": {
+  "yard": 0.01,
+  "home": 0.01,
+  "past": 0.012,
+  "hush": 0.012,
+  "dusk": 0.01,
+  "black": 0.004
+ }
+}
