@@ -16,9 +16,9 @@ const no = { boil: 0 };
 // ———— the portal: a spiral of chalk ————
 export const PINK = ['#ff4f86', '#ff86ad', '#ffc2d5', '#fff1f5'];
 // chalk line of the spiral, drawn from the rim inwards as p goes 0..1
-export function chalkSpiral(cx, cy, r, p, { turns = 3.2, lw = 9 } = {}) {
+export function chalkSpiral(cx, cy, r, p, { turns = 3.2, lw = 9, a0 = -TAU / 4 } = {}) {
   const n = Math.floor(150 * clamp(p)); if (n < 2) return; const pts = [];
-  for (let i = 0; i <= n; i++) { const u = i / 150, a = -TAU / 4 + u * turns * TAU, q = r * (1 - u * .94); pts.push([cx + Math.cos(a) * q, cy + Math.sin(a) * q]); }
+  for (let i = 0; i <= n; i++) { const u = i / 150, a = a0 + u * turns * TAU, q = r * (1 - u * .94); pts.push([cx + Math.cos(a) * q, cy + Math.sin(a) * q]); }
   st(pts, 'rgba(255,79,134,.35)', lw * 2.6); st(pts, PINK[1], lw); st(pts, PINK[3], lw * .38);
   return pts[pts.length - 1];
 }

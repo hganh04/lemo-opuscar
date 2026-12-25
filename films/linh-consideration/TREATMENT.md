@@ -97,3 +97,11 @@ Opening image: a hand hitting a desk. Ending image: the same desk, empty, a cup 
 - Subtitles: Baloo 2 ExtraBold, white, black outline, speaker pill in the character's colour, y ≈ 1600 (above the app buttons).
 - World tag: VT323, typed in at the top left.
 - Title and stamps: Bungee, popped on twos.
+
+## 9. Rig rules (after the first viewing)
+
+- An arm is two bones and an elbow (`solveArm` in `engine/chars.js`): it never grows, and out of reach it stops at full stretch. Move the body, or give the hand a tool, instead of stretching the arm.
+- The elbow stays at the side while the hand swings past it; a scan of the whole film checks that no elbow jumps between two drawings.
+- The cup is placed from the mouth, so the straw always ends between the lips; the lips close round it only when it is there, and the tea climbs the straw.
+- Mouths use four shapes chosen from the smoothed voice. The outline of the face never moves with the turn of the head; only the features do.
+- Free hands go from pose to pose and rest there.
