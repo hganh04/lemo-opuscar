@@ -40,7 +40,7 @@ export function fig(who, t, o = {}) {
   const off = SEED[who] ?? 5, tq = q(t), m = o.mute ? { on: false, o: 0, w: 1, k: 0 } : talk(who, t), live = o.still ? 0 : 1, M = o.mouth || {}, k = Math.floor(t * 12) + off, n = BL[who] ?? 40;
   const w1 = Math.sin(tq * 1.4 + off), w3 = Math.sin(tq * .9 + off), P = { who, t, ...o }, G = m.on && live && !o.noGest && !o.gait ? m.k : 0;
   P.blink = !o.happy && !o.noBlink && !o.still && (k % n === 0 || k % n === 1);
-  const free = a => !a || (Math.abs(a.h[0]) < 26 && a.h[1] > 108 && !a.hold && !a.behind && !a.cup && !a.back);
+  const free = a => !a || (a.h && !a.hide && Math.abs(a.h[0]) < 26 && a.h[1] > 108 && !a.hold && !a.behind && !a.cup && !a.back);
   if (G > 0 && !o.back && !o.sit && !o.kneel) { if (free(o.armL)) P.armL = gesture(tq, m.t0, off, -1, G); if (free(o.armR)) P.armR = gesture(tq, m.t0 - .3, off + 2, 1, G); }
   P.sq = (o.sq ?? 1) * (1 + live * .006 * Math.sin(tq * 2.4 + off)); P.lean = (o.lean || 0) + live * .01 * w1; P.turnHead = (o.turnHead || 0) + live * .035 * w3; P.turn = (o.turn ?? .3) + live * .035 * w3; if (o.dir == null) P.body = o.body ?? o.turn ?? .3;
   P.headTilt = (o.headTilt || 0) + (m.on ? live * m.k * .024 * Math.sin(tq * 2.6 + off) : 0);

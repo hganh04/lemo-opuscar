@@ -61,7 +61,7 @@ D.yes = (t, tq, s) => {   // the best answer she has ever heard
 };
 D.whisper = (t, tq, s) => {   // the lie goes in at the ear
   const u = t - s.t0, m = K.talk('sau', t), k = ss(seg(u, 0, s.d)), no_ = inV('a3', .62), f = seg(t, no_, no_ + .12); fill('#2a1838'); rays(t, '#2a1838', '#351f47', 420, 900, 7, .05);
-  F.lit(() => nose(linh(t, { mute: true, turn: -.05, body: -.1, noGest: true, noBlink: true, brow: 1, browUp: .6, look: [-.85, .1], eyeS: 1 + .16 * f, pupil: lerp(5.4, 3.6, f), mouth: { sm: lerp(.2, -.8, f) }, sweat: t * f }), 860, 2050 + 8 * Math.sin(t * 2), 2.75), { shade: 'rgba(40,10,70,.45)', dir: 1, from: .55, to: 1 }); F.lit(() => { reset(); A.sauProfile(lerp(120, 196, k), 1080, 2.05, m.on ? m.o * .8 : 0, { look: 1 }); }, { rim: { col: '#ff9ac0', w: -7 }, shade: 'rgba(40,0,50,.3)', dir: -1, from: .5, to: 1 });
+  F.lit(() => nose(linh(t, { mute: true, turn: -.05, body: -.1, noGest: true, noBlink: true, brow: 1, browUp: .6, look: [-.85, .1], eyeS: 1 + .16 * f, pupil: lerp(5.4, 3.6, f), mouth: { sm: lerp(.2, -.8, f) }, sweat: t * f }), 900, 2070 + 8 * Math.sin(t * 2), 2.75), { shade: 'rgba(40,10,70,.45)', dir: 1, from: .55, to: 1 }); F.lit(() => { reset(); A.sauProfile(lerp(455, 540, k), 1130, .58, m.on ? m.o * 1.1 : 0, { look: 1, sm: t > vEnd('a3') ? 1 : .3 }); }, { rim: { col: '#ff9ac0', w: -7 }, shade: 'rgba(40,0,50,.3)', dir: -1, from: .5, to: 1 });
   F.grade({ mul: '#d090ff', mulA: .2, vig: .75 }); if (f > 0) F.reframe({ z: 1 + .1 * eo(f), rot: -.02 * f });
 };
 D.depo = (t, tq, s) => {   // the smile leaves with the keys; somebody else stays in the mirror

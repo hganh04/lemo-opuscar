@@ -1,7 +1,7 @@
 // sets9.js — room 9: a rented room with a loft, a mirrored wardrobe and patterned cement tiles; the alley; the speaker; things seen close
 import { clamp, lerp, hash, vnoise, seg, ss, eo, ei, eio, back, TAU } from '/core/lib.js';
 import { W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha } from './toon.js';
-import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js'; import { C, hand } from './chars.js';
+import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js'; import { C, hand } from './chars.js'; import { profile } from './profile.js';
 const { face, box, seg3, putFn, decal, P3, depth, sorted } = R, no = { stroke: false, boil: 0 }, BG = z => `400 ${z}px Bungee`, BA = z => `800 ${z}px "Baloo 2"`;
 
 // ———— the room. x −2.1 … 2.1, floor y 0, front (open) z 0, back wall z −4.6 ————
@@ -54,8 +54,8 @@ export function room9(t, { mode = 'day', items = [], dof, ward = {}, lamp = 1, m
   const it = [{ x: -1.45, z: -4.2, dy: 1, draw: () => wardrobe(t, ward) }, { x: 1.2, z: -3.5, dy: .3, bias: .5, draw: () => bed({ noBlanket }) }, { x: -1.6, z: -2.1, dy: .4, draw: () => table({ onTable }) }, { x: .18, z: -2.7, dy: 1, draw: ladder }, { x: 1.2, z: -3.7, dy: 2.1, bias: .3, draw: () => { loft(); loftStuff(); } }];
   if (!noLoftRail) it.push({ x: 1.2, z: -2.93, dy: 2.3, draw: rail_ });
   if (lamp >= 0) it.push({ x: -.2, z: -1.9, dy: 3, draw: () => { const p = P3(-.2, h, -1.9), q_ = P3(-.2, 2.95, -1.9), k = q_[2]; reset(); stroke([[p[0], p[1]], [q_[0], q_[1]]], 6); if (lamp > 0) alpha(.22 * lamp, () => fillOnly(ell(q_[0], q_[1] + .1 * k, .75 * k, .75 * k, 40), '#fff1a8', { boil: .5 })); shape([[q_[0] - .06 * k, q_[1]], [q_[0] + .06 * k, q_[1]], [q_[0] + .2 * k, q_[1] + .16 * k], [q_[0] - .2 * k, q_[1] + .16 * k]], { fill: '#2f9a7a', lw: 6 }); shape(ell(q_[0], q_[1] + .19 * k, .07 * k, .08 * k, 18), { fill: lamp > .1 ? '#fff6c0' : '#8a93b8', lw: 5 }); } });
-  sorted([...it, ...items], dof);
   if (mode !== 'day' && mode !== 'old' && (moon ?? true)) face([[-.7, .01, -4.2], [.1, .01, -4.2], [.5, .01, -1.6], [-1.3, .01, -1.6]], '#cfdcff', { stroke: false, alpha: .16 });
+  sorted([...it, ...items], dof);
 }
 // the wall we usually look through: the door out to the alley
 function frontWall(t, { open = 0, night }) { const { w, h } = Q, z = 1.6, a = -.5, b = .5; face([[-w, 0, z], [w, 0, z], [w, h, z], [-w, h, z]], c.wall, { lw: 7 }); face([[-w, 0, z - .005], [w, 0, z - .005], [w, 1.05, z - .005], [-w, 1.05, z - .005]], c.low, { lw: 5 }); face([[a, 0, z - .01], [b, 0, z - .01], [b, 2.15, z - .01], [a, 2.15, z - .01]], open > .02 ? (night ? '#2b3a78' : '#c9eef6') : '#2f6f8f', { lw: 10 });
@@ -93,18 +93,9 @@ export function meter(x, y, s, v, t) {   // a decibel meter: 0…1
   group(x, y, 0, s, s, () => { shape(rr(-100, -170, 200, 340, 26), { fill: '#ffd23f', lw: 8 }); shape(rr(-78, -146, 156, 110, 12), { fill: '#16261f', lw: 6 }); text(String(Math.round(lerp(18, 99, v))), 0, -88, { font: '400 100px VT323', fill: v > .6 ? '#ff5a4e' : '#7af0a0' }); for (let i = 0; i < 8; i++) shape(rr(-70 + i * 18, 70 - i * 8, 12, 20 + i * 8, 3), { fill: v * 8 > i ? (i > 4 ? '#e0341f' : '#0e9f4f') : '#b08a1f', lw: 3 }); text('dB', 0, 122, { font: BA(44), fill: INK }); });
 }
 
-// the landlady's face from the side, looking right: nose, then lips that stand out from the edge, then chin. o: how open the mouth is
-export function sauProfile(x, y, s, o = 0, { look = 1, blink = 0 } = {}) {
-  const sk = '#f2c095', skS = '#d2966a', hc = '#3a2230', j = o * 26; group(x, y, 0, s, s, () => {
-    shape(sp([[-60, 60], [-20, 100], [-30, 300], [-200, 320], [-150, 120]]), { fill: sk, lw: 7, shade: () => flat(rect(-230, 60, 120, 300), skS) }); shape(sp([[-260, 250], [-60, 216], [60, 300], [80, 520], [-300, 520]]), { fill: '#8e5bb8', lw: 8 });
-    shape(sp([[60, -110], [-40, -146], [-140, -110], [-176, -10], [-150, 90], [-90, 110], [-30, 40], [40, -40]]), { fill: hc, lw: 7 });
-    const F_ = [[-88, 60], [-100, -20], [-60, -90], [20, -108], [74, -92], [88, -58], [84, -34], [104, -12], [124, 10], [120, 26], [96, 32], [94, 42]], jaw = [[96, 74 + j], [88, 90 + j], [92, 112 + j], [70, 134 + j], [20, 138 + j * .8], [-40, 116 + j * .3]];
-    if (o > .06) fillOnly([[60, 46], [110, 48], [110, 74 + j], [60, 78 + j]], C.mouthIn, { boil: 0 }); shape([...sp(F_, false), [92, 52], [58, 58], [60, 62 + j], [92, 66 + j], ...sp(jaw, false)], { fill: sk, lw: 7, boil: .5, shade: () => flat(sp([[-120, -120], [-40, -90], [-50, 40], [10, 170 + j], [-140, 170]]), skS) });
-    if (o > .3) flat(rect(76, 54, 16, 12), '#fff'); if (o > .3) flat(rect(82, 54, 9, 12), '#ffc93f');
-    shape(sp([[70, 50], [92, 38], [114, 40], [118, 50], [98, 57]]), { fill: '#e0243a', lw: 5 }); shape(sp([[72, 66 + j], [96, 62 + j], [116, 66 + j], [112, 80 + j], [90, 82 + j]]), { fill: '#e0243a', lw: 5 });
-    shape(sp([[44, -44], [66, -54], [82, -38], [80, -14], [58, -8], [44, -22]]), { fill: '#fff', lw: 6 }); flat(sp([[38, -60], [90, -60], [90, blink ? 0 : -34], [40, blink ? 0 : -32]]), '#7fa8d8'); if (!blink) dot(66 + 6 * look, -24, 6); st([[42, -32], [84, -34]], INK, 6); st(sp([[34, -78], [60, -92], [86, -82]], false), '#5a2a30', 7); flat(ell(34, 22, 24, 14, 16), '#ef8a86'); dot(66, 100 + j * .8, 6, '#4a2a22');
-    shape(ell(-76, 10, 20, 30, 18), { fill: sk, lw: 6 }); st(ell(-76, 58, 13, 16, 16).concat([[-63, 58]]), '#f0b93a', 8);
-    [[-130, -80], [-70, -132], [6, -140]].forEach(([a, b], i) => group(a, b, -.8 + i * .5, 1, 1, () => { shape(rr(-36, -25, 72, 50, 18), { fill: i % 2 ? '#ff7fb0' : '#5fd0c4', lw: 7 }); for (const u of [-16, 0, 16]) st([[u, -19], [u, 19]], i % 2 ? '#d2508a' : '#38a094', 5); }));
-  });
+// the landlady's face exactly from the side (profile.js), with her rollers. Origin: the front of her mouth. o: how open it is
+export function sauProfile(x, y, s, o = 0, { look = 1, blink = false, lid = .42, sm = .5 } = {}) {
+  group(x, y, 0, s, s, () => { for (const [a, b, r, i] of [[-560, -1190, -.5, 0], [-900, -1080, -.9, 1]]) roller(a, b, r, i); profile({ o, sm, lid, look, blink, skin: '#f2c095', skinS: '#d2966a', lip: '#e0243a', lipL: '#f04a5c', lidC: '#7fa8d8', hair: '#3a2230', hairL: '#5e3c50', ring: '#f0b93a' }); for (const [a, b, r, i] of [[-330, -1090, -.25, 1], [-560, -900, -.6, 0], [-820, -760, -1, 1]]) roller(a, b, r, i); shape(sp([[-1300, 700], [-700, 660], [-420, 900], [-330, 1800], [-1300, 1800]]), { fill: '#8e5bb8', lw: 10 }); });
 }
+const roller = (x, y, a, i) => group(x, y, a, 1, 1, () => { shape(rr(-170, -92, 340, 184, 70), { fill: i ? '#ff7fb0' : '#5fd0c4', lw: 9 }); for (const u of [-90, 0, 90]) st([[u, -72], [u, 72]], i ? '#d2508a' : '#38a094', 12); });
 export function gecko(x, y, s, o, t) { group(x, y, .1, s, s, () => { const w = Math.sin(t * 6) * 10; st(sp([[-60, 6], [-140, 20 + w], [-200, -10], [-250, 20 - w]], false), INK, 34); st(sp([[-60, 6], [-140, 20 + w], [-200, -10], [-250, 20 - w]], false), '#8fc46a', 21); for (const [a, b, k] of [[-40, -30, -1], [40, -30, -1], [-40, 34, 1], [40, 34, 1]]) { st([[a, b * .5], [a + 26, b + k * 34], [a + 46, b + k * 38]], INK, 24); st([[a, b * .5], [a + 26, b + k * 34], [a + 46, b + k * 38]], '#8fc46a', 13); } shape(sp([[-76, 0], [-40, -32], [50, -30], [80, 0], [50, 32], [-40, 32]]), { fill: '#8fc46a', lw: 7 }); for (let i = 0; i < 5; i++) dot(-46 + i * 24, i % 2 ? -10 : 10, 7, '#e07a2f'); shape(sp([[66, -24], [110, -38 - o * 8], [168, -14 - o * 26], [172, -4 - o * 22], [90, 0]]), { fill: '#8fc46a', lw: 7 }); if (o > .1) flat([[96, 0], [164, -6 - o * 18], [164, 6 + o * 18]], '#d8465e'); shape(sp([[66, 24], [110, 34 + o * 8], [166, 12 + o * 26], [172, 2 + o * 22], [90, 0]]), { fill: '#a8d684', lw: 7 }); shape(ell(116, -28 - o * 8, 19, 19, 18), { fill: '#fff', lw: 5 }); dot(120, -28 - o * 8, 6); }); }
