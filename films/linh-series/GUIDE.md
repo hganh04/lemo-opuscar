@@ -17,9 +17,9 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 
 | Tập | Term | World | Music |
 |---|---|---|---|
-| 1 | Execute | office | – |
-| 2 | Time is of the essence | office | – |
-| 3 | Without prejudice | DUE students | – |
+| 1 | Execute | a law office, a scaffold in her head, ten thousand ducks | electro swing 128 |
+| 2 | Without prejudice | a paper battlefield: the letter without his shield | UK garage 132, harpsichord, war drums |
+| 3 | Time is of the essence | an empty finish line, a perfume commercial, a children's ward | afrobeats 104, kalimba |
 | 4 | Consideration | lecture hall, five imagined worlds | – |
 | 5 | Act of God | Linh sues the Sky; Heaven | lion-dance drums, đàn tranh, trap, 144 |
 | 6 | Jointly and severally | corridor horror, cliff, night roof, vault | drift phonk, western, music box |
@@ -34,6 +34,12 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 
 Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith.
 
+**Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
+
+**Arms, hands and English were settled again there** (the owner's notes of 2026-12-25: arms that came apart at the shoulder and the wrist, unfinished hands, English terms read with an accent). Take these for the next episode and for repairs of the older ones:
+- `films/linh-dau/engine/chars.js`, `act.js`, `core.js`, `RIG.md`: **character rig 3**. Poses keep their meaning, so an old `main.js` runs on it; look at every shot again (`tools/big.sh`), above all at props held in two hands and at hands drawn with `hand()` in a close-up (use `bigArm`).
+- `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py`: an English term is recorded by a voice described as native American, then given the character's own voice (OpenVoice V2 converter, MIT). `putenglish.py` lists the files that `timbre.py` needs; if a reading sits more than two semitones above the character, bring it down (`PITCH`).
+
 ## 2. The cast
 
 - **Linh**: law student at DUE, sure of herself, always guesses from the dictionary. Black bob. Since episode 7 she reads before she signs, and Vy has offered her an internship.
@@ -44,6 +50,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 - **Mẹ, Ba** (episode 10 on; `cast10.js`): Mum has no earrings since 2024, she sold them for Linh's enrolment (12). Ba, Trần Văn Hai, 30 years at May Sao Hôm (11). `young: true` for both, `ear` draws earrings.
 - **Sếp Tài** (`cast11.js`): the sacked director, once Ba's apprentice; a mole beside the mouth, a gold tooth. **Bé Na** (`cast11.js`): six, the brain of the gang. **Yên** (`cast12.js`): Thầy's classmate, a ghost since 1996. In 13 she is called "cô" by thirty-one pupils, and leaves at the end of Tết; Thầy will pour two cups every year. It was she who paid his last school fee.
 - **Thầy's house**, his notebook, the receipts, 1996 and young Thầy: `sets13.js` (episode 13).
+- **Sếp** (round, bald, braces), **anh khách** (moustache, trusts everybody), **anh Tám** (conical hat, ducks), **Mr Carter**, **bé Bin** (seven, yellow cap), **lá thư** (an envelope with a paper hat and a shield), **the duck** that turns like a real one (`vit`), the guard's uniform: `films/linh-dau/engine/cast1.js`.
 - Voices are in `cast/` (synthetic, designed from text). Keep them; design new ones for new people with `tools/design_cast.py`.
 
 ## 3. Starting

@@ -1,0 +1,213 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Tới rồi! Tụi em tới rồi nè!"
+ },
+ {
+  "id": "a2",
+  "who": "bv",
+  "say": "Giải chạy hả con? Hôm qua rồi."
+ },
+ {
+  "id": "b1",
+  "who": "carter",
+  "say": "Three hundred shirts. Monday, eight a.m. Time is of the essence.",
+  "cap": "Three hundred shirts. Monday, 8 a.m. | Time is of the essence.",
+  "en": [
+   "time is of the essence"
+  ]
+ },
+ {
+  "id": "b2",
+  "who": "linh",
+  "parts": [
+   "en3:Time is of the essence",
+   "vi:là thời gian là tinh hoa! Nghe sang ghê!"
+  ],
+  "cap": "Time is of the essence là… | thời gian là tinh hoa! Nghe sang ghê!"
+ },
+ {
+  "id": "b3",
+  "who": "linh",
+  "say": "Tinh hoa… của thời gian.",
+  "style": "(a soft, breathy, seductive whisper of a luxury perfume commercial)"
+ },
+ {
+  "id": "c1",
+  "who": "minh",
+  "parts": [
+   "vi:Nguy rồi! Áo chạy bộ, mà in thành",
+   "en3:Fun ruin"
+  ],
+  "cap": "Nguy rồi! Áo “fun run” | mà in thành “fun RUIN”!"
+ },
+ {
+  "id": "c2",
+  "who": "khoa",
+  "say": "Sửa ba trăm cái, là trễ hẹn đó Linh!",
+  "cap": "Sửa 300 cái là trễ hẹn đó Linh!"
+ },
+ {
+  "id": "c3",
+  "who": "linh",
+  "say": "Trễ có một hôm thôi mà! Tinh hoa thì phải đẹp chứ!",
+  "cap": "Trễ có một hôm thôi mà! | Tinh hoa thì phải đẹp chứ!"
+ },
+ {
+  "id": "d1",
+  "who": "carter",
+  "say": "The event was yesterday. We are terminating the contract.",
+  "cap": "The event was yesterday. | We are terminating the contract.",
+  "en": [
+   "terminating the contract"
+  ]
+ },
+ {
+  "id": "d2",
+  "who": "khoa",
+  "say": "Linh ơi! Khách hủy hết ba trăm áo rồi!",
+  "cap": "Linh ơi! | Khách hủy hết 300 áo rồi!"
+ },
+ {
+  "id": "d3",
+  "who": "linh",
+  "say": "Ơ, mình chỉ trễ có một ngày mà?"
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "say": "Khoan! Trễ có một ngày, mà mất luôn hợp đồng được không? Bạn có năm giây.",
+  "cap": "Khoan! Trễ có một ngày | mà mất luôn hợp đồng được không? | Bạn có 5 giây."
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "parts": [
+   "en3:Time is of the essence",
+   "vi:nghĩa là: đúng hạn, là điều khoản cốt yếu."
+  ],
+  "cap": "Time is of the essence nghĩa là: | đúng hạn là điều khoản cốt yếu."
+ },
+ {
+  "id": "q3",
+  "who": "narrator",
+  "say": "Ở nhiều nước thông luật, có câu đó mà trễ, bên kia thường được chấm dứt hợp đồng.",
+  "cap": "Ở nhiều nước thông luật, có câu đó mà trễ, | bên kia thường được chấm dứt hợp đồng."
+ },
+ {
+  "id": "q4",
+  "who": "narrator",
+  "say": "Luật Việt Nam cũng gần vậy: trễ tới mức hợp đồng mất hết ý nghĩa, thì bên kia được hủy bỏ.",
+  "cap": "Luật Việt Nam cũng gần vậy: | trễ tới mức hợp đồng mất hết ý nghĩa, | thì bên kia được hủy bỏ."
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Nhưng mà… chạy bữa nào chẳng được hả chú?"
+ },
+ {
+  "id": "e2",
+  "who": "carter",
+  "say": "They only had one morning.",
+  "cap": "They only had one morning.",
+  "en": [
+   "one morning"
+  ]
+ },
+ {
+  "id": "e4",
+  "who": "minh",
+  "say": "Bệnh viện chỉ cho tụi nhỏ ra ngoài… đúng một buổi sáng.",
+  "cap": "Bệnh viện chỉ cho tụi nhỏ ra ngoài… | đúng một buổi sáng."
+ },
+ {
+  "id": "e3",
+  "who": "khoa",
+  "say": "Tụi nhỏ… mặc bao rác mà chạy hả?"
+ },
+ {
+  "id": "f1",
+  "who": "linh",
+  "say": "Không bán nữa. Mình tặng! Sáng mai, tám giờ!",
+  "cap": "Không bán nữa. Mình tặng! | Sáng mai, 8 giờ!"
+ },
+ {
+  "id": "f2",
+  "who": "minh",
+  "parts": [
+   "vi:Nhớ nha! Nó nằm ngay trên áo mình nè:",
+   "en3:Due date",
+   "vi:là ngày tới hạn!"
+  ],
+  "cap": "Nhớ nha! Nó nằm ngay trên áo mình nè: | DUE date là ngày tới hạn!"
+ },
+ {
+  "id": "g1",
+  "who": "khoa",
+  "say": "Còn ba phút! Chạy lẹ lên Linh ơi!",
+  "cap": "Còn 3 phút! Chạy lẹ lên Linh ơi!"
+ },
+ {
+  "id": "g2",
+  "who": "be",
+  "say": "Tám giờ đúng luôn! Anh chị hay quá!",
+  "cap": "8 giờ đúng luôn! | Anh chị hay quá!"
+ },
+ {
+  "id": "g3",
+  "who": "khoa",
+  "say": "Đúng hẹn, mới là tác phong chuẩn!"
+ },
+ {
+  "id": "g4",
+  "who": "be",
+  "say": "Chị ơi, sao áo em có ngôi sao vậy?"
+ },
+ {
+  "id": "g5",
+  "who": "linh",
+  "say": "Là lỗi của chị đó. Chị may che nó lại.",
+  "cap": "Là lỗi của chị đó. | Chị may che nó lại."
+ },
+ {
+  "id": "g6",
+  "who": "carter",
+  "say": "Right on time. Thank you.",
+  "en": [
+   "on time"
+  ]
+ },
+ {
+  "id": "h1",
+  "who": "linh",
+  "say": "Ủa? Bác bảo vệ đây mà?!"
+ },
+ {
+  "id": "h2",
+  "who": "thay",
+  "say": "Chào cả lớp. Thầy dạy môn Hợp đồng."
+ },
+ {
+  "id": "h3",
+  "who": "thay",
+  "say": "No consideration, no contract.",
+  "en": [
+   "consideration"
+  ]
+ },
+ {
+  "id": "h4",
+  "who": "linh",
+  "parts": [
+   "en3:Consideration",
+   "vi:là… sự cân nhắc ạ?"
+  ],
+  "cap": "Consideration là… | sự cân nhắc ạ?"
+ },
+ {
+  "id": "h5",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

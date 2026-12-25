@@ -1,0 +1,201 @@
+[
+ {
+  "id": "a1",
+  "who": "thu",
+  "say": "Khoan! Khiên của tui đâu rồi?!"
+ },
+ {
+  "id": "b1",
+  "who": "sep",
+  "say": "Con vịt của em mới đè sập ly trà sữa lớn nhất thành phố!",
+  "cap": "Con vịt của em mới đè sập | ly trà sữa lớn nhất thành phố!"
+ },
+ {
+  "id": "b2",
+  "who": "linh",
+  "say": "Nhưng nó nặng có hai ký thôi mà sếp!",
+  "cap": "Nhưng nó nặng có 2 ký thôi mà sếp!"
+ },
+ {
+  "id": "b3",
+  "who": "sep",
+  "say": "Người ta đòi năm tỷ kìa em!",
+  "cap": "Người ta đòi 5 tỷ kìa em!"
+ },
+ {
+  "id": "c1",
+  "who": "sep",
+  "say": "Without prejudice. We offer five hundred million to settle.",
+  "cap": "Without prejudice. | We offer 500 million to settle.",
+  "en": [
+   "without prejudice"
+  ]
+ },
+ {
+  "id": "c2",
+  "who": "sep",
+  "say": "Gửi y nguyên nha em. Đừng có sửa chữ nào!"
+ },
+ {
+  "id": "c3",
+  "who": "linh",
+  "parts": [
+   "en3:Without prejudice",
+   "vi:là không định kiến hả? Nghe thừa quá, xóa nha!"
+  ],
+  "cap": "Without prejudice là không định kiến hả? | Nghe thừa quá, xóa nha!"
+ },
+ {
+  "id": "c4",
+  "who": "bv",
+  "say": "Ấy, cái khiên của người ta mà con…"
+ },
+ {
+  "id": "c5",
+  "who": "linh",
+  "say": "Dạ? Con kiến nào đâu bác?"
+ },
+ {
+  "id": "c6",
+  "who": "thu",
+  "say": "Đi hòa giải thôi! Tui mang tin tốt lành tới đây!",
+  "cap": "Đi hòa giải thôi! | Tui mang tin tốt lành tới đây!"
+ },
+ {
+  "id": "d1",
+  "who": "doi",
+  "say": "Hay quá… Họ tự nhận lỗi rồi."
+ },
+ {
+  "id": "d2",
+  "who": "thu",
+  "say": "Ủa? Tui tới để làm hòa mà?"
+ },
+ {
+  "id": "d3",
+  "who": "doi",
+  "say": "Đọc to lên. Ngươi viết cái gì?"
+ },
+ {
+  "id": "d4",
+  "who": "thu",
+  "say": "Chúng tôi chịu trả… năm trăm triệu. Ủa, đâu phải ý đó!",
+  "cap": "Chúng tôi chịu trả… 500 triệu. | Ủa, đâu phải ý đó!"
+ },
+ {
+  "id": "e1",
+  "who": "doi",
+  "say": "Thư em ghi rõ nhé: chịu trả tiền. Vậy là có lỗi rồi.",
+  "cap": "Thư em ghi rõ nhé: chịu trả tiền. | Vậy là có lỗi rồi."
+ },
+ {
+  "id": "e2",
+  "who": "linh",
+  "say": "Ơ, đó chỉ là đề nghị hòa giải thôi mà!"
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "say": "Khoan! Linh vừa xóa mất cái gì? Bạn có năm giây.",
+  "cap": "Khoan! Linh vừa xóa mất cái gì? | Bạn có 5 giây."
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "parts": [
+   "en3:Without prejudice",
+   "vi:nghĩa là: đề nghị này không làm mất quyền của bên gửi."
+  ],
+  "cap": "Without prejudice nghĩa là: | đề nghị này không làm mất quyền của bên gửi."
+ },
+ {
+  "id": "q3",
+  "who": "narrator",
+  "say": "Ở nhiều nước thông luật, thư hòa giải như vậy thường không được đem ra tòa làm chứng cứ.",
+  "cap": "Ở nhiều nước thông luật, | thư hòa giải như vậy thường không được | đem ra tòa làm chứng cứ."
+ },
+ {
+  "id": "q4",
+  "who": "thu",
+  "say": "Có khiên nè! Miễn bình luận nha!"
+ },
+ {
+  "id": "q5",
+  "who": "narrator",
+  "say": "Nhưng phải thật sự là thương lượng. Còn ở Việt Nam, đừng mặc định cụm này có tác dụng.",
+  "cap": "Nhưng phải thật sự là thương lượng. | Còn ở Việt Nam, | đừng mặc định cụm này có tác dụng."
+ },
+ {
+  "id": "f1",
+  "who": "thu",
+  "say": "Ai cũng bắn tui hết. Tui chỉ muốn làm hòa thôi mà.",
+  "cap": "Ai cũng bắn tui hết. | Tui chỉ muốn làm hòa thôi mà."
+ },
+ {
+  "id": "f2",
+  "who": "linh",
+  "say": "Xin lỗi nha. Là chị lột khiên của em."
+ },
+ {
+  "id": "f3",
+  "who": "linh",
+  "say": "Khoan! Thư của bên kia, cũng đâu có khiên!",
+  "cap": "Khoan! Thư của bên kia… | cũng đâu có khiên!"
+ },
+ {
+  "id": "g1",
+  "who": "linh",
+  "say": "Thư chị ghi rõ nhé: ba trăm triệu, là đủ sửa cái ly!",
+  "cap": "Thư chị ghi rõ nhé: | 300 triệu là đủ sửa cái ly!"
+ },
+ {
+  "id": "g2",
+  "who": "doi",
+  "say": "Em… tên là gì vậy?"
+ },
+ {
+  "id": "g3",
+  "who": "linh",
+  "say": "Dạ, em là Linh. Thực tập sinh thôi ạ."
+ },
+ {
+  "id": "g4",
+  "who": "doi",
+  "say": "Được. Chị sẽ nhớ cái tên này."
+ },
+ {
+  "id": "h1",
+  "who": "sep",
+  "say": "Còn ba trăm triệu thôi hả? Em cứu sếp bốn tỷ bảy rồi đó!",
+  "cap": "Còn 300 triệu thôi hả? | Em cứu sếp 4 tỷ 7 rồi đó!"
+ },
+ {
+  "id": "h2",
+  "who": "doi",
+  "say": "Quên ghi hả? Chị có bao giờ quên đâu.",
+  "cap": "Quên ghi hả? | Chị có bao giờ quên đâu."
+ },
+ {
+  "id": "j1",
+  "who": "carter",
+  "say": "Please deliver on Monday. Time is of the essence.",
+  "cap": "Please deliver on Monday. | Time is of the essence.",
+  "en": [
+   "time is of the essence"
+  ]
+ },
+ {
+  "id": "j2",
+  "who": "linh",
+  "parts": [
+   "en3:Time is of the essence",
+   "vi:là… thời gian là tinh hoa ạ?"
+  ],
+  "cap": "Time is of the essence là… | thời gian là tinh hoa ạ?"
+ },
+ {
+  "id": "j3",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

@@ -1,0 +1,4 @@
+#!/bin/bash
+# sheet2.sh <film> <out prefix> [step .5] [columns 18]: contact sheets, four rows each, made from small thumbnails
+. "$(dirname "$0")/env.sh"; cd $LIB; F=films/$1; D=$WORK/sheet/$1; rm -rf $D; mkdir -p $D/th; DUR=$(node $T/times.mjs $LIB/$F 2>&1 >/dev/null | awk '{print $2}'); awk -v d=$DUR -v s=${3:-.5} 'BEGIN{for(x=.02;x<d;x+=s)printf "%.3f\n",x}' > $D/ts; split -n l/${N:-3} $D/ts $D/p.
+for p in $D/p.??; do node core/render/still.mjs $F $(cat $p) --size 1080x1920 --out $D 2>&1 | grep -v "ms$\|note\|optional" & done; wait; cd $D; for f in t_*.jpg; do echo "${f#t_} $f"; done | sort -n | cut -d' ' -f2 > list; xargs -P3 -I{} convert {} -resize 170x th/{} < list; cd th; C=${4:-18}; split -l $((C*4)) ../list lp.; i=0; for p in lp.*; do montage $(cat $p) -tile ${C}x4 -geometry 170x+2+2 -background '#222' $2-$i.jpg; i=$((i+1)); done; ls $2-*.jpg
