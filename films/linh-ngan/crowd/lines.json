@@ -1,0 +1,32 @@
+[
+ {
+  "id": "x1",
+  "who": "linh",
+  "say": "Ha ha ha ha ha! Ha ha ha!"
+ },
+ {
+  "id": "x2",
+  "who": "khoa",
+  "say": "Ha ha ha ha ha! Ha ha ha!"
+ },
+ {
+  "id": "x3",
+  "who": "ship",
+  "say": "Ha ha ha ha! Ha ha!"
+ },
+ {
+  "id": "x6",
+  "who": "khoa",
+  "say": "Chúc mừng năm mới!"
+ },
+ {
+  "id": "x7",
+  "who": "linh",
+  "say": "Chúc mừng năm mới!"
+ },
+ {
+  "id": "x8",
+  "who": "minh",
+  "say": "Chúc mừng năm mới!"
+ }
+]

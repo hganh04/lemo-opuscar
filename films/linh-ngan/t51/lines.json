@@ -1,0 +1,77 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Thôi mà, đừng bực nữa nha!",
+  "style": "(softly soothing a crying baby)"
+ },
+ {
+  "id": "a2",
+  "who": "khoa",
+  "say": "Linh ơi. Mày đang dỗ tờ giấy hả?",
+  "cap": "Linh ơi… | Mày đang dỗ tờ giấy hả?"
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "parts": [
+   "en3:Frustration",
+   "vi:là hợp đồng đang bực bội!"
+  ],
+  "cap": "Frustration là… | hợp đồng đang bực bội!"
+ },
+ {
+  "id": "b1",
+  "who": "thay",
+  "say": "Không đâu. Nó chết rồi em.",
+  "cap": "Không đâu. | Nó… chết rồi em."
+ },
+ {
+  "id": "c1",
+  "who": "thay",
+  "say": "Khoa thuê rạp hát. Ký xong, sét đánh cháy rạp."
+ },
+ {
+  "id": "c2",
+  "who": "thay",
+  "say": "Không ai có lỗi, mà hết diễn được. Vậy là hợp đồng tự chấm dứt.",
+  "cap": "Không ai có lỗi, mà hết diễn được. | Vậy là hợp đồng tự chấm dứt."
+ },
+ {
+  "id": "c3",
+  "who": "linh",
+  "parts": [
+   "vi:Vậy khác gì",
+   "en3:Force majeure",
+   "vi:hả thầy?"
+  ],
+  "cap": "Vậy khác gì force majeure hả thầy?"
+ },
+ {
+  "id": "c4",
+  "who": "thay",
+  "parts": [
+   "en3:Force majeure",
+   "vi:là điều khoản ghi sẵn. Không ghi gì, mới tới",
+   "en3:Frustration"
+  ],
+  "cap": "Force majeure là điều khoản ghi sẵn. | Không ghi gì, mới tới frustration."
+ },
+ {
+  "id": "d1",
+  "who": "khoa",
+  "say": "Vậy em ngủ quên, chưa làm bài, bài đó cũng chết luôn nha thầy!",
+  "cap": "Vậy em ngủ quên, chưa làm bài… | bài đó cũng chết luôn nha thầy!"
+ },
+ {
+  "id": "d2",
+  "who": "thay",
+  "say": "Cái đó là lỗi của em."
+ },
+ {
+  "id": "d3",
+  "who": "linh",
+  "say": "Rồi, giờ thì nó bực thiệt rồi đó!",
+  "cap": "Rồi… | giờ thì nó bực thiệt rồi đó!"
+ }
+]
