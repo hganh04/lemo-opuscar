@@ -29,17 +29,21 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 10 | Grace period | Tết: no 30th this year, home at 00:49 | light vinahouse, đàn tranh, monochord |
 | 11 | Golden parachute | Mùng Một Tết cha: the sacked director, Dad's paper | amapiano, moon lute, nylon guitar |
 | 12 | Blind trust | Mùng Hai Tết mẹ: the heist of a biscuit tin | drum and bass, toy piano |
-| 13 | Silent partner (Linh: "người yêu im lặng ạ?") | Mùng Ba Tết thầy: two cups on Thầy's table | to be made |
+| 13 | Silent partner | Mùng Ba Tết thầy: the whole film seen through Yên's eyes; 31 "em" | nu-disco Tết 118, đàn tranh, upright, đàn bầu |
+| 14 | Cooling-off period (Linh: "chiến tranh lạnh ạ?") | a heart-shaped present, sender: no name, a milk-tea ring on the lid (Khoa); Valentine, 14/2/2027 | to be made |
+
+Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith.
 
 ## 2. The cast
 
 - **Linh**: law student at DUE, sure of herself, always guesses from the dictionary. Black bob. Since episode 7 she reads before she signs, and Vy has offered her an internship.
-- **Khoa**: tall quiff, milk-tea stain on his polo, brave for four seconds. **Minh**: curls, round glasses, finds things.
+- **Khoa**: likes Linh and has not said so (13, last shot); tall quiff, milk-tea stain on his polo, brave for four seconds. **Minh**: curls, round glasses, finds things.
 - **Thầy**: tall, thin, moustache, tie and vest, honeycomb slippers, always a milk tea. Never raises his voice; usually behind it all, always teaching.
 - **Luật sư Vy**: white suit, red heels, ponytail. Frightening in 6, unmasked in 7: ten years ago she also signed without reading. Now Linh's mentor.
 - **Anh shipper**: orange helmet, cheerful, delivers the bad news. **Người dẫn**: narrator.
 - **Mẹ, Ba** (episode 10 on; `cast10.js`): Mum has no earrings since 2024, she sold them for Linh's enrolment (12). Ba, Trần Văn Hai, 30 years at May Sao Hôm (11). `young: true` for both, `ear` draws earrings.
-- **Sếp Tài** (`cast11.js`): the sacked director, once Ba's apprentice; a mole beside the mouth, a gold tooth. **Bé Na** (`cast11.js`): six, the brain of the gang. **Yên** (`cast12.js`): Thầy's classmate, a ghost since 1996.
+- **Sếp Tài** (`cast11.js`): the sacked director, once Ba's apprentice; a mole beside the mouth, a gold tooth. **Bé Na** (`cast11.js`): six, the brain of the gang. **Yên** (`cast12.js`): Thầy's classmate, a ghost since 1996. In 13 she is called "cô" by thirty-one pupils, and leaves at the end of Tết; Thầy will pour two cups every year. It was she who paid his last school fee.
+- **Thầy's house**, his notebook, the receipts, 1996 and young Thầy: `sets13.js` (episode 13).
 - Voices are in `cast/` (synthetic, designed from text). Keep them; design new ones for new people with `tools/design_cast.py`.
 
 ## 3. Starting
@@ -80,6 +84,8 @@ Viewers notice a broken body before anything else. For every shot, step through 
 **Times of day**: `setTod('night' | 'dawn' | 'day')` in `sets10.js` changes everything outside Linh's house. A shot that calls `stars()` or `horizon()` needs a camera first (`R.cam3`), or it fails when it is drawn alone.
 
 **A child's or a parent's lone English word**: record it with `en3:`, then hear every utterance by itself in English; a take that falls apart into two words is joined with `"x-2#0-1~0.05"`.
+
+**Frames of drawn figures**: `person({ y, s })` puts the feet at `y`; the head is at `y - s × (leg + torso + neck)`: about 360 (Linh), 390 (Khoa, Minh), 550 (Thầy), 380 (Yên), 290 (Na). Aim the head at y 750–950, so that the captions at 1500 fall on the chest.
 
 ## 5. Law
 
