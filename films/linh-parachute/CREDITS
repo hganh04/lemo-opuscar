@@ -1,0 +1,33 @@
+LINH ĐI THỰC TẬP · TẬP 11: GOLDEN PARACHUTE
+Phim hoạt hình dựng hoàn toàn bằng mã. Nhạc viết riêng cho tập này. / Animated entirely in code. Original score, written for this episode.
+
+Giọng nói / Voices
+- VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
+  Mọi giọng đều là giọng nhân tạo, tạo từ mô tả bằng chữ (cast/cast.json), không nhái giọng người thật.
+  All voices are synthetic, designed from written descriptions; none imitates a real person.
+
+Nhạc cụ lấy mẫu / Sampled instruments
+Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  Đàn dây gảy và hộp nhạc (nếu có), trầm 808, chuông, tiếng quét: tổng hợp bằng numpy. / Physical-model plucks, 808, bells and sweeps synthesised with numpy.
+
+Hiệu ứng thu thật, trộn với tiếng tổng hợp / Recorded effects, layered with synthesis
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 31 sounds: Impact Metal Light 000, Impact Metal Light 001, Impact Metal Light 002, Impact Metal Light 003, Impact Metal Light 004, Impact Metal Heavy 002, Impact Glass Light 001, Impact Wood Heavy 000 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 3 sounds: Switch 003, Tick 002, Tick 004
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 7 sounds: Metal Pot1, Metal Latch, Creak2, Creak1, Book Flip2, Book Flip3, Book Flip1
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 3 sounds: Cloth 04, Camera 02, Stationery 07
+- Ylmir · CC0-1.0 · https://opengameart.org/content/rain-loopable · 1 sounds: 3
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 3 sounds: Swish 12, Swish 7, Swish 8
+- isaiah658 · CC0-1.0 · https://opengameart.org/content/ambient-bird-sounds · 1 sounds: birds isaiah658 0
+- pauliuw · CC0-1.0 · https://opengameart.org/content/dog-sounds · 1 sounds: Dog Bark 2
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 6 sounds: sfx100v2 stones 02, sfx100v2 footstep wet 01, sfx100v2 footstep 01, sfx100v2 footstep wet 03, sfx100v2 footstep wet 02, sfx100v2 footstep 02
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 1 sounds: bubble 02
+
+Phông chữ / Fonts (SIL Open Font License 1.1, Google Fonts)
+- Baloo 2 (Ek Type) · https://github.com/google/fonts/tree/main/ofl/baloo2
+- Bungee (David Jonathan Ross) · https://github.com/google/fonts/tree/main/ofl/bungee
+- VT323 (Peter Hull) · https://github.com/google/fonts/tree/main/ofl/vt323
+
+Bộ vẽ / Drawing engine
+- engine/toon.js chỉnh từ styles/scifi-toon của thư viện Lemo-Opuscar (xem LICENSE của thư viện) · MIT License, Copyright (c) 2026 SecondFirst Pty Ltd
+
+Nguồn nội dung pháp lý / Legal sources: FACTS.md

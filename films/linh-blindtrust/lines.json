@@ -1,0 +1,199 @@
+[
+ {
+  "id": "a1",
+  "who": "na",
+  "say": "Giọt đó mà rớt, là chết cả đám!",
+  "cap": "Giọt đó mà rớt… | là chết cả đám!",
+  "style": "(whispering, very serious)"
+ },
+ {
+  "id": "b1",
+  "who": "me",
+  "say": "Đưa đây, mẹ giữ cho con!"
+ },
+ {
+  "id": "b2",
+  "who": "me",
+  "say": "Đưa đây! Mẹ giữ cho!"
+ },
+ {
+  "id": "b3",
+  "who": "me",
+  "say": "Đưa mẹ giữ cho nè!"
+ },
+ {
+  "id": "c1",
+  "who": "linh",
+  "parts": [
+   "en3:Blind trust",
+   "vi:là tin mù quáng đó! Em tin mẹ mù quáng, hai mươi mốt năm rồi!"
+  ],
+  "cap": "Blind trust | là tin mù quáng đó! | Em tin mẹ mù quáng | 21 năm rồi!"
+ },
+ {
+  "id": "c2",
+  "who": "minh",
+  "say": "Mình tính rồi. Cộng cả lãi, là mua được một căn nhà.",
+  "cap": "Mình tính rồi. | Cộng cả lãi, | là mua được một căn nhà."
+ },
+ {
+  "id": "c3",
+  "who": "thay",
+  "parts": [
+   "en3:Blind trust",
+   "vi:là giao tài sản cho người khác giữ, mà mình không được biết họ làm gì với nó."
+  ],
+  "cap": "Blind trust | là giao tài sản cho người khác giữ, | mà mình không được biết | họ làm gì với nó."
+ },
+ {
+  "id": "c4",
+  "who": "linh",
+  "say": "Thì đúng là mẹ em rồi đó thầy!"
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "say": "Khoan! Theo luật, tiền lì xì của con nít là của ai? Bạn có năm giây.",
+  "cap": "Khoan! Theo luật, | tiền lì xì của con nít | là của ai? | Bạn có năm giây."
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "say": "Là của con. Dưới mười lăm tuổi thì cha mẹ giữ giùm, nhưng phải dùng vì lợi ích của con.",
+  "cap": "Là của con. | Dưới 15 tuổi | thì cha mẹ giữ giùm, | nhưng phải dùng vì lợi ích của con."
+ },
+ {
+  "id": "d1",
+  "who": "na",
+  "say": "Mười hai giờ rưỡi, bác ngủ trưa. Hộp bánh nằm trên nóc tủ.",
+  "cap": "12 giờ rưỡi, bác ngủ trưa. | Hộp bánh nằm trên nóc tủ."
+ },
+ {
+  "id": "d2",
+  "who": "khoa",
+  "say": "Ủa, em mấy tuổi rồi vậy?"
+ },
+ {
+  "id": "d3",
+  "who": "na",
+  "say": "Dạ sáu tuổi. Mà em mất bốn cái Tết rồi.",
+  "cap": "Dạ sáu tuổi. | Mà em mất bốn cái Tết rồi."
+ },
+ {
+  "id": "f1",
+  "who": "me",
+  "say": "Linh ơi... con ăn cơm chưa con?",
+  "cap": "Linh ơi… | con ăn cơm chưa con?",
+  "style": "(murmuring in her sleep, soft and drowsy)"
+ },
+ {
+  "id": "g1",
+  "who": "khoa",
+  "say": "Kim chỉ? Sao nhà nào cũng là kim chỉ vậy trời!",
+  "cap": "Kim chỉ?! | Sao nhà nào cũng là kim chỉ vậy trời!"
+ },
+ {
+  "id": "g2",
+  "who": "na",
+  "say": "Khoan đã. Ở dưới còn một ngăn nữa.",
+  "cap": "Khoan đã. | Ở dưới còn một ngăn nữa."
+ },
+ {
+  "id": "h1",
+  "who": "linh",
+  "say": "Tết hai ngàn không trăm chín, ba trăm hai chục ngàn. Mua thuốc hạ sốt cho Linh.",
+  "cap": "Tết 2009. Ba trăm hai chục ngàn. | Mua thuốc hạ sốt cho Linh."
+ },
+ {
+  "id": "h2",
+  "who": "linh",
+  "say": "Cặp đi học. Áo mưa. Học thêm tiếng Anh...",
+  "cap": "Cặp đi học. Áo mưa. | Học thêm tiếng Anh…",
+  "style": "(reading softly, slowing down)"
+ },
+ {
+  "id": "h3",
+  "who": "linh",
+  "say": "Nhập học đại học, thiếu mười một triệu. Bán đôi bông cưới.",
+  "cap": "Nhập học đại học, | thiếu 11 triệu. | Bán đôi bông cưới.",
+  "style": "(reading, voice trembling)"
+ },
+ {
+  "id": "i1",
+  "who": "na",
+  "say": "Chị Linh ơi... vậy sổ của chị đâu?",
+  "cap": "Chị Linh ơi… | vậy sổ của chị đâu?"
+ },
+ {
+  "id": "j1",
+  "who": "me",
+  "say": "Tụi bây... kiếm cái chi trong đó?",
+  "cap": "Tụi bây… | kiếm cái chi trong đó?"
+ },
+ {
+  "id": "j2",
+  "who": "linh",
+  "say": "Mẹ... sao mẹ không hỏi con xài tiền làm gì?",
+  "cap": "Mẹ… sao mẹ không hỏi | con xài tiền làm gì?",
+  "style": "(quiet, holding back tears)"
+ },
+ {
+  "id": "j3",
+  "who": "me",
+  "say": "Mẹ giao cho con rồi mà. Giao rồi, thì mẹ không hỏi.",
+  "cap": "Mẹ giao cho con rồi mà. | Giao rồi… | thì mẹ không hỏi."
+ },
+ {
+  "id": "j4",
+  "who": "thay",
+  "parts": [
+   "vi:Em thấy chưa? Đó mới là",
+   "en3:Blind trust"
+  ],
+  "cap": "Em thấy chưa? | Đó mới là Blind trust."
+ },
+ {
+  "id": "k1",
+  "who": "linh",
+  "say": "Mùng hai Tết mẹ. Đưa đây... con giữ cho.",
+  "cap": "Mùng Hai Tết mẹ. | Đưa đây… | con giữ cho."
+ },
+ {
+  "id": "k2",
+  "who": "linh",
+  "say": "Mẹ đeo tạm nha. Con nợ mẹ đôi thiệt.",
+  "cap": "Mẹ đeo tạm nha. | Con nợ mẹ đôi thiệt."
+ },
+ {
+  "id": "k3",
+  "who": "me",
+  "say": "Vậy thì... ghi vô sổ đi con.",
+  "cap": "Vậy thì… | ghi vô sổ đi con."
+ },
+ {
+  "id": "k4",
+  "who": "narrator",
+  "say": "Có người giao hết cho bạn, mà không hỏi một câu. Gọi cho người đó đi.",
+  "cap": "Có người giao hết cho bạn, | mà không hỏi một câu. | Gọi cho người đó đi."
+ },
+ {
+  "id": "l1",
+  "who": "me",
+  "say": "Mai mùng ba, là Tết thầy đó con.",
+  "cap": "Mai Mùng Ba, | là Tết thầy đó con."
+ },
+ {
+  "id": "l2",
+  "who": "linh",
+  "parts": [
+   "en3:Silent partner",
+   "vi:là người yêu im lặng ạ?"
+  ],
+  "cap": "Silent partner là… | người yêu im lặng ạ?"
+ },
+ {
+  "id": "l3",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]
