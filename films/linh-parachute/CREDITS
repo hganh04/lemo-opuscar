@@ -7,7 +7,7 @@ Giọng nói / Voices
   All voices are synthetic, designed from written descriptions; none imitates a real person.
 
 Nhạc cụ lấy mẫu / Sampled instruments
-Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Samples (CC0): FreePats project (freepats.zenvoid.org), Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
   Đàn dây gảy và hộp nhạc (nếu có), trầm 808, chuông, tiếng quét: tổng hợp bằng numpy. / Physical-model plucks, 808, bells and sweeps synthesised with numpy.
 
 Hiệu ứng thu thật, trộn với tiếng tổng hợp / Recorded effects, layered with synthesis

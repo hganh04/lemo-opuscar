@@ -27,8 +27,8 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 8 | Liquidated damages | a time loop of late minutes, a wall of milk tea | Jersey club, felt piano |
 | 9 | Quiet enjoyment | a haunted room for rent; Yên, the ghost with a lease | the room's own noises, vinahouse |
 | 10 | Grace period | Tết: no 30th this year, home at 00:49 | light vinahouse, đàn tranh, monochord |
-| 11 | Golden parachute | Mùng Một Tết cha: the sacked director, Dad's paper | amapiano, moon lute, nylon guitar |
-| 12 | Blind trust | Mùng Hai Tết mẹ: the heist of a biscuit tin | drum and bass, toy piano |
+| 11 | Golden parachute | Mùng Một Tết cha: the sacked director, Dad's paper | Tết remix: vinahouse 130, lion drums, shawm, đàn tranh; nylon guitar for Ba |
+| 12 | Blind trust | Mùng Hai Tết mẹ: the heist of a biscuit tin | Tết remix: cha-cha-cha 124, congas, accordion, trumpets, đàn tranh; piano and fiddle for Mẹ |
 | 13 | Silent partner (Linh: "người yêu im lặng ạ?") | Mùng Ba Tết thầy: two cups on Thầy's table | to be made |
 
 ## 2. The cast
@@ -61,6 +61,8 @@ Files of a film: `story.js` (one timeline: shots, lines, pauses), `lines.json`, 
 | Text | `node $T/read.mjs films/X .125 4` (reading time) |
 | Build | `$T/make.sh X` in the background, about 5 min |
 | Hear the mix | `$TTSPY $T/mixhear.py $WORK/tts/wm out/mix.wav 0 60` |
+
+The owner likes a **Tết remix without words** (episodes 11 and 12): `audio/tet.py` in those films holds the band (lion drums, kèn, sáo with grace notes, tranh, fiddle, monochord, `vina()`, `cha()`). Tune the kick to the root, and duck tunes with `pump()` before the drums go in. Write a new tune each time.
 
 Never record and render at the same time. Voice at least 7 dB over the music; no big hit on the key word of a line. −14 LUFS.
 

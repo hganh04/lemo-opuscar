@@ -57,7 +57,7 @@ Not used before in the series: from inside a prop, a one-take elevator through a
 
 ## 5. Sound
 
-Amapiano and Vietnamese strings, 112 BPM, G minor pentatonic: a log drum that talks, shakers, a plucked lute (đàn nguyệt) with the hook, brass for the director. Dad has no beat: one nylon guitar with bent notes, close. The bench is a sewing machine's rhythm heard from far away, getting slower. The dome is a temple gong; it is also the last sound of the crash and the first of the dawn.
+A Tết remix without words, asked for by the owner: vinahouse at 130 in F major pentatonic. Lion-dance drums and cymbals, a village shawm (kèn), bamboo flute with grace notes, đàn tranh and a wedding-tent synth all play one tune, written for this film; the rubber bass bounces between the kicks. The director enters to it like a lion. Dad has the same tune four times slower, on one nylon guitar, close. The dome is a temple gong; it is also the last sound of the crash and the first of the dawn. The first morning lifts the whole band a tone.
 Silence: after the bowl; while she reads.
 
 ## 6. Type
