@@ -62,6 +62,8 @@ Files of a film: `story.js` (one timeline: shots, lines, pauses), `lines.json`, 
 | Build | `$T/make.sh X` in the background, about 5 min |
 | Hear the mix | `$TTSPY $T/mixhear.py $WORK/tts/wm out/mix.wav 0 60` |
 
+**A caption never covers a mouth.** `python3 $T/capface.py films/X films/X/NAME.mp4 $WORK/cf` takes one frame per spoken line; where a caption or its name tag sits on a mouth, move the figure, or give the shot its own place with `cap: (t, s) => CAPS[s.id]` (`{ y, size, max }`) in `K.roll`. Bé Na's missing tooth is the `gap` of `mouth()`, cut inside the row of teeth.
+
 The owner likes a **Tết remix without words** (episodes 11 and 12): `audio/tet.py` in those films holds the band (lion drums, kèn, sáo with grace notes, tranh, fiddle, monochord, `vina()`, `cha()`). Tune the kick to the root, and duck tunes with `pump()` before the drums go in. Write a new tune each time.
 
 Never record and render at the same time. Voice at least 7 dB over the music; no big hit on the key word of a line. −14 LUFS.

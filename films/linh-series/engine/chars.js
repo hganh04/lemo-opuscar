@@ -29,12 +29,12 @@ export function eye(cx, cy, rx, ry, { lid = 0, look = [0, 0], pupil = 5, skin = 
   });
 }
 // o open 0..1 (screams go above 1), w width, sm smile/frown. Both corners are always level with each other; skew only leans the whole mouth.
-export function mouth(cx, cy, mw, { o = 0, w = 1, sm = 0, skew = 0, lw = 5.5, teeth = true } = {}) {
+export function mouth(cx, cy, mw, { o = 0, w = 1, sm = 0, skew = 0, lw = 5.5, teeth = true, gap = 0 } = {}) {
   const hw = mw * w / 2, k = mw * .2; push(); translate(cx, cy); if (skew) rotate(-skew * .16);
   if (o < .1) { stroke(quad([-hw, -sm * k * .6], [0, sm * k * 1.1], [hw, -sm * k * .6], 14), lw); pop(); return; }
   const h = mw * (.16 + .55 * o), c = -sm * k * .55, up = -h * .16 + Math.max(0, -sm) * k * -.5;   // a soft bean: flat-ish upper lip, round lower lip
   shape(spline([[-hw, c], [-hw * .55, up - h * .05], [0, up + Math.max(0, sm) * k * .25], [hw * .55, up - h * .05], [hw, c], [hw * .82, h * .46], [hw * .38, h * .84], [0, h * .92], [-hw * .38, h * .84], [-hw * .82, h * .46]], true, 7), {
-    fill: C.mouthIn, lw, shade: () => { flat(ell(0, h * .86, hw * .62, h * .34, 20), C.tongue); if (teeth && o > .34) flat(rect(-hw * 1.3, -h, hw * 2.6, h * 1.14), C.white); },
+    fill: C.mouthIn, lw, shade: () => { flat(ell(0, h * .86, hw * .62, h * .34, 20), C.tongue); if (teeth && o > .34) { if (!gap) flat(rect(-hw * 1.3, -h, hw * 2.6, h * 1.14), C.white); else { const l = hw * .04, r = l + hw * gap; flat(rect(-hw * 1.3, -h, hw * 1.3 + l, h * 1.14), C.white, { boil: 0 }); flat(rect(r, -h, hw * 1.3 - r, h * 1.14), C.white, { boil: 0 }); } } },
   });
   pop();
 }
