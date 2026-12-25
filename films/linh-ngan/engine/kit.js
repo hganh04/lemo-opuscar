@@ -21,7 +21,7 @@ export const cross = (t, t0, x, y, r = 120) => { const a = popS(t, t0, .16, 2.4)
 // the small title of a short episode: two lines, on screen while the story goes on
 export const NT = 'NGOẠI TRUYỆN';   // these films carry no number
 export function shortTitle(t, t0, t1, no_, term, y = 230) {
-  if (t < t0 || t > t1) return; const k = 1 - ei(seg(t, t1 - .16, t1)), a = popS(t, t0, .22), b = popS(t, t0 + .18, .22), g = Tn.g; let z = 56; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(z); while (g.measureText(term).width > 800) { z -= 2; g.font = BG(z); } const w = g.measureText(term).width + 80;
+  if (POSTER || t < t0 || t > t1) return; const k = 1 - ei(seg(t, t1 - .16, t1)), a = popS(t, t0, .22), b = popS(t, t0 + .18, .22), g = Tn.g; let z = 56; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(z); while (g.measureText(term).width > 800) { z -= 2; g.font = BG(z); } const w = g.measureText(term).width + 80;
   reset(); push(); translate(540, y); scale(a * k); rotate(-.025); shape(rr(-440, -62, 880, 116, 30), { fill: '#2b3f9b', lw: 10 }); text('LINH ĐI THỰC TẬP', -186, 0, { font: BG(42), fill: '#fff6dd', outlineW: 12 }); shape(rr(66, -46, 358, 84, 20), { fill: '#f47a20', lw: 7 }); text(no_, 245, 0, { font: BG(38), fill: '#fff' }); pop();
   reset(); push(); translate(540, y + 104); scale(b * k); rotate(.015); shape(rr(-w / 2, -50, w, 100, 24), { fill: '#ffd23f', lw: 9 }); text(term, 0, 4, { font: BG(z), fill: INK }); pop(); X.TX.push({ id: 'title', text: 'LINH ĐI THỰC TẬP ' + no_ + ' ' + term, x0: 80, y0: y - 60, x1: 1000, y1: y + 160, pass: true });
 }
