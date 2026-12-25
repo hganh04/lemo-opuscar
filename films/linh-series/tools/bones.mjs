@@ -1,0 +1,9 @@
+// bones.mjs <film dir> [workers]: steps through the film at 12 drawings a second and lists elbows, knees, hands and feet that jump between two drawings of one shot, and bodies that flip side
+// A jump inside a cut, a smear or a hit is fine; anything else is a bug the viewer sees. Extras are left out.
+import { openDemo, closeServer } from '../../../core/render/page.mjs';
+const [dir, wk = '4'] = process.argv.slice(2), N = +wk;
+const run = async i => { const { browser, page } = await openDemo(dir, { w: 1080, h: 1920, q: '', gl: false }); const r = await page.evaluate(({ i, N }) => { const D = window.DUR, a = Math.floor(D * 12 * i / N), b = Math.ceil(D * 12 * (i + 1) / N), out = [], at = t => Object.values(window.SH).find(s => t >= s.t0 && t < s.t1); let prev = null, ps = null;
+  for (let k = a; k < b; k++) { const t = k / 12 + .002, s = at(t); if (!s) break; globalThis.RIG = []; window.render(t); const m = {}; for (const x of RIG) if (!x[0].startsWith('extra')) { let id = x[0] + ' ' + x[1], n = 1; while (m[id]) id = x[0] + '#' + ++n + ' ' + x[1]; m[id] = x; }
+    if (prev && ps === s.id) for (const q in m) if (prev[q]) { const A = prev[q], B = m[q], e = Math.hypot(B[2] - A[2], B[3] - A[3]), h = Math.hypot(B[4] - A[4], B[5] - A[5]); if ((e > 34 && e > h * 1.5) || h > 150) out.push([s.id, +(t - s.t0).toFixed(2), q, 'joint ' + Math.round(e), 'end ' + Math.round(h)]); if (Math.abs(B[6] - A[6]) > 1.2 && q.endsWith('legL')) out.push([s.id, +(t - s.t0).toFixed(2), q.split(' ')[0], 'flips', A[6].toFixed(1) + ' to ' + B[6].toFixed(1)]); }
+    prev = m; ps = s.id; } return out; }, { i, N }); await browser.close(); return r; };
+const L = (await Promise.all([...Array(N).keys()].map(run))).flat(); for (const x of L) console.log(x.join('  ')); console.log(L.length, 'to look at'); await closeServer?.(); process.exit(0);
