@@ -32,7 +32,7 @@ for s in S:
     a, L = int(s["t"]*SR), int(s["d"]*SR); amb[a:a+L] += fd(lp(nz(s["d"]+.01), 320), .05, .05)[:min(L, N-a)][:, None]*CFG["air"].get(s["world"], .01)
 sc, _ = sf.read(H/"out/score.wav"); sc = np.pad(sc, ((0, max(0, N-len(sc))), (0, 0)))[:N]
 act = (np.abs(vo.b).max(1) > .012).astype(float); d = np.clip(uniform_filter1d(maximum_filter1d(act, int(.34*SR)), int(.16*SR)), 0, 1)[:, None]
-mus = sc*CFG["music"]*(1-CFG["duck"]*d); fx_ = sfxb*CFG["sfx"]*(1-.3*d); mix = mus+fx_+vox+amb
+mus = sc*CFG["music"]*(1-CFG["duck"]*d); fx_ = sfxb*CFG["sfx"]*(1-.48*d); mix = mus+fx_+vox+amb
 def limit(x, c=.93): p = maximum_filter1d(np.abs(x).max(1), int(.006*SR)); g = np.minimum(1, c/np.maximum(p, 1e-9)); return x*uniform_filter1d(g, int(.006*SR))[:, None]
 mix = limit(mix*CFG.get("drive", 1.15)); sf.write(H/"out/mix.wav", mix.astype(np.float32), SR); db = lambda x: 20*np.log10(np.sqrt((x**2).mean())+1e-9)
 print("mix %.1f voice %.1f music %.1f fx %.1f dB" % tuple(map(db, (mix, vox, mus, fx_))), "| unknown events:", sorted(miss)); (H/"out/sfx_credits.txt").write_text("\n".join(credits()), "utf-8")

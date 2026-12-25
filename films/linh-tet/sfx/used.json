@@ -1556,5 +1556,24 @@
    "redistribution": true,
    "modifications_allowed": true
   }
+ },
+ "kenney-rpg-book-flip3": {
+  "title": "Book Flip3",
+  "author": "Kenney",
+  "source_url": "https://kenney.nl/assets/rpg-audio",
+  "license": {
+   "id": "CC0-1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "evidence_paths": [
+    "licenses/CC0-1.0-legalcode.html.txt",
+    "evidence/kenney-rpg/original-license-1.txt",
+    "evidence/kenney-rpg/acquisition.json"
+   ],
+   "attribution_required": false,
+   "attribution": "RPG Audio — Kenney (CC0 1.0)",
+   "commercial_use": true,
+   "redistribution": true,
+   "modifications_allowed": true
+  }
  }
 }

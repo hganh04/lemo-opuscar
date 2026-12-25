@@ -1,12 +1,12 @@
 {
- "music": 0.86,
+ "music": 0.95,
  "duck": 0.5,
  "sfx": 0.62,
  "drive": 1.15,
  "giant": "troi",
  "voice": {
   "narrator": 1.05,
-  "troi": 1.05,
+  "troi": 1.2,
   "minh": 1.02,
   "ba": 1.02,
   "tao": 0.95
@@ -33,7 +33,7 @@
   "office": 0.08,
   "market": 0.05,
   "bus": 0.12,
-  "sky": 0.26,
+  "sky": 0.09,
   "phone": 0.04,
   "quiz": 0.05,
   "hall": 0.24,

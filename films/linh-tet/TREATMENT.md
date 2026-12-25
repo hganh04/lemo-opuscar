@@ -1,6 +1,6 @@
 # TREATMENT · Linh đi thực tập, tập 10: Grace period (tập đặc biệt Tết)
 
-Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, khoảng 2 phút 55.
+Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 3 phút 10.
 Nối tập 9 bằng đúng một câu: Linh đoán "Grace period là… thời kỳ duyên dáng ạ?".
 
 ## 1. Three structures
