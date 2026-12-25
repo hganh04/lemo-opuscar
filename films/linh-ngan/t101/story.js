@@ -8,6 +8,6 @@ export const PLAN = [
   ['who', 'chua', { pre: .3, vo: ['c1'], post: .7 }],
   ['sorry', 'chua', { pre: .55, vo: ['c2'], post: .35 }],
   ['okay', 'chua', { pre: .5, vo: ['c3'], post: .3 }],
-  ['ride', 'chua', { pre: .5, vo: ['d1'], post: .25 }],
+  ['ride', 'chua', { pre: .5, vo: ['d1'], post: .95 }],
   ['wish', 'chua', { pre: .2, vo: ['d2'], post: 1.7 }],
 ];
