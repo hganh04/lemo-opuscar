@@ -434,7 +434,10 @@ export function person(P) {
     }
     if (a.hold) a.hold(H[0], H[1], aA);
   };
-  const w = (D.sh + 14) * tw, hw = (D.hip + 12) * lerp(1, .84, v.k), tor = sp([[-30, shY - 6], [-w * .86, shY + 16], [-w * .92, shY + D.tor * .55], [-hw, hipY + 20], [0, hipY + 28], [hw, hipY + 20], [w * .92, shY + D.tor * .55], [w * .86, shY + 16], [30, shY - 6]]);
+  // belly 0 … 1: a full stomach under the shirt. The shirt itself swells, one outline from shoulder to hem, and is gathered again at the hips; seen from the side it swells forwards
+  const w = (D.sh + 14) * tw, hw = (D.hip + 12) * lerp(1, .84, v.k), bl = P.belly ? P.belly * (1 + .025 * Math.sin((P.t || 0) * 3)) : 0, by = shY + D.tor * .69, bs = sx => w * .92 + bl * 27 * lerp(1, sx === v.d ? 1.8 : .1, v.k);
+  const flank = q => [[q * lerp(w * .9, bs(q), .5), shY + D.tor * .42], [q * bs(q), by], [q * lerp(hw, bs(q), .74), shY + D.tor * .94], [q * (hw + 5), hipY + 13], [q * (hw + 1), hipY + 27]];
+  const tor = bl ? sp([[-30, shY - 6], [-w * .86, shY + 16], ...flank(-1), [0, hipY + 34], ...flank(1).reverse(), [w * .86, shY + 16], [30, shY - 6]]) : sp([[-30, shY - 6], [-w * .86, shY + 16], [-w * .92, shY + D.tor * .55], [-hw, hipY + 20], [0, hipY + 28], [hw, hipY + 20], [w * .92, shY + D.tor * .55], [w * .86, shY + 16], [30, shY - 6]]);
   const both = sx => { if ((sx < 0 ? armB : armF).hide) return; const ov = !P.back && !P.only && front(sx); sx < 0 ? arm(shB, armB, -1, ov) : arm(shF, armF, 1, ov); };
   if (P.only === 'arms' || P.only === 'hands') { both(-1); both(1); pop(); pop(); S.amp = amp0; return; }
   // an arm goes behind the body only if it is the far one and its hand is not in front of the chest (or if it says so)
@@ -452,7 +455,10 @@ export function person(P) {
       if (v.k < .6) { shape(rr(-w * .72, shY + 72, 34, 8, 3), { fill: C.vestTs, lw: 4 }); shape(rr(-w * .72 + 8, shY + 48, 9, 28, 4), { fill: '#fff', lw: 4 }); }   // chalk in the pocket
     }
   } else {
-    shape(tor, { fill: P.tunic ?? C.polo, shade: () => shadeT(P.tunicS ?? C.poloS) });
+    // the shade of a round belly runs down the dark side and on under it, thinner and thinner; the hem below it lies in its shadow
+    const o = bs(sd), n = bs(-sd), shadeB = c => flat(sp([[sd * (w + 24), shY - 20], [sd * w * .56, shY], [sd * w * .6, shY + D.tor * .36], [sd * o * .74, by - 8], [sd * o * .62, by + 24], [sd * o * .2, hipY - 4], [-sd * n * .4, hipY - 5], [-sd * n * .8, by + 26], [-sd * (n + 8), by + 14], [-sd * n * .9, hipY + 60], [sd * o * .9, hipY + 60], [sd * (o + 30), by]]), c);
+    shape(tor, { fill: P.tunic ?? C.polo, shade: () => (bl ? shadeB : shadeT)(P.tunicS ?? C.poloS) });
+    if (bl) st(sp([[-(hw + 3), hipY + 7], [-hw * .6, hipY + 15], [2, hipY + 18], [hw * .6, hipY + 15], [hw + 3, hipY + 7]], false), INK, 4);   // where the belly ends and the hem begins
     if (!P.tunic && !P.back) { push(); translate(bx, 0); shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); pop(); if (P.stain) { shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); } }
   }
   if (P.emblem) P.emblem(P, D);

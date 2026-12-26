@@ -22,7 +22,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 11 Golden parachute | tay Sếp Tài cầm quyết định, tay xách cặp, Ba mất chân, bàn tay "đưa mẹ giữ cho", tay Ba trên ghế đá | xong, rà bản cuối sạch |
 | 12 Blind trust | hai mẹ con nắm tay, tay mở hộp bánh, ly trà của Yên, máy tính của Minh không tay cầm, hộp bánh lơ lửng dưới tay cô Vy | xong, rà bản cuối sạch |
 | 13 Silent partner | tay Yên đỡ ly, tay Thầy cầm ly, tay bé Na cầm máy quay | xong, rà bản cuối sạch |
-| Ngoại truyện (7) | cảnh ảnh 1 (Remedy) hết lỗi khi thay khung; hóa đơn ở Invitation to treat, ngón bấm nút và tay cầm điện thoại ở Default, tay chắp khấn ở Good faith | xong, rà bản cuối sạch |
+| Ngoại truyện (7) | cảnh ảnh 1 (Remedy) hết lỗi khi thay khung; hóa đơn ở Invitation to treat, ngón bấm nút và tay cầm điện thoại ở Default, tay chắp khấn ở Good faith. Invitation to treat (26/12, người dùng góp ý): bụng no vẽ lại liền thân áo, có ở mọi cảnh sau khi uống; "mời chị ra giá" đổi thành "mời chị hỏi mua" | xong, rà bản cuối sạch |
 
 **Âm thanh.** Khi dựng lại đêm 26/12, tiếng đám đông của tập 4, 5, 6, 7, 9, 10, 11, 12, 13 bị câm vì bản thu gốc không có trong git. Đã thu lại đúng lời, đúng giọng mẫu, đúng hạt giống, cất ở `crowd/` của từng tập và thay tiếng cho cả 9 tập (hình không nén lại). Bản tập 9 và 11 gửi trong đoạn chat lúc nửa đêm là bản thiếu tiếng, đừng dùng.
 

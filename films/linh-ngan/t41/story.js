@@ -3,7 +3,7 @@ export const PLAN = [
   ['bill', 'shop', { pre: .28, vo: ['a1'], post: .12 }],
   ['what', 'shop', { pre: .18, vo: ['a2'], post: .25 }],
   ['sign', 'shop', { pre: .3, vo: ['a3'], post: .6 }],
-  ['nope', 'shop', { pre: .1, vo: ['b1'], post: .6 }],
+  ['nope', 'shop', { pre: .1, vo: ['b1'], post: .85 }],
   ['shelf', 'shop', { pre: .2, vo: ['b2'], post: 1.0 }],
   ['till', 'shop', { pre: .3, vo: ['b3'], post: 1.0 }],
   ['sly', 'shop', { pre: .3, vo: ['c1'], post: .3 }],
