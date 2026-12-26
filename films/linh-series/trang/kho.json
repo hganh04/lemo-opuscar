@@ -202,6 +202,17 @@
   "s": 158.9,
   "ten": "linh-tap12-blind-trust"
  },
+ "13": {
+  "v": "d557b31374aa3377afd683c600e02b63",
+  "p": [
+   "e54d4498403724578c141c5c160bb3b5",
+   "695db75c303cb828bbe2f022bdf5d97f"
+  ],
+  "mb": 60,
+  "cb": 60305233,
+  "s": 168.9,
+  "ten": "linh-tap13-silent-partner"
+ },
  "14": {
   "v": "9f138c068cd83aee09268375cbfe5450",
   "p": [
