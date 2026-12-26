@@ -9,12 +9,23 @@ export const SETS = {
   cam: { id: 'cam', shirt: '#fdfcf7', shirtS: '#d9dfea', sleeve: '#f47a20', cuff: '#0e9f4f', collar: '#2b3f9b', slv: ['#f47a20', '#cf5d10', '#0e9f4f'], icon: '#f47a20' },
   luat: { id: 'luat', shirt: '#ffffff', shirtS: '#d3dbec', sleeve: '#ffffff', sleeveS: '#d3dbec', cuff: '#ffffff', stripe: LINE, collar: '#ffffff', slv: ['#ffffff', '#d3dbec', '#ffffff'], icon: LINE, placket, chest, back },
 };
+// The second cut of the faculty's shirt, four proposals (26 December 2026): index.html?kieu=a | b | c | d shows one in the place of `luat`; without it nothing changes.
+//   a  the real shirt, better sewn: white, blue line on collar and sleeves, print on the left chest    b  blue collar, placket and cuffs, print across the chest
+//   c  blue sleeves, the twin of the university's orange ones, print across the chest                  d  the whole shirt blue, print white
+const BLUE = '#2459ad', BLUES = '#1b4486', cut2 = { id: 'luat', shirt: '#ffffff', shirtS: '#d6deef', sleeve: '#ffffff', sleeveS: '#d6deef', cuff: '#ffffff', collar: '#ffffff', seam: '#8fa0c4', ink: NAVY, icon: LINE, button: LINE, placket: placket2, chest: chest2, back, neck, hem };
+const LEFT = { x: -.4, w: .94, y: 74 }, WIDE = { x: -.62, w: 1.24, y: 73, mid: true };
+export const KIEU = {
+  a: { ...cut2, stripe: LINE, slv: ['#ffffff', '#d6deef', '#ffffff'], print: LEFT },
+  b: { ...cut2, collar: BLUE, collarLine: '#ffffff', cuff: BLUE, cuffW: 13, strap: BLUE, button: '#ffffff', slv: ['#ffffff', '#d6deef', BLUE], print: WIDE },
+  c: { ...cut2, collar: BLUE, collarLine: '#ffffff', sleeve: BLUE, sleeveS: BLUES, cuff: '#ffffff', cuffW: 9, strap: '#ffffff', button: BLUE, seam: BLUES, slv: [BLUE, BLUES, '#ffffff'], print: WIDE },
+  d: { ...cut2, shirt: '#2f66ba', shirtS: '#234f96', sleeve: '#2f66ba', sleeveS: '#234f96', cuff: '#ffffff', cuffW: 9, collar: '#ffffff', collarLine: LINE, strap: '#2f66ba', button: '#ffffff', seam: '#1b3f7c', ink: '#ffffff', slv: ['#2f66ba', '#234f96', '#ffffff'], print: WIDE },
+};
 // —— the wardrobe ——
 // wardrobe({ linh: 'luat', khoa: 'cam', extra: .5, in: { rew: { linh: 'cam' } } }): one line per film. extra: how many of the class wear the faculty's shirt (0 … 1); `in`: another day, by shot or by world
-const FORCE = new URLSearchParams(location.search).get('ao'), DAY = { linh: 'luat', khoa: 'luat', minh: 'cam', extra: .5 }; let WEAR = DAY, SHOT = null;
+const ASK = new URLSearchParams(location.search), FORCE = ASK.get('ao'), CUT = KIEU[ASK.get('kieu')], DAY = { linh: 'luat', khoa: 'luat', minh: 'cam', extra: .5 }; let WEAR = DAY, SHOT = null;
 export const wardrobe = o => { WEAR = { ...DAY, ...o }; }, nowIn = s => { SHOT = s; };
 export function shirtOf(P) {
-  const k = P.who, day = SHOT && WEAR.in ? { ...WEAR.in[SHOT.world], ...WEAR.in[SHOT.id] } : {}; let w = P.ao ?? FORCE ?? day[k] ?? WEAR[k] ?? 'cam'; if (typeof w === 'number') w = hash((P.seed ?? 0) * 7.31 + 2.7) < w ? 'luat' : 'cam'; return SETS[w] ?? SETS.luat;
+  const k = P.who, day = SHOT && WEAR.in ? { ...WEAR.in[SHOT.world], ...WEAR.in[SHOT.id] } : {}; let w = P.ao ?? FORCE ?? day[k] ?? WEAR[k] ?? 'cam'; if (typeof w === 'number') w = hash((P.seed ?? 0) * 7.31 + 2.7) < w ? 'luat' : 'cam'; const u = SETS[w] ?? SETS.luat; return CUT && u.id === 'luat' ? { ...CUT, ...(P.cut2 ?? {}) } : u;
 }
 export const sleeveOf = who => { const u = shirtOf({ who }); return { fill: u.slv[0], shade: u.slv[1], cuff: u.slv[2], stripe: u.stripe }; };   // for a loose arm in a close-up
 
@@ -50,12 +61,35 @@ for (const s of [-1, 1]) {
   for (let i = 0; i < 8; i++) { const u = .1 + i * .118, [x, y] = bez(B, u), [x2, y2] = bez(B, u + .02), a = Math.atan2(y2 - y, x2 - x); for (const d of [-.75, .75]) EMB.solid.push(LEAF(x, y, a + d, 15 - i * .3)); } EMB.solid.push(LEAF(...bez(B, .98), -Math.PI / 2 - s * .55, 13), arc_(s * 18, 5, 10.8, 0, Math.PI, 12, 4.8));
 }
 EMB.solid.push(arc_(0, -29.5, 2.8, 0, TAU, 10), [-2.2, -27, 2.2, -27, 2.8, 6, 1.5, 16, 2.6, 24, 1, 33, -1, 33, -2.6, 24, -1.5, 16, -2.8, 6], flatten(T.rr(-18.5, 32, 37, 26, 4)));
-function back(P, D) {
+function back(P, D, U = {}) {
+  const N = U.ink ?? NAVY, C = U.shirt ?? '#fff';
   const R = D.sh + 14, r = D.sh * .76, k = r / 100, y0 = -(D.leg + D.tor) + 30 + r * 1.2, t = P.t ?? 0, lift = a => ss(clamp((30 - (a?.h?.[1] ?? 140)) / 130)), uL = lift(P.armL), uR = lift(P.armR), q = T.mirrored() ? -1 : 1, br = Math.sin(t * 2.1) * .4;
   const map = (x, y) => { const a = clamp(x * k / R, -1.5, 1.5), e = q * x / 120; return [q * R * Math.sin(a), y0 + br + y * k + 9 * (Math.cos(a) - 1) - 4 * ((q > 0 ? uR : uL) * clamp(q * e) ** 2 + (q > 0 ? uL : uR) * clamp(-q * e) ** 2)]; };
   const z = T.zoom() * k, w = f => Math.max(.7, f * z);
-  ink(A3, map, { line: NAVY, lw: w(2.4), open: true }); ink([EMB.band], map, { fill: NAVY }); ink(EMB.thin, map, { line: NAVY, lw: w(1.3), open: true }); ink(EMB.solid, map, { fill: NAVY }); ink([[-25, -25, -12, -27, 0, -27.6, 12, -27, 25, -25]], map, { line: NAVY, lw: w(2.8), open: true });
-  ink(EMB.motto, map, { fill: NAVY, line: NAVY, lw: Math.max(.3, .5 * z), cap: 14.4 * z }); ink(EMB.uni, map, { fill: NAVY, line: NAVY, lw: Math.max(.2, .3 * z), cap: 11.2 * z }); ink(EMB.law, map, { fill: '#fff', line: '#fff', lw: Math.max(.2, .3 * z), cap: 11.8 * z });
-  ink([[-13, 36, 0, 39.5, 13, 36, 13, 49, 0, 53.5, -13, 49]], map, { fill: '#fff' }); ink(EMB.udn, map, { fill: NAVY, cap: 6.8 * z });
+  ink(A3, map, { line: N, lw: w(2.4), open: true }); ink([EMB.band], map, { fill: N }); ink(EMB.thin, map, { line: N, lw: w(1.3), open: true }); ink(EMB.solid, map, { fill: N }); ink([[-25, -25, -12, -27, 0, -27.6, 12, -27, 25, -25]], map, { line: N, lw: w(2.8), open: true });
+  ink(EMB.motto, map, { fill: N, line: N, lw: Math.max(.3, .5 * z), cap: 14.4 * z }); ink(EMB.uni, map, { fill: N, line: N, lw: Math.max(.2, .3 * z), cap: 11.2 * z }); ink(EMB.law, map, { fill: C, line: C, lw: Math.max(.2, .3 * z), cap: 11.8 * z });
+  ink([[-13, 36, 0, 39.5, 13, 36, 13, 49, 0, 53.5, -13, 49]], map, { fill: C }); ink(EMB.udn, map, { fill: N, cap: 6.8 * z });
+}
+// —— the second cut ——
+const K2 = row(LET.khoa2, 50, 0, 100, 17), T2 = row(LET.truong2, 50, 18.4, 100, 9.4), D2_ = row(LET.dn2, 50, 32.4, 80, 9.4), S2 = [star(3.6, 27.8, 3.6), star(96.4, 27.8, 3.6)];
+// print: x left edge and w width, in half shoulders from the middle of the chest; y baseline of KHOA LUẬT below the shoulders. It never reaches under a sleeve that hangs
+function chest2(P, D, bx, v) {
+  const U = shirtOf(P), L = U.print, q = T.mirrored() ? -1 : 1, R = (D.sh + 14) * lerp(1, .84, v.k), far = v.b * q, w = D.sh * L.w, k = w / 100, y0 = -(D.leg + D.tor) + L.y + (D.tor - 150) * .3;
+  const th = Math.asin(clamp(q * bx / R, -.9, .9)) + (L.mid ? .32 * Math.sign(far) * ss(clamp((Math.abs(far) - .4) / .8)) : 1.15 * ss(clamp((far - .4) / .8))); if (Math.abs(th) > 1.45) return;
+  const lift = a => ss(clamp((30 - (a?.h?.[1] ?? 140)) / 130)), uR = lift(q > 0 ? P.armR : P.armL), uL = L.mid ? lift(q > 0 ? P.armL : P.armR) : 0, t = P.t ?? 0, G = P.gait, br = Math.sin(t * 2.1) * .45 + (G ? Math.sin(2 * G.ph - .9) * 1.3 : 0), sway = G ? Math.sin(G.ph - .6) * .03 : 0;
+  const map = (u, z) => { const s = L.x * D.sh + u * k, a = clamp(s / R + th, -1.55, 1.55), e = (u - 50) / 50; return [q * R * Math.sin(a), y0 + br + z * k + 13 * (Math.cos(a) - 1) + (L.mid ? 2.2 * e * e : 0) - 5.5 * (uR * clamp(e) ** 1.6 + uL * clamp(-e) ** 1.6) + s * sway]; };
+  // the cloth hangs from the armpits: a wedge of shade, no loose lines
+  const wedge = pts => T.flat(T.sp(pts.map(([u, y]) => [q * R * Math.sin(clamp(u * D.sh / R + th * .3, -1.55, 1.55)), -(D.leg + D.tor) + y + br])), U.shirtS); wedge([[1.5, 84], [1.02, 118], [.5, 134], [1, 136], [1.5, 124]]);
+  const z = T.zoom() * k, o = { fill: U.ink, line: U.ink }; ink(K2, map, { ...o, lw: Math.max(.3, .9 * z), cap: 17 * z }); ink([...T2, ...D2_, ...S2], map, { ...o, lw: Math.max(.2, .45 * z), cap: 9 * z });
+}
+function placket2(y, U) {   // sewn into the collar: its top goes under the flaps
+  T.shape([[-7, y + 6], [15, y + 6], [15, y + 49], [-7, y + 49]], { fill: U.strap ?? '#fff', lw: 4 }); for (const d of [28, 40]) T.dot(4, y + d, 3.1, U.button);
+}
+function neck(y, U) {   // the collar: two flaps that meet over the placket
+  for (const s of [-1, 1]) { const X = x => 4 + s * x, F = [[30, -14], [46, 2], [51, 17], [22, 43], [6, 16], [18, -8]].map(([a, b]) => [X(a), y + b]);
+    T.shape(F, { fill: U.collar, lw: 5, shade: () => { const c = U.collarLine ?? U.stripe, a = [X(51), y + 17], b = [X(22), y + 43], l = Math.hypot(29, 26), n = [-s * 26 / l, -29 / l], e = (u, w) => [lerp(a[0], b[0], u) + n[0] * w, lerp(a[1], b[1], u) + n[1] * w], g0 = U.collarLine ? 5 : 4.5, g1 = U.collarLine ? 8 : 11; T.flat([e(-.6, g0), e(1.6, g0), e(1.6, g1), e(-.6, g1)], c); } }); }
+}
+function hem(P, D, hw, U) {   // the seam above the hem and the little slits at the sides
+  const y = -D.leg; T.st(T.sp([[-(hw + 6), y + 9], [-hw * .5, y + 15.5], [0, y + 17], [hw * .5, y + 15.5], [hw + 6, y + 9]], false), U.seam, 3.2, { boil: .4 }); for (const s of [-1, 1]) T.st([[s * (hw - 9), y + 13], [s * (hw - 8), y + 30]], U.seam, 3.2, { boil: .3 });
 }
 function placket(y) { T.shape(T.rr(-6, y + 12, 19, 44, 3), { fill: '#fff', lw: 3.6, line: SEAM, boil: .5 }); for (const d of [30, 45]) { T.dot(3.5, y + d, 3.5, SEAM); T.dot(3.5, y + d, 2, '#fff'); } }
