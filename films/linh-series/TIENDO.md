@@ -30,4 +30,6 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 **Trang quản lý**: `trang/`, bản riêng tư trên claude.ai "Linh đi thực tập". 20 phim gốc tải từ trang khớp từng byte với bản cuối. Trang đang dùng 1.035 trong 1.074 MB, nên tập 14 chỉ vừa khi bỏ bớt bản xem thử hoặc nén lại các tập cũ.
 
+**Con vịt ở cuối mỗi phim (26/12, người dùng yêu cầu).** Cả 20 phim có vịt với một thẻ riêng; bảng thẻ ở `GUIDE.md`, mã ở `engine/sign.js`. Đã gộp cả bản tập 1 có cảnh trại vịt (`claude/youthful-dirac-i2aczm`) và bản sửa Invitation to treat (`claude/bold-newton-eagl8h`). Hình và tiếng phải dựng lại cả 20 phim; trang quản lý chưa thay phim.
+
 **Còn để bạn quyết**: các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.
