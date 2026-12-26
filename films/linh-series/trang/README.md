@@ -5,7 +5,7 @@
 There are **two pages**:
 
 - "Linh đi thực tập: áo Khoa Luật" (slug `53aca654-bd7a-4ddc-b2b0-c01d7c6e834e`): the films with the faculty's shirt. The files in this folder belong to it.
-- "Linh đi thực tập" (slug `3c93956a-1f3d-4265-b470-307b396162c8`): the films in the university's shirt, kept as they were. Its files: commit d29ee25 on claude/youthful-dirac-i2aczm. Four short films there (Default, Frustration, Remedy, Good faith) already show the faculty's shirt in an earlier print. Do not publish this folder's `index.html` there: its ids belong to the other page.
+- "Linh đi thực tập" (slug `3c93956a-1f3d-4265-b470-307b396162c8`): the films in the university's shirt, kept as they were. Its files: commit d29ee25 on claude/youthful-dirac-i2aczm. Four short films there (Default, Frustration, Remedy, Good faith) show the faculty's shirt too; the rest of that page does not. Do not publish this folder's `index.html` there: its ids belong to the other page.
 
 New or repaired films: `tools/sound.sh <film>` when the words changed, then `WEB=<folder> tools/queue.sh <film> …` (picture and files; it skips a film whose `out/video.mp4` exists). Files over 31 MiB are cut into parts, which the page joins again when the owner presses "Tải phim gốc". The upload tool takes files from the project folder only (`films/linh-series/web/`, ignored by git), 64 MiB a call. Then `tools/thay.py <key> <name> <light id> <part id …>` writes `kho.json`, builds `index.html` and prints the ids nothing uses any more: publish `index.html` first, delete those after. Covers: `tools/covers.sh`, then publish `bia/` and `nho/`. New texts go into the arrays `E` and `LICH` in `goc.html`. `kho.py` rebuilds `kho.json` from a list of assets.
 
