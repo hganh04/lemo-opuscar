@@ -190,5 +190,16 @@
   "cb": 53220896,
   "s": 155.5,
   "ten": "linh-tap11-golden-parachute"
+ },
+ "12": {
+  "v": "eb4f6330969ecc34456dc5512f6da6f8",
+  "p": [
+   "985a4b37ddfb6695177e31c75c67cdb8",
+   "170c8699eb42f27cb34dd9e9870ad16a"
+  ],
+  "mb": 44,
+  "cb": 44485947,
+  "s": 158.9,
+  "ten": "linh-tap12-blind-trust"
  }
 }

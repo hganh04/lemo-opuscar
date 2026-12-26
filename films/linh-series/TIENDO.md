@@ -48,7 +48,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 9 | Linh, Khoa | Minh |
 | 10 | Minh | Khoa |
 | 11 | Linh trên trời (kéo cắt dù, tấm dù mười lăm năm) | |
-| 12 | Linh lúc giải nghĩa, Khoa ở cảnh gọi điện | Minh ở cảnh gọi điện |
+| 12 | Linh lúc giải nghĩa (buông tay hai bên cho lộ chữ trên ngực), Khoa ở cảnh gọi điện | Minh ở cảnh gọi điện |
 | 13 | Khoa ở quầy trà sữa, sáu học trò trong 31 em | sáu học trò |
 | 14 | Linh, Khoa ở quán | |
 | Ngoại truyện | Invitation to treat, Third party, Remedy, Fair wear and tear: Linh (và Khoa); Frustration: Khoa, nửa lớp; Default: Khoa, Minh; Good faith: Khoa | Frustration, Default: Linh; Good faith: Minh |
