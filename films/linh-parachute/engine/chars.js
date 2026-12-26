@@ -464,7 +464,8 @@ export function person(P) {
     const o = bs(sd), n = bs(-sd), shadeB = c => flat(sp([[sd * (w + 24), shY - 20], [sd * w * .56, shY], [sd * w * .6, shY + D.tor * .36], [sd * o * .74, by - 8], [sd * o * .62, by + 24], [sd * o * .2, hipY - 4], [-sd * n * .4, hipY - 5], [-sd * n * .8, by + 26], [-sd * (n + 8), by + 14], [-sd * n * .9, hipY + 60], [sd * o * .9, hipY + 60], [sd * (o + 30), by]]), c);
     shape(tor, { fill: P.tunic ?? U.shirt, shade: () => { (bl ? shadeB : shadeT)(P.tunicS ?? U.shirtS); if (P.tunic) return; if (P.back) U.back?.(P, D); else U.chest?.(P, D, bx, v); } });
     if (bl) st(sp([[-(hw + 3), hipY + 7], [-hw * .6, hipY + 15], [2, hipY + 18], [hw * .6, hipY + 15], [hw + 3, hipY + 7]], false), INK, 4);   // where the belly ends and the hem begins
-    if (!P.tunic && !P.back) { push(); translate(bx, 0); if (U.placket) U.placket(shY); else { shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); } pop(); if (P.stain) { shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); } }
+    if (!P.tunic && !P.back) { push(); translate(bx, 0); if (U.placket) U.placket(shY); else { shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); } pop(); if (P.stain) { push(); if (U.chest) translate(-5 * tw, 17);   // below the print of the faculty's shirt
+      shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); pop(); } }
   }
   if (P.emblem) P.emblem(P, D);
   // neck

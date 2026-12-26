@@ -35,7 +35,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 **Còn để bạn quyết**: các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.
 
-**Áo Khoa Luật ở mọi tập (26/12, người dùng yêu cầu).** Tập nào cũng có người mặc áo Khoa, xen với áo trường tùy cảnh; bảng phân áo là dòng `wardrobe(...)` đầu `main.js` của từng phim, cách làm ở mục "The shirts" trong `GUIDE.md`. Bản thử đầu ở tập 4 bị chê logo ngực áo "cứng cứng": chữ nay là nét vẽ cong theo ngực, rung cùng nét, kéo theo tay, có nếp vải. Thoại, nhạc, độ dài không đổi (events.json giống hệt). Riêng tập 4, cảnh lau bảng mở đầu sát huy hiệu sau lưng.
+**Áo Khoa Luật ở mọi tập (26/12, người dùng yêu cầu).** Tập nào cũng có người mặc áo Khoa, xen với áo trường tùy cảnh; bảng phân áo là dòng `wardrobe(...)` đầu `main.js` của từng phim, cách làm ở mục "The shirts" trong `GUIDE.md`. Bản thử đầu ở tập 4 bị chê logo ngực áo "cứng cứng": chữ nay là nét vẽ cong theo ngực, rung cùng nét, kéo theo tay, có nếp vải. Góp ý tiếp theo cùng ngày: ở cảnh xa hai dòng "Trường Đại học Kinh tế", "Đại học Đà Nẵng" từng bị thay bằng nét gạch, nay luôn hiện đủ ba dòng, chữ to hơn; thẻ thực tập, ống nghe, miếng vá, vết trà sữa đều dời khỏi chữ. Thoại, nhạc, độ dài không đổi (events.json giống hệt). Riêng tập 4, cảnh lau bảng mở đầu sát huy hiệu sau lưng.
 
 | Tập | Ai mặc áo Khoa | Ai mặc áo trường |
 |---|---|---|

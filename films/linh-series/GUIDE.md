@@ -67,9 +67,9 @@ Keep it off the captions (they are drawn over it), faces and the last card. In 1
 
 `extra` is the share of the class in the faculty's shirt; `in` is another day, by shot or by world. Same day, same shirt, also from one episode to the next (4 and 5, the yard of 5 and 6, the bus of 6 and 7). Khoa's stained shirt is always the faculty's. Where everybody wears áo dài (11, 12, 13) the shirt comes in with the law: Linh in the sky in 11, in the explanation in 12, the pupils of today among the thirty-one in 13. A loose sleeve in a close-up takes its colours from `sleeveOf('linh')` (`fill`, `shade`, `cuff`, `stripe`), never from `C.orange`. `?ao=luat` or `?ao=cam` puts everybody into one shirt, to compare. Test sheet: `test.html?v=4&ao=luat` in `linh-dau`.
 
-The print must look printed on cloth, not stuck on (the owner's note on the first version: stiff). Its letters are outlines (`engine/print.js`, made by `tools/print.py` from Montserrat, SIL OFL 1.1) that go round the chest, boil with the line, rise with a raised arm and hang between two folds; letters too small to read become soft strokes. The intern's badge hangs to the other side of it, the DUE crest of episode 3 belongs to the orange shirt.
+The print must look printed on cloth, not stuck on (the owner's note on the first version: stiff). Its letters are outlines (`engine/print.js`, made by `tools/print.py` from Montserrat, SIL OFL 1.1) that go round the chest, boil with the line, rise with a raised arm and hang between two folds. **All three lines are always drawn, at any distance** (the owner's note: strokes in the place of the small letters looked as if the name of the school had gone). Nothing may lie on it: the intern's badge, the stethoscope, the patches and the milk-tea stain hang or sit beside or below it, the DUE crest of episode 3 belongs to the orange shirt.
 
-**Covers**: `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
+**Covers**: `tools/covers.sh` draws all covers with a student's shirt again; `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
 
 ## 2. The cast
 
