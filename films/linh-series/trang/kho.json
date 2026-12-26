@@ -22,33 +22,33 @@
   "ten": "linh-tap3-time-is-of-the-essence"
  },
  "4": {
-  "v": "4288ec6a5c3d942b47a13ea2fce0ebc6",
+  "v": "d953cdfff79f46e3c57f1a5ff7933010",
   "p": [
-   "291e951108263125c131e947f67a0bd1",
-   "2223d6daaffc230634b0686e95e56083"
+   "51731eaa886bdcb4ae6849c1c7b0ff95",
+   "6dc0355ace3dba7196c9a3bf05a04da0"
   ],
-  "mb": 48,
-  "cb": 48479295,
+  "mb": 49,
+  "cb": 48735637,
   "s": 146.8,
   "ten": "linh-tap4-consideration"
  },
  "4-1": {
-  "v": "e13700ed549b00b25a34cdcf45f435ea",
+  "v": "47c0c46805711fbf5bc9006256bae472",
   "p": [
-   "e9786b27480a8be5cc1a865806da218e"
+   "68d41a88d5de672ed1e9b24d6f6e48ac"
   ],
   "mb": 17,
-  "cb": 16928969,
+  "cb": 17038863,
   "s": 37.5,
   "ten": "linh-ngoai-truyen-invitation-to-treat"
  },
  "5-1": {
-  "v": "c7366e63ada1e3ab9474a53de012099e",
+  "v": "d064d49e8d8aca062eb3889ccfc0e2ee",
   "p": [
-   "773c1b6357fbcfe34229f0ce1ed5ad5b"
+   "690f094d86ac25d8fe673575ccdeda40"
   ],
   "mb": 10,
-  "cb": 10072753,
+  "cb": 10114274,
   "s": 37.8,
   "ten": "linh-ngoai-truyen-frustration"
  },
@@ -64,42 +64,42 @@
   "ten": "linh-tap6-jointly-and-severally"
  },
  "6-1": {
-  "v": "7f3cfb21e50d7133ed9c6959e821db49",
+  "v": "9b5bdea451d3d58f6493d389aef39e19",
   "p": [
-   "54088a07b88ae2e8f02c21dbff834b99"
+   "c9c8255581be6e4184c44f9c815547bc"
   ],
   "mb": 8,
-  "cb": 8215793,
+  "cb": 8328863,
   "s": 31.7,
   "ten": "linh-ngoai-truyen-default"
  },
  "7-1": {
-  "v": "75c8e720f0f1a11780e0706ee75554f8",
+  "v": "9b9d84c0929f1121cc2ace3fe6117c0e",
   "p": [
-   "b1cfbf0855ea56bc5b68bff7fddace25"
+   "9e65cce07d06868259df2d56b7e29d29"
   ],
   "mb": 12,
-  "cb": 12373046,
+  "cb": 12424257,
   "s": 36.2,
   "ten": "linh-ngoai-truyen-third-party"
  },
  "8-1": {
-  "v": "36f7bec3e9b8d478a05aac9c0b6c1d77",
+  "v": "7ea516450a96f6b30482c6b8f0753ed5",
   "p": [
-   "9c587a7d53e7a171b78e23f8109aa995"
+   "4e5a654e901a073bb78d289aaba8053e"
   ],
   "mb": 10,
-  "cb": 9925982,
+  "cb": 9943158,
   "s": 36.7,
   "ten": "linh-ngoai-truyen-remedy"
  },
  "9-1": {
-  "v": "8991b55cfa98b9b5c3a44fe701d7d798",
+  "v": "2088f5ada44fb030b1eff96804993337",
   "p": [
-   "514da70848c87122a8b1261594ddf929"
+   "535667f50d9dbf6aaf0283a37d8b9f63"
   ],
   "mb": 15,
-  "cb": 14769451,
+  "cb": 14904921,
   "s": 35.5,
   "ten": "linh-ngoai-truyen-fair-wear-and-tear"
  },
@@ -116,12 +116,12 @@
   "ten": "linh-tap10-grace-period"
  },
  "10-1": {
-  "v": "b494d1c8cb85ff5622e5a9f9767f9f6e",
+  "v": "9df88c80a665c8cabfbee5e5f3a9ec22",
   "p": [
-   "580e45d8b41cd81f0b5bec5e0c000477"
+   "0613b1959689a80f1971d613d33c84d4"
   ],
-  "mb": 11,
-  "cb": 11462150,
+  "mb": 12,
+  "cb": 11561612,
   "s": 33.3,
   "ten": "linh-ngoai-truyen-good-faith"
  },
