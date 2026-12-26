@@ -22,14 +22,14 @@
  {
   "id": "b1",
   "who": "ship",
-  "say": "Dạ đâu có! Là mời chị ra giá.",
-  "cap": "Dạ đâu có! | Là mời chị ra giá."
+  "say": "Dạ đâu có! Là mời chị hỏi mua, đâu phải mời uống!",
+  "cap": "Dạ đâu có! | Là mời chị hỏi mua, | đâu phải mời uống!"
  },
  {
   "id": "b2",
   "who": "ship",
-  "say": "Hàng trên kệ thường chưa phải lời đề nghị bán.",
-  "cap": "Hàng trên kệ, | thường chưa phải lời đề nghị bán."
+  "say": "Giá ghi sẵn trên kệ, nhưng thường thì quán chưa hứa bán.",
+  "cap": "Giá ghi sẵn trên kệ, | nhưng thường thì quán chưa hứa bán."
  },
  {
   "id": "b3",
