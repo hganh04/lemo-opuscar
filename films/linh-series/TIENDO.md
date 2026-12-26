@@ -9,7 +9,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 | Tập | Lỗi đã thấy và sửa | Trạng thái |
 |---|---|---|
-| 1 Execute | từ điển không tay cầm, ngón tay che chữ "quyết", vệt tô nổi lệch dòng, thẻ cuối đè phụ đề; 26/12: thêm cảnh trại vịt (`farm`, `ask`) vì người dùng thấy khó hiểu ai bấm nhận tiền, cánh vịt bấm nút nay là của chính con vịt trong khung | xong, rà bản cuối sạch |
+| 1 Execute | từ điển không tay cầm, ngón tay che chữ "quyết", vệt tô nổi lệch dòng, thẻ cuối đè phụ đề; 26/12: thêm cảnh trại vịt (`farm`, `ask`) vì người dùng thấy khó hiểu ai bấm nhận tiền, cánh vịt bấm nút nay là của chính con vịt trong khung; câu đố từng đọc "execute the agreement" hai lần, đã cắt còn một | xong, rà bản cuối sạch |
 | 2 Without prejudice | đơn đòi bồi thường không tay giữ, tay đè lên chữ trên khiên, ngón tay rời đánh móng đỏ, tay cầm ly không có cánh tay, thẻ cuối đè phụ đề | xong, rà bản cuối sạch |
 | 3 Time is of the essence | thẻ cuối đè phụ đề; tay chân đã dựng bằng rig 3 | xong, rà bản cuối sạch |
 | 4 Consideration | bàn tay cầm hạt tiêu, hai cánh tay trao đổi, tay người ngoài hành tinh, bàn tay cầm điện thoại, mảng đen sau lâu đài; người chuyển động 24 hình/giây | xong, rà bản cuối sạch |

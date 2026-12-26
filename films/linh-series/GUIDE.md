@@ -55,7 +55,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 
 Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 3 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
 
-**English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`).
+**English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`). Then run `tools/twice.py <film dir>`: two readings less than .2 s apart come through as one, and episode 1 said "execute the agreement" twice; a speech recogniser does not notice.
 
 **The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`.
 
