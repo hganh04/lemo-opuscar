@@ -4,7 +4,7 @@ H = pathlib.Path(__file__).parent; s = (H/"goc.html").read_text("utf-8"); K = js
 def rep(a, b, n=1):
     global s
     assert s.count(a) == n, (s.count(a), a[:90]); s = s.replace(a, b)
-rep("<title>Mô tả Linh đi thực tập</title>", "<title>Linh đi thực tập</title>")
+rep("<title>Mô tả Linh đi thực tập</title>", "<title>Linh đi thực tập: áo Khoa Luật</title>")
 s = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 14 tập và 7 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">', s, count=1)
 rep(".top a{color:#fff;font-weight:600;padding:10px 0;justify-self:start}", """.top a{color:#fff;font-weight:600;padding:10px 0}
 .nav{display:flex;flex-wrap:wrap;gap:4px 22px}
@@ -60,7 +60,7 @@ rep('<section class="band" style="padding-top:0"><div class="in">\n  <h2>Khi b�
 s = re.sub(r"    <li><strong>Tập 1, 2 và 3 dùng bản dựng lại</strong>.*?</li>\n", "", s); s = re.sub(r"    <li><strong>Tập 8 dùng bản mới nhất</strong>.*?</li>\n", "", s)
 rep("Người theo dõi", "Người theo dõi"); rep("tải phim cùng ảnh bìa về máy", "tải phim cùng ảnh bìa từ trang này về máy")
 # notes of the timetable that pointed at one version or another
-for a, b in [("'Mở màn. Dùng bản dựng lại, dài 2 phút 27.'", "'Mở màn.'"), ("'Dùng bản dựng lại. Chờ trường trả lời thư. Chưa có thì", "'Chờ trường trả lời thư. Chưa có thì"), ("'Dùng bản đã sửa tay và ống hút.'", "''"), ("'Dùng bản kết bằng con mèo.'", "'Phim kết bằng con mèo.'"), ("đúng ngày trong phim. Dùng bản mở đầu bằng hai ly trà, dài 2 phút 49.'", "đúng ngày trong phim. Phim dài 2 phút 49.'")]: rep(a, b)
+for a, b in [("'Mở màn. Dùng bản dựng lại, dài 2 phút 27.'", "'Mở màn.'"), ("'Dùng bản đã sửa tay và ống hút.'", "''"), ("'Dùng bản kết bằng con mèo.'", "'Phim kết bằng con mèo.'"), ("đúng ngày trong phim. Dùng bản mở đầu bằng hai ly trà, dài 2 phút 49.'", "đúng ngày trong phim. Phim dài 2 phút 49.'")]: rep(a, b)
 s = s.replace("'Dùng bản dựng lại.'", "''")
 # the store
 rep("const ma=n=>String(n).replace('.','-'); // 4.1 thành tap-4-1", "const ma=n=>String(n).replace('.','-'); // 4.1 thành tap-4-1\n// Kho phim: v xem thử, p các phần của phim gốc (ghép lại khi tải), cb số byte, mb cỡ phim, s số giây\nconst KHO=" + json.dumps(K, ensure_ascii=False, separators=(",", ":")).replace("},", "},\n") + ";\nconst O=id=>'/_blob/'+id, phut=x=>Math.floor(x/60)+':'+String(Math.round(x%60)).padStart(2,'0');\nlet DB=null,TAI=null;const DADANG={};let dangtai=false;")
