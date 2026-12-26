@@ -13,4 +13,4 @@ Các trang luật Việt Nam không mở trực tiếp được từ máy dựng
 | Ông Táo cưỡi cá chép lên chầu trời ngày 23 tháng Chạp, về lại đêm giao thừa | Tín ngưỡng phổ biến | Nên chiều 29 ông vẫn còn ở trên trời |
 
 Đáp án câu hỏi giữa phim: C. Báo ngay, xin hoãn.
-Phim không nêu tên địa phương nào. "Golden parachute" là câu hỏi cho mùa sau, chưa giải thích ở đây.
+Phim không nêu tên địa phương nào. "Golden parachute" là câu hỏi cho tập 11, chưa giải thích ở đây.
