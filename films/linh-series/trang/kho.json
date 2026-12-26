@@ -95,6 +95,17 @@
   "s": 31.7,
   "ten": "linh-ngoai-truyen-default"
  },
+ "7": {
+  "v": "df1c6207aab3adf734931e773bfb7f61",
+  "p": [
+   "88dc825ea797a145f6651c4e8b810bb0",
+   "f62fb552f7f74fe334b865d002d6f916"
+  ],
+  "mb": 51,
+  "cb": 50983054,
+  "s": 127.9,
+  "ten": "linh-tap7-power-of-attorney"
+ },
  "7-1": {
   "v": "9b9d84c0929f1121cc2ace3fe6117c0e",
   "p": [
@@ -104,6 +115,17 @@
   "cb": 12424257,
   "s": 36.2,
   "ten": "linh-ngoai-truyen-third-party"
+ },
+ "8": {
+  "v": "eee490e28387d80780eb2259793695dd",
+  "p": [
+   "496eab59f256f723e4c5ccb2712fc5d2",
+   "06a4e9cb945541f9518cd858a17772bd"
+  ],
+  "mb": 56,
+  "cb": 56410271,
+  "s": 153.4,
+  "ten": "linh-tap8-liquidated-damages"
  },
  "8-1": {
   "v": "7ea516450a96f6b30482c6b8f0753ed5",
