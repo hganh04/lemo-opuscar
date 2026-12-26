@@ -1,7 +1,12 @@
-# The owner's page: films, covers and texts in one place
+# The owner's page
 
-`index.html` is the private claude.ai page "Linh đi thực tập". `goc.html` is the page as it was with the texts only, `kho.json` the uploaded files, `ghep.py` puts them together.
+`index.html` is a private claude.ai page with the films, covers, texts and posting plan. `goc.html` holds the texts, `kho.json` the uploaded files, `ghep.py` puts them together.
 
-A new or repaired film: `tools/publish.sh <film dir> <name>` makes the file to upload (CRF 22, −14 LUFS) and a light one to watch; files over 31 MiB are cut into parts, which the page joins again when the owner presses "Tải phim gốc". The upload tool takes files from the project folder only: `WEB=films/<film>/out/web`. Upload the parts, the light one, the cover and a 300 px cover as assets of the page, save the list of assets as JSON, run `kho.py <list.json>` (writes `kho.json`, refuses a file that is not among the uploads), `bia.sh` and `python3 ghep.py`, publish `index.html`. New texts go into the arrays `E` and `LICH` in `goc.html`.
+There are **two pages**:
 
-The page may hold 1 GiB of assets and uses 1.058 of 1.074 GB with episode 14 (26 December 2026): episode 15 needs room made first. Replacing a film: upload the new files, point its `KHO` line at them (`edit_version`, after reading the live page: several sessions edit it), and only then delete the old files. Without room for both, delete the old light one first.
+- "Linh đi thực tập: áo Khoa Luật" (slug `53aca654-bd7a-4ddc-b2b0-c01d7c6e834e`): the films with the faculty's shirt. The files in this folder belong to it.
+- "Linh đi thực tập" (slug `3c93956a-1f3d-4265-b470-307b396162c8`): the films in the university's shirt, kept as they were. Its files: commit d29ee25 on claude/youthful-dirac-i2aczm. Four short films there (Default, Frustration, Remedy, Good faith) already show the faculty's shirt in an earlier print. Do not publish this folder's `index.html` there: its ids belong to the other page.
+
+New or repaired films: `tools/sound.sh <film>` when the words changed, then `WEB=<folder> tools/queue.sh <film> …` (picture and files; it skips a film whose `out/video.mp4` exists). Files over 31 MiB are cut into parts, which the page joins again when the owner presses "Tải phim gốc". The upload tool takes files from the project folder only (`films/linh-series/web/`, ignored by git), 64 MiB a call. Then `tools/thay.py <key> <name> <light id> <part id …>` writes `kho.json`, builds `index.html` and prints the ids nothing uses any more: publish `index.html` first, delete those after. Covers: `tools/covers.sh`, then publish `bia/` and `nho/`. New texts go into the arrays `E` and `LICH` in `goc.html`. `kho.py` rebuilds `kho.json` from a list of assets.
+
+A page may hold 1 GiB of assets; one page holds the 21 films once (1.06 GB), so a film is replaced one at a time, and episode 15 needs room made first.
