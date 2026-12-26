@@ -1,6 +1,6 @@
 # TREATMENT · Linh đi thực tập, tập 14: Cooling-off period (Vì sao Yên thành ma)
 
-Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 3 phút 46.
+Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 3 phút 47.
 Nối tập 13 bằng một câu ("Cooling-off period là… chiến tranh lạnh ạ?") và một vật: hộp quà hình tim không ghi tên.
 Yêu cầu của người dùng: quá khứ của Yên, lý do Yên phải trở thành ma, thật kịch tính.
 
@@ -33,7 +33,7 @@ A girl sells a bicycle to pay a boy's school fee, he calls her greedy, and both 
 - The ride they never had. Above: an old man, and a white shape one can hardly see. Below, in the wet street: two people of twenty. "Ngủ yên nha, Yên."
 - Linh and Khoa, at the same moment: "Linh rút lại!" "Khoa rút lại!" She knew all along: the lid had milk tea on it.
 - To us: "Có câu nào bạn muốn rút lại không? Nhắn đi. Còn trong hạn đó."
-- Button: the present is a milk-tea voucher, valid until midnight; it is 00:01. Next: "Skeleton argument là… cãi lộn với bộ xương ạ?" The empty bicycle rings once.
+- Button: the present is a milk-tea voucher, valid until midnight; it is 00:01. Next: "Skeleton argument là… cãi lộn với bộ xương ạ?" The empty bicycle rings by itself; in the puddle under it somebody waves; the duck swims in: CÒN TRONG HẠN.
 
 Theme: silence also has a deadline.
 

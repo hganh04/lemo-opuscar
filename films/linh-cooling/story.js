@@ -41,5 +41,5 @@ export const PLAN = [
   ['send', 'msg', { pre: .4, vo: ['p1'], post: .8 }],
   ['box', 'night', { pre: .45, vo: ['r1', 'r2'], at: { r2: .15 }, post: .55 }],
   ['skel', 'night', { pre: .4, vo: ['s1'], post: .6 }],
-  ['end', 'night', { pre: .3, vo: ['s2'], post: 3.4 }],
+  ['end', 'night', { pre: .3, vo: ['s2'], post: 4.7 }],
 ];

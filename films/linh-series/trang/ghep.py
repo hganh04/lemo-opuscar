@@ -30,7 +30,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 @media(max-width:660px){.phim{grid-template-columns:minmax(0,1fr)}.xem{max-width:330px;width:100%;margin:auto}}""")
 i = s.index('  <h1>Mô tả cho “Linh đi thực tập”</h1>'); j = s.index('</div></header>', i)
 s = s[:i] + """  <h1>Linh đi thực tập</h1>
-  <p>Đủ 13 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng. Tập 14 có ảnh bìa và lời đăng ở đây, còn phim thì lấy trong đoạn chat của tập 14 vì trang đã gần đầy.</p>
+  <p>Đủ 14 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
   <nav class="nav"><a href="#lich">Lịch đăng</a><a href="#thu-xin-phep">Thư xin phép trường</a><a href="#khi-dang">Khi bấm đăng</a></nav>
   <div class="eps" id="eps" role="group" aria-label="Chọn tập"></div>
 """ + s[j:]

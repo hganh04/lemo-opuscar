@@ -53,6 +53,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 8 | TRỄ LÀ PHẠT | Remedy | KÊ ĐƠN: QUẠC |
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
+| 14 | CÒN TRONG HẠN (swims: `swim`) | | |
 
 Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 4 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
 
