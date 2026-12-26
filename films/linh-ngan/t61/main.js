@@ -5,6 +5,7 @@ import { roofTop } from '../engine/sets6.js'; import { phone } from '../engine/s
 await boot(PLAN); const D = {}, SKY = ['#5a4fb0', '#a45fb8', '#f07fa0', '#ffab7a', '#ffd98f'], roof = (t, items, o = {}) => roofTop(t, { sky: SKY, moon: null, lights: 0, sun: [300, 640], items, ...o }), DUSK = { mul: '#ffc8a8', mulA: .22 };
 // factory settings: arms out, no colour, no thoughts
 import { fingerAt } from '../engine/chars.js';
+import { wardrobe } from '../engine/uniform.js'; wardrobe({ linh: 'cam', khoa: 'luat', minh: 'luat' });
 const TP = { armL: { h: [-150, 6], pose: 'open', ang: PI }, armR: { h: [150, 6], pose: 'open', ang: 0 }, mute: true, still: true, noBlink: true, noGest: true, brow: 0, look: [0, 0], pupil: 4, mouth: { sm: 0, w: .8 }, lid: 0 };
 const grey = (fn, k = 1) => F.sheet(fn, { after: L => { L.globalCompositeOperation = 'copy'; L.filter = `grayscale(${k}) brightness(${1 - .04 * k})`; L.drawImage(L.canvas, 0, 0); L.filter = 'none'; L.globalCompositeOperation = 'source-over'; } });
 const plinth = (x, z, t) => ({ x, z: z - .02, dy: 0, bias: .3, draw: () => { const P = []; for (let i = 0; i < 28; i++) { const a = i / 28 * TAU; P.push([x + Math.cos(a) * .62, .012, z + Math.sin(a) * .5]); } face(P, '#3b4365', { lw: 7 }); for (let i = -2; i <= 2; i++) { seg3([x + i * .2, .02, z - .4], [x + i * .2, .02, z + .4], '#7af0a0', 3.5); seg3([x - .5, .02, z + i * .16], [x + .5, .02, z + i * .16], '#7af0a0', 3.5); } } });

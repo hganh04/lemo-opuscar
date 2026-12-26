@@ -28,6 +28,8 @@
 
 **Milk tea**: `armR: CUP({ level })` in front of the chest, `SIP({ level })` with the straw between the lips. Go from one to the other inside `act()` and the arm travels. Never draw a cup in a hand by yourself.
 
+**A full stomach**: `belly: 1` (0 … 1). The shirt itself swells, with its own shade and a hem gathered at the hips; from the side it swells forwards. Never lay a round shape over the shirt. Two hands on it: `armL: { h: [6, 84], pose: 'relax', front: true }`, `armR: { h: [-6, 84], … }`. Keep it on in every shot until the story has moved on.
+
 **Faces**: the outline is still, only the features travel. The mouth has four shapes chosen from the voice. `mouth: { sm, o, w, skew }`, `loud` for a wide mouth. A true profile (nose, lips at the edge, chin) is drawn by hand for a close-up: see `profile()` in `sets8.js`.
 
 **Timing**: bodies move on ones (`q` in `act.js` is 1/24 s), lips and the boil on twos (`q12`). Somebody who turns round passes through the front: move `dir` with an ease over .3 s, never switch it.

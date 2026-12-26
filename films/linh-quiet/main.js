@@ -4,6 +4,7 @@ import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/cor
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as A from './engine/sets9.js';
 import { person, milktea, hand, bigArm, fingerAt, prone, eye, C } from './engine/chars.js'; import { headOnly, SAU, MA, YEN, YEN96, wig } from './engine/cast9.js'; import { act, walkP, runP, land, shiver } from './engine/act.js';
 import * as K from './engine/core.js'; import { PLAN } from './story.js';
+import { wardrobe } from './engine/uniform.js'; wardrobe({ linh: 'luat', khoa: 'luat', minh: 'cam' });
 const { W, H, INK, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha } = Tn;
 const { X, q, vo, vEnd, inV, popS, fig, shoot, rail, glide, hitShake, card, BG, BA, VT, CUP, SIP } = K, { SH } = X, { P3, putFn, actor } = R, PI = Math.PI;
 Tn.init(document.getElementById('c')); await K.load(PLAN);

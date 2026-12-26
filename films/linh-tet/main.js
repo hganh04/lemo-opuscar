@@ -4,6 +4,7 @@ import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/cor
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as Z from './engine/sets5.js'; import * as A from './engine/cast10.js'; import * as Y from './engine/sets10.js'; import { onto, lay } from './engine/sets7.js'; import { star4 } from './engine/worlds.js';
 import { person, milktea, hand, bigArm, sleevedArm, C, sweat, VY } from './engine/chars.js'; import { act, walkP, runP, shiver } from './engine/act.js';
 import * as K from './engine/core.js'; import { PLAN } from './story.js';
+import { wardrobe } from './engine/uniform.js'; wardrobe({ khoa: 'cam', minh: 'luat' });
 const { W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha } = Tn;
 const { X, q, vo, vEnd, inV, popS, fig, shoot, rail, glide, orbit, vertigo, hitShake, card, BG, BA, VT, CUP, SIP } = K, { SH } = X, { P3, put, putFn, actor, sorted } = R, PI = Math.PI;
 Tn.init(document.getElementById('c')); await K.load(PLAN); Object.assign(K.WHO, { vy: ['LUẬT SƯ VY', '#b5162f'], ship: ['ANH SHIPPER', '#e0432f'], me: ['MẸ', '#8a5fb0'], ba: ['BA', '#4f7088'], tao: ['ÔNG TÁO', '#8e1a1f'], troi: ['ÔNG TRỜI', '#c98c1e'] });

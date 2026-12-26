@@ -1,6 +1,6 @@
 """kho.py <assets.json>: kho.json for the page from the list of uploaded assets (sha256 -> id) and the files in /tmp/linh-work/web. Every file must be among the uploads"""
 import hashlib, json, subprocess, sys; from pathlib import Path
-W = Path("/tmp/linh-work/web"); H = Path(__file__).parent; F = H.parents[1]
+import os; W = Path(os.environ.get("WEB", "/tmp/linh-work/web")); H = Path(__file__).parent; F = H.parents[1]
 A = {}; [A.__setitem__(a["sha256"], a["opaque_id"]) for a in json.loads(Path(sys.argv[1]).read_text())["assets"]]
 L = "1:linh-dau/t1 2:linh-dau/t2 3:linh-dau/t3 4:linh-dau/t4 4-1:linh-ngan/t41 5:linh-act-of-god 5-1:linh-ngan/t51 6:linh-jointly 6-1:linh-ngan/t61 7:linh-attorney 7-1:linh-ngan/t71 8:linh-liquidated 8-1:linh-ngan/t81 9:linh-quiet 9-1:linh-ngan/t91 10:linh-tet 10-1:linh-ngan/t101 11:linh-parachute 12:linh-blindtrust 13:linh-silent 14:linh-cooling"
 K, used = {}, set()

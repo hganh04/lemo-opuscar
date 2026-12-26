@@ -35,4 +35,20 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 **Còn để bạn quyết**: các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.
 
-**Áo Khoa Luật, bản thử ở tập 4 (26/12, người dùng yêu cầu, "đây chỉ là thử nghiệm").** Áo trắng viền xanh, chữ ngực trái, huy hiệu sau lưng, vẽ theo ảnh mẫu trong `engine/uniform.js`; bật bằng `ao=luat`, mặc định vẫn là áo tay cam. Cảnh lau bảng (`wipe`) mở đầu sát lưng áo khi mặc áo mới. Thoại, nhạc, độ dài không đổi. Phim trên trang chưa thay.
+**Áo Khoa Luật ở mọi tập (26/12, người dùng yêu cầu).** Tập nào cũng có người mặc áo Khoa, xen với áo trường tùy cảnh; bảng phân áo là dòng `wardrobe(...)` đầu `main.js` của từng phim, cách làm ở mục "The shirts" trong `GUIDE.md`. Bản thử đầu ở tập 4 bị chê logo ngực áo "cứng cứng": chữ nay là nét vẽ cong theo ngực, rung cùng nét, kéo theo tay, có nếp vải. Thoại, nhạc, độ dài không đổi (events.json giống hệt). Riêng tập 4, cảnh lau bảng mở đầu sát huy hiệu sau lưng.
+
+| Tập | Ai mặc áo Khoa | Ai mặc áo trường |
+|---|---|---|
+| 1, 2 | Linh (thẻ thực tập đeo lệch sang bên kia) | |
+| 3 | Linh ở xưởng, bãi biển, lớp; Khoa ở bệnh viện và lớp | Khoa, Minh ở xưởng và bãi biển; Linh ở bệnh viện (có logo DUE) |
+| 4, 5 | Linh, Khoa, nửa lớp | Minh, nửa lớp |
+| 6 | Khoa; Minh từ hôm sau; Linh ở sân | Linh từ hôm sau; Minh ở sân |
+| 7 | Linh, Khoa, nửa lớp | Linh ở trạm xe buýt và lúc bị giật dây, Minh, cô Vy mười năm trước |
+| 8 | Linh, Khoa | |
+| 9 | Linh, Khoa | Minh |
+| 10 | Minh | Khoa |
+| 11 | Linh trên trời (kéo cắt dù, tấm dù mười lăm năm) | |
+| 12 | Linh lúc giải nghĩa, Khoa ở cảnh gọi điện | Minh ở cảnh gọi điện |
+| 13 | Khoa ở quầy trà sữa, sáu học trò trong 31 em | sáu học trò |
+| 14 | Linh, Khoa ở quán | |
+| Ngoại truyện | Invitation to treat, Third party, Remedy, Fair wear and tear: Linh (và Khoa); Frustration: Khoa, nửa lớp; Default: Khoa, Minh; Good faith: Khoa | Frustration, Default: Linh; Good faith: Minh |

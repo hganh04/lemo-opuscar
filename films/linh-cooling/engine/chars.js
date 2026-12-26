@@ -2,6 +2,7 @@
 // Local coordinates: origin at the feet, y down. `turn` says where the head looks, `body` where chest, knees and feet point. See RIG.md.
 import { clamp, lerp, hash, ss, TAU } from '/core/lib.js';
 import { INK, g, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, S, st, flat, sp, group } from './toon.js';
+import { shirtOf } from './uniform.js';
 
 export const C = {
   skinL: '#ffd2ac', skinLs: '#eeae84', skinK: '#e9b183', skinKs: '#c98a5c', skinT: '#efc096', skinTs: '#cf9468',
@@ -66,10 +67,10 @@ export function bigArm(from, x, y, ang, r, col, pose, lw = 11, flip = 1, w0 = 1.
   hand(x, y, ang, r, col, pose, lw, flip, { ink: () => shape(q, { fill: col, lw: lw * 1.7, boil: .4 }), paint: () => fillOnly(q, col, { boil: .4 }) });
 }
 // the same arm in a long sleeve that ends at `k` of the way to the wrist
-export function sleevedArm(from, x, y, ang, r, col, pose, slv, { lw = 11, flip = 1, w0 = 2.3, w1 = .98, k = .62, slvS, cuff } = {}) {
+export function sleevedArm(from, x, y, ang, r, col, pose, slv, { lw = 11, flip = 1, w0 = 2.3, w1 = .98, k = .62, slvS, cuff, stripe } = {}) {
   bigArm(from, x, y, ang, r, col, pose, lw, flip, w0 * .8, w1); const wr = [x - Math.cos(ang) * r * .82, y - Math.sin(ang) * r * .82], e = [lerp(from[0], wr[0], k), lerp(from[1], wr[1], k)], d = Math.atan2(e[1] - from[1], e[0] - from[0]), we = lerp(w0, w1, k) * r * 1.24;
   const a = Math.cos(d), b = Math.sin(d), p = (P, s, w) => [P[0] + a * s - b * w, P[1] + b * s + a * w], w9 = w0 * r * 1.1; shape([p(from, 0, -w9 / 2), p(e, 0, -we / 2), p(e, 0, we / 2), p(from, 0, w9 / 2)], { fill: slv, lw, boil: .4, shade: () => { if (slvS) flat([p(from, 0, w9 * .16), p(e, 0, we * .16), p(e, 0, we), p(from, 0, w9)], slvS); } });
-  if (cuff) shape([p(e, -r * .26, -we * .53), p(e, 0, -we * .53), p(e, 0, we * .53), p(e, -r * .26, we * .53)], { fill: cuff, lw, boil: .4 });
+  if (cuff) shape([p(e, -r * (stripe ? .5 : .26), -we * .53), p(e, 0, -we * .53), p(e, 0, we * .53), p(e, -r * (stripe ? .5 : .26), we * .53)], { fill: cuff, lw, boil: .4, shade: () => stripe && flat([p(e, -r * .36, -we), p(e, -r * .17, -we), p(e, -r * .17, we), p(e, -r * .36, we)], stripe) });
 }
 // a hand round a big telephone (or a card, a tablet): called twice. The first time the palm and the fore-arm, before the thing is drawn; the second time what lies over its edges: four finger ends on one side, the thumb on the other.
 // In the space of the thing: w, h half its size; side −1: the thumb on the left (a left hand seen from the palm); y where the fingers are; from: where the arm comes from
@@ -96,7 +97,7 @@ export function fingerAt(from, tx, ty, r, col, { lw = 11, flip, nail, w0 = 1.75,
   if (nail) { push(); translate(tx, ty); rotate(ang); shape(sp([[-.02 * r, 0], [-.12 * r, -.17 * r], [-.46 * r, -.18 * r], [-.52 * r, 0], [-.46 * r, .18 * r], [-.12 * r, .17 * r]]), { fill: nail, lw: lw * .6, boil: .3 }); pop(); }
 }
 // somebody flat on the floor who looks at us, chin on both hands: x, y the middle of the face. All in one: shirt, sleeves, fore-arms, hands, then the head
-export function prone(P, x, y, s = 1, { shirt = C.polo, shirtS = C.poloS, sleeve = C.orange, cuff = C.green, collar = C.blue, a = 0 } = {}) {
+export function prone(P, x, y, s = 1, { shirt = shirtOf(P).shirt, shirtS = shirtOf(P).shirtS, sleeve = shirtOf(P).sleeve, cuff = shirtOf(P).cuff, collar = shirtOf(P).collar, a = 0 } = {}) {
   const [skin, skinS] = P.skinCol ?? SKIN[P.who], amp0 = S.amp; S.amp = amp0 * .5; push(); translate(x, y); scale(s);
   shape(sp([[-96, 214], [-104, 150], [-70, 92], [0, 74], [70, 92], [104, 150], [96, 214], [0, 226]]), { fill: shirt, shade: () => flat(sp([[-130, 230], [-120, 70], [-52, 80], [-58, 230]]), shirtS) });
   shape(sp([[-46, 96], [0, 128], [46, 96], [40, 82], [0, 100], [-40, 82]]), { fill: collar, lw: 5 });
@@ -372,7 +373,7 @@ export const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
 const inside = (p, Q) => { let c = false; for (let i = 0, j = Q.length - 1; i < Q.length; j = i++) if ((Q[i][1] > p[1]) !== (Q[j][1] > p[1]) && p[0] < (Q[j][0] - Q[i][0]) * (p[1] - Q[i][1]) / (Q[j][1] - Q[i][1]) + Q[i][0]) c = !c; return c; };
 const mix2 = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k)];
 export function person(P) {
-  const who = P.who, D = P.dim ? { ...DIM[who], ...P.dim } : DIM[who], [skin, skinS] = P.skinCol ?? SKIN[who], isT = who === 'thay', f = P.face ?? 1, v = viewOf(P), amp0 = S.amp;
+  const who = P.who, D = P.dim ? { ...DIM[who], ...P.dim } : DIM[who], [skin, skinS] = P.skinCol ?? SKIN[who], isT = who === 'thay', f = P.face ?? 1, v = viewOf(P), amp0 = S.amp, U = shirtOf(P);
   if (P.gait) { const G = gaitOf(P, v, D, isT); P = { ...P, gL: G.L, gR: G.R, armL: P.armL && !P.armL.auto ? P.armL : G.armL, armR: P.armR && !P.armR.auto ? P.armR : G.armR, lean: (P.lean || 0) + G.lean, headTilt: (P.headTilt || 0) + G.headTilt }; }
   S.amp = amp0 * .5;   // people keep a calmer line than the scenery: a face must not wobble
   push(); translate(P.x, P.y + (P.bob || 0)); if (P.rot) rotate(P.rot); scale((P.s ?? 1) * f, (P.s ?? 1) * (P.sq ?? 1));
@@ -397,8 +398,12 @@ export function person(P) {
   const headAt = [5 + (P.headX || 0), shY - D.neck * D.head + (P.headDy || 0)], hr = P.headTilt ?? 0, hsc = D.head * (P.headS ?? 1), mo = (MOUTH[who] ?? MOUTH.extra)(P), mouthAt = [headAt[0] + (mo[0] * Math.cos(hr) - mo[1] * Math.sin(hr)) * hsc, headAt[1] + (mo[0] * Math.sin(hr) + mo[1] * Math.cos(hr)) * hsc];
   // short sleeve: orange with a green cuff for the students, cream for thầy. It is sewn to the shirt: over the shirt only a thin seam closes it, the heavy line is kept for the outside of the arm
   const sleeve = (sh, E, over) => {
-    const dx = E[0] - sh[0], dy = E[1] - sh[1], l = Math.hypot(dx, dy) || 1, ux = dx / l, uy = dy / l, n = Math.max(32, Math.min(l * .66, D.a1 * .5)), m = [sh[0] + ux * n, sh[1] + uy * n], k2 = 1 - 11 / n, m2 = [sh[0] + ux * n * k2, sh[1] + uy * n * k2], base = P.sleeve ?? (isT ? C.shirtT : C.orange), cf = P.sleeve ? P.cuff ?? '#fff' : isT ? C.shirtTs : C.green, b0 = 25, b1 = 20.5, a0 = Math.atan2(uy, ux) + Math.PI / 2, cap = arc(sh[0], sh[1], b0, b0, a0, a0 + Math.PI, 18), c1 = [m[0] + uy * b1, m[1] - ux * b1], c2 = [m[0] - uy * b1, m[1] + ux * b1];
-    shape([...cap, c1, c2], { fill: base, boil: .4, stroke: !over, shade: () => flat([[m2[0] + uy * 60, m2[1] - ux * 60], [m2[0] - uy * 60, m2[1] + ux * 60], [m[0] - uy * 60 + ux * 30, m[1] + ux * 60 + uy * 30], [m[0] + uy * 60 + ux * 30, m[1] - ux * 60 + uy * 30]], cf) });
+    const dx = E[0] - sh[0], dy = E[1] - sh[1], l = Math.hypot(dx, dy) || 1, ux = dx / l, uy = dy / l, n = Math.max(32, Math.min(l * .66, D.a1 * .5)), m = [sh[0] + ux * n, sh[1] + uy * n], own = !P.sleeve && !isT, base = P.sleeve ?? (isT ? C.shirtT : U.sleeve), cf = P.sleeve ? P.cuff ?? '#fff' : isT ? C.shirtTs : U.cuff, b0 = 25, b1 = 20.5, a0 = Math.atan2(uy, ux) + Math.PI / 2, cap = arc(sh[0], sh[1], b0, b0, a0, a0 + Math.PI, 18), c1 = [m[0] + uy * b1, m[1] - ux * b1], c2 = [m[0] - uy * b1, m[1] + ux * b1];
+    // across(a, b): a band across the sleeve, from a to b units before its hem
+    const across = (a, b, col) => flat([[-a, 60], [-a, -60], [-b, -60], [-b, 60]].map(([p, w]) => [m[0] + ux * p + uy * w, m[1] + uy * p - ux * w]), col);
+    shape([...cap, c1, c2], { fill: base, boil: .4, stroke: !over, shade: () => {
+      if (own && U.sleeveS) { const s = uy * .78 + ux * .62 < 0 ? -1 : 1, p = (u, w) => [sh[0] + ux * u - uy * w * s, sh[1] + uy * u + ux * w * s]; flat([p(-40, 9), p(n + 20, 7), p(n + 20, 60), p(-40, 60)], U.sleeveS); }
+      else across(11, -30, cf); if (own && U.stripe) across(13.5, 7.5, U.stripe); } });
     if (!over) return; const inn = p => inside(p, tor), i0 = cap.findIndex(inn); let i1 = -1; cap.forEach((p, i) => { if (inn(p)) i1 = i; });
     if (i0 < 0) { stroke([...cap, c1, c2, cap[0]], S.lw, { boil: .4 }); return; }
     stroke([...cap.slice(i1), c1, c2, ...cap.slice(0, i0 + 1)], S.lw, { boil: .4 }); stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
@@ -457,9 +462,9 @@ export function person(P) {
   } else {
     // the shade of a round belly runs down the dark side and on under it, thinner and thinner; the hem below it lies in its shadow
     const o = bs(sd), n = bs(-sd), shadeB = c => flat(sp([[sd * (w + 24), shY - 20], [sd * w * .56, shY], [sd * w * .6, shY + D.tor * .36], [sd * o * .74, by - 8], [sd * o * .62, by + 24], [sd * o * .2, hipY - 4], [-sd * n * .4, hipY - 5], [-sd * n * .8, by + 26], [-sd * (n + 8), by + 14], [-sd * n * .9, hipY + 60], [sd * o * .9, hipY + 60], [sd * (o + 30), by]]), c);
-    shape(tor, { fill: P.tunic ?? C.polo, shade: () => (bl ? shadeB : shadeT)(P.tunicS ?? C.poloS) });
+    shape(tor, { fill: P.tunic ?? U.shirt, shade: () => { (bl ? shadeB : shadeT)(P.tunicS ?? U.shirtS); if (P.tunic) return; if (P.back) U.back?.(P, D); else U.chest?.(P, D, bx, v); } });
     if (bl) st(sp([[-(hw + 3), hipY + 7], [-hw * .6, hipY + 15], [2, hipY + 18], [hw * .6, hipY + 15], [hw + 3, hipY + 7]], false), INK, 4);   // where the belly ends and the hem begins
-    if (!P.tunic && !P.back) { push(); translate(bx, 0); shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); pop(); if (P.stain) { shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); } }
+    if (!P.tunic && !P.back) { push(); translate(bx, 0); if (U.placket) U.placket(shY); else { shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); } pop(); if (P.stain) { shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); } }
   }
   if (P.emblem) P.emblem(P, D);
   // neck
@@ -467,8 +472,9 @@ export function person(P) {
   if (P.back && P.tunic && !P.collar && !P.cape) shape(rr(-32, shY - 14, 68, 26, 10), { fill: P.collarB ?? P.tunic, lw: 5 });
   if (!P.tunic || P.collar) {
     if (isT) { if (!P.back) { shape([[-32, shY - 8], [-4, shY + 6], [-16, shY + 26], [-38, shY + 8]], { fill: C.shirtT, lw: 5 }); shape([[38, shY - 8], [12, shY + 6], [24, shY + 26], [44, shY + 8]], { fill: C.shirtT, lw: 5 }); } else shape(rr(-34, shY - 12, 72, 22, 8), { fill: C.shirtT, lw: 5 }); }
-    else if (P.back) shape(rr(-36, shY - 12, 74, 26, 9), { fill: C.blue, lw: 5 });
-    else { shape([[-34, shY - 12], [0, shY + 10], [-14, shY + 36], [-46, shY + 10]], { fill: C.blue, lw: 5 }); shape([[40, shY - 12], [8, shY + 10], [22, shY + 36], [52, shY + 10]], { fill: C.blue, lw: 5 }); }
+    else if (P.back) shape(rr(-36, shY - 12, 74, 26, 9), { fill: U.collar, lw: 5, shade: () => U.stripe && flat(rect(-60, shY + 2, 120, 5.5), U.stripe) });
+    else for (const [a, b, c, d] of [[-34, 0, -14, -46], [40, 8, 22, 52]]) shape([[a, shY - 12], [b, shY + 10], [c, shY + 36], [d, shY + 10]], { fill: U.collar, lw: 5, shade: () => {   // the line runs beside the outer edge of the flap
+      if (!U.stripe) return; const x = c - d, l = Math.hypot(x, 26), n = [26 / l * Math.sign(x), -Math.abs(x) / l], e = (u, w) => [lerp(d, c, u) + n[0] * w, shY + lerp(10, 36, u) + n[1] * w]; flat([e(-.5, 5), e(1.5, 5), e(1.5, 10.5), e(-.5, 10.5)], U.stripe); } });
   }
   // arms raised past the chin go up beside the head, not across the face (say front: true for a hand that must cover it)
   const high = sx => { const a = sx < 0 ? armB : armF; return !a.front && !a.cup && a.h[1] * (isT ? 1.25 : 1) < -112; };

@@ -1,7 +1,7 @@
 // core.js — what every episode shares: voices to mouths, figures that live, cameras on rails, captions word by word, titles, the frame itself
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, track, TAU } from '/core/lib.js';
 import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js';
-import { person } from './chars.js'; import { act, q, q12, mixP, EASE } from './act.js';
+import { person } from './chars.js'; import { nowIn } from './uniform.js'; import { act, q, q12, mixP, EASE } from './act.js';
 const { W, H, INK, push, pop, translate, rotate, scale, reset, shape, fillOnly, text, rr, st, sp } = Tn;
 export { q };
 export const BG = z => `400 ${z}px Bungee`, BA = z => `800 ${z}px "Baloo 2"`, VT = z => `400 ${z}px VT323`;
@@ -31,7 +31,7 @@ export function talk(who, t) {
       const v = L ? av(L.o, 1) : .5 + .5 * Math.sin(tq * 21), o = v < .13 ? 0 : v < .4 ? .3 : v < .72 ? .62 : 1, b = L ? av(L.b, 3) : .5; return { on: true, id, o, w: (b > .4 ? 1.1 : .86) - (o === 1 ? .06 : 0), t0, k: ss(clamp(Math.min((tq - t0) / .25, (t0 + D - tq) / .25))) }; } }
   return { on: false, o: 0, w: 1, k: 0 };
 }
-const SEED = { linh: 3, khoa: 17, minh: 26, thay: 9, ship: 33, extra: 5, sau: 12, yen: 21, vy: 8, ma: 7, young: 14 }, BL = { linh: 34, khoa: 41, minh: 37, thay: 46, ship: 39 };
+const SEED = { linh: 3, khoa: 17, minh: 26, thay: 9, ship: 33, extra: 5, sau: 12, yen: 21, vy: 8, ma: 7, young: 14, chu: 28 }, BL = { linh: 34, khoa: 41, minh: 37, thay: 46, ship: 39 };
 // free hands move from pose to pose and rest there; they never wave about on a sine
 const GEST = [[34, 92], [60, 36], [44, 70], [68, 8], [40, 84], [62, 46]], HANG = [12, 140];
 function gesture(tq, t0, off, side, k) { const P = .82, i = Math.floor((tq - t0) / P), u = ss(clamp(((tq - t0) / P - i) / .36)), g_ = n => n < 0 ? HANG : GEST[(n + off) % GEST.length], a = mixP(g_(i - 1), g_(i), u), r = mixP(HANG, a, k); return { h: [side * r[0], r[1]], pose: k > .4 ? 'open' : 'relax' }; }
@@ -86,7 +86,7 @@ export function seriesTitle(t, t0, line, out = 1, y0 = 520) {
 }
 
 // ———————————————— captions: the word being said lights up ————————————————
-export const WHO = { linh: ['LINH', '#f47a20'], khoa: ['KHOA', '#0e9f4f'], minh: ['MINH', '#8a5a2a'], thay: ['THẦY', '#7d3757'], app: ['APP', '#3b6fd6'], narrator: ['NGƯỜI DẪN', '#2b3f9b'], vy: ['LUẬT SƯ VY', '#b5162f'], ship: ['ANH SHIPPER', '#e0432f'], sau: ['CÔ SÁU', '#8e5bb8'], yen: ['YÊN', '#5a7fd0'] };
+export const WHO = { linh: ['LINH', '#f47a20'], khoa: ['KHOA', '#0e9f4f'], minh: ['MINH', '#8a5a2a'], thay: ['THẦY', '#7d3757'], app: ['APP', '#3b6fd6'], narrator: ['NGƯỜI DẪN', '#2b3f9b'], vy: ['LUẬT SƯ VY', '#b5162f'], ship: ['ANH SHIPPER', '#e0432f'], sau: ['CÔ SÁU', '#8e5bb8'], yen: ['YÊN', '#5a7fd0'], young: ['THẦY, NĂM 20 TUỔI', '#7d3757'], chu: ['CHÚ TIỆM XE', '#41628a'], ghe: ['CHÚ CHÈO GHE', '#5a4a3a'] };
 let SUBS = []; export const subs = () => SUBS;
 export function layCaptions(cut = {}) {   // cut: {line: time} clears a caption before a silent beat
   const order = Object.entries(X.VO).sort((a, b) => a[1] - b[1]); SUBS = [];
@@ -94,7 +94,7 @@ export function layCaptions(cut = {}) {   // cut: {line: time} clears a caption 
     const at = u => { if (!W_ || !W_.length) return t0 + d * u; const x = u * W_.at(-1)[1]; let p = [0, 0, 0]; for (const w of W_) { if (x <= w[1] + 1e-6) return t0 + lerp(w[2] ?? p[2], w[3], clamp((x - p[1]) / Math.max(1e-6, w[1] - p[1]))); p = [0, w[1], w[3]]; } return t0 + W_.at(-1)[3]; };   // word timings: [_, share of letters so far, start, end]
     all.forEach((ws, j) => { const a = j ? at(c / n) : t0, w = ws.map(x => { const s = at(c / n); c += x.length; return { x, s }; }), last = j === all.length - 1, e = last ? Math.min(Math.max(t0 + d + .4, a + Math.max(.9, ws.join(' ').length / 18)), next - .02, cut[id] ?? 1e9) : at(c / n); SUBS.push({ id: id + (all.length > 1 ? '.' + j : ''), who: L.who, t0: a, t1: e, words: w, text: ws.join(' ') }); }); });
 }
-const TERMS = ['execute the agreement', 'execute', 'the agreement', 'perform', 'without prejudice', 'time is of the essence', 'fun run', 'fun ruin', 'due date', 'no consideration no contract', 'consideration', 'act of god', 'god', 'force majeure', 'jointly and severally liable', 'jointly and severally', 'jointly', 'severally', 'liable', 'power of attorney', 'power', 'attorney', 'liquidated damages', 'liquidated', 'damages', 'quiet enjoyment', 'quiet', 'enjoyment', 'grace period', 'grace', 'golden parachute', 'golden', 'parachute', 'blind trust', 'blind', 'trust', 'silent partner', 'silent', 'partner', 'cooling-off period', 'invitation to treat', 'invitation', 'treat', 'frustration', 'default', 'third party', 'remedy', 'fair wear and tear', 'good faith', ...(globalThis.EN_TERMS || [])].map(x => x.split(' ')), clean = x => x.toLowerCase().replace(/[“”"'.,…!?:]/g, '');
+const TERMS = ['execute the agreement', 'execute', 'the agreement', 'perform', 'without prejudice', 'time is of the essence', 'fun run', 'fun ruin', 'due date', 'no consideration no contract', 'consideration', 'act of god', 'god', 'force majeure', 'jointly and severally liable', 'jointly and severally', 'jointly', 'severally', 'liable', 'power of attorney', 'power', 'attorney', 'liquidated damages', 'liquidated', 'damages', 'quiet enjoyment', 'quiet', 'enjoyment', 'grace period', 'grace', 'golden parachute', 'golden', 'parachute', 'blind trust', 'blind', 'trust', 'silent partner', 'silent', 'partner', 'cooling-off period', 'skeleton argument', 'invitation to treat', 'invitation', 'treat', 'frustration', 'default', 'third party', 'remedy', 'fair wear and tear', 'good faith', ...(globalThis.EN_TERMS || [])].map(x => x.split(' ')), clean = x => x.toLowerCase().replace(/[“”"'.,…!?:]/g, '');
 const marks = s => s.en ??= (() => { const w = s.words.map(x => clean(x.x)), M = new Set(); for (const T of TERMS) for (let i = 0; i + T.length <= w.length; i++) if (T.every((x, j) => x === w[i + j])) T.forEach((_, j) => M.add(i + j)); return M; })();
 export function captions(t, { y = 1500, size = 66, max = 940 } = {}) {
   const s = SUBS.find(x => t >= x.t0 && t < x.t1); if (!s) return; const g = Tn.g; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BA(size); const sp_ = g.measureText(' ').width, wd = s.words.map(w => g.measureText(w.x).width), tot = wd.reduce((a, b) => a + b, 0) + sp_ * (wd.length - 1), lines = [];
@@ -111,7 +111,7 @@ const isEn = (s, i) => { const L = X.LINE[s.id.split('.')[0]]; return !!(L.parts
 // film: {shots: {id: (t, tq, s) => …}, blur: [[t0, t1, samples, shutter]], over: t => …, pal}
 let FILM = null;
 export function roll(film) {
-  FILM = film; const draw = t => { t = clamp(t, 0, X.DUR - 1e-4); X.TX = []; const s = shotAt(t), b = (film.blur?.() || []).find(b => t >= b[0] && t < b[1]);
+  FILM = film; const draw = t => { t = clamp(t, 0, X.DUR - 1e-4); X.TX = []; const s = shotAt(t); nowIn(s); const b = (film.blur?.() || []).find(b => t >= b[0] && t < b[1]);
     F.exposure(t, b ? b[2] : 1, b ? (b[3] ?? 1 / 24) : 0, u => { u = clamp(u, s.t0, s.t1 - 1e-4); X.TX = []; Tn.frame(t); R.setPal(R.DAY); film.shots[s.id](u, q(u), s); }); reset(); film.over?.(t, s); reset(); X.sign?.(t); reset(); if (!film.noCap?.(t) && !location.search.includes('poster')) captions(t, film.cap?.(t, s)); reset(); film.top?.(t, s); };
   window.render = draw; window.DUR = +X.DUR.toFixed(3); window.SH = X.SH; window.TEXTS = t => { draw(t); return X.TX.map(x => ({ ...x })); };
   window.EV = X.signEv ? [...film.events(), ...X.signEv()].sort((a, b) => a.t - b.t) : film.events(); draw(parseFloat(new URLSearchParams(location.search).get('t') ?? '1')); window.READY = true;

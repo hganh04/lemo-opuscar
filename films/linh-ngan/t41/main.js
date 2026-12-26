@@ -2,6 +2,7 @@
 import { vitKy } from '../engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, TAU, Tn, F, R, K, person, milktea, hand, C, act, walkP, runP, land, shiver, W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, X, q, vo, vEnd, inV, popS, shoot, rail, glide, orbit, hitShake, card, BG, BA, VT, CUP, SIP, SH, P3, put, actor, putFn, decal, face, box, seg3, depth, sorted, PI, no, T0, T1, on, fill, REST, linh, khoa, ship, nose, rays, speed, star4, stamp, cross, shortTitle, NT, ev, lg, go, boot, E } from '../engine/kit.js';
 import { shop, pile, receipt, apron, signT, tag, SHELF } from '../engine/shop.js'; import { PLAN } from './story.js';
+import { wardrobe } from '../engine/uniform.js'; wardrobe({ linh: 'luat', khoa: 'luat' });
 await boot(PLAN); const D = {}, WARM = { mul: '#ffe8c0', mulA: .16 };
 const tbl = (x, z, fn) => ({ x, z: z + .02, dy: .4, bias: -.2, draw: () => { for (const s of [-.5, .5]) { seg3([x + s, 0, z], [x + s, .62, z], INK, 15); seg3([x + s, 0, z], [x + s, .62, z], '#a8602f', 7); } box(x - .72, x + .72, .62, .69, z - .35, z + .35, '#fff6dd', '#d9c8a4', '#efe0bd', { lw: 6 }); putFn(x, .69, z, fn); } });
 const eaten = (r, i) => r > 0 && r < 3 && i > 0 && i < 7;   // where the twelve came from

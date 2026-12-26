@@ -2,6 +2,7 @@
 import { vitKy } from '../engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, TAU, Tn, F, R, K, person, milktea, hand, C, act, walkP, runP, land, shiver, W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, X, q, vo, vEnd, inV, popS, shoot, rail, glide, orbit, hitShake, card, BG, BA, VT, CUP, SIP, SH, P3, put, actor, putFn, decal, face, box, seg3, depth, sorted, PI, no, T0, T1, on, fill, REST, linh, khoa, thay, nose, rays, speed, star4, stamp, cross, shortTitle, NT, ev, lg, go, boot, E } from '../engine/kit.js';
 import { doc, theatre, guitar } from '../engine/papers.js'; import { bolt } from '../engine/sets5.js'; import { PLAN } from './story.js';
+import { wardrobe } from '../engine/uniform.js'; wardrobe({ linh: 'cam', khoa: 'luat', extra: .5 });
 await boot(PLAN); const D = {}, HW = '#ffe9a0', chalk = { stroke: false };
 const room = (t, o = {}) => R.classroom(t, { from: 5, rows: 0, noScreen: true, time: [9, 20], board: () => { text('FRUSTRATION', 212, 62, { font: '800 36px "Baloo 2"', fill: '#eaf6e6' }); st([[110, 84], [314, 84]], '#eaf6e6', 4); }, ...o }), back_ = (t, o = {}) => R.classroom(t, { from: 0, rows: 3, noScreen: true, time: [9, 20], extra: K.mood.idle(t), ...o });
 // the contract in her arm, beside her and never in front of the shirt: one hand holds it, the other pats it

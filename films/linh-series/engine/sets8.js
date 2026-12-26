@@ -2,7 +2,7 @@
 import { clamp, lerp, hash, vnoise, seg, ss, eo, ei, eio, back, TAU } from '/core/lib.js';
 import { W, H, INK, S, g, tx, zoom, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha, target } from './toon.js';
 import { face, seg3, box, plane, decal, P3, depth, sorted, putFn, shadow, lens, U } from './room.js';
-import { milktea, C, hand, bigArm, DIMS, sweat } from './chars.js'; import * as F from './film.js';
+import { milktea, C, hand, bigArm, DIMS, sweat } from './chars.js'; import * as F from './film.js'; import { sleeveOf } from './uniform.js';
 const PI = Math.PI, no = { stroke: false, boil: 0 }, BG = z => `400 ${z}px Bungee`, BA = z => `800 ${z}px "Baloo 2"`, VT = z => `400 ${z}px VT323`;
 export const TEA = '#d79a5e', TEAS = '#b87a42', TEAD = '#7d4a2a', CREAM = '#fff0d6', GLOW = '#4ff0e0';
 
@@ -148,10 +148,11 @@ export function avenue(t, z0, o = {}) {   // the camera looks along +z; houses r
 const vw = b => { const k = clamp((Math.abs(b) - .45) / .75); return { k: k * k * (3 - 2 * k), d: b < 0 ? -1 : 1 }; };
 // where to put a hand so that it touches a point of the set: the figure stands at (x, z) facing dir, side −1/+1 = the arm on the left/right of the picture
 export function touch(who, x, z, dir, w, side, y0 = 0) { const K = lens(), D = DIMS[who], f = P3(x, y0, z), p = P3(...w), s = f[2] / U, v = Math.atan2(x - K.x, -(z - K.z)), b = clamp(Math.sin(dir - v) * 1.45, -1.5, 1.5), q = vw(b), near = q.d > 0 || q.k < .3 ? 1 : -1, sx = lerp(side * D.sh * .92, side === near ? -4 * q.d : 13 * q.d, q.k), L = who === 'thay' ? 1.25 : 1; return [((p[0] - f[0]) / s - sx) / L, ((p[1] - f[1]) / s + D.leg + D.tor - 34) / L]; }
-// an arm that comes into the picture from outside: orange sleeve, green cuff. (x, y) is the hand, a the direction it points, s its size
-export function sleeveArm(x, y, a, s = 1, pose = 'grip', o = {}) {
+// an arm that comes into the picture from outside: the sleeve of the shirt he wears. (x, y) is the hand, a the direction it points, s its size
+export function sleeveArm(x, y, a, s = 1, pose = 'grip', o = {}) {   // Khoa's
+  const sl = sleeveOf('khoa');
   const ux = Math.cos(a), uy = Math.sin(a), q = (d, w) => [x - ux * d * s - uy * w * s, y - uy * d * s + ux * w * s]; if (o.under) o.under();
-bigArm(q(330, 0), x, y, a, 27 * s, C.skinK, pose, 7, o.flip ?? 1, 2.1, 1.0); shape([q(150, -40), q(620, -58), q(620, 58), q(150, 40)], { fill: C.orange, lw: 8, shade: () => { flat([q(150, 14), q(620, 20), q(620, 70), q(150, 60)], C.orangeS); flat([q(140, -80), q(188, -80), q(188, 80), q(140, 80)], C.green); } }); if (o.hold) o.hold();
+bigArm(q(330, 0), x, y, a, 27 * s, C.skinK, pose, 7, o.flip ?? 1, 2.1, 1.0); shape([q(150, -40), q(620, -58), q(620, 58), q(150, 40)], { fill: sl.fill, lw: 8, shade: () => { flat([q(150, 14), q(620, 20), q(620, 70), q(150, 60)], sl.shade); if (!sl.stripe) flat([q(140, -80), q(188, -80), q(188, 80), q(140, 80)], sl.cuff); else flat([q(172, -80), q(194, -80), q(194, 80), q(172, 80)], sl.stripe); } }); if (o.hold) o.hold();
 }
 export const leaf = (x, y, a, s, col = '#2f8a55') => group(x, y, a, s, s, () => { shape(sp([[0, 0], [-90, -190], [-70, -420], [0, -560], [70, -420], [90, -190]]), { fill: col, lw: 9, shade: () => flat(sp([[0, 0], [90, -190], [70, -420], [0, -560]]), '#23704a') }); st([[0, -20], [0, -500]], '#1d5c3c', 7); });
 export const magnifier = (x, y, a = .25, s = 1, crack = 0, big = 0) => group(x, y, a, s, s, () => { shape(rr(-10, -10, 20, 76, 8), { fill: '#7a4a2a', lw: 5 }); shape(ell(0, -62, 56, 56, 34), { fill: 'rgba(220,244,255,.5)', lw: 15 }); if (big) { shape(ell(0, -62, 52, 52, 34), { fill: '#fff', stroke: false }); dot(4, -58, 11); for (const q of [.5, .9, 1.3]) stroke([[Math.cos(-q) * 50, -62 + Math.sin(-q) * 50], [Math.cos(-q) * 38, -62 + Math.sin(-q) * 38]], 4); } st(ell(0, -62, 56, 56, 34).concat([[56, -62]]), '#e8c06a', 7); if (crack) for (const P of [[[-40, -90], [-6, -66], [10, -30], [30, -16]], [[-6, -66], [34, -92]], [[10, -30], [-30, -24]]]) stroke(P, 4); });

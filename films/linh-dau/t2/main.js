@@ -1,5 +1,6 @@
 // Linh đi thực tập · Tập 2: Without prejudice — every shot, its camera, its acting, and the sound events
 import * as Q from '../engine/kit.js'; import * as Z from '../engine/cast1.js'; import * as O from '../engine/sets1.js'; import * as B from '../engine/sets2.js'; import * as V from '../engine/quiz.js'; import * as Y from '../engine/sets10.js'; import { confetti } from '../engine/meeting.js'; import { PLAN } from './story.js';
+import { wardrobe } from '../engine/uniform.js'; wardrobe({ linh: 'luat' });
 const { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, person, hand, bigArm, C, sweat, act, walkP, runP, shiver, W, H, INK, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, X, q, vo, vEnd, inV, popS, fig, shoot, card, BG, BA, VT, CUP, SIP, SH, P3, putFn, actor, PI, no, REST, rays, speed, stamp, ev, lg } = Q;
 await Q.boot(PLAN); K.alias('bv', 'thay'); Object.assign(K.WHO, { sep: ['SẾP', '#2b6f8e'], bv: ['BÁC BẢO VỆ', '#3f6aa8'], doi: ['LUẬT SƯ BÊN KIA', '#b3123f'], thu: ['LÁ THƯ', '#2b6fd6'], carter: ['MR. CARTER', '#2f8fb0'] });
 const D = {}, L = (t, o = {}) => ({ ...fig('linh', t, o), emblem: Z.intern }), sep = (t, o = {}) => ({ ...fig('sep', t, o), ...Z.SEP }), bv = Z.bv, pr = (P, x, y, s) => { reset(); person({ ...P, x, y, s }); };

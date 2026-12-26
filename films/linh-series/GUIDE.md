@@ -13,7 +13,7 @@ A vertical cartoon series about legal English for Vietnamese law students. 1080�
 7. **New music and new sound effects, in a style that is current**, never one used before (table below).
 8. **The end**: the next English term, Linh's confident wrong guess, narrator: "Đúng hay sai? Hẹn bạn ở tập sau!", a card "XEM Ở TẬP n NHÉ!", and a last image worth a comment.
 
-Vietnamese lines in Vietnamese voices, English terms in English pronunciation. No school logo on the shirts. No library credit or watermark in the films. Never repeat a term:
+Vietnamese lines in Vietnamese voices, English terms in English pronunciation. No library credit or watermark in the films. Never repeat a term:
 
 | Tập | Term | World | Music |
 |---|---|---|---|
@@ -61,7 +61,13 @@ Keep it off the captions (they are drawn over it), faces and the last card. In 1
 
 **The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`.
 
-**The shirts** (`engine/uniform.js`, since 26 December 2026): the address of the page says what the class wears. Without anything it is the orange sleeves (`cam`); `?ao=luat` is the polo of the Faculty of Law after the owner's mock-up (white, a blue line on collar and sleeves, KHOA LUẬT on the wearer's left chest, the round emblem on the back). It is a **test on episode 4 only**: the owner has not yet chosen it for the series. All students change together, costumes stay as they are, the sound is the same. `--q 'ao=luat'` goes to `still.mjs`, `video.mjs` and `--q 'poster&ao=luat'` for the cover; write to another `--out` (`t4/out/video_ao.mp4`), so that the old film is not replaced. Test sheet: `test.html?v=4&ao=luat` in `linh-dau`. In a new film take the colours of a loose sleeve (`sleevedArm`, `holdBig`) from `U.slv`, `U.stripe`, not from `C.orange`: several of the other episodes still have such places (`grep -n "C\.orange\|C\.green"`). The letters are Montserrat (SIL OFL 1.1, `fonts/Montserrat.ttf`).
+**The shirts** (`engine/uniform.js`, since 26 December 2026, the owner's wish): the students have two. **Somebody wears the shirt of the Faculty of Law in every film**, short ones and new ones included (`luat`: white polo, a blue line on collar and sleeves, KHOA LUẬT on the wearer's left chest, the round emblem on the back); the shirt of the university (`cam`: orange sleeves, green cuff, blue collar) may be mixed in, as the scene suggests. One line per film, after the imports of `main.js`:
+
+`wardrobe({ linh: 'luat', khoa: 'luat', minh: 'cam', extra: .5, in: { bus: { linh: 'cam' } } });`
+
+`extra` is the share of the class in the faculty's shirt; `in` is another day, by shot or by world. Same day, same shirt, also from one episode to the next (4 and 5, the yard of 5 and 6, the bus of 6 and 7). Khoa's stained shirt is always the faculty's. Where everybody wears áo dài (11, 12, 13) the shirt comes in with the law: Linh in the sky in 11, in the explanation in 12, the pupils of today among the thirty-one in 13. A loose sleeve in a close-up takes its colours from `sleeveOf('linh')` (`fill`, `shade`, `cuff`, `stripe`), never from `C.orange`. `?ao=luat` or `?ao=cam` puts everybody into one shirt, to compare. Test sheet: `test.html?v=4&ao=luat` in `linh-dau`.
+
+The print must look printed on cloth, not stuck on (the owner's note on the first version: stiff). Its letters are outlines (`engine/print.js`, made by `tools/print.py` from Montserrat, SIL OFL 1.1) that go round the chest, boil with the line, rise with a raised arm and hang between two folds; letters too small to read become soft strokes. The intern's badge hangs to the other side of it, the DUE crest of episode 3 belongs to the orange shirt.
 
 **Covers**: `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
 
@@ -94,9 +100,9 @@ Files of a film: `story.js` (one timeline: shots, lines, pauses), `lines.json`, 
 | Record | `. films/linh-series/tools/env.sh; cd films/X/tools; $TTSPY takes.py --seeds 1` (about 20 s a line; one process only, two run out of memory) |
 | Hear | `$TTSPY $T/hear.py $WORK/tts/wm out/takes/*.wav`: retake what comes back wrong with other seeds, or reword it. Lines under three syllables come out garbled: add words. English terms: a part `"en3:Term"` says it three times; pick with `"id-1#1"` |
 | Voice | `$T/prov.py <film dir>` → `out/prov.json` → `picks.json`; `tools/voice.py`; delete `voice/words.json`, then `$TTSPY tools/words.py $WORK/tts/wm` |
-| Look | `$T/shots.sh X .55 a.jpg`, `W=300 $T/strip.sh X b.jpg shot:0:2:.083` |
+| Look | `films/linh-series/tools/look.sh X sheet.jpg` (every shot with its name); `$T/shots.sh X .55 a.jpg`, `W=300 $T/strip.sh X b.jpg shot:0:2:.083` |
 | Text | `node $T/read.mjs films/X .125 4` (reading time) |
-| Build | `$T/make.sh X` in the background, about 5 min |
+| Build | the sound `films/linh-series/tools/sound.sh X`, then picture and files for the page `films/linh-series/tools/queue.sh X Y …`; or `$T/make.sh X` in the background, about 5 min |
 | Hear the mix | `$TTSPY $T/mixhear.py $WORK/tts/wm out/mix.wav 0 60` |
 
 Never record and render at the same time. Voice at least 7 dB over the music; no big hit on the key word of a line. −14 LUFS.

@@ -1,7 +1,7 @@
 // core.js — what every episode shares: voices to mouths, figures that live, cameras on rails, captions word by word, titles, the frame itself
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, track, TAU } from '/core/lib.js';
 import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js';
-import { person } from './chars.js'; import { act, q, q12, mixP, EASE } from './act.js';
+import { person } from './chars.js'; import { nowIn } from './uniform.js'; import { act, q, q12, mixP, EASE } from './act.js';
 const { W, H, INK, push, pop, translate, rotate, scale, reset, shape, fillOnly, text, rr, st, sp } = Tn;
 export { q };
 export const BG = z => `400 ${z}px Bungee`, BA = z => `800 ${z}px "Baloo 2"`, VT = z => `400 ${z}px VT323`;
@@ -111,7 +111,7 @@ const isEn = (s, i) => { const L = X.LINE[s.id.split('.')[0]]; return !!(L.parts
 // film: {shots: {id: (t, tq, s) => …}, blur: [[t0, t1, samples, shutter]], over: t => …, pal}
 let FILM = null;
 export function roll(film) {
-  FILM = film; const draw = t => { t = clamp(t, 0, X.DUR - 1e-4); X.TX = []; const s = shotAt(t), b = (film.blur?.() || []).find(b => t >= b[0] && t < b[1]);
+  FILM = film; const draw = t => { t = clamp(t, 0, X.DUR - 1e-4); X.TX = []; const s = shotAt(t); nowIn(s); const b = (film.blur?.() || []).find(b => t >= b[0] && t < b[1]);
     F.exposure(t, b ? b[2] : 1, b ? (b[3] ?? 1 / 24) : 0, u => { u = clamp(u, s.t0, s.t1 - 1e-4); X.TX = []; Tn.frame(t); R.setPal(R.DAY); film.shots[s.id](u, q(u), s); }); reset(); film.over?.(t, s); reset(); X.sign?.(t); reset(); if (!film.noCap?.(t) && !location.search.includes('poster')) captions(t, film.cap?.(t, s)); reset(); film.top?.(t, s); };
   window.render = draw; window.DUR = +X.DUR.toFixed(3); window.SH = X.SH; window.TEXTS = t => { draw(t); return X.TX.map(x => ({ ...x })); };
   window.EV = X.signEv ? [...film.events(), ...X.signEv()].sort((a, b) => a.t - b.t) : film.events(); draw(parseFloat(new URLSearchParams(location.search).get('t') ?? '1')); window.READY = true;

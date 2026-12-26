@@ -2,6 +2,7 @@
 import { vitKy } from '../engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, TAU, Tn, F, R, K, person, prayer, milktea, hand, C, sweat, act, walkP, runP, land, shiver, W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, X, q, vo, vEnd, inV, popS, shoot, rail, glide, orbit, hitShake, card, BG, BA, VT, CUP, SIP, SH, P3, put, actor, putFn, decal, face, box, seg3, depth, sorted, PI, no, T0, T1, on, fill, REST, linh as linh0, khoa, minh, nose, rays, speed, star4, stamp, cross, shortTitle, NT, ev, lg, go, boot, E, A10 } from '../engine/kit.js';
 import { chua, scoot, petals } from '../engine/chua.js'; import { rideSide, burst } from '../engine/sets10.js'; import { PLAN } from './story.js';
+import { wardrobe } from '../engine/uniform.js'; wardrobe({ khoa: 'luat', minh: 'cam' });
 await boot(PLAN); const D = {}, MORN = { mul: '#fff0c8', mulA: .16 }, AO = A10.aodai(), linh = (t, o = {}) => ({ ...linh0(t, o), ...AO });
 const incense = (x, y) => { for (const k of [-7, 0, 7]) { st([[x + k * .4, y + 16], [x + k, y - 44]], '#c0392b', 5); dot(x + k, y - 46, 4.5, '#ff7a2a'); } for (const k of [-5, 6]) { const P = []; for (let i = 0; i < 7; i++) P.push([x + k + i * i * 1.9 + Math.sin((globalThis.TT || 0) * 2 + i * .9 + k) * (2 + i * 3), y - 50 - i * 11]); st(sp(P, false), 'rgba(255,255,255,.6)', 7); } };
 const PRAY = (dy = 0, inc = true) => prayer('khoa', { y: 72, dy, hold: inc ? (x, y) => incense(x, y + 6) : undefined });

@@ -1,6 +1,7 @@
 // cast1.js — the people of episodes 1–3: Sếp, the client, anh Tám with his ducks, the guard in honeycomb slippers, Mr Carter, Bin; the letter; the duck
 import { Tn, R, F, K, clamp, lerp, hash, ss, eo, TAU, W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, C, hand, person, fig, BG, BA, no, PI, milktea } from './kit.js';
 import { HEAD, SKIN, DIM, MOUTH, eyesOf, brows, mouthOf, eye, mouth, chestX, viewOf } from './chars.js';
+import { shirtOf } from './uniform.js'; import { mirrored } from './toon.js';
 const T = (P, k = 22) => (P.turn ?? .35) * k, F0 = (P, k = 22) => { const t = P.turn ?? .35; return lerp(7, t * k, ss(clamp((Math.abs(t) - .75) / .5))); };
 const nose = (fx, y, c, s = 1) => st(quad([fx + 2, y], [fx + 18 * s, y + 13], [fx + 2, y + 17], 8), c, 5.5);
 
@@ -86,8 +87,10 @@ export const RUN = { tunic: '#ff7a3a', tunicS: '#d9541a', sleeve: '#ff7a3a', cuf
 export const MA = who => ({ khoa: { a: 1 } }[who]);
 // the school shirt with its crest (episode 3)
 export const crest = (x, y, s = 1, a = 0) => group(x, y, a, s, s, () => { shape([[0, -128], [98, -84], [98, 58], [80, 88], [0, 128], [-80, 88], [-98, 58], [-98, -84]], { fill: '#fff', line: '#5b7db8', lw: s < .4 ? 3.2 : 9 }); [['D', -52, '#f05a1a'], ['U', 1, '#0a8a3c'], ['E', 51, '#1f4fa3']].forEach(([c, dx, col]) => text(c, dx, -4, { font: '800 76px "Baloo 2"', fill: col })); if (s > .4) text('SINCE 1975', 0, 48, { font: '800 20px "Baloo 2"', fill: '#1f4fa3' }); else st([[-34, 46], [34, 46]], '#5b7db8', 2.2); });
-export const DUE = { emblem: (P, D) => { if (P.back || P.tunic) return; const v = viewOf(P); if (v.k > .8) return; const y = -(D.leg + D.tor); crest(chestX(P) + 32 * (1 - v.k * .4), y + 86, .16); } };
-export const intern = (P, D) => { if (P.back) return; const y = -(D.leg + D.tor), bx = chestX(P); st(sp([[bx - 30, y + 2], [bx - 8, y + 60], [bx + 4, y + 84]], false), '#0e7f78', 6); st(sp([[bx + 36, y + 2], [bx + 18, y + 60], [bx + 4, y + 84]], false), '#0e7f78', 6); shape(rr(bx - 34, y + 82, 78, 50, 7), { fill: '#fffef9', lw: 5 }); flat(rr(bx - 30, y + 86, 70, 14, 3), '#f47a20'); text('THỰC TẬP', bx + 5, y + 116, { font: BA(15.5), fill: INK }); };
+export const DUE = { emblem: (P, D) => { if (P.back || P.tunic || shirtOf(P).chest) return; const v = viewOf(P); if (v.k > .8) return; const y = -(D.leg + D.tor); crest(chestX(P) + 32 * (1 - v.k * .4), y + 86, .16); } };
+export const intern = (P, D) => { if (P.back) return; const y = -(D.leg + D.tor), bx = chestX(P); if (shirtOf(P).chest) return badgeL(bx, y, mirrored() ? -1 : 1); st(sp([[bx - 30, y + 2], [bx - 8, y + 60], [bx + 4, y + 84]], false), '#0e7f78', 6); st(sp([[bx + 36, y + 2], [bx + 18, y + 60], [bx + 4, y + 84]], false), '#0e7f78', 6); shape(rr(bx - 34, y + 82, 78, 50, 7), { fill: '#fffef9', lw: 5 }); flat(rr(bx - 30, y + 86, 70, 14, 3), '#f47a20'); text('THỰC TẬP', bx + 5, y + 116, { font: BA(15.5), fill: INK }); };
+// over the faculty's shirt the badge hangs to the other side, so that both can be read
+const badgeL = (bx, y, q) => { const c = bx - 23 * q, l = d => st(sp([[bx + d * 32, y + 2], [lerp(bx + d * 32, c, .62) - 3 * q, y + 52], [c, y + 90]], false), '#0e7f78', 5.5); l(-1); l(1); shape(rr(c - 31, y + 88, 62, 44, 7), { fill: '#fffef9', lw: 5 }); flat(rr(c - 27, y + 92, 54, 12, 3), '#f47a20'); text('THỰC TẬP', c, y + 118, { font: BA(12.6), fill: INK }); };
 export const internBadge = (x, y, s = 1, a = 0) => group(x, y, a, s, s, () => { shape(rr(-150, -100, 300, 200, 22), { fill: '#fffef9', lw: 9 }); flat(rr(-138, -88, 276, 56, 10), '#f47a20'); text('VĂN PHÒNG LUẬT', 0, -58, { font: BG(26), fill: '#fff' }); text('LINH', 0, 6, { font: BG(58), fill: INK }); text('THỰC TẬP SINH', 0, 62, { font: BG(30), fill: '#0e7f78' }); });
 
 // ———— the duck. a: the way it faces: 0 at us, PI/2 screen right, PI away. It turns like a real one ————

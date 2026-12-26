@@ -1,6 +1,7 @@
 // Linh đi thực tập · Tập 14: Cooling-off period — why Yên became a ghost. Every shot, its camera, its acting, and the sound events
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, person, milktea, hand, bigArm, sleevedArm, C, act, walkP, runP, shiver, A10, W, H, INK, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, X, q, vo, vEnd, inV, popS, fig, shoot, card, BG, BA, VT, CUP, SIP, placeTag, SH, P3, actor, box, no, PI, rays, speed, boot, linh, khoa, minh, thay, vy, ship } from './engine/kit.js';
 import { holdSheet, foot, sweat } from './engine/chars.js'; import * as Y from './engine/sets10.js'; import * as V from './engine/sets13.js'; import * as G from './engine/cast12.js'; import * as S9 from './engine/sets9.js'; import * as S7 from './engine/sets7.js'; import * as M from './engine/shop.js'; import * as Z from './engine/sets14.js'; import { quiz } from './engine/quiz.js'; import { vitKy } from './engine/sign.js'; import { PLAN } from './story.js';
+import { wardrobe } from './engine/uniform.js'; wardrobe({ linh: 'luat', khoa: 'luat' });
 await boot(PLAN); const T0 = id => SH[id].t0, D = {}, POSTER = new URLSearchParams(location.search).has('poster');
 
 // ———————————————— the people, dressed ————————————————

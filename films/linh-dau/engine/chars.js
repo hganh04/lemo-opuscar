@@ -2,7 +2,7 @@
 // Local coordinates: origin at the feet, y down. `turn` says where the head looks, `body` where chest, knees and feet point. See RIG.md.
 import { clamp, lerp, hash, ss, TAU } from '/core/lib.js';
 import { INK, g, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, S, st, flat, sp, group } from './toon.js';
-import { U } from './uniform.js';
+import { shirtOf } from './uniform.js';
 
 export const C = {
   skinL: '#ffd2ac', skinLs: '#eeae84', skinK: '#e9b183', skinKs: '#c98a5c', skinT: '#efc096', skinTs: '#cf9468',
@@ -97,7 +97,7 @@ export function fingerAt(from, tx, ty, r, col, { lw = 11, flip, nail, w0 = 1.75,
   if (nail) { push(); translate(tx, ty); rotate(ang); shape(sp([[-.02 * r, 0], [-.12 * r, -.17 * r], [-.46 * r, -.18 * r], [-.52 * r, 0], [-.46 * r, .18 * r], [-.12 * r, .17 * r]]), { fill: nail, lw: lw * .6, boil: .3 }); pop(); }
 }
 // somebody flat on the floor who looks at us, chin on both hands: x, y the middle of the face. All in one: shirt, sleeves, fore-arms, hands, then the head
-export function prone(P, x, y, s = 1, { shirt = U.shirt, shirtS = U.shirtS, sleeve = U.sleeve, cuff = U.cuff, collar = U.collar, a = 0 } = {}) {
+export function prone(P, x, y, s = 1, { shirt = shirtOf(P).shirt, shirtS = shirtOf(P).shirtS, sleeve = shirtOf(P).sleeve, cuff = shirtOf(P).cuff, collar = shirtOf(P).collar, a = 0 } = {}) {
   const [skin, skinS] = P.skinCol ?? SKIN[P.who], amp0 = S.amp; S.amp = amp0 * .5; push(); translate(x, y); scale(s);
   shape(sp([[-96, 214], [-104, 150], [-70, 92], [0, 74], [70, 92], [104, 150], [96, 214], [0, 226]]), { fill: shirt, shade: () => flat(sp([[-130, 230], [-120, 70], [-52, 80], [-58, 230]]), shirtS) });
   shape(sp([[-46, 96], [0, 128], [46, 96], [40, 82], [0, 100], [-40, 82]]), { fill: collar, lw: 5 });
@@ -373,7 +373,7 @@ export const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
 const inside = (p, Q) => { let c = false; for (let i = 0, j = Q.length - 1; i < Q.length; j = i++) if ((Q[i][1] > p[1]) !== (Q[j][1] > p[1]) && p[0] < (Q[j][0] - Q[i][0]) * (p[1] - Q[i][1]) / (Q[j][1] - Q[i][1]) + Q[i][0]) c = !c; return c; };
 const mix2 = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k)];
 export function person(P) {
-  const who = P.who, D = P.dim ? { ...DIM[who], ...P.dim } : DIM[who], [skin, skinS] = P.skinCol ?? SKIN[who], isT = who === 'thay', f = P.face ?? 1, v = viewOf(P), amp0 = S.amp;
+  const who = P.who, D = P.dim ? { ...DIM[who], ...P.dim } : DIM[who], [skin, skinS] = P.skinCol ?? SKIN[who], isT = who === 'thay', f = P.face ?? 1, v = viewOf(P), amp0 = S.amp, U = shirtOf(P);
   if (P.gait) { const G = gaitOf(P, v, D, isT); P = { ...P, gL: G.L, gR: G.R, armL: P.armL && !P.armL.auto ? P.armL : G.armL, armR: P.armR && !P.armR.auto ? P.armR : G.armR, lean: (P.lean || 0) + G.lean, headTilt: (P.headTilt || 0) + G.headTilt }; }
   S.amp = amp0 * .5;   // people keep a calmer line than the scenery: a face must not wobble
   push(); translate(P.x, P.y + (P.bob || 0)); if (P.rot) rotate(P.rot); scale((P.s ?? 1) * f, (P.s ?? 1) * (P.sq ?? 1));
@@ -462,9 +462,9 @@ export function person(P) {
   } else {
     // the shade of a round belly runs down the dark side and on under it, thinner and thinner; the hem below it lies in its shadow
     const o = bs(sd), n = bs(-sd), shadeB = c => flat(sp([[sd * (w + 24), shY - 20], [sd * w * .56, shY], [sd * w * .6, shY + D.tor * .36], [sd * o * .74, by - 8], [sd * o * .62, by + 24], [sd * o * .2, hipY - 4], [-sd * n * .4, hipY - 5], [-sd * n * .8, by + 26], [-sd * (n + 8), by + 14], [-sd * n * .9, hipY + 60], [sd * o * .9, hipY + 60], [sd * (o + 30), by]]), c);
-    shape(tor, { fill: P.tunic ?? U.shirt, shade: () => { (bl ? shadeB : shadeT)(P.tunicS ?? U.shirtS); if (P.back && !P.tunic && U.back) U.back(P, D); } });
+    shape(tor, { fill: P.tunic ?? U.shirt, shade: () => { (bl ? shadeB : shadeT)(P.tunicS ?? U.shirtS); if (P.tunic) return; if (P.back) U.back?.(P, D); else U.chest?.(P, D, bx, v); } });
     if (bl) st(sp([[-(hw + 3), hipY + 7], [-hw * .6, hipY + 15], [2, hipY + 18], [hw * .6, hipY + 15], [hw + 3, hipY + 7]], false), INK, 4);   // where the belly ends and the hem begins
-    if (!P.tunic && !P.back) { push(); translate(bx, 0); if (U.placket) U.placket(shY); else { shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); } pop(); if (U.chest) U.chest(P, D, bx, v); if (P.stain) { shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); } }
+    if (!P.tunic && !P.back) { push(); translate(bx, 0); if (U.placket) U.placket(shY); else { shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); } pop(); if (P.stain) { shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); } }
   }
   if (P.emblem) P.emblem(P, D);
   // neck

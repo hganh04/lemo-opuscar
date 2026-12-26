@@ -1,5 +1,5 @@
 // Linh đi thực tập · Tập 4: Consideration — every shot, its camera, its acting, and the sound events. The drawings come from the first version of the film; the camera, the light, the type and the captions are those of the whole series.
-import * as Q from '../engine/kit.js'; import * as Z from '../engine/cast1.js'; import * as V from '../engine/quiz.js'; import * as Wd from '../engine/worlds.js'; import { snail, holdBig, strawTip, DIMS } from '../engine/chars.js'; import { snap } from '../engine/act.js'; import { confetti as conf } from '../engine/meeting.js'; import { PLAN, WIPES, TAGS } from './story.js'; import { U } from '../engine/uniform.js';
+import * as Q from '../engine/kit.js'; import * as Z from '../engine/cast1.js'; import * as V from '../engine/quiz.js'; import * as Wd from '../engine/worlds.js'; import { snail, holdBig, strawTip, DIMS } from '../engine/chars.js'; import { snap } from '../engine/act.js'; import { confetti as conf } from '../engine/meeting.js'; import { PLAN, WIPES, TAGS } from './story.js'; import { wardrobe, shirtOf, sleeveOf } from '../engine/uniform.js'; wardrobe({ linh: 'luat', khoa: 'luat', minh: 'cam', extra: .5 });
 const { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, milktea, hand, sleevedArm, C, act, W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, X, q, vEnd, inV, popS, fig, card, BG, BA, VT, SH, PI, no, stamp, speed, ev, lg } = Q, { spline, screenRect } = Tn;
 await Q.boot(PLAN); K.alias('vua', 'thay'); Object.assign(K.WHO, { vua: ['NHÀ VUA', '#c78c1f'], app: ['APP', '#3b6fd6'] }); const VO = X.VO, D_ = {};
 // light: one set-up per world. The first person drawn over a painted world also throws that world out of focus
@@ -261,11 +261,11 @@ D_.orbit = (t, tq, s) => {
 };
 // —— inside the spiral ——
 D_.def = (t, tq, s) => {
-  Wd.tunnel(t); const u = t - s.t0, x = eio(seg(t, inV('g1', .6), inV('g1', .95))), in_ = eo(seg(u, .1, .7));
+  const sl = sleeveOf('linh'); Wd.tunnel(t); const u = t - s.t0, x = eio(seg(t, inV('g1', .6), inV('g1', .95))), in_ = eo(seg(u, .1, .7));
   const hx = lerp(-300, 0, in_), y0 = 1230;
   // two arms trade: the student gives work (the eraser), thầy gives tea
   const La = lerp(330, 640, x), Rb = lerp(750, 440, x), ar = Math.sin(x * Math.PI) * 90;
-  Wd.eraser(La + 44 + hx, y0 - 60 - ar, 1.7, -.12); sleevedArm([-260 + hx, y0 + 300], La + hx, y0 - ar, -.35, 70, C.skinL, 'grip', U.slv[0], { flip: 1, k: .5, w0: 2.2, slvS: U.slv[1], cuff: U.slv[2], stripe: U.stripe, lw: 9 });
+  Wd.eraser(La + 44 + hx, y0 - 60 - ar, 1.7, -.12); sleevedArm([-260 + hx, y0 + 300], La + hx, y0 - ar, -.35, 70, C.skinL, 'grip', sl.fill, { flip: 1, k: .5, w0: 2.2, slvS: sl.shade, cuff: sl.cuff, stripe: sl.stripe, lw: 9 });
   milktea(Rb - 30 - hx, y0 + 20 + ar * .7, 2, { a: -.05, level: .85 }); sleevedArm([1340 - hx, y0 + 330], Rb - hx, y0 + 90 + ar * .7, Math.PI + .25, 70, C.skinT, 'grip', C.shirtT, { flip: -1, k: .5, w0: 2.2, slvS: C.shirtTs, lw: 9 });
   CARD(t, inV('g1', .1), 'CONSIDERATION', 540, 236, { size: 92, fill: '#ffd23f', id: 'def1' }); CARD(t, inV('g1', .38), 'THỨ MỖI BÊN ĐƯA RA', 540, 440, { size: 66, fill: '#fff6dd', id: 'def2', rot: .015 }); CARD(t, inV('g1', .66), 'ĐỂ ĐỔI LẤY LỜI HỨA', 540, 610, { size: 66, fill: '#fff6dd', id: 'def3', rot: -.015 });
 };
@@ -297,7 +297,7 @@ function slides(t) {   // 220 × 195 local units on the projector screen
   const A = t < inV('h4', .4); flat(rect(0, 0, 220, 195), A ? '#e8f4f1' : '#fff6dd', { boil: 0 });
   if (A) { text('LUẬT VIỆT NAM', 110, 24, { font: BG(20), fill: '#c62f2f' }); st([[22, 40], [198, 40]], '#c62f2f', 4); const p = popS(t, inV('h4', .1), .25), c = seg(t, inV('h4', .22), inV('h4', .3)); group(110, 96, 0, p || .001, null, () => { shape(rr(-98, -30, 196, 60, 10), { fill: '#fff', lw: 5 }); text('“consideration”', 0, 2, { font: BA(27), fill: c > .5 ? '#9a94a6' : INK }); if (c > 0) st([[-86, 6], [lerp(-86, 86, c), -4]], '#e0341f', 7); }); if (c >= 1) text('KHÔNG BẮT BUỘC', 110, 158, { font: BG(20.5), fill: '#0e9f4f' }); }
   else { text('ĐIỀU 458 · BLDS 2015', 110, 22, { font: BG(15.5), fill: '#c62f2f' }); st([[22, 35], [198, 35]], '#c62f2f', 4); text('Tặng cho động sản', 110, 52, { font: BA(20), fill: INK });
-    const g1 = eio(seg(t, inV('h4', .66), inV('h4', .78))), ok = popS(t, inV('h4', .82), .24); for (const [x, c, w] of [[42, C.skinT, 'NGƯỜI TẶNG'], [178, C.skinL, 'NGƯỜI NHẬN']]) { shape(ell(x, 92, 17, 18, 20), { fill: c, lw: 4.5 }); shape(sp([[x - 27, 144], [x - 22, 118], [x, 110], [x + 22, 118], [x + 27, 144]]), { fill: x < 100 ? C.vestT : U.icon, lw: 4.5 }); }
+    const g1 = eio(seg(t, inV('h4', .66), inV('h4', .78))), ok = popS(t, inV('h4', .82), .24); for (const [x, c, w] of [[42, C.skinT, 'NGƯỜI TẶNG'], [178, C.skinL, 'NGƯỜI NHẬN']]) { shape(ell(x, 92, 17, 18, 20), { fill: c, lw: 4.5 }); shape(sp([[x - 27, 144], [x - 22, 118], [x, 110], [x + 22, 118], [x + 27, 144]]), { fill: x < 100 ? C.vestT : shirtOf({ who: 'linh' }).icon, lw: 4.5 }); }
     for (const [x, d] of [[42, 1], [178, -1]]) { dot(x - 6, 90, 2.5); dot(x + 6, 90, 2.5); } milktea(lerp(78, 144, g1), 118 - Math.sin(g1 * Math.PI) * 22, .3); arrowS(70, 150, 152, 150);
     if (ok > 0) group(110, 172, -.03, ok, null, () => { shape(rr(-98, -16, 196, 32, 8), { fill: '#0e9f4f', lw: 5 }); text('NHẬN RỒI → CÓ HIỆU LỰC', 0, 2, { font: BA(16.5), fill: '#fff' }); }); else text('Chưa nhận…', 110, 173, { font: BA(18), fill: '#8a8494' }); }
 }
@@ -356,7 +356,7 @@ D_.wallet = (t, tq, s) => {
 // —— thirty minutes later ——
 const dust = (x, y, t, n = 7, k = 1) => { for (let i = 0; i < n; i++) { const v = (t * 1.1 + i / n) % 1; alpha(.85 * (1 - v), () => shape(ell(x + Math.cos(i * 2.4) * v * 120 * k, y + Math.sin(i * 1.7) * v * 60 * k - v * 60 * k, (16 + v * 46) * k, (14 + v * 38) * k, 18), { fill: '#eef2ee', lw: 4 })); } };
 D_.wipe = (t, tq, s) => {
-  R.setPal(R.STORM); const u = t - s.t0, k = ss(seg(u, 0, s.d)), wx = lerp(1.5, 3.1, ss(seg(tq - s.t0, 0, s.d))), hy = 1.7 + Math.sin(tq * 9) * .42; const near = U.back ? 1 - eio(seg(u, .95, 2.05)) : 0; cam(lerp(lerp(2.05, 3.35, k), wx + .3, near), lerp(1.5, 1.2, near), lerp(3.75, 2.35, near), 0, .0, 1300);   // a shirt with a print on the back: the shot begins on it
+  R.setPal(R.STORM); const u = t - s.t0, k = ss(seg(u, 0, s.d)), wx = lerp(1.5, 3.1, ss(seg(tq - s.t0, 0, s.d))), hy = 1.7 + Math.sin(tq * 9) * .42; const near = shirtOf({ who: 'linh' }).back ? 1 - eio(seg(u, .95, 2.05)) : 0; cam(lerp(lerp(2.05, 3.35, k), wx + .3, near), lerp(1.5, 1.2, near), lerp(3.75, 2.35, near), 0, .0, 1300);   // a shirt with a print on the back: the shot begins on it
   const hk = lerp(wx - .12, wx + .14, .5 + .5 * Math.sin(tq * 4.5)), top = [hk + .12, hy, .06], low = [wx + .7, .16, .62], on = h => { const v = (h - low[1]) / (top[1] - low[1]); return [lerp(low[0], top[0], v), h, lerp(low[2], top[2], v)]; }, g1 = on(.66), g2 = on(.88);
   cls(t, { from: 1, rows: 1, flick: u > 2.1, wind: .2, board: board({ residue: false, wiped: (hk - R.BOARD.x0) * 100 }), items: [
     { x: wx, z: .4, draw: () => { R.seg3(low, top, INK, 17); R.seg3(low, top, '#e0b06a', 8); const a = R.P3(...top); reset(); S.lwScale = .8; Wd.eraser(a[0], a[1], a[2] / 327 * 1.1, Math.sin(tq * 4.5) * .1); S.lwScale = 1; } },
