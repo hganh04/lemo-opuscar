@@ -1006,5 +1006,41 @@
    "redistribution": true,
    "modifications_allowed": true
   }
+ },
+ "rubberduck-general-100-2-sfx100v2-footstep-wet-02": {
+  "title": "sfx100v2 footstep wet 02",
+  "author": "rubberduck",
+  "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+  "license": {
+   "id": "CC0-1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "evidence_paths": [
+    "licenses/CC0-1.0-legalcode.html.txt",
+    "evidence/rubberduck-general-100-2/acquisition.json"
+   ],
+   "attribution_required": false,
+   "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+   "commercial_use": true,
+   "redistribution": true,
+   "modifications_allowed": true
+  }
+ },
+ "rubberduck-general-100-2-sfx100v2-footstep-wet-01": {
+  "title": "sfx100v2 footstep wet 01",
+  "author": "rubberduck",
+  "source_url": "https://opengameart.org/content/100-cc0-sfx-2",
+  "license": {
+   "id": "CC0-1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "evidence_paths": [
+    "licenses/CC0-1.0-legalcode.html.txt",
+    "evidence/rubberduck-general-100-2/acquisition.json"
+   ],
+   "attribution_required": false,
+   "attribution": "100 CC0 SFX #2 - rubberduck (https://opengameart.org/content/100-cc0-sfx-2), CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Original audio unchanged.",
+   "commercial_use": true,
+   "redistribution": true,
+   "modifications_allowed": true
+  }
  }
 }
