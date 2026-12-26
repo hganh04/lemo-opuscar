@@ -1,4 +1,5 @@
 """picks.json + out/takes -> voice/<id>.wav (48 kHz mono), voice/dur.json, voice/lips.json (24 per second: o openness, b brightness).
+voice.py [picks.json] [r1,r2]: only these lines; the others keep the wav, length and lips they have (the takes are not in git).
 A pick is a take name; "a6.0-1#2" is the third utterance in it, "#2-3" the third and fourth, "x~0.3" shortens inner pauses to 0.3 s, a number is a pause in seconds."""
 import json, subprocess, sys
 from pathlib import Path
@@ -32,8 +33,9 @@ def giant(y):   # a chest the size of a hill: three semitones down with its form
 def cold(y):   # the same girl a shade lower, with a second voice just behind her
     P = lambda x, k: np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"asetrate={int(SR*k)},aresample={SR},atempo={1/k:.5f}", "-f", "f64le", "-"], input=x.astype("<f8").tobytes(), capture_output=True, check=True).stdout, "<f8")
     a = P(y, .93); b = P(y, .8); d = int(.022*SR); n = min(len(a), len(b)); a, b = a[:n].copy(), b[:n]; a[d:] += .22*bp(b, 120, 2600)[:n-d]; return a
-lines = {l["id"]: l for l in json.loads((H/"lines.json").read_text("utf-8"))}; dur, lips = {}, {}
+lines = {l["id"]: l for l in json.loads((H/"lines.json").read_text("utf-8"))}; only = set(filter(None, (sys.argv[2] if len(sys.argv) > 2 else "").split(","))); keep = lambda f: json.loads((H/"voice"/f).read_text("utf-8")) if only else {}; dur, lips = keep("dur.json"), keep("lips.json")
 for lid, picks in json.loads((H/(sys.argv[1] if len(sys.argv) > 1 else "picks.json")).read_text("utf-8")).items():
+    if only and lid not in only: continue
     y = np.concatenate([np.zeros(int(p*SR)) if not isinstance(p, str) else clip(p) for p in picks]); w = lines[lid]["who"]; y = tempo(hp(y, 75), LT.get(lid, TEMPO.get(w, 1.05)))
     if w == "troi": y = giant(y)
     if w == "yen": d = int(.031*SR); z = hp(y, 700); y = y.copy(); y[d:] += .2*z[:-d]; y[2*d:] += .1*z[:-2*d]   # a voice with a little room left in it

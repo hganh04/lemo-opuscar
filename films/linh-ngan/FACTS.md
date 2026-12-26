@@ -5,7 +5,7 @@ Trang luật Việt Nam thường không mở được từ máy dựng phim. M�
 ## Ngoại truyện: Invitation to treat
 | Phim nói | Nguồn | Ghi chú |
 |---|---|---|
-| Hàng bày trên kệ có ghi giá thường chưa phải lời đề nghị bán, mà là lời mời khách đưa ra đề nghị | *Pharmaceutical Society of GB v Boots* [1953] 1 QB 401 · https://en.wikipedia.org/wiki/Pharmaceutical_Society_of_GB_v_Boots_Cash_Chemists_(Southern)_Ltd · *Fisher v Bell* · https://en.wikipedia.org/wiki/Invitation_to_treat | Phim có chữ "thường" và thẻ "Theo luật Anh" |
+| “Mời chị hỏi mua”, “giá ghi sẵn trên kệ, nhưng thường thì quán chưa hứa bán”: hàng bày trên kệ có ghi giá thường chưa phải lời đề nghị bán (offer), mà là lời mời khách đưa ra đề nghị mua | *Pharmaceutical Society of GB v Boots* [1953] 1 QB 401 · https://en.wikipedia.org/wiki/Pharmaceutical_Society_of_GB_v_Boots_Cash_Chemists_(Southern)_Ltd · *Fisher v Bell* · https://en.wikipedia.org/wiki/Invitation_to_treat | Phim có chữ "thường" và thẻ "Theo luật Anh". Bản đầu nói "mời chị ra giá", người xem hiểu thành được trả giá tùy ý, nên đổi ngày 26/12. Thẻ “Treat” = giao dịch: nghĩa cũ của "treat" là thương lượng, giao dịch |
 | Khách cầm hàng ra quầy là đề nghị mua; quán chấp nhận thì thành hợp đồng | Như trên · https://www.e-lawresources.co.uk/pharmaceutical-society-great-britain-v-boots | "Gật đầu" thay cho hành vi chấp nhận tại quầy |
 | Uống rồi thì vẫn phải trả, dù chưa có hợp đồng | Kiến thức chung về hoàn trả lợi ích và xâm phạm tài sản (restitution, conversion) | **Chưa tìm được trang nguồn mở được cho đúng tình huống này**; phim không gọi tên căn cứ pháp lý |
 

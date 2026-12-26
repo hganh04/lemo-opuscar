@@ -1,4 +1,5 @@
 // Linh đi thực tập · Tập 12: Blind trust (Mùng Hai Tết mẹ) — every shot, its camera, its acting, and the sound events
+import { vitKy } from './engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as A from './engine/cast10.js'; import * as Y from './engine/sets10.js'; import * as B from './engine/cast11.js'; import * as G from './engine/cast12.js'; import * as V from './engine/sets12.js';
 import { person, hand, DIMS, sleevedArm, C, sweat, limb, VY, milktea } from './engine/chars.js'; import { act, walkP, runP, shiver } from './engine/act.js';
@@ -213,4 +214,5 @@ K.layCaptions({ ...Object.fromEntries(Object.entries(X.VO).map(([id, t]) => [id,
 const POSTER = new URLSearchParams(location.search).has('poster');
 const cover = t => { if (!POSTER) return; reset(); const ln = (s_, y, z, fill, o = 28) => { text(s_, 540, y + 9, { font: BG(z), fill: INK, outlineW: o }); text(s_, 540, y, { font: BG(z), fill, outlineW: o }); }; ln('TIỀN LÌ XÌ', 165, 132, '#fff6dd'); ln('MẸ GIỮ ĐÂU RỒI?', 318, 102, '#ffd23f'); push(); translate(540, 1772); rotate(-.02); shape(rr(-470, -112, 940, 224, 34), { fill: '#1f7a6e', lw: 12 }); text('LINH ĐI THỰC TẬP · TẬP 12', 0, -46, { font: BG(52), fill: '#fff6dd' }); text('BLIND TRUST', 0, 44, { font: BG(84), fill: '#ffe27a' }); pop(); };
 const CAPS = { years: { y: 1545 }, land: { y: 1130 }, tin: { max: 560 }, nas: { y: 1000 } };   // a caption never covers a mouth
+vitKy({ tag: 'NHẮM MẮT\nTIN LUÔN', x: 330, y: 1720, a: .2, pose: { closed: true } });   // the duck: its tag is this film's
 K.roll({ cap: (t, s) => CAPS[s.id], top: cover, noCap: () => POSTER, shots: new Proxy(D, { get: (o, k) => (...a) => { Y.setTod('day'); o[k](...a); } }), blur: () => [[T0('fits'), T0('fits') + .2, 4, 1 / 24]], events: () => ({ ev: [...K.baseEvents(), ...sounds()].sort((a, b) => a.t - b.t) }).ev });

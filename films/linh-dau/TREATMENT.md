@@ -15,11 +15,12 @@ The first three episodes were made with another tool (flat cards, one intern, a 
 
 - Hook: a client with his head on the block: "Nhanh tay giùm anh nha em! Ba giờ anh còn họp." The hangman lifts the hood: Linh.
 - Turn 1: "Sếp bắt em xử tử khách hàng?!" Turn 2: page two, "thực hiện". The client sends two billion. Turn 3: the boss lands: nobody has signed. "Lỡ người ta ôm tiền chạy mất thì sao?!"
+- Between turns 2 and 3, **who is paid** (added 26 December 2026; a viewer could not tell whose phone it was): the bundle comes down at "TRẠI VỊT ANH TÁM". His arms are full of ducklings: "Ba đang bận tay, con bấm nhận giùm ba!" The duck looks at us, then presses. The phone names the payer and, in small letters, "Mua vịt quay". From here the viewer knows more than the boss, who imagines a thief.
 - Turn 4: nobody runs. The other side is so honest that he has delivered already: ten thousand ducks. Turn 5: "Anh đặt vịt quay mà!" – "Thì vịt quay nè! Quay đi tụi con!" (*quay*: roast, and to turn round). A word nobody wrote down has two meanings.
 - Turn 6 (the quiet one): "Sao anh chuyển tiền, mà không hỏi em câu nào hết vậy?" – "Thì em nói… nên anh tin."
 - Turn 7: she does it again, properly: "Mời hai anh… execute!" and ten thousand ducks put their wings up. Clause one: nobody is executed.
 - Button: the guard's third meaning; a duck signs the next letter with its foot.
-- Second viewing: there are two ducks in the crowd round the scaffold; a wing presses OK on the phone; "(còn nữa ở trang sau)" at the foot of both pages; the guard shows us the empty signature line before anybody asks.
+- Second viewing: there are two ducks in the crowd round the scaffold; the phone already says "Mua vịt quay", among living ducks; "(còn nữa ở trang sau)" at the foot of both pages; the guard shows us the empty signature line before anybody asks.
 
 ## Tập 2 · Without prejudice
 
@@ -51,6 +52,7 @@ The first three episodes were made with another tool (flat cards, one intern, a 
 |---|---|---|
 | 1 | out of the lift, over his shoulder; the doors are the edges of the picture | the answer closes in her face |
 | 1 | a flight with the money across the river, through the dragon's fire | two billion leave in four seconds |
+| 1 | down with the money through a farm gate, then over a duck's shoulder | who is paid, and who presses |
 | 1 | crane up from a girl to a page as large as a desert | the dotted line is a row of pits |
 | 1 | the nib is the camera; the page is the road | the only thing that was missing |
 | 2 | a key and a plank, cut faster and faster | what deleting does to somebody |
@@ -72,3 +74,11 @@ No music from episodes 4 to 13 or the short episodes returns.
 ## Benchmark
 
 Learn from office farces, war films in miniature, letters that are made to testify, slow-motion sports endings, hospital corridor one-takes. Don't take any film's shot, line, character or melody.
+
+## Episode 4 · Consideration (made again, 26 December 2026)
+
+The script, the jokes and the drawings are those of the first version (`films/linh-consideration/TREATMENT.md`): thầy takes back a promise of milk tea, drags the class through five worlds to prove that he owes nothing, and loses to the rule he has just taught. The owner asked for the film to be of one piece with episodes 1 to 3 and for the course to be called **Luật Thương mại 2** (on the board here, in thầy's first sentence in episode 3).
+
+What is new: the shared rig and timing; a light, a rim and a lens for every world (`WORLD`, `GRADE` in `t4/main.js`), a camera held by a person; captions that light up word by word, English terms in blue; the three-answer quiz over the frozen palace, with thầy as its host; cards and stamps in the lettering of the series; the duck with its badge on Linh's desk, who gets thầy's cup in the last picture; English terms read by an American voice in the character's timbre; a new score.
+
+The score: dembow at 96, D minor. The tune is a question. The king's brass asks it in three and is never answered; wherever something is given back, a second instrument answers. In room A203 there is no music at all between the landing and Linh's idea.

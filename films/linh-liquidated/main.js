@@ -1,4 +1,5 @@
 // Linh đi thực tập · Tập 8: Liquidated damages — every shot, its camera, its acting, and the sound events
+import { vitKy } from './engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as Y from './engine/sets8.js'; import * as Y7 from './engine/sets7.js'; import { star4 } from './engine/worlds.js'; import { profile } from './engine/profile.js';
 import { person, milktea, hand, bigArm, sleevedArm, C, sweat, VY } from './engine/chars.js'; import { act, walkP, runP, flail, land, shiver } from './engine/act.js';
@@ -290,4 +291,5 @@ const events = () => {
   return ev.sort((a, b) => a.t - b.t);
 };
 const LOWCAP = { fixed: 1650, price: 1640, blank: 1650, lever: 1640, prof: 1650, end: 1650, quiet: 1640, sugar: 1600, half: 1600 };
+vitKy({ tag: 'TRỄ LÀ\nPHẠT', x: 880, y: 1588, s: 1.45, a: -.5, pose: { look: [-.6, -.5] } });   // the duck: its tag is this film's
 K.roll({ cap: (t, s) => ({ y: LOWCAP[s.id] ?? 1500 }), shots: D, events, blur: () => [[vo('c2') - .12, vo('c2') + .16, 12], [T0('pay') + 1.5, T1('pay'), 5, 1 / 40], [T0('thousand') + .4, T1('thousand') - .9, 4, 1 / 90], [T0('mask'), T0('mask') + .12, 4]] });

@@ -1,4 +1,5 @@
 // Linh đi thực tập · Tập 4: Consideration — acting, cameras, titles, subtitles and sound events for every shot
+import { vitKy, signAt } from './engine/sign.js'; import { X as KX } from './engine/core.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, TAU } from '/core/lib.js';
 import { W, H, INK, S, init, frame, g, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha, screenRect } from './engine/toon.js';
 import { person, snail, milktea, hand, sleevedArm, holdBig, C, DIMS } from './engine/chars.js';
@@ -485,7 +486,7 @@ function wipes(t) { for (const [id, hw] of Object.entries(WIPES)) { const d = Ma
 const shotAt = t => Object.values(SH).find(s => t >= s.t0 && t < s.t1) || SH.end;
 
 function render(t) {
-  t = Math.min(t, DUR - 1e-4); frame(t); TX = []; R.setPal(R.DAY); LEVEL = .8; screenRect('#000'); const s = shotAt(t); D_[s.id](t, q(t), s); wipes(t); if (!location.search.includes('poster')) { tag(t); subs(t); }
+  t = Math.min(t, DUR - 1e-4); frame(t); TX = []; R.setPal(R.DAY); LEVEL = .8; screenRect('#000'); const s = shotAt(t); D_[s.id](t, q(t), s); wipes(t); reset(); signAt(t); reset(); if (!location.search.includes('poster')) { tag(t); subs(t); }
 }
 
 // ———————————————— sound events ————————————————
@@ -513,8 +514,10 @@ function events() {
   add('cheer', s('cheer') - .25, { d: SH.cheer.d + .8 }); add('zip', s('wallet') + .35); add('moth', s('wallet') + .7, { d: 1.8 });
   add('wipeBoard', s('wipe') + .05, { d: SH.wipe.d - .3 }); add('clap', s('wipe') + .4); add('clap', s('wipe') + 1.1); add('clap', s('wipe') + 1.8); add('cough', s('wipe') + 1.35, { v: .7 }); add('flick', s('wipe') + 2.1); FLASH.forEach((x, i) => add('thunder', x + (i === 1 ? .05 : .15), { v: i === 1 ? 1 : .7 }));
   add('buzz', s('phone') + .02); add('stampBad', s('phone') + .5, { v: .5 }); add('pop', inV('j1', .5)); [.15, .5, .75, 1.05].forEach(x => add('fly', s('window') + x)); add('rain', s('wipe'), { d: DUR - s('wipe') }); add('gust', s('window'), { d: 2.2 }); add('gust', s('end') + .9, { d: 2 }); add('fly2', s('end') + 1.55, { d: .9 }); add('pop', VO.j3 + .1); add('titleHit2', vEnd('j3') + .25); add('slurp', s('end') + .3, { d: 1.1, v: .5 });
+  KX.signEv().forEach(e => add(e.type, e.t, { v: e.v }));
   return ev.sort((a, b) => a.t - b.t);
 }
+vitKy({ dur: DUR, tag: 'CÓ QUA\nCÓ LẠI', x: 300, y: 1740, a: .2 });   // the duck: its tag is this film's
 window.render = render; window.DUR = +DUR.toFixed(3); window.EV = events(); window.SUBS = SUBS; window.SH = SH; window.TEXTS = t => { render(t); return TX.map(x => ({ ...x })); };
 for (const f of ['800 50px "Baloo 2"', '700 50px "Baloo 2"', '400 60px Bungee', '400 40px VT323']) await document.fonts.load(f, 'Ắếợ');
 render(parseFloat(new URLSearchParams(location.search).get('t') ?? '1'));
