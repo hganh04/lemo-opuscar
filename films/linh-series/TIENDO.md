@@ -12,7 +12,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 1 Execute | từ điển không tay cầm, ngón tay che chữ "quyết", vệt tô nổi lệch dòng, thẻ cuối đè phụ đề | xong, rà bản cuối sạch |
 | 2 Without prejudice | đơn đòi bồi thường không tay giữ, tay đè lên chữ trên khiên, ngón tay rời đánh móng đỏ, tay cầm ly không có cánh tay, thẻ cuối đè phụ đề | xong, rà bản cuối sạch |
 | 3 Time is of the essence | thẻ cuối đè phụ đề; tay chân đã dựng bằng rig 3 | xong, rà bản cuối sạch |
-| 4 Consideration | bàn tay cầm hạt tiêu, hai cánh tay trao đổi, tay người ngoài hành tinh, bàn tay cầm điện thoại, mảng đen sau lâu đài; người chuyển động 24 hình/giây | xong, rà bản cuối sạch |
+| 4 Consideration | dựng lại ngày 26/12 ở `films/linh-dau/t4` bằng bộ máy của tập 1 đến 3 (ánh sáng, ống kính, phụ đề, câu đố, nhạc mới); môn học đổi thành Luật Thương mại 2 (cả câu của Thầy cuối tập 3) | xem `linh-dau/t4` |
 | 5 Act of God | ngón tay rời quanh điện thoại (2 cảnh), tay cụt cầm cuộn giấy, tay và tay áo trong cảnh góc máy 2, tay cầm bút, tờ giấy và bảng tên không ai cầm, tay áo Ông Trời | xong, rà bản cuối sạch |
 | 6 Jointly and severally | ngón tay rời quanh điện thoại, tay cầm bút, Khoa ba tay trong kho, giấy của Minh, ví của Thầy, heo đất lơ lửng, tay cô Vy, ghế trạm xe cắt ngang người Linh | xong, rà bản cuối sạch |
 | 7 Power of attorney | tay cầm bút (2 cảnh), tay đưa giấy, ngón bấm nút, tay thừa trên tay lái xe, kính lúp không ai cầm | xong, rà bản cuối sạch |

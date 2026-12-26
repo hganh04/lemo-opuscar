@@ -72,3 +72,11 @@ No music from episodes 4 to 13 or the short episodes returns.
 ## Benchmark
 
 Learn from office farces, war films in miniature, letters that are made to testify, slow-motion sports endings, hospital corridor one-takes. Don't take any film's shot, line, character or melody.
+
+## Episode 4 · Consideration (made again, 26 December 2026)
+
+The script, the jokes and the drawings are those of the first version (`films/linh-consideration/TREATMENT.md`): thầy takes back a promise of milk tea, drags the class through five worlds to prove that he owes nothing, and loses to the rule he has just taught. The owner asked for the film to be of one piece with episodes 1 to 3 and for the course to be called **Luật Thương mại 2** (on the board here, in thầy's first sentence in episode 3).
+
+What is new: the shared rig and timing; a light, a rim and a lens for every world (`WORLD`, `GRADE` in `t4/main.js`), a camera held by a person; captions that light up word by word, English terms in blue; the three-answer quiz over the frozen palace, with thầy as its host; cards and stamps in the lettering of the series; the duck with its badge on Linh's desk, who gets thầy's cup in the last picture; English terms read by an American voice in the character's timbre; a new score.
+
+The score: dembow at 96, D minor. The tune is a question. The king's brass asks it in three and is never answered; wherever something is given back, a second instrument answers. In room A203 there is no music at all between the landing and Linh's idea.
