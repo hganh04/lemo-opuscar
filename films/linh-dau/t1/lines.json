@@ -88,6 +88,17 @@
   "cap": "OK em! Anh chuyển 2 tỷ liền!"
  },
  {
+  "id": "r1",
+  "who": "tam",
+  "say": "Ủa, hai tỷ! Khách trả tiền vịt rồi nè!",
+  "cap": "Ủa, 2 tỷ! | Khách trả tiền vịt rồi nè!"
+ },
+ {
+  "id": "r2",
+  "who": "tam",
+  "say": "Ba đang bận tay, con bấm nhận giùm ba!"
+ },
+ {
   "id": "d3",
   "who": "linh",
   "say": "Ngày đầu đi làm, năm phút là xong việc!",
