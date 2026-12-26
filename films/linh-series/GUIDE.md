@@ -59,6 +59,8 @@ Keep it off the captions (they are drawn over it), faces and the last card. In 1
 
 **The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`.
 
+**The shirts** (`engine/uniform.js`, since 26 December 2026): the address of the page says what the class wears. Without anything it is the orange sleeves (`cam`); `?ao=luat` is the polo of the Faculty of Law after the owner's mock-up (white, a blue line on collar and sleeves, KHOA LUẬT on the wearer's left chest, the round emblem on the back). It is a **test on episode 4 only**: the owner has not yet chosen it for the series. All students change together, costumes stay as they are, the sound is the same. `--q 'ao=luat'` goes to `still.mjs`, `video.mjs` and `--q 'poster&ao=luat'` for the cover; write to another `--out` (`t4/out/video_ao.mp4`), so that the old film is not replaced. Test sheet: `test.html?v=4&ao=luat` in `linh-dau`. In a new film take the colours of a loose sleeve (`sleevedArm`, `holdBig`) from `U.slv`, `U.stripe`, not from `C.orange`: several of the other episodes still have such places (`grep -n "C\.orange\|C\.green"`). The letters are Montserrat (SIL OFL 1.1, `fonts/Montserrat.ttf`).
+
 **Covers**: `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
 
 ## 2. The cast

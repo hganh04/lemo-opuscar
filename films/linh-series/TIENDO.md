@@ -33,3 +33,5 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 **Con vịt ở cuối mỗi phim (26/12, người dùng yêu cầu).** Cả 20 phim có vịt với một thẻ riêng; bảng thẻ ở `GUIDE.md`, mã ở `engine/sign.js`. Nhánh `claude/eager-goodall-1wek7k` đã gộp `claude/youthful-dirac-i2aczm` (tập 1 có trại vịt), `claude/bold-newton-eagl8h` (Invitation to treat) và `claude/loving-franklin-dcz7ft` (tập 3, tập 4 mới ở `linh-dau/t4`). Cả 20 phim đã dựng lại và thay trên trang; mỗi phim được đo độ dài, −14 LUFS, và soi 14 khung cả phim cùng 7 khung ở đoạn cuối. Trang dùng 938 trong 1.074 MB, còn trống khoảng 136 MB.
 
 **Còn để bạn quyết**: các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.
+
+**Áo Khoa Luật, bản thử ở tập 4 (26/12, người dùng yêu cầu, "đây chỉ là thử nghiệm").** Áo trắng viền xanh, chữ ngực trái, huy hiệu sau lưng, vẽ theo ảnh mẫu trong `engine/uniform.js`; bật bằng `ao=luat`, mặc định vẫn là áo tay cam. Cảnh lau bảng (`wipe`) mở đầu sát lưng áo khi mặc áo mới. Thoại, nhạc, độ dài không đổi. Phim trên trang chưa thay.
