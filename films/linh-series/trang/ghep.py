@@ -5,7 +5,7 @@ def rep(a, b, n=1):
     global s
     assert s.count(a) == n, (s.count(a), a[:90]); s = s.replace(a, b)
 rep("<title>Mô tả Linh đi thực tập</title>", "<title>Linh đi thực tập</title>")
-s = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 13 tập và 7 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">', s, count=1)
+s = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 14 tập và 7 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">', s, count=1)
 rep(".top a{color:#fff;font-weight:600;padding:10px 0;justify-self:start}", """.top a{color:#fff;font-weight:600;padding:10px 0}
 .nav{display:flex;flex-wrap:wrap;gap:4px 22px}
 .eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
@@ -30,7 +30,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 @media(max-width:660px){.phim{grid-template-columns:minmax(0,1fr)}.xem{max-width:330px;width:100%;margin:auto}}""")
 i = s.index('  <h1>Mô tả cho “Linh đi thực tập”</h1>'); j = s.index('</div></header>', i)
 s = s[:i] + """  <h1>Linh đi thực tập</h1>
-  <p>Đủ 13 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
+  <p>Đủ 14 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
   <nav class="nav"><a href="#lich">Lịch đăng</a><a href="#thu-xin-phep">Thư xin phép trường</a><a href="#khi-dang">Khi bấm đăng</a></nav>
   <div class="eps" id="eps" role="group" aria-label="Chọn tập"></div>
 """ + s[j:]
@@ -66,7 +66,8 @@ s = s.replace("'Dùng bản dựng lại.'", "''")
 rep("const ma=n=>String(n).replace('.','-'); // 4.1 thành tap-4-1", "const ma=n=>String(n).replace('.','-'); // 4.1 thành tap-4-1\n// Kho phim: v xem thử, p các phần của phim gốc (ghép lại khi tải), cb số byte, mb cỡ phim, s số giây\nconst KHO=" + json.dumps(K, ensure_ascii=False, separators=(",", ":")).replace("},", "},\n") + ";\nconst O=id=>'/_blob/'+id, phut=x=>Math.floor(x/60)+':'+String(Math.round(x%60)).padStart(2,'0');\nlet DB=null,TAI=null;const DADANG={};let dangtai=false;")
 rep("  $('ten').textContent=`${goi(e.n)}: ${e.term}`;", """  $('ten').textContent=`${goi(e.n)}: ${e.term}`;
   const f=KHO[ma(e.n)],v=$('v');if(f&&v.dataset.n!==String(e.n)){v.dataset.n=e.n;v.pause();v.poster=`bia/${ma(e.n)}.jpg`;v.src=O(f.v);v.load();if(!dangtai)$('bao').textContent=''}
-  if(!dangtai)$('taiphim').textContent=f?`Tải phim gốc (${phut(f.s)}, ${f.mb} MB)`:'Phim đang dựng';$('taiphim').disabled=!f;
+  if(!dangtai)$('taiphim').textContent=f?`Tải phim gốc (${phut(f.s)}, ${f.mb} MB)`:`Phim nằm trong đoạn chat tập ${e.n}`;$('taiphim').disabled=!f;
+  if(!f&&v.dataset.n!==String(e.n)){v.dataset.n=e.n;v.pause();v.removeAttribute('src');v.load();v.poster=`bia/${ma(e.n)}.jpg`;if(!dangtai)$('bao').textContent=''}
   veDang();""")
 rep("  for(const b of $('eps').children)b.setAttribute('aria-pressed',+b.dataset.n===cur);\n}", """  for(const b of $('eps').children)b.setAttribute('aria-pressed',+b.dataset.n===cur);
 }

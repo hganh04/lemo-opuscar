@@ -22,6 +22,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 11 Golden parachute | tay Sếp Tài cầm quyết định, tay xách cặp, Ba mất chân, bàn tay "đưa mẹ giữ cho", tay Ba trên ghế đá | xong, rà bản cuối sạch |
 | 12 Blind trust | hai mẹ con nắm tay, tay mở hộp bánh, ly trà của Yên, máy tính của Minh không tay cầm, hộp bánh lơ lửng dưới tay cô Vy | xong, rà bản cuối sạch |
 | 13 Silent partner | tay Yên đỡ ly, tay Thầy cầm ly, tay bé Na cầm máy quay | xong, rà bản cuối sạch |
+| 14 Cooling-off period | tiền bán xe không sang tay Yên, lá thư chưa rời tay cô Vy đã nằm ở tay Thầy, tay Thầy không chạm ghi-đông, chữ điện thoại bị ngón tay che, bóng Yên trong vũng nước bị cắt đầu | xong, rà bản cuối sạch |
 | Ngoại truyện (7) | cảnh ảnh 1 (Remedy) hết lỗi khi thay khung; hóa đơn ở Invitation to treat, ngón bấm nút và tay cầm điện thoại ở Default, tay chắp khấn ở Good faith. Invitation to treat (26/12, người dùng góp ý): bụng no vẽ lại liền thân áo, có ở mọi cảnh sau khi uống; "mời chị ra giá" đổi thành "mời chị hỏi mua" | xong, rà bản cuối sạch |
 
 **Âm thanh.** Khi dựng lại đêm 26/12, tiếng đám đông của tập 4, 5, 6, 7, 9, 10, 11, 12, 13 bị câm vì bản thu gốc không có trong git. Đã thu lại đúng lời, đúng giọng mẫu, đúng hạt giống, cất ở `crowd/` của từng tập và thay tiếng cho cả 9 tập (hình không nén lại). Bản tập 9 và 11 gửi trong đoạn chat lúc nửa đêm là bản thiếu tiếng, đừng dùng.
@@ -30,7 +31,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 **Trang quản lý**: `trang/`, bản riêng tư trên claude.ai "Linh đi thực tập". 20 phim gốc tải từ trang khớp từng byte với bản cuối. Dung lượng hiện tại: xem mục con vịt bên dưới.
 
-**Con vịt ở cuối mỗi phim (26/12, người dùng yêu cầu).** Cả 20 phim có vịt với một thẻ riêng; bảng thẻ ở `GUIDE.md`, mã ở `engine/sign.js`. Nhánh `claude/eager-goodall-1wek7k` đã gộp `claude/youthful-dirac-i2aczm` (tập 1 có trại vịt), `claude/bold-newton-eagl8h` (Invitation to treat) và `claude/loving-franklin-dcz7ft` (tập 3, tập 4 mới ở `linh-dau/t4`). Cả 20 phim đã dựng lại và thay trên trang; mỗi phim được đo độ dài, −14 LUFS, và soi 14 khung cả phim cùng 7 khung ở đoạn cuối. Trang dùng 938 trong 1.074 MB, còn trống khoảng 136 MB.
+**Con vịt ở cuối mỗi phim (26/12, người dùng yêu cầu).** Cả 20 phim có vịt với một thẻ riêng; bảng thẻ ở `GUIDE.md`, mã ở `engine/sign.js`. Nhánh `claude/eager-goodall-1wek7k` đã gộp `claude/youthful-dirac-i2aczm` (tập 1 có trại vịt), `claude/bold-newton-eagl8h` (Invitation to treat) và `claude/loving-franklin-dcz7ft` (tập 3, tập 4 mới ở `linh-dau/t4`). Cả 20 phim đã dựng lại và thay trên trang; mỗi phim được đo độ dài, −14 LUFS, và soi 14 khung cả phim cùng 7 khung ở đoạn cuối. Trang dùng 938 trong 1.074 MB; thêm tập 14 (120 MB) thì còn trống khoảng 15 MB, nên tập 15 cần dọn chỗ trước.
 
 **Còn để bạn quyết**: các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.
 

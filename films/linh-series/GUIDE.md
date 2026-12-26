@@ -30,7 +30,8 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 11 | Golden parachute | Mùng Một Tết cha: the sacked director, Dad's paper | amapiano, moon lute, nylon guitar |
 | 12 | Blind trust | Mùng Hai Tết mẹ: the heist of a biscuit tin | drum and bass, toy piano |
 | 13 | Silent partner | Mùng Ba Tết thầy: the whole film seen through Yên's eyes; 31 "em" | nu-disco Tết 118, đàn tranh, upright, đàn bầu |
-| 14 | Cooling-off period (Linh: "chiến tranh lạnh ạ?") | a heart-shaped present, sender: no name, a milk-tea ring on the lid (Khoa); Valentine, 14/2/2027 | to be made |
+| 14 | Cooling-off period | why Yên became a ghost: the bicycle, seven days in two halves of the picture, the flood, the red basin, the letter nobody could deliver | one melody at 124: ballad at half time (62), ice, melodic techno |
+| 15 | Skeleton argument (Linh: "cãi lộn với bộ xương ạ?") | to be made; Vy gives Linh a paper from her office | to be made |
 
 Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith.
 
@@ -52,6 +53,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 8 | TRỄ LÀ PHẠT | Remedy | KÊ ĐƠN: QUẠC |
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
+| 14 | CÒN TRONG HẠN (swims: `swim`) | | |
 
 Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 4 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
 
@@ -66,12 +68,13 @@ Keep it off the captions (they are drawn over it), faces and the last card. In 1
 ## 2. The cast
 
 - **Linh**: law student at DUE, sure of herself, always guesses from the dictionary. Black bob. Since episode 7 she reads before she signs, and Vy has offered her an internship.
-- **Khoa**: likes Linh and has not said so (13, last shot); tall quiff, milk-tea stain on his polo, brave for four seconds. **Minh**: curls, round glasses, finds things.
+- **Khoa**: likes Linh; in 14 he admits that the present was his, and she had known it from the milk tea on the lid; tall quiff, milk-tea stain on his polo, brave for four seconds. **Minh**: curls, round glasses, finds things.
 - **Thầy**: tall, thin, moustache, tie and vest, honeycomb slippers, always a milk tea. Never raises his voice; usually behind it all, always teaching.
 - **Luật sư Vy**: white suit, red heels, ponytail. Frightening in 6, unmasked in 7: ten years ago she also signed without reading. Now Linh's mentor.
 - **Anh shipper**: orange helmet, cheerful, delivers the bad news. **Người dẫn**: narrator.
 - **Mẹ, Ba** (episode 10 on; `cast10.js`): Mum has no earrings since 2024, she sold them for Linh's enrolment (12). Ba, Trần Văn Hai, 30 years at May Sao Hôm (11). `young: true` for both, `ear` draws earrings.
-- **Sếp Tài** (`cast11.js`): the sacked director, once Ba's apprentice; a mole beside the mouth, a gold tooth. **Bé Na** (`cast11.js`): six, the brain of the gang. **Yên** (`cast12.js`): Thầy's classmate, a ghost since 1996. In 13 she is called "cô" by thirty-one pupils, and leaves at the end of Tết; Thầy will pour two cups every year. It was she who paid his last school fee.
+- **Sếp Tài** (`cast11.js`): the sacked director, once Ba's apprentice; a mole beside the mouth, a gold tooth. **Bé Na** (`cast11.js`): six, the brain of the gang. **Yên** (`cast12.js`): Thầy's classmate, a ghost since 1996. In 13 she is called "cô" by thirty-one pupils, and leaves at the end of Tết; Thầy will pour two cups every year. It was she who paid his last school fee. In 14 we see how: in 1996 she sold the bicycle he had built for her; he called it greed, they were silent for seven days; on the night of the flood she went back for a child, put the letter "Mình chờ cậu ở phòng số 9" into the red basin with it, and waited there for thirty years. The child is Vy. He was ten minutes late. On 14/2/2027, the seventh day after she left, he took the sentence back, and she went for good.
+- **1996** (`sets14.js`): the bicycle and who rides it (`ride`), the road and tonight's street from the side (`road96`, `street27`), the bicycle shop and its owner (`xeShop`, `CHU`), water over any 3D set (`floodOver`), the red basin and the letter (`basin`, `letter`, `envelope`), the wall of ice, one half of the picture (`halfOf`). Test sheet: `test14.html?v=0`.
 - **Thầy's house**, his notebook, the receipts, 1996 and young Thầy: `sets13.js` (episode 13).
 - **Sếp** (round, bald, braces), **anh khách** (moustache, trusts everybody), **anh Tám** (conical hat, ducks), **Mr Carter**, **bé Bin** (seven, yellow cap), **lá thư** (an envelope with a paper hat and a shield), **the duck** that turns like a real one (`vit`), the guard's uniform: `films/linh-dau/engine/cast1.js`.
 - Voices are in `cast/` (synthetic, designed from text). Keep them; design new ones for new people with `tools/design_cast.py`.

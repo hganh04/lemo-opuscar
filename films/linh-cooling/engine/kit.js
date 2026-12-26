@@ -1,0 +1,33 @@
+// kit.js — what every short episode (4.1 … 10.1) shares: one import, the small title, stamps, rays, speed lines, the poster lettering
+import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
+import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js'; import * as K from './core.js';
+import { person, prayer, milktea, hand, bigArm, sleevedArm, C, VY, sweat } from './chars.js'; import { act, walkP, runP, land, shiver, flail } from './act.js'; import * as A10 from './cast10.js'; import * as A9 from './cast9.js';
+export { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, person, prayer, milktea, hand, bigArm, sleevedArm, C, sweat, act, walkP, runP, land, shiver, flail, A10, A9 };
+export const { W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha } = Tn;
+export const { X, q, vo, vEnd, inV, popS, fig, shoot, rail, glide, orbit, vertigo, hitShake, card, BG, BA, VT, CUP, SIP, placeTag } = K, { SH } = X, { P3, put, actor, putFn, decal, face, box, seg3, depth, sorted } = R, PI = Math.PI;
+export const no = { stroke: false, boil: 0 };
+export const T0 = id => SH[id].t0, T1 = id => SH[id].t1, on = (x, z, y = 1.2) => depth(x, y, z), fill = c => { reset(); fillOnly(rect(-5, -5, W + 10, H + 10), c, no); };
+export const REST = { armL: { h: [-12, 140], pose: 'relax' }, armR: { h: [12, 140], pose: 'relax' } };
+// the cast, dressed
+export const linh = (t, o = {}) => fig('linh', t, o), khoa = (t, o = {}) => fig('khoa', t, { stain: true, ...o }), minh = (t, o = {}) => fig('minh', t, o), thay = (t, o = {}) => fig('thay', t, { lid: .34, ...o });
+export const ship = (t, o = {}) => ({ ...fig('ship', t, o), ...A10.SHIP }), vy = (t, o = {}) => ({ ...fig('vy', t, { lid: .34, mouth: { sm: .4 }, hairSwing: Math.sin(t * 1.6) * .25, ...o }), ...VY, heels: true });
+export const sau = (t, o = {}) => fig('sau', t, { ...A9.SAU, mouth: { sm: .8 }, ...o }), yen = (t, o = {}) => fig('yen', t, { ...A9.YEN, hairSwing: Math.sin(t * 1.3) * .7, bob: Math.sin(t * 1.8) * 7, mouth: { sm: .5 }, ...o });
+export const nose = (P, x, y, s) => { reset(); person({ ...P, x, y, s }); };   // straight onto the screen
+export const rays = (t, a, b, cx = 540, cy = 860, n = 9, v = .12) => { fill(a); for (let i = 0; i < n; i++) { const c = i / n * TAU + t * v; reset(); fillOnly([[cx, cy], [cx + Math.cos(c) * 1900, cy + Math.sin(c) * 1900], [cx + Math.cos(c + PI / n) * 1900, cy + Math.sin(c + PI / n) * 1900]], b, no); } };
+export const speed = (cx, cy, n, t, col = '#fff', r0 = 520, a = .8) => { reset(); alpha(a, () => { for (let i = 0; i < n; i++) { const b = hash(i * 3.3 + Math.floor(t * 24)) * TAU, r = r0 * (1 + hash(i + Math.floor(t * 24) * 7) * .7), w = .008 + hash(i * 7.1) * .016; fillOnly([[cx + Math.cos(b) * r, cy + Math.sin(b) * r], [cx + Math.cos(b - w) * 1900, cy + Math.sin(b - w) * 1900], [cx + Math.cos(b + w) * 1900, cy + Math.sin(b + w) * 1900]], col, no); } }); };
+export const star4 = (x, y, r, col = '#fff6c0') => { reset(); shape([[x, y - r], [x + r * .2, y - r * .2], [x + r, y], [x + r * .2, y + r * .2], [x, y + r], [x - r * .2, y + r * .2], [x - r, y], [x - r * .2, y - r * .2]], { fill: col, lw: 5 }); };
+export const stamp = (t, t0, str, x, y, { size: z = 120, col = '#0e9f4f', rot = -.1, id = str, t1 = 1e9 } = {}) => { if (t < t0 || t > t1) return; const a = popS(t, t0, .16, 2.6), g = Tn.g; reset(); g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(z); const w = g.measureText(str).width + z * .8; push(); translate(x, y); scale(a); rotate(rot); shape(rr(-w / 2, -z * .8, w, z * 1.6, 30), { fill: 'rgba(255,250,240,.96)', line: col, lw: 24 }); text(str, 0, z * .06, { font: BG(z), fill: col }); pop(); X.TX.push({ id, text: str, x0: Math.max(0, x - w / 2), y0: y - z, x1: Math.min(1080, x + w / 2), y1: y + z, pass: true }); };
+export const cross = (t, t0, x, y, r = 120) => { const a = popS(t, t0, .16, 2.4); if (a <= 0) return; reset(); push(); translate(x, y); scale(a); for (const s of [-1, 1]) { stroke([[-r * s, -r], [r * s, r]], r * .42); st([[-r * s, -r], [r * s, r]], '#e0341f', r * .27); } pop(); };
+// the small title of a short episode: two lines, on screen while the story goes on
+export const NT = 'NGOẠI TRUYỆN';   // these films carry no number
+export function shortTitle(t, t0, t1, no_, term, y = 230) {
+  if (POSTER || t < t0 || t > t1) return; const k = 1 - ei(seg(t, t1 - .16, t1)), a = popS(t, t0, .22), b = popS(t, t0 + .18, .22), g = Tn.g; let z = 56; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(z); while (g.measureText(term).width > 800) { z -= 2; g.font = BG(z); } const w = g.measureText(term).width + 80;
+  reset(); push(); translate(540, y); scale(a * k); rotate(-.025); shape(rr(-440, -62, 880, 116, 30), { fill: '#2b3f9b', lw: 10 }); text('LINH ĐI THỰC TẬP', -186, 0, { font: BG(42), fill: '#fff6dd', outlineW: 12 }); shape(rr(66, -46, 358, 84, 20), { fill: '#f47a20', lw: 7 }); text(no_, 245, 0, { font: BG(38), fill: '#fff' }); pop();
+  reset(); push(); translate(540, y + 104); scale(b * k); rotate(.015); shape(rr(-w / 2, -50, w, 100, 24), { fill: '#ffd23f', lw: 9 }); text(term, 0, 4, { font: BG(z), fill: INK }); pop(); X.TX.push({ id: 'title', text: 'LINH ĐI THỰC TẬP ' + no_ + ' ' + term, x0: 80, y0: y - 60, x1: 1000, y1: y + 160, pass: true });
+}
+export const POSTER = new URLSearchParams(location.search).has('poster');   // index.html?poster&t=…: the cover, drawn over a frame of the film
+export const coverOf = (lines, no_, term) => () => { if (!POSTER) return; reset(); lines.forEach(([s, y, z, fill_]) => { for (const [d, f] of [[9, INK], [0, fill_]]) text(s, 540, y + d, { font: BG(z), fill: f, outlineW: 26 }); }); let z = 90; const g = Tn.g; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(z); while (g.measureText(term).width > 840) { z -= 2; g.font = BG(z); } push(); translate(540, 1690); rotate(-.02); shape(rr(-470, -112, 940, 224, 34), { fill: '#2b3f9b', lw: 12 }); text('LINH ĐI THỰC TẬP · ' + no_, 0, -46, { font: BG(45), fill: '#fff6dd' }); text(term, 0, 44, { font: BG(z), fill: '#ffd23f' }); pop(); };
+// sound events
+export const E = [], ev = (type, t, o = {}) => E.push({ type, t: +t.toFixed(3), ...o }), lg = (type, t, d, o = {}) => ev(type, t, { d: +d.toFixed(3), ...o });
+export const go = ({ shots, sounds, no: n, term, cover, blur, cut, cap, over }) => { K.layCaptions(cut || {}); K.roll({ cap, over, noCap: () => POSTER, top: coverOf(cover, n, term), shots, blur, events: () => { sounds(); return [...K.baseEvents(), ...E].sort((a, b) => a.t - b.t); } }); };
+export const boot = async PLAN => { Tn.init(document.getElementById('c')); await K.load(PLAN); };

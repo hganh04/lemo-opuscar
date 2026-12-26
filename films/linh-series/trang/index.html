@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Linh đi thực tập</title>
-<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 13 tập và 7 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">
+<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 14 tập và 7 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1730);--ink:light-dark(#14213d,#eaf0ff);--soft:light-dark(#4a5876,#b3c0de);--panel:light-dark(#eef3fc,#152447);--top:light-dark(#1f4fa3,#173a7a);--hot:#c8410b;--ok:#0a7a3c;--warn:light-dark(#fff0d6,#3d2a0c);--line:light-dark(#c4d2ec,#2c3f6b)}
@@ -80,7 +80,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 <body>
 <header class="band top"><div class="in">
   <h1>Linh đi thực tập</h1>
-  <p>Đủ 13 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
+  <p>Đủ 14 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
   <nav class="nav"><a href="#lich">Lịch đăng</a><a href="#thu-xin-phep">Thư xin phép trường</a><a href="#khi-dang">Khi bấm đăng</a></nav>
   <div class="eps" id="eps" role="group" aria-label="Chọn tập"></div>
 </div></header>
@@ -244,7 +244,12 @@ const E=[
  sum:'"Silent partner" không phải là "người yêu im lặng". Đó là người góp vốn mà không đứng ra làm, cũng thường không lộ mặt. Ở Việt Nam, gần nhất là thành viên góp vốn của công ty hợp danh: được chia lời, chịu nợ trong phần vốn đã cam kết góp, nhưng không được tham gia quản lý công ty (Điều 187 Luật Doanh nghiệp 2020). Ở nước khác, mức chịu nợ của silent partner còn tùy loại công ty.',
  fic:'Chuyện thầy và Yên "góp vốn, chia lời" là cách nói ví von, không phải một công ty thật.',
  music:CC0,tg:' #tet #tet2027 #mungbatetthay',
- bl:'Phim hư cấu nha cả nhà! Đố bạn: trước khi soi gương, người quay phim đã lộ ra mấy lần? Mùng Ba Tết thầy, bạn muốn nhắn ai một câu cảm ơn?'}
+ bl:'Phim hư cấu nha cả nhà! Đố bạn: trước khi soi gương, người quay phim đã lộ ra mấy lần? Mùng Ba Tết thầy, bạn muốn nhắn ai một câu cảm ơn?'},
+{n:14,term:'Cooling-off period',hook:'Vì sao Yên thành ma? Chuyện bắt đầu từ một chiếc xe đạp và bảy ngày im lặng.',
+ sum:'"Cooling-off period" không phải là "chiến tranh lạnh". Đó là khoảng thời gian được đổi ý: ký rồi mà vẫn rút lại được. Ở Việt Nam, ví dụ dễ gặp nhất là bảo hiểm nhân thọ: với hợp đồng trên 1 năm, người mua có 21 ngày kể từ ngày nhận hợp đồng để từ chối tham gia tiếp và nhận lại phí, trừ chi phí hợp lý nếu có (Điều 35 Luật Kinh doanh bảo hiểm 2022). Không phải hợp đồng nào cũng có quyền này, và hết hạn là hết quyền.',
+ fic:'Trận lụt năm 1996 trong phim là tưởng tượng, không chỉ một cơn bão có thật. "Rút lại lời nói trong bảy ngày" là cách nói của phim, không phải quy định pháp luật.',
+ school:'ao',music:CC0,tg:' #valentine #hoathinh',
+ bl:'Phim hư cấu nha cả nhà! Đố bạn: chiếc xe đạp cũ xuất hiện lần đầu ở năm 2027 là lúc nào? Và nếu còn trong hạn, bạn muốn rút lại câu nào?'}
 ];
 // Số lẻ (4.1, 5.1…) chỉ để xếp thứ tự; trên trang và trong lời đăng luôn ghi Ngoại truyện
 const goi=n=>n%1?'Ngoại truyện':'Tập '+n;
@@ -273,7 +278,8 @@ const LICH=[
 [[2027,2,5],10.1,'Good faith','Đăng đúng đêm giao thừa. Linh tưởng là đức tin tốt.'],
 [[2027,2,6],11,'Golden parachute','Mùng 1 Tết, đúng ngày trong phim. Phim dài 2 phút 35.'],
 [[2027,2,7],12,'Blind trust','Mùng 2 Tết, đúng ngày trong phim. Phim dài 2 phút 39.'],
-[[2027,2,8],13,'Silent partner','Mùng 3 Tết, đúng ngày trong phim. Phim dài 2 phút 49.']
+[[2027,2,8],13,'Silent partner','Mùng 3 Tết, đúng ngày trong phim. Phim dài 2 phút 49.'],
+[[2027,2,14],14,'Cooling-off period','Lễ Tình nhân, đúng ngày trong phim. Phim dài 3 phút 47 nên YouTube xếp vào video thường, không phải Shorts.']
 ];
 const ma=n=>String(n).replace('.','-'); // 4.1 thành tap-4-1
 // Kho phim: v xem thử, p các phần của phim gốc (ghép lại khi tải), cb số byte, mb cỡ phim, s số giây
@@ -296,7 +302,8 @@ const KHO={"1":{"v":"a780d8660ca73abd6de98964cc28df45","p":["867d3cac8d34c885fd2
 "10-1":{"v":"31bad2602096f1d8ef3d6dc29a351b15","p":["ef49a3d2bbb7da9ed908dc1939a9a5df"],"mb":11,"cb":11367147,"s":33.3,"ten":"linh-ngoai-truyen-good-faith"},
 "11":{"v":"40fe48d15a892ba4af92ba8cd63e99ec","p":["9e0464fc70f73524fda5b8cc004be213","c6197abb84335589563ccea49f6785eb"],"mb":54,"cb":53920082,"s":155.5,"ten":"linh-tap11-golden-parachute"},
 "12":{"v":"5b71461047b0065c7e270d956e4e451c","p":["01329152453531dbd5a6c2708bcfe6f6","baa4d953860d0067ce59120adbf1443b"],"mb":45,"cb":45157853,"s":158.9,"ten":"linh-tap12-blind-trust"},
-"13":{"v":"fea166402db75897fb124fee0240d7f4","p":["2e85a2ba3463165b57675e47bda3f527","7059deaa4a1b1508180824a7479d5c6f"],"mb":61,"cb":61006824,"s":168.9,"ten":"linh-tap13-silent-partner"}};
+"13":{"v":"fea166402db75897fb124fee0240d7f4","p":["2e85a2ba3463165b57675e47bda3f527","7059deaa4a1b1508180824a7479d5c6f"],"mb":61,"cb":61006824,"s":168.9,"ten":"linh-tap13-silent-partner"},
+"14":{"v":"2f60cc77378fd3c60c2e2c8b86368571","p":["07a41d1a871b5fd9503be67fdcb93304","36d5d405b69ddc3f0bb6264ebd4af888","c22ea940b77832e18139b3eac8447f55","8d3b58a7eebd6993c611f2166deed326"],"mb":100,"cb":100349325,"s":227.5,"ten":"linh-tap14-cooling-off-period"}};
 const O=id=>'/_blob/'+id, phut=x=>Math.floor(x/60)+':'+String(Math.round(x%60)).padStart(2,'0');
 let DB=null,TAI=null;const DADANG={};let dangtai=false;
 const THU=['Chủ nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
@@ -355,7 +362,7 @@ Em là ……………………, sinh viên lớp ……………………, khoa
 Trong phim có hình ảnh của Trường, nên em xin phép trước khi đăng:
 
 1. Tập 3 có tên DUE, logo vẽ lại, áo đồng phục và giảng đường khu A. Em dùng những hình ảnh này để cho biết các nhân vật là sinh viên DUE.
-2. Tập 1, tập 2, tập 4 đến tập 10 và các ngoại truyện không có logo và không nhắc tên Trường, nhưng màu áo và giảng đường khu A (giảng đường chỉ có ở tập 4 đến tập 7 và ngoại truyện Frustration) lấy cảm hứng từ Trường. Thầy giáo trong phim là nhân vật hư cấu, xây dựng theo hướng hài hước.
+2. Tập 1, tập 2, tập 4 đến tập 10, tập 14 và các ngoại truyện không có logo và không nhắc tên Trường, nhưng màu áo và giảng đường khu A (giảng đường chỉ có ở tập 4 đến tập 7 và ngoại truyện Frustration) lấy cảm hứng từ Trường. Thầy giáo trong phim là nhân vật hư cấu, xây dựng theo hướng hài hước.
 
 Em sẽ ghi rõ đây là sản phẩm cá nhân, không phải video chính thức của Trường, và sẽ sửa hoặc gỡ ngay khi Trường yêu cầu. Em gửi kèm video để Trường xem trước.
 
@@ -368,7 +375,8 @@ function draw(){
   const e=E.find(x=>x.n===cur),k=$('kenh').value.trim(),lh=$('lienhe').value.trim(),o=make(e,k,lh,$('dongy').checked);
   $('ten').textContent=`${goi(e.n)}: ${e.term}`;
   const f=KHO[ma(e.n)],v=$('v');if(f&&v.dataset.n!==String(e.n)){v.dataset.n=e.n;v.pause();v.poster=`bia/${ma(e.n)}.jpg`;v.src=O(f.v);v.load();if(!dangtai)$('bao').textContent=''}
-  if(!dangtai)$('taiphim').textContent=f?`Tải phim gốc (${phut(f.s)}, ${f.mb} MB)`:'Phim đang dựng';$('taiphim').disabled=!f;
+  if(!dangtai)$('taiphim').textContent=f?`Tải phim gốc (${phut(f.s)}, ${f.mb} MB)`:`Phim nằm trong đoạn chat tập ${e.n}`;$('taiphim').disabled=!f;
+  if(!f&&v.dataset.n!==String(e.n)){v.dataset.n=e.n;v.pause();v.removeAttribute('src');v.load();v.poster=`bia/${ma(e.n)}.jpg`;if(!dangtai)$('bao').textContent=''}
   veDang();
   const lich=LICH.find(l=>l[1]===e.n);$('khi').textContent=lich?`Ngày đăng: ${ghi(lich[0])}, 19:30`:'';
   $('canhbao').hidden=!(e.school==='logo'&&!$('dongy').checked);
