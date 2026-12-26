@@ -23,6 +23,7 @@ Phông chữ / Fonts (SIL Open Font License 1.1, Google Fonts)
 - Baloo 2 (Ek Type) · https://github.com/google/fonts/tree/main/ofl/baloo2
 - Bungee (David Jonathan Ross) · https://github.com/google/fonts/tree/main/ofl/bungee
 - VT323 (Peter Hull) · https://github.com/google/fonts/tree/main/ofl/vt323
+- Montserrat (Julieta Ulanovsky, chữ trên áo Khoa Luật / the lettering of the shirt) · https://github.com/google/fonts/tree/main/ofl/montserrat
 
 Bộ vẽ / Drawing engine
 - engine/toon.js chỉnh từ styles/scifi-toon của thư viện Lemo-Opuscar (xem LICENSE của thư viện) · MIT License, Copyright (c) 2026 SecondFirst Pty Ltd
