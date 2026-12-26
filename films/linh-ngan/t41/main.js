@@ -1,4 +1,5 @@
 // Tập 4.1 · Invitation to treat: a price on a shelf invites the customer to make an offer. Every shot, its camera, its acting, the sound events
+import { vitKy } from '../engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, TAU, Tn, F, R, K, person, milktea, hand, C, act, walkP, runP, land, shiver, W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha, X, q, vo, vEnd, inV, popS, shoot, rail, glide, orbit, hitShake, card, BG, BA, VT, CUP, SIP, SH, P3, put, actor, putFn, decal, face, box, seg3, depth, sorted, PI, no, T0, T1, on, fill, REST, linh, khoa, ship, nose, rays, speed, star4, stamp, cross, shortTitle, NT, ev, lg, go, boot, E } from '../engine/kit.js';
 import { shop, pile, receipt, apron, signT, tag, SHELF } from '../engine/shop.js'; import { PLAN } from './story.js';
 await boot(PLAN); const D = {}, WARM = { mul: '#ffe8c0', mulA: .16 };
@@ -74,4 +75,5 @@ function sounds() {
   steps(inV('c1', .34), s('gotcha'), .3); ev('glint', inV('c1', .74)); ev('recordStop', s('gotcha') + .02); ev('timeup', inV('c2', .42) + .15, { v: .7 }); ev('thud', s('offer') + .05); ev('pop', inV('c3', .15)); ev('stampS', vo('c4') + .1); ev('swishBig', vEnd('c4') - .08); ev('cloth', vEnd('c4') + .3, { v: 1.6 });
   ev('doorBell', s('again') + .1); lg('scrub', s('again'), SH.again.d + .1); steps(s('again') + .15, s('again') + 1.0, .28); ev('dripTea', s('again') + .6); lg('slurp', s('scream') + .35, .9, { v: 1.3 }); { const f = vEnd('d2') + .1; for (let i = 0; i < 6; i++) ev('click', f + i * .11, { v: .7 }); ev('kaching', f + .72); }
 }
+vitKy({ tag: 'UỐNG\nLY 13', x: 780, y: 1872, s: 1.5, a: -.3, pose: { happy: true } });   // the duck: its tag is this film's
 go({ shots: D, sounds, no: NT, term: 'INVITATION TO TREAT', cover: [['UỐNG 12 LY', 190, 112, '#fff6dd'], ['VÌ “ĐƯỢC MỜI”?', 325, 92, '#ffd23f']], blur: () => [[vEnd('c4') + .02, T1('deal'), 3, 1 / 30]] });

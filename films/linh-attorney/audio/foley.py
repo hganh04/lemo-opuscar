@@ -89,3 +89,5 @@ def credits():
     u = json.loads((H/"sfx/used.json").read_text("utf-8")) if (H/"sfx/used.json").exists() else {}; g = {}
     for i, a in u.items(): g.setdefault((a["author"], a["license"]["id"], a["source_url"]), []).append(a["title"])
     return [f"- {a} · {l} · {s} · {len(t)} sounds: {', '.join(t[:8])}{' …' if len(t) > 8 else ''}" for (a, l, s), t in sorted(g.items(), key=lambda x: str(x[0]))]
+def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(I.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
+fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film

@@ -105,7 +105,7 @@ export function rideSide(drv, pax, { rot = 0, spin = 0, col = '#36a0c0', colS = 
   if (!drv.none) { // both hands on the grip at (96, -352): how far that is from each shoulder
     const D0 = DIMS[drv.who], L0 = isT ? 1.25 : 1, q0 = seated({ who: drv.who }, hd, { tuck: -8 }), top = sy + q0.dy - 8 - (D0.leg + D0.tor) + 34, to = sx => ({ h: [(100 + 26 - sx) / L0, (-350 - top) / L0], pose: 'grip', exact: 1, front: true, e: [30, 70] });
     DRV = { ...seated({ body: 1.45, turn: 1.4, ...drv, armR: drv.armR ?? to(-4), armL: to(13) }, hd, { tuck: -8 }) }; DRV = { ...DRV, x: -26, y: sy + DRV.dy - 8, s: 1 }; person(DRV); }
-  stroke([[160, -266], [140, -338], [92, -350]], 14); shape(rr(66, -362, 62, 20, 8), { fill: '#2a2d3b', lw: 5 }); if (DRV) person({ ...DRV, under: null, over: null, only: 'hands' }); stroke([[134, -330], [122, -404]], 6); shape(ell(120, -420, 26, 20, 18), { fill: '#bfe6ff', lw: 6 }); pop();
+  stroke([[160, -266], [140, -338], [92, -350]], 14); shape(rr(44, -363, 86, 21, 9), { fill: '#2a2d3b', lw: 5 }); if (DRV) person({ ...DRV, under: null, over: null, only: 'hands' }); stroke([[134, -330], [122, -404]], 6); shape(ell(120, -420, 26, 20, 18), { fill: '#bfe6ff', lw: 6 }); pop();
 }
 // front view, coming at us: she looks round him
 export function rideFront(drv, pax, { ln = 0, col = '#36a0c0', colS = '#22708c', tree = 0, t = 0, peek = 1, plate: pl = '43-T1', light = 1 } = {}) {

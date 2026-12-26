@@ -1,4 +1,5 @@
 // Linh đi thực tập · Tập 9: Quiet enjoyment — every shot, its camera, its acting, and the sound events
+import { vitKy } from './engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as A from './engine/sets9.js';
 import { person, milktea, hand, bigArm, fingerAt, prone, eye, C } from './engine/chars.js'; import { headOnly, SAU, MA, YEN, YEN96, wig } from './engine/cast9.js'; import { act, walkP, runP, land, shiver } from './engine/act.js';
@@ -312,4 +313,5 @@ const events = () => {
   return ev.sort((a, b) => a.t - b.t);
 };
 const DESK = ['nobody', 'exam', 'pass'];
+vitKy({ tag: 'CẤM\nQUẠC', x: 860, y: 1760, in: 2.75, out: BITE2() + .3, a: -.2 });   // the duck: its tag is this film's
 K.roll({ shots: D, events, cap: (t, s) => DESK.includes(s.id) ? { y: 1780 } : undefined, blur: () => [[T0('drop') + .9, T0('drop') + 1.45, 4], [T1('grab') - .13, T1('grab'), 5], [T0('notme'), T0('notme') + .12, 5], [T0('fall') + .8, T0('fall') + FALL, 3]] });

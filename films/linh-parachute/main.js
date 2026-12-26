@@ -1,4 +1,5 @@
 // Linh đi thực tập · Tập 11: Golden parachute (Mùng Một Tết cha) — every shot, its camera, its acting, and the sound events
+import { vitKy } from './engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as A from './engine/cast10.js'; import * as Y from './engine/sets10.js'; import * as B from './engine/cast11.js'; import * as V from './engine/sets11.js';
 import { person, hand, sleevedArm, C, sweat, limb } from './engine/chars.js'; import { act, walkP, runP, shiver, flail } from './engine/act.js';
@@ -228,4 +229,5 @@ K.layCaptions({ ...Object.fromEntries(Object.entries(X.VO).map(([id, t]) => [id,
 const POSTER = new URLSearchParams(location.search).has('poster');
 const cover = t => { if (!POSTER) return; reset(); const ln = (s_, y, z, fill, o = 28) => { text(s_, 540, y + 9, { font: BG(z), fill: INK, outlineW: o }); text(s_, 540, y, { font: BG(z), fill, outlineW: o }); }; ln('BỊ ĐUỔI VIỆC', 170, 112, '#fff6dd'); ln('ĐƯỢC 8 TỶ?!', 320, 136, '#ffd23f'); push(); translate(540, 1690); rotate(-.02); shape(rr(-470, -112, 940, 224, 34), { fill: '#d8232f', lw: 12 }); text('LINH ĐI THỰC TẬP · TẬP 11', 0, -46, { font: BG(52), fill: '#fff6dd' }); text('GOLDEN PARACHUTE', 0, 44, { font: BG(84), fill: '#ffe27a' }); pop(); };
 const CAPS = { case: { y: 1575 } };   // a caption never covers a mouth
+vitKy({ tag: 'NGHỈ VIỆC\nCÓ LƯƠNG', x: 540, y: 985, s: 1.6, drop: true, in: 1.85, pose: { happy: true } });   // the duck: its tag is this film's
 K.roll({ cap: (t, s) => CAPS[s.id], top: cover, noCap: () => POSTER, shots: new Proxy(D, { get: (o, k) => (...a) => { Y.setTod('night'); o[k](...a); } }), blur: () => [[T0('fall'), T0('fall') + 9, 3, 1 / 30].map((v, i) => i === 1 ? T1('fall') : v), [T0('me2'), T0('me2') + .2, 4, 1 / 24]], events: () => ({ ev: [...K.baseEvents(), ...sounds()].sort((a, b) => a.t - b.t) }).ev });

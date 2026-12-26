@@ -18,7 +18,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 7 Power of attorney | tay cầm bút (2 cảnh), tay đưa giấy, ngón bấm nút, tay thừa trên tay lái xe, kính lúp không ai cầm | xong, rà bản cuối sạch |
 | 8 Liquidated damages | tay cầm bút hở cổ tay, cánh tay thò vào khung, Khoa mất tay khi gãi đầu | xong, rà bản cuối sạch |
 | 9 Quiet enjoyment | cảnh ảnh 2 (tay Linh, tay Khoa cầm snack), ngón tay rời (5 cảnh), Linh nằm chống cằm, giấy 1996 | xong, rà bản cuối sạch |
-| 10 Grace period | tay áo Ông Trời, bàn tay Ba cầm pin, Linh ôm nón bảo hiểm, tay lái xe máy, tay xé lịch, tay lắp pin, cây pháo Tết bị che | xong, rà bản cuối sạch |
+| 10 Grace period | tay áo Ông Trời, bàn tay Ba cầm pin, Linh ôm nón bảo hiểm, tay lái xe máy, tay xé lịch, tay lắp pin, cây pháo Tết bị che; câu kết đổi từ "Hẹn bạn ở mùa sau" thành "Hẹn bạn ở tập sau", thẻ "Xem ở tập 11 nhé!" (26/12, người dùng chọn) | xong, rà bản cuối sạch |
 | 11 Golden parachute | tay Sếp Tài cầm quyết định, tay xách cặp, Ba mất chân, bàn tay "đưa mẹ giữ cho", tay Ba trên ghế đá | xong, rà bản cuối sạch |
 | 12 Blind trust | hai mẹ con nắm tay, tay mở hộp bánh, ly trà của Yên, máy tính của Minh không tay cầm, hộp bánh lơ lửng dưới tay cô Vy | xong, rà bản cuối sạch |
 | 13 Silent partner | tay Yên đỡ ly, tay Thầy cầm ly, tay bé Na cầm máy quay | xong, rà bản cuối sạch |
@@ -30,4 +30,4 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 **Trang quản lý**: `trang/`, bản riêng tư trên claude.ai "Linh đi thực tập". 20 phim gốc tải từ trang khớp từng byte với bản cuối. Trang đang dùng 1.035 trong 1.074 MB, nên tập 14 chỉ vừa khi bỏ bớt bản xem thử hoặc nén lại các tập cũ.
 
-**Còn để bạn quyết**: tập 10 kết bằng "Hẹn bạn ở mùa sau" dù tập 11 ra hai ngày sau; các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.
+**Còn để bạn quyết**: các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.
