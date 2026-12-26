@@ -201,5 +201,17 @@
   "cb": 44485947,
   "s": 158.9,
   "ten": "linh-tap12-blind-trust"
+ },
+ "14": {
+  "v": "9f138c068cd83aee09268375cbfe5450",
+  "p": [
+   "d13f7b9ce1d6c90b0c45ff0dad6ce0bc",
+   "b5d4e4ddf2a6eccfdf55db655028eac4",
+   "5601dc761bc318e248fb40dbe690034b"
+  ],
+  "mb": 83,
+  "cb": 82640945,
+  "s": 227.6,
+  "ten": "linh-tap14-cooling-off-period"
  }
 }
