@@ -1,13 +1,13 @@
 {
  "1": {
-  "v": "e0374a5a4ebc98aabebca1ca642fd9e0",
+  "v": "a780d8660ca73abd6de98964cc28df45",
   "p": [
-   "3656f94f33d2d0779544dde3a02802ae",
-   "c4ccaff8b22fd3e781c98baf88239ccd"
+   "867d3cac8d34c885fd2a424c6322bfe4",
+   "fe7b27d09cf02ad188deef582157249e"
   ],
-  "mb": 58,
-  "cb": 57666175,
-  "s": 146.9,
+  "mb": 61,
+  "cb": 61236907,
+  "s": 153.3,
   "ten": "linh-tap1-execute"
  },
  "2": {
@@ -22,35 +22,35 @@
   "ten": "linh-tap2-without-prejudice"
  },
  "3": {
-  "v": "929ed642c1137aa9a2bb297b63b552db",
+  "v": "7160deffcb512c9f8713c0f78903c50b",
   "p": [
-   "d836fe0062cd5aee38b27584f96af832",
-   "9eb41800fd1509e10d6245fe1163c061"
+   "6c3ab995656cc7a341a7724a50076708",
+   "0816621062d48576464baa96080d6698"
   ],
   "mb": 48,
-  "cb": 47971655,
-  "s": 141.0,
+  "cb": 48050518,
+  "s": 141.5,
   "ten": "linh-tap3-time-is-of-the-essence"
  },
  "4": {
-  "v": "e9567063445bde3cb9e074e17ef06989",
+  "v": "28b7b1db5265205e9e54d41143ed6d09",
   "p": [
-   "183fa4122fb981873c76a4a3335efc43",
-   "638d4e0ab61cba30fb4edd73de61c6c4"
+   "b64f6cb074d2f6dc9759a347cc74ce4c",
+   "32960decfe21d7526b75fadac3fdb03e"
   ],
   "mb": 53,
-  "cb": 53408788,
+  "cb": 52774274,
   "s": 146.8,
   "ten": "linh-tap4-consideration"
  },
  "4-1": {
-  "v": "64c9afc12a6f3fd2d85b76d69216375b",
+  "v": "98f33c156bffccfb847b26b84218a308",
   "p": [
-   "3a5201005b875a689795daf91f45adc2"
+   "832c5bf039e154af0843d55ffa2c1168"
   ],
   "mb": 18,
-  "cb": 17807784,
-  "s": 35.8,
+  "cb": 18430100,
+  "s": 37.5,
   "ten": "linh-ngoai-truyen-invitation-to-treat"
  },
  "5": {
@@ -66,12 +66,12 @@
   "ten": "linh-tap5-act-of-god"
  },
  "5-1": {
-  "v": "c34756145bf0506826f7ab57ee836916",
+  "v": "b6a8b33df9670875468c7c0eea21731f",
   "p": [
-   "95337f7c404cf9457db4015a40cecfa7"
+   "e81da662a3ae5eea1a5619f574aa6ac7"
   ],
-  "mb": 11,
-  "cb": 10872216,
+  "mb": 10,
+  "cb": 10072584,
   "s": 37.8,
   "ten": "linh-ngoai-truyen-frustration"
  },
@@ -87,12 +87,12 @@
   "ten": "linh-tap6-jointly-and-severally"
  },
  "6-1": {
-  "v": "d9586db742c2d789afe34a484bd20b36",
+  "v": "ac4125d1fb732f8163f63c4538b64534",
   "p": [
-   "136b3e30e2274e20ee10fc60eb2320a0"
+   "4829e66b02f76330dc9481580ef40070"
   ],
-  "mb": 9,
-  "cb": 8666901,
+  "mb": 8,
+  "cb": 8066141,
   "s": 31.7,
   "ten": "linh-ngoai-truyen-default"
  },
@@ -108,12 +108,12 @@
   "ten": "linh-tap7-power-of-attorney"
  },
  "7-1": {
-  "v": "74947fbb56ff6a12518b492c318769f5",
+  "v": "57f5b7749d463eef03ef874334ed6cb5",
   "p": [
-   "359c6f8bee476db7d52e4ff40c582f0f"
+   "a072440da9b03b6aa9c9fe6da4a1defc"
   ],
-  "mb": 13,
-  "cb": 13306101,
+  "mb": 12,
+  "cb": 12324062,
   "s": 36.2,
   "ten": "linh-ngoai-truyen-third-party"
  },
@@ -129,12 +129,12 @@
   "ten": "linh-tap8-liquidated-damages"
  },
  "8-1": {
-  "v": "06f470d73b86b915728ad35683cce956",
+  "v": "f09cb63b47233c6ffcf394bf6a9c2db6",
   "p": [
-   "2daab3b3f168ba475a9d0bf74fcde928"
+   "dfd939761e4e572588d3ff4975f025d2"
   ],
-  "mb": 11,
-  "cb": 10823994,
+  "mb": 10,
+  "cb": 9992440,
   "s": 36.7,
   "ten": "linh-ngoai-truyen-remedy"
  },
@@ -151,12 +151,12 @@
   "ten": "linh-tap9-quiet-enjoyment"
  },
  "9-1": {
-  "v": "dc125f2e6af30076da874a4443148a5e",
+  "v": "6d8c193dee515310f62c9256850c3aea",
   "p": [
-   "0778803d2f7898be43fe57a2762d789c"
+   "6b2147ad21869009e293b5684baa3451"
   ],
-  "mb": 16,
-  "cb": 16063698,
+  "mb": 15,
+  "cb": 14663638,
   "s": 35.5,
   "ten": "linh-ngoai-truyen-fair-wear-and-tear"
  },
@@ -173,12 +173,12 @@
   "ten": "linh-tap10-grace-period"
  },
  "10-1": {
-  "v": "d31a61e9786a057247aa387b29304e52",
+  "v": "31bad2602096f1d8ef3d6dc29a351b15",
   "p": [
-   "eea6a7e68043b3f164cf7dca8ec25dae"
+   "ef49a3d2bbb7da9ed908dc1939a9a5df"
   ],
-  "mb": 12,
-  "cb": 12382597,
+  "mb": 11,
+  "cb": 11367147,
   "s": 33.3,
   "ten": "linh-ngoai-truyen-good-faith"
  },
