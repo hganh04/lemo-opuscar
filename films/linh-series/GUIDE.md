@@ -38,6 +38,23 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 
 **One engine for every episode** (since 26 December 2026): `films/linh-series/engine`. It holds rig 3 and everything the episodes had added to their own copies (all the people, sets and props of episodes 1 to 13 and the short ones). Change it there, never in an episode's own `engine/`, then run `films/linh-series/tools/sync.sh [episode …]`, which copies it into the episodes. A new episode starts from this folder. The owner's notes of 25 December (arms that came apart at the shoulder and the wrist, unfinished hands, things held by nobody) were worked through in all twenty films that night: `TIENDO.md` lists what was wrong in each, and is the list to check a new episode against.
 
+**The duck signs every film** (since 26 December 2026, the owner's wish: it is the signature of the series, and its tag changes with the film). One line in `main.js`, before `K.roll(` / `go(`: `vitKy({ tag: 'CON NỢ\\nSỐ 5', x: 760, y: 1700, pose: { sad: 1 } })` (`engine/sign.js`, all options are at its top). It hops in two seconds before the end, quacks (`vitQuac`) and stays. The tag: one or two short lines, a joke on this film's term or last picture, never one used before:
+
+| Tập | Tag | Tập | Tag |
+|---|---|---|---|
+| 1 | ĐÃ KÝ TÊN | 11 | NGHỈ VIỆC CÓ LƯƠNG (falls in: `drop`) |
+| 2 | BỊ CÁO THA RỒI | 12 | NHẮM MẮT TIN LUÔN |
+| 3 | BẢO VỆ MỚI | 13 | GÓP VỐN IM RU |
+| 4 | CÓ QUA CÓ LẠI | Invitation to treat | UỐNG LY 13 |
+| 5 | KIỆN ÔNG TRỜI | Frustration | CŨNG ĐANG BỰC |
+| 6 | CON NỢ SỐ 5 | Default | VỊT MẶC ĐỊNH |
+| 7 | VỊT ỦY QUYỀN (swims: `swim`) | Third party | BÊN THỨ BA |
+| 8 | TRỄ LÀ PHẠT | Remedy | KÊ ĐƠN: QUẠC |
+| 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
+| 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
+
+Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 3 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
+
 **English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`).
 
 **The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`.

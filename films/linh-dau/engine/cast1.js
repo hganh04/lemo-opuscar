@@ -91,7 +91,7 @@ export const intern = (P, D) => { if (P.back) return; const y = -(D.leg + D.tor)
 export const internBadge = (x, y, s = 1, a = 0) => group(x, y, a, s, s, () => { shape(rr(-150, -100, 300, 200, 22), { fill: '#fffef9', lw: 9 }); flat(rr(-138, -88, 276, 56, 10), '#f47a20'); text('VĂN PHÒNG LUẬT', 0, -58, { font: BG(26), fill: '#fff' }); text('LINH', 0, 6, { font: BG(58), fill: INK }); text('THỰC TẬP SINH', 0, 62, { font: BG(30), fill: '#0e7f78' }); });
 
 // ———— the duck. a: the way it faces: 0 at us, PI/2 screen right, PI away. It turns like a real one ————
-export function vit(x, y, s = 1, { a = PI / 2, t = 0, walk = 0, o = 0, lid = 0, look = [0, 0], badge = 0, up = 0, happy = false, closed = false, hat, col = '#fffdf4', colS = '#d6dae8', sad = 0, wings = 0, neck = 1, legs = true } = {}) {
+export function vit(x, y, s = 1, { a = PI / 2, t = 0, walk = 0, o = 0, lid = 0, look = [0, 0], badge = 0, up = 0, happy = false, closed = false, hat, col = '#fffdf4', colS = '#d6dae8', sad = 0, wings = 0, neck = 1, legs = true, tag, swing = 0 } = {}) {
   const sn = Math.sin(a), cs = Math.cos(a), W1 = '#ff9a2a', hy = -168 * (.86 + .14 * neck), hx = sn * 46, b = walk ? Math.abs(Math.sin(walk)) * 12 : 0; push(); translate(x, y); scale(s); if (walk) rotate(Math.sin(walk) * .07);
   if (legs) for (const k of [-1, 1]) { const f = walk ? Math.sin(walk + (k > 0 ? PI : 0)) : 0, lx = k * 24 * Math.max(.3, Math.abs(cs)) + f * 26 * sn, ly = -Math.max(0, walk ? Math.cos(walk + (k > 0 ? PI : 0)) : 0) * 16; stroke([[k * 20 * Math.abs(cs), -48 - b], [lx, -8 + ly]], 13); st([[k * 20 * Math.abs(cs), -48 - b], [lx, -8 + ly]], W1, 6); shape(sp([[lx - 12 - 6 * sn, 2 + ly], [lx + sn * 8, -12 + ly], [lx + 14 + sn * 16, 2 + ly], [lx + sn * 6, 7 + ly]]), { fill: W1, lw: 4.5 }); }
   translate(0, -b);
@@ -104,8 +104,14 @@ export function vit(x, y, s = 1, { a = PI / 2, t = 0, walk = 0, o = 0, lid = 0, 
     if (cs < -.2) { beak(); shape(ell(hx, hy, 45, 42, 26), { fill: col, lw: 6.5 }); } else { for (const k of [-1, 1]) { const ea = a + k * .72, v = Math.cos(ea); if (v < .08) continue; const ex = hx + Math.sin(ea) * 40, ey = hy - 12, r = 15; if (happy) stroke(arc(ex, ey + 4, r * v ** .4, 11, PI * 1.05, PI * 1.95, 10), 6.5); else if (closed) stroke(arc(ex, ey, r * v ** .4, 8, .3, PI - .3, 8), 6); else eye(ex, ey, r * (.35 + .65 * v), r * 1.12, { look, pupil: 5.6, lid, skin: col, lw: 4.5 }); if (sad) st([[ex - 13, ey - 21 + k * 7 * sad], [ex + 13, ey - 21 - k * 7 * sad]], INK, 5); } beak(); }
     hat?.(hx, hy); };
   if (cs < -.1) { head(); } wing(ws[1]); if (cs >= -.1) head();
-  if (badge && cs > .3) { st([[hx * .6 - 20, -112], [6 * cs, -84], [hx * .6 + 22, -112]], '#0e7f78', 5); shape(rr(-34 + sn * 18, -88, 70, 40, 6), { fill: '#fffef9', lw: 5 }); flat(rr(-30 + sn * 18, -84, 62, 11, 3), '#f47a20'); text('THỰC TẬP', 1 + sn * 18, -60, { font: BA(13), fill: INK }); } else if (badge) { st([[hx * .5, -112], [30 * sn, -78]], '#0e7f78', 5); shape(rr(18 * sn - 10, -84, 34 * Math.abs(sn) + 10, 34, 5), { fill: '#fffef9', lw: 4.5 }); }
+  if (tag && cs > .3) vitTag(tag, hx, sn, swing); else if (badge && cs > .3) { st([[hx * .6 - 20, -112], [6 * cs, -84], [hx * .6 + 22, -112]], '#0e7f78', 5); shape(rr(-34 + sn * 18, -88, 70, 40, 6), { fill: '#fffef9', lw: 5 }); flat(rr(-30 + sn * 18, -84, 62, 11, 3), '#f47a20'); text('THỰC TẬP', 1 + sn * 18, -60, { font: BA(13), fill: INK }); } else if (badge) { st([[hx * .5, -112], [30 * sn, -78]], '#0e7f78', 5); shape(rr(18 * sn - 10, -84, 34 * Math.abs(sn) + 10, 34, 5), { fill: '#fffef9', lw: 4.5 }); }
   pop();
+}
+// the tag that changes with the film: one or two lines on a card round its neck, wide enough to read on a phone
+export function vitTag(str, hx, sn, swing = 0) {
+  const ls = str.split('\n'), g = Tn.g; let z = ls.length > 1 ? 27 : 33; const wide = () => { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.font = BA(z); const w = Math.max(...ls.map(l => g.measureText(l).width)); g.restore(); return w; }; while (wide() > 136 && z > 16) z--;
+  const w = Math.max(96, wide() + 24), h = 17 + ls.length * z * 1.02 + 9, x = sn * 14, y = -101; push(); translate(hx * .6, -112); rotate(swing); translate(-hx * .6, 112);
+  st([[hx * .6 - 24, -114], [x - w * .28, y + 4]], '#0e7f78', 6); st([[hx * .6 + 24, -114], [x + w * .28, y + 4]], '#0e7f78', 6); shape(rr(x - w / 2, y, w, h, 9), { fill: '#fffef9', lw: 6 }); flat(rr(x - w / 2 + 5, y + 5, w - 10, 11, 4), '#f47a20'); ls.forEach((l, i) => text(l, x, y + 19 + z * (.55 + i * 1.02), { font: BA(z), fill: INK })); pop();
 }
 export const duckAt = (x, z, o = {}, y = 0) => ({ x, z, dy: .3, draw: () => { if (o.shadow !== false && y < .5) R.shadow(x, z, .22 * (o.s ?? 1), .18); R.putFn(x, y, z, () => { const L = R.lens(), v = Math.atan2(x - L.x, -(z - L.z)); vit(0, 0, (o.s ?? 1), { ...o, a: o.dir != null ? o.dir - v + PI : o.a ?? PI / 2 }); }); } });
 // a duck in a few strokes, for a flood of ten thousand

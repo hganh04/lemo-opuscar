@@ -47,6 +47,8 @@ export const HANDS = {
   fist: { solid: r => [PALM_([[-.98, -.42], [-.44, -.74], [.24, -.9], [.84, -.82], [1.12, -.42], [1.14, .2], [.96, .7], [.4, .88], [-.34, .76], [-.98, .42]], r)], lines: [[[.62, -.42], [.9, -.44], [1.1, -.4]], [[.66, -.02], [.94, -.03], [1.14, 0]], [[.6, .38], [.86, .38], [1.06, .42]]], thumb: [[-.3, -.44], [.6, -.06], .1, .54, .46] },
   grip: { solid: r => [PALM_([[-.98, -.42], [-.44, -.72], [.24, -.86], [.8, -.78], [1.1, -.4], [1.12, .2], [.94, .7], [.38, .88], [-.34, .76], [-.98, .42]], r), noodle([-.4 * r, -.4 * r], [.52 * r, -1.02 * r], -.06 * r, .54 * r, .44 * r)], lines: [[[.3, -.4], [.74, -.44], [1.08, -.4]], [[.26, 0], [.74, -.02], [1.12, 0]], [[.26, .4], [.7, .4], [1.04, .42]]], thumb: null },
   point: { solid: r => [PALM_([[-.98, -.42], [-.44, -.72], [.2, -.82], [.66, -.62], [.92, -.16], [.92, .34], [.62, .78], [0, .84], [-.44, .72], [-.98, .42]], r), noodle([0, -.54 * r], [1.98 * r, -.62 * r], -.03 * r, .5 * r, .4 * r)], lines: [[[.5, -.24], [.72, -.26], [.94, -.24]], [[.48, .12], [.72, .1], [.94, .14]], [[.4, .46], [.62, .46], [.82, .5]]], thumb: [[-.34, -.34], [.44, .08], .08, .5, .42] },
+  // a flat hand seen edge on, its straight side on +y: two of them pressed together are prayer() below
+  pray: { solid: r => [PALM_([[-.98, -.4], [-.5, -.6], [.2, -.66], [.9, -.56], [1.5, -.36], [1.94, -.06], [1.98, .2], [1.72, .3], [1, .31], [.2, .31], [-.5, .31], [-.98, .3]], r)], lines: [[[.42, -.2], [.98, -.18], [1.5, -.02]]], thumb: null },
 };
 function PALM_(p, r) { return sp(p.map(([x, y]) => [x * r, y * r])); }
 // `arm` = { ink(), paint() }: the fore-arm that ends in this wrist; both become one silhouette
@@ -79,6 +81,8 @@ export function holdBig(part, w, h, col, { side = -1, y = h * .3, k = 1, from = 
   for (let i = 3; i >= 0; i--) { const yy = y + (i - .4) * F_ * .84, q = noodle([-s * (w + 58 * k), yy + 26 * k], [-s * (w - (i === 3 ? 26 : 40) * k), yy], 8 * k * s, F_ * .92, (i === 3 ? .72 : .84) * F_); fillOnly(q, col, { boil: .3 }); stroke(q.slice(3, 36), lw, { boil: .3 }); }
   const q = noodle([s * (w + 40 * k), y + 200 * k], thumbTo ?? [s * (w - 34 * k), y - 96 * k], s * -22 * k, 150 * k, 104 * k); fillOnly(q, col, { boil: .3 }); stroke(q.slice(4, 35), lw, { boil: .3 });
 }
+// palms pressed together in front of the chest, elbows out: ...prayer(who, { y, hold }). `hold(x, y)` draws what is between the palms (joss sticks), x, y at the finger tips; the hands close over it
+export const prayer = (who, { y = 62, x = 0, dy = 0, hold } = {}) => { const D = DIMS[who], L = who === 'thay' ? 1.25 : 1, r = who === 'thay' ? 28 : 25, o = r * .3, a = (sx, more) => ({ h: [(x + sx * o - sx * D.sh * 1.02) / L, (y + dy) / L], e: [sx * 20, 92 + dy * .4], pose: 'pray', ang: -Math.PI / 2, flip: -sx, front: true, exact: 1, ...more }); return { armL: a(-1, hold ? { behind: (hx, hy) => hold(hx + o, hy - r * 1.9) } : {}), armR: a(1, {}) }; };
 // somebody facing us who shows a sheet, a board, a poster: both hands on its edges, elbows out, the fore-arms behind it and the fingers over it. Spread it into the person: ...holdSheet(who, { y, w, h }, draw)
 // y: middle of the sheet below the shoulders; draw() works in the sheet's own space, origin in its middle
 export function holdSheet(who, { y = 60, w = 150, h = 180, at = .1, up = 1, r = 25, tilt = 0 } = {}, draw) {

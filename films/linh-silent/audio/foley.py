@@ -140,3 +140,5 @@ fx("coin", .4, lambda: pad2(ding(95, .3)*.5, dl(ding(100, .35)*.5, .06), rec("ke
 def whis(d, ms=(86, 90, 88, 83, 86)):   # somebody who has nothing to do with it
     n = int(round(d*SR)); t = np.arange(n)/SR; k = np.minimum((t/d*len(ms)).astype(int), len(ms)-1); f = np.asarray(mf(np.array(ms, float)))[k]; f = uniform_filter1d(f, int(.05*SR))*(1+.008*np.sin(2*np.pi*5.5*t)); g = np.clip(np.sin(np.pi*((t/d*len(ms)) % 1))*3, 0, 1); return fd((np.sin(2*np.pi*np.cumsum(f)/SR)+.12*bp(nz(d+.01)[:n], 1500, 5000))*g, .03, .08)
 lg("whistle", .12, whis)
+def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(I.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
+fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film

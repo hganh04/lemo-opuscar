@@ -112,8 +112,8 @@ const isEn = (s, i) => { const L = X.LINE[s.id.split('.')[0]]; return !!(L.parts
 let FILM = null;
 export function roll(film) {
   FILM = film; const draw = t => { t = clamp(t, 0, X.DUR - 1e-4); X.TX = []; const s = shotAt(t), b = (film.blur?.() || []).find(b => t >= b[0] && t < b[1]);
-    F.exposure(t, b ? b[2] : 1, b ? (b[3] ?? 1 / 24) : 0, u => { u = clamp(u, s.t0, s.t1 - 1e-4); X.TX = []; Tn.frame(t); R.setPal(R.DAY); film.shots[s.id](u, q(u), s); }); reset(); film.over?.(t, s); reset(); if (!film.noCap?.(t)) captions(t, film.cap?.(t, s)); reset(); film.top?.(t, s); };
+    F.exposure(t, b ? b[2] : 1, b ? (b[3] ?? 1 / 24) : 0, u => { u = clamp(u, s.t0, s.t1 - 1e-4); X.TX = []; Tn.frame(t); R.setPal(R.DAY); film.shots[s.id](u, q(u), s); }); reset(); film.over?.(t, s); reset(); X.sign?.(t); reset(); if (!film.noCap?.(t)) captions(t, film.cap?.(t, s)); reset(); film.top?.(t, s); };
   window.render = draw; window.DUR = +X.DUR.toFixed(3); window.SH = X.SH; window.TEXTS = t => { draw(t); return X.TX.map(x => ({ ...x })); };
-  window.EV = film.events(); draw(parseFloat(new URLSearchParams(location.search).get('t') ?? '1')); window.READY = true;
+  window.EV = X.signEv ? [...film.events(), ...X.signEv()].sort((a, b) => a.t - b.t) : film.events(); draw(parseFloat(new URLSearchParams(location.search).get('t') ?? '1')); window.READY = true;
 }
 export function baseEvents() { const ev = []; for (const [id, t] of Object.entries(X.VO)) ev.push({ type: 'vo', t: +t.toFixed(3), id, who: X.LINE[id].who }); for (const x of SUBS) ev.push({ type: 'sub', t: +x.t0.toFixed(3), t1: +x.t1.toFixed(3), text: x.text }); for (const x of Object.values(X.SH)) ev.push({ type: 'shot', t: +x.t0.toFixed(3), id: x.id, world: x.world, d: +x.d.toFixed(3) }); return ev; }
