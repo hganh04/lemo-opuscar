@@ -9,8 +9,8 @@
  {
   "id": "b1",
   "who": "linh",
-  "say": "Hộp quà này là của Khoa hả?",
-  "cap": "Hộp quà này… | là của Khoa hả?"
+  "say": "Hộp quà này, là của Khoa, đúng không?",
+  "cap": "Hộp quà này… | là của Khoa, đúng không?"
  },
  {
   "id": "b2",
@@ -157,8 +157,8 @@
  {
   "id": "h2",
   "who": "yen",
-  "say": "Khoan chú ơi. Con đổi ý rồi.",
-  "cap": "Khoan chú ơi. | Con đổi ý rồi.",
+  "say": "Khoan đã chú ơi. Con... đổi ý rồi.",
+  "cap": "Khoan đã chú ơi. | Con đổi ý rồi.",
   "style": "(calm, sudden decision, gentle young woman)"
  },
  {
