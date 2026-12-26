@@ -47,12 +47,13 @@ def tune(c, a, e, T_=HOOK, ins=tr, g=.5, tp=0, sp=1., skip=0, pan=0.):
 S_ = lambda i, v=.75, a=0.: (lambda d, m: note(i, m, d+.05, v, a))
 def full(c, a, e, g=1., off=0, lead=True, ch=CH): drums(c, a, e, g, ch=ch); bassl(c, a, e, .7*g, ch, off); comp_(c, a, e, .3*g, ch, off); pads(c, a, e, .17*g, ch, off); lead and (tune(c, a, e, HOOK, tr, .62*g), tune(c, a, e, HOOK, S_("flute", .7), .24*g, 0, pan=.2))
 def fall(c, sec, g=.35, up=False): P_ = [62, 64, 66, 69, 71, 74, 76, 78, 81, 83, 86, 88, 90]; P_ = P_ if up else P_[::-1]; [c.at(tr(.7, m, .6), sec+i*.03, g, -.4+.06*i) for i, m in enumerate(P_)]
+# 0 · "Thầy có người yêu rồi!": straight in, then the floor holds back for the evidence
+c = Cue(N, 0, A("hello")+.1, B, .16, .35); n = c.n; k0 = (X("b5", .42)-c.t0)/b; kw = (V["b4"]-.05-c.t0)/b; c.at(hit("clash", None, .8, 1.6), .02, .35); fall(c, .02, .4, True); drums(c, 0, kw, .85); bassl(c, 0, kw, .65); tune(c, 0, kw, HOOK, tr, .5); bassl(c, kw, k0, .5); [c.p(I.wood(79), q, .25, -.3) for q in np.arange(np.ceil(kw), k0, 1)]; [c.p(note("violins_pizz", m, .2, .7), q+j, .3, .2) for q in np.arange(np.ceil(kw), k0-2, 4) for j, m in ((.5, 74), (1.5, 78), (2.5, 81))]; full(c, k0, n, 1.); c.at(hit("clash", None, .8, 1.6), k0*b, .3); c.out(M, -22.5, .02)
 # 1 · a child talks to nobody: a clock of plucks, no floor under it
-c = Cue(N, 0, A("through")+1.5, B, .3, .6); n = c.n; bassl(c, 4, n, .4); [c.p(clav(.2, m), q+j, .34, .2) for q in np.arange(0, n-.3, 2) for j, m in ((0, 78), (.75, 81), (1.5, 83))]; [c.p(I.wood(79), q, .22, -.3) for q in np.arange(1, n, 2)]; tune(c, 4, n, HOOK, S_("glockenspiel", .5), .16); c.at(riser(1.1, 400, 8000), c.t1-c.t0-1.12, .3); c.out(M, -25.5, .02)
+c = Cue(N, A("hello")+.2, A("through")+1.5, B, .3, .6); n = c.n; bassl(c, 4, n, .4); [c.p(clav(.2, m), q+j, .34, .2) for q in np.arange(0, n-.3, 2) for j, m in ((0, 78), (.75, 81), (1.5, 83))]; [c.p(I.wood(79), q, .22, -.3) for q in np.arange(1, n, 2)]; tune(c, 4, n, HOOK, S_("glockenspiel", .5), .16); c.at(riser(1.1, 400, 8000), c.t1-c.t0-1.12, .3); c.out(M, -25.5, .02)
 # through the lens: air, two of her notes
-c = Cue(N, A("through")+1.6, A("cups")+.2, 60, .8, 2.); d = c.t1-c.t0; [c.at(bau(1., m), s_, .5) for s_, m in ((.35, 69), (.8, 71))]; c.at(note("violins_trem", 81, d, .4, .3), 0, .1); c.out(M, -29, .3)
-# 2 · evidence
-c = Cue(N, A("cups")+.2, V["b2"]-.05, B, .16, .35); n = c.n; k0 = (X("b1", .3)-c.t0)/b; drums(c, 0, k0, .8, clap=0, hats=.6); full(c, k0, n, 1.); c.at(hit("clash", None, .8, 1.6), k0*b, .3); c.out(M, -22.5, .01)
+c = Cue(N, A("through")+1.6, A("ghost")+.2, 60, .8, 2.); d = c.t1-c.t0; [c.at(bau(1., m), s_, .5) for s_, m in ((.35, 69), (.8, 71))]; c.at(note("violins_trem", 81, d, .4, .3), 0, .1); c.out(M, -29, .3)
+# 2 · a ghost?
 c = Cue(N, V["b2"]-.05, X("b3", .5), B, .2, .5); n = c.n; bassl(c, 0, n, .45); [c.p(I.wood(74), q, .25, -.3) for q in np.arange(.5, n, 1)]; [c.p(note("violins_pizz", m, .25, .7), q, .32, .2) for q, m in ((1, 74), (1.5, 76), (3, 73), (5, 74), (5.5, 78), (7, 73)) if q < n]; c.out(M, -27, .1)
 c = Cue(N, X("b3", .45), A("slide")+.2, 60, .8, 2.); d = c.t1-c.t0; c.at(note("upright", 69, 2., .4), .1, .5); c.at(note("upright", 66, 2.2, .38), .75, .5); c.at(note("violas", 59, d, .35, .4), 0, .18); c.out(M, -28.5, .5)
 # 3 · the notebook, one em at a time: the beat adds a part with every year

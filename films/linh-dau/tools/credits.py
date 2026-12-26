@@ -9,7 +9,6 @@ Giọng nói / Voices
 - VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
   Mọi giọng đều là giọng nhân tạo, tạo từ mô tả bằng chữ (cast/cast.json), không nhái giọng người thật.
   All voices are synthetic, designed from written descriptions; none imitates a real person.
-- Từ tiếng Anh: đọc bằng giọng Mỹ, rồi đổi sang chất giọng nhân vật bằng OpenVoice V2 (MIT). / English terms: read in an American voice, converted to each character's timbre with OpenVoice V2 (MIT) · https://github.com/myshell-ai/OpenVoice
 
 Nhạc cụ lấy mẫu / Sampled instruments
 {r("out/instr_credits.txt")}

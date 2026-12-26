@@ -1,0 +1,53 @@
+{
+"music": 0.86,
+"duck": 0.5,
+"sfx": 0.62,
+"drive": 1.15,
+"giant": "none",
+"voice": {
+"narrator": 1.05,
+"vy": 1.0,
+"minh": 1.02,
+"ship": 1.0,
+"linh2": 1.02
+},
+"line": {
+"a3": 1.1,
+"f2": 0.9,
+"f3": 0.9
+},
+"pan": {
+"linh": -0.06,
+"khoa": -0.14,
+"thay": 0.08,
+"vy": 0.1,
+"minh": 0.1,
+"ship": 0.12,
+"linh2": 0.08
+},
+"wet": {
+"door": 0.14,
+"magic": 0.16,
+"sky": 0.16,
+"bus": 0.1,
+"dark": 0.3,
+"room": 0.08,
+"quiz": 0.05,
+"night": 0.07,
+"tower": 0.3,
+"past": 0.18,
+"class": 0.1,
+"paper": 0.04,
+"flood": 0.12
+},
+"air": {
+"door": 0.012,
+"bus": 0.012,
+"room": 0.01,
+"night": 0.014,
+"tower": 0.012,
+"class": 0.012,
+"flood": 0.012,
+"past": 0.008
+}
+}

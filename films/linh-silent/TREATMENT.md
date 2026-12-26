@@ -1,6 +1,6 @@
 # TREATMENT · Linh đi thực tập, tập 13: Silent partner (Mùng Ba Tết thầy)
 
-Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 2 phút 40.
+Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 2 phút 50.
 Nối tập 12 bằng đúng một câu ("Silent partner là… người yêu im lặng ạ?") và một hình: hai ly trà.
 
 ## 1. Three structures
@@ -15,10 +15,11 @@ Nối tập 12 bằng đúng một câu ("Silent partner là… người yêu im
 
 On the teacher's day, Linh finds two cups and a notebook with thirty-one "em" in it, and accuses her teacher of thirty-one silent girlfriends, while the only witness stands in the room and films it.
 
-- Hook: a child looks into the lens. "Chị ơi… sao chị không nói gì hết vậy?" Linh: "Em nói chuyện với ai vậy?" "Với chị này nè!" Linh looks at us, and walks through us.
-- Turn 1: two cups: Thầy has a lover. Turn 2: "Chia lời cho người im lặng. 1997: một em. 1998: một em. 1999… tới HAI em lận!" ("em" is a girlfriend, and also a pupil.)
+- Hook: "Trời ơi! Thầy có người yêu rồi!" over two cups of tea and a card: DÀNH CHO SILENT PARTNER. The object, the word and the wrong guess in the first ten seconds. (First version opened on the child and the lens; the owner found it confusing, and the cups had no link to the word.)
+- Then a child looks into the lens: "Chị ơi… sao chị không nói gì hết vậy?" Linh: "Em nói chuyện với ai vậy?" "Với chị này nè!" Linh looks at us, and walks through us.
+- Turn 1: two cups, a lover. Turn 2: "Chia lời cho người im lặng. 1997: một em. 1998: một em. 1999… tới HAI em lận!" ("em" is a girlfriend, and also a pupil.)
 - Turn 3: he is standing behind them. The meaning. The quiz: how much can a silent partner lose?
-- Turn 4: Khoa's receipt: paid by, no name. Vy's too. Thirty-one people in the yard: the thirty-one "em". Turn 5: so Thầy is the silent partner! Turn 6: "Không phải thầy đâu." In 1996 somebody paid for him.
+- Turn 4: Khoa's receipt: paid by, no name. Vy's too. Thirty-one people in the yard: the thirty-one "em". Turn 5: so Thầy is the silent partner! Turn 6: "Không phải thầy đâu." In 1996 somebody paid for him; every Tết he pours a second cup for whoever it was.
 - Turn 7: "Là chị này nè! Chị đứng đây từ đầu tới giờ luôn!" Everyone in the picture turns and looks at us. The camera steps back, knocks a cup from the shelf, and catches it with a hand.
 - Turn 8: two halves of one receipt. Turn 9: the mirror: we see who has been filming.
 - The picture stands still for the first time: she is in it. "Phần lời của cậu đây. 31 em." They bow: "Tụi em chúc Tết CÔ YÊN ạ!" She never graduated in life, and is a teacher on the teacher's day.

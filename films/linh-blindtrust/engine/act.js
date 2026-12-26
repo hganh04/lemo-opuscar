@@ -1,6 +1,7 @@
 // act.js — acting: pose to pose with anticipation, overshoot and overlap (eyes lead, head follows, arms drag), walks, runs, falls
 import { clamp, lerp, ss, eo, ei, hash, TAU } from '/core/lib.js';
-export const q = t => Math.floor(t * 12 + 1e-6) / 12;
+// bodies move on ones (24 drawings a second: the owner wants it as smooth as it can be); lips and the boil stay on twos
+export const q = t => Math.floor(t * 24 + 1e-6) / 24, q12 = t => Math.floor(t * 12 + 1e-6) / 12;
 // a small wind-up, a quick travel that still gets its in-betweens, a small overshoot, and rest
 export const snap = u => u <= 0 ? 0 : u >= 1 ? 1 : u < .16 ? -.05 * Math.sin(u / .16 * Math.PI) : u < .72 ? 1.05 * ss((u - .16) / .56) : 1 + .05 * Math.cos((u - .72) / .28 * Math.PI / 2);
 export const EASE = { snap, soft: ss, out: eo, in: ei, lin: u => clamp(u) };

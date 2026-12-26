@@ -10,7 +10,7 @@ for e in E["ev"]:
     elif ty in FX: f, g, wet = FX[ty]; (room if wet else sfx).add(norm(f()), t, g*v, pan)
     elif ty in LONG: f, g = LONG[ty]; sfx.add(f(e["d"]), t, g*v, pan if e["d"] < 2.5 else 0)
     elif ty not in ("vo", "sub", "shot", "gasp", "laugh", "cheer", "scream"): miss.add(ty)
-def take(n): x, _ = sf.read(H/"out/takes"/f"{n}.wav"); r = np.flatnonzero(np.abs(x) > .03*np.abs(x).max()); return norm(x[r[0]:r[-1]])
+def take(n): x, _ = sf.read(H/"crowd"/f"{n}.flac"); r = np.flatnonzero(np.abs(x) > .03*np.abs(x).max()); return norm(x[r[0]:r[-1]])
 def crowd(names, n, spread, st=(-3.5, 3.5)):
     out = Bus(int(6*SR)); src = [take(k) for k in names]
     for i in range(n): x = src[i % len(src)]; k = 2**(rng.uniform(*st)/12); y = soxr.resample(x, SR*k, SR); out.add(hp(lp(y, 6500), 160), abs(rng.normal(0, spread)), .5+.5*rng.random(), rng.uniform(-.85, .85))
@@ -18,8 +18,8 @@ def crowd(names, n, spread, st=(-3.5, 3.5)):
 CR = {"laugh": (["x4"], 6, .35, .5), "gasp": (["x4", "x5"], 7, .05, .5), "cheer": (["x1", "x2", "x3", "x6"], 26, .07, .6), "scream": (["x9", "x10"], 5, .25, .45)}
 for e in E["ev"]:
     if e["type"] in CR:
-        ns, n, sp, g = CR[e["type"]]; ns = [f"{k}-1" for k in ns if (H/"out/takes"/f"{k}-1.wav").exists()]
-        if not ns: print("no crowd takes yet:", e["type"]); continue
+        ns, n, sp, g = CR[e["type"]]; ns = [f"{k}-1" for k in ns if (H/"crowd"/f"{k}-1.flac").exists()]
+        if not ns: raise SystemExit(f"no crowd recordings for {e['type']}: crowd/ is empty (tools/takes.py --lines crowd.json)")
         b = crowd(ns, n, sp); k = min(len(b), int(e.get("d", 1.4)*SR)); b = b[:k].copy(); q = min(k, int(.35*SR)); b[-q:] *= np.linspace(1, 0, q)[:, None]; room.add(b, e["t"], g*e.get("v", 1.))
 for a, b, x in CFG.get("applause", []): pass
 def comp(x, thr=.22, ratio=3.2): e = np.sqrt(uniform_filter1d(x**2, int(.012*SR))+1e-12); g = np.where(e > thr, (thr+(e-thr)/ratio)/e, 1.); return x*uniform_filter1d(g, int(.02*SR))

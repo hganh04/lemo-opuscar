@@ -1,0 +1,71 @@
+[
+ {
+  "id": "a1",
+  "who": "sau",
+  "say": "Trời đất ơi! Áo con sao rách vậy?"
+ },
+ {
+  "id": "a2",
+  "who": "linh",
+  "parts": [
+   "vi:Con làm đúng hợp đồng đó cô!",
+   "en3:Fair wear and tear",
+   "vi:là mặc cho tới rách!"
+  ],
+  "cap": "Con làm đúng hợp đồng đó cô! | Fair wear and tear, mặc cho tới rách!"
+ },
+ {
+  "id": "b1",
+  "who": "yen",
+  "say": "Không phải đâu Linh. Là hao mòn tự nhiên.",
+  "cap": "Không phải đâu Linh. | Là hao mòn tự nhiên."
+ },
+ {
+  "id": "b2",
+  "who": "yen",
+  "say": "Mình ở bình thường, đồ cũ dần đi, thì thường không phải đền.",
+  "cap": "Mình ở bình thường, đồ cũ dần đi, | thì thường không phải đền."
+ },
+ {
+  "id": "c1",
+  "who": "sau",
+  "say": "Vậy tường phai màu vầy nè?"
+ },
+ {
+  "id": "c2",
+  "who": "yen",
+  "say": "Dạ, hao mòn tự nhiên."
+ },
+ {
+  "id": "c3",
+  "who": "sau",
+  "say": "Sàn mòn một lối đi luôn?"
+ },
+ {
+  "id": "c4",
+  "who": "yen",
+  "say": "Dạ, cũng hao mòn luôn."
+ },
+ {
+  "id": "c5",
+  "who": "sau",
+  "say": "Vậy còn cái lỗ này?!",
+  "style": "(shrieking angrily)"
+ },
+ {
+  "id": "c6",
+  "who": "khoa",
+  "say": "Dạ, cái đó con đền ạ.",
+  "cap": "Dạ… cái đó con đền ạ."
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Khoa! Mày đi cửa chính không được hả?"
+ },
+ {
+  "id": "d2",
+  "who": "yen",
+  "say": "Tớ đi xuyên tường ba chục năm, có lủng đâu."
+ }
+]

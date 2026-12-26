@@ -1,0 +1,33 @@
+LINH ĐI THỰC TẬP · TẬP 8: LIQUIDATED DAMAGES
+Phim hoạt hình dựng hoàn toàn bằng mã. Nhạc viết riêng cho tập này. / Animated entirely in code. Original score, written for this episode.
+
+Giọng nói / Voices
+- VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
+  Mọi giọng đều là giọng nhân tạo, tạo từ mô tả bằng chữ (cast/cast.json), không nhái giọng người thật.
+  All voices are synthetic, designed from written descriptions; none imitates a real person.
+
+Nhạc cụ lấy mẫu / Sampled instruments
+Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Samples (CC0): Versilian Community Sample Library (Versilian Studios)
+  Đàn dây gảy và hộp nhạc (nếu có), trầm 808, chuông, tiếng quét: tổng hợp bằng numpy. / Physical-model plucks, 808, bells and sweeps synthesised with numpy.
+
+Hiệu ứng thu thật, trộn với tiếng tổng hợp / Recorded effects, layered with synthesis
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 31 sounds: Impact Wood Heavy 000, Impact Plate Medium 002, Impact Wood Light 003, Impact Glass Light 000, Impact Glass Light 001, Impact Glass Light 002, Impact Glass Light 003, Impact Plate Heavy 000 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 5 sounds: Glass 004, Minimize 005, Error 005, Tick 002, Tick 004
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 10 sounds: Book Flip1, Door Close 3, Creak3, Metal Pot2, Door Close 1, Handle Small Leather, Handle Coins, Handle Coins2 …
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 6 sounds: Plastic 08, Cloth 04, Plastic 09, Plastic 11, Plastic 07, Plastic 04
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 6, Swish 7, Swish 12, Swish 8, Swish 9
+- bart · CC0-1.0 · https://opengameart.org/content/squeak-toy-sounds · 2 sounds: squeak toy   squeak1, squeak toy   squeak3
+- isaiah658 · CC0-1.0 · https://opengameart.org/content/ambient-bird-sounds · 1 sounds: birds isaiah658 0
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 11 sounds: sfx100v2 switch 01, sfx100v2 misc 02, sfx100v2 glass 02, sfx100v2 metal hit 01, sfx100v2 lock open 01, sfx100v2 metal hit 02, sfx100v2 hit 01, sfx100v2 metal 01 …
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 12 sounds: splash 01, loop bubbles 1, bubble 03, bubble 02, loop water 02, splash 05, splash 07, splash 11 …
+
+Phông chữ / Fonts (SIL Open Font License 1.1, Google Fonts)
+- Baloo 2 (Ek Type) · https://github.com/google/fonts/tree/main/ofl/baloo2
+- Bungee (David Jonathan Ross) · https://github.com/google/fonts/tree/main/ofl/bungee
+- VT323 (Peter Hull) · https://github.com/google/fonts/tree/main/ofl/vt323
+
+Bộ vẽ / Drawing engine
+- engine/toon.js chỉnh từ styles/scifi-toon của thư viện Lemo-Opuscar (xem LICENSE của thư viện) · MIT License, Copyright (c) 2026 SecondFirst Pty Ltd
+
+Nguồn nội dung pháp lý / Legal sources: FACTS.md

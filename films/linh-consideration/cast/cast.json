@@ -1,0 +1,22 @@
+{
+ "linh": {
+  "ref_text": "Em chào anh chị ạ! Em là Linh, thực tập sinh mới của công ty. Em rất vui vì được làm việc cùng mọi người. Có việc gì anh chị cứ giao cho em nhé, em làm được hết ạ!",
+  "design": "Cô gái trẻ 21 tuổi, giọng Hà Nội chuẩn, trong trẻo, tươi vui, nhanh nhẹn, hồn nhiên, thu âm phòng thu"
+ },
+ "khoa": {
+  "ref_text": "Chào mọi người, mình là Khoa, sinh viên năm hai. Hôm nay tụi mình có nhiều việc lắm nha. Ai rảnh thì qua phụ mình một tay, xong sớm rồi cùng đi ăn!",
+  "design": "A twenty-year-old male university student with a bright, energetic, friendly young male voice, upbeat, clean studio recording"
+ },
+ "narrator": {
+  "ref_text": "Hôm nay chúng ta sẽ cùng tìm hiểu một câu chuyện rất thú vị trong nghề luật. Chỉ một từ thôi, nhưng hiểu sai là mất cả tỷ đồng đấy. Các bạn đã sẵn sàng chưa?",
+  "design": "A thirty-five-year-old man with a warm, deep, clear male voice, engaging documentary narrator, clean studio recording"
+ },
+ "thay": {
+  "ref_text": "Chào cả lớp. Hôm nay chúng ta học về hợp đồng. Các em cất điện thoại đi nhé. Thầy chỉ giảng một lần thôi, ai không nghe thì ráng chịu.",
+  "design": "A fifty-year-old Vietnamese male university lecturer, dry deadpan humour, slightly nasal, unhurried mid-low voice, clean studio recording"
+ },
+ "app": {
+  "ref_text": "Welcome back! Your order is on its way. Thank you for choosing us, and have a wonderful day.",
+  "design": "A bright, overly cheerful young American woman, automated phone assistant voice, clean studio recording"
+ }
+}

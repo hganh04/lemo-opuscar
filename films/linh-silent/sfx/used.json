@@ -614,5 +614,61 @@
    "redistribution": true,
    "modifications_allowed": true
   }
+ },
+ "kenney-interface-click-001": {
+  "title": "Click 001",
+  "author": "Kenney",
+  "source_url": "https://kenney.nl/assets/interface-sounds",
+  "license": {
+   "id": "CC0-1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "evidence_paths": [
+    "licenses/CC0-1.0-legalcode.html.txt",
+    "evidence/kenney-interface/original-license-1.txt",
+    "evidence/kenney-interface/acquisition.json"
+   ],
+   "attribution_required": false,
+   "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+   "commercial_use": true,
+   "redistribution": true,
+   "modifications_allowed": true
+  }
+ },
+ "kenney-interface-select-003": {
+  "title": "Select 003",
+  "author": "Kenney",
+  "source_url": "https://kenney.nl/assets/interface-sounds",
+  "license": {
+   "id": "CC0-1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "evidence_paths": [
+    "licenses/CC0-1.0-legalcode.html.txt",
+    "evidence/kenney-interface/original-license-1.txt",
+    "evidence/kenney-interface/acquisition.json"
+   ],
+   "attribution_required": false,
+   "attribution": "Interface Sounds — Kenney (CC0 1.0)",
+   "commercial_use": true,
+   "redistribution": true,
+   "modifications_allowed": true
+  }
+ },
+ "artisticdude-swishes-swish-9": {
+  "title": "Swish 9",
+  "author": "artisticdude",
+  "source_url": "https://opengameart.org/content/swishes-sound-pack",
+  "license": {
+   "id": "CC0-1.0",
+   "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "evidence_paths": [
+    "licenses/CC0-1.0-legalcode.html.txt",
+    "evidence/artisticdude-swishes/acquisition.json"
+   ],
+   "attribution_required": false,
+   "attribution": "Swishes Sound Pack — artisticdude (CC0 1.0)",
+   "commercial_use": true,
+   "redistribution": true,
+   "modifications_allowed": true
+  }
  }
 }

@@ -1,0 +1,18 @@
+LINH ĐI THỰC TẬP · TẬP 4: CONSIDERATION
+Phim hoạt hình dựng hoàn toàn bằng mã. Nhạc và hiệu ứng được tổng hợp riêng cho phim này (numpy, scipy), không dùng bản ghi âm có sẵn.
+Animated entirely in code. Score and sound effects synthesised for this film; no third-party recordings.
+
+Giọng nói / Voices
+- VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
+  Mọi giọng đều là giọng nhân tạo, được tạo từ mô tả bằng chữ (cast/cast.json), không nhái giọng người thật.
+  All voices are synthetic, designed from written descriptions; none imitates a real person.
+
+Phông chữ / Fonts (SIL Open Font License 1.1, Google Fonts)
+- Baloo 2 (Ek Type) · https://github.com/google/fonts/tree/main/ofl/baloo2
+- Bungee (David Jonathan Ross) · https://github.com/google/fonts/tree/main/ofl/bungee
+- VT323 (Peter Hull) · https://github.com/google/fonts/tree/main/ofl/vt323
+
+Bộ vẽ / Drawing engine
+- engine/toon.js chỉnh từ styles/scifi-toon của thư viện Lemo-Opuscar (xem LICENSE của thư viện) · MIT License, Copyright (c) 2026 SecondFirst Pty Ltd
+
+Nguồn nội dung pháp lý / Legal sources: FACTS.md

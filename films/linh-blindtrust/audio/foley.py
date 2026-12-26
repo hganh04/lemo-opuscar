@@ -7,6 +7,7 @@ import inst as I
 from inst import SR, T, lp, hp, bp, mf, rng, ks, cel, wood, crash, Bus
 H = Path(__file__).resolve().parents[1]; SRC = Path(os.environ.get("SFXLIB", "/home/user/hganh04/stickman-video-director/skills/directing-stickman-videos/assets/b-audio-library")); USED = {}
 CAT = {a["id"]: a for a in json.loads((SRC/"catalog.json").read_text("utf-8"))["assets"]} if (SRC/"catalog.json").exists() else {}
+CAT = {**{p.stem: {} for p in (H/"sfx").glob("*.flac")}, **CAT}   # without the library: the recordings kept in sfx/
 nz = lambda d: rng.standard_normal(int(round(d*SR))); norm = lambda x: x/(np.abs(x).max()+1e-9); xp = lambda d, tau: np.exp(-T(d)/tau); hann = lambda d: np.sin(np.pi*T(d)/d)
 def pad2(*xs): n = max(len(x) for x in xs); return sum(np.pad(x, (0, n-len(x))) for x in xs)
 def dl(x, d): return np.pad(x, (int(d*SR), 0))

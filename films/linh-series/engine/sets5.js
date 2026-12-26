@@ -2,7 +2,7 @@
 import { clamp, lerp, hash, vnoise, seg, ss, eo, back, TAU } from '/core/lib.js';
 import { W, H, INK, S, g, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha, screenRect, zoom } from './toon.js';
 import * as Tn from './toon.js';
-import { C, hand, eye, mouth, milktea, snail, person } from './chars.js';
+import { solveArm, C, hand, eye, mouth, milktea, snail, person } from './chars.js';
 import * as R from './room.js';
 const { face, box, seg3, plane, put, putFn, decal, P3, depth, shadow } = R;
 const no = { stroke: false, boil: 0 };
@@ -62,8 +62,13 @@ export const bankItems = (t, from = 14, to = -60) => BANKS.filter(b => b[2] < fr
 // ———————————————— Ông Trời: emerges from the clouds at the waist. Origin: middle of the waist; about 700 units tall ————————————————
 export function troi(P) {
   const { t = 0, look = [0, 0], lid = .12, brow = 0, browUp = 0, tilt = 0, m = { o: 0, w: 1 }, angry = 0, armL = [-430, -60], armR = [430, -60], poseL = 'open', poseR = 'open', holdR, holdL, eyeS = 1, turn = 0, bend = 60 } = P, tq = Math.floor(t * 12) / 12, br = Math.sin(tq * 1.6) * 6, sw = Math.sin(tq * 1.1) * 10;
-  const sleeve = (s, h, pose, hold) => { const sh = [s * 250, -300 + br]; const e = [(sh[0] + h[0]) / 2 + s * bend, (sh[1] + h[1]) / 2 + 60]; hand(h[0], h[1], Math.atan2(h[1] - e[1], h[0] - e[0]), 62, '#e8a273', pose, 7); if (hold) hold(h[0], h[1]);
-    const dx = h[0] - sh[0], dy = h[1] - sh[1], L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L, c = [h[0] - ux * 60, h[1] - uy * 60], w = 92; shape(sp([[sh[0] - uy * -70, sh[1] - 70], [e[0] + uy * 60, e[1] - ux * 60 - 20], [c[0] + uy * w, c[1] - ux * w], [c[0] - uy * w * 1.25, c[1] + ux * w * 1.25 + 40], [e[0] - uy * 90, e[1] + ux * 90 + 60], [sh[0] - s * 60, sh[1] + 130]]), { fill: '#d5382c', lw: 8, shade: () => { flat([[c[0] + uy * 160 - ux * 26, c[1] - ux * 160 - uy * 26], [c[0] - uy * 190 - ux * 26, c[1] + ux * 190 - uy * 26], [c[0] - uy * 190 + ux * 60, c[1] + ux * 190 + uy * 60], [c[0] + uy * 160 + ux * 60, c[1] - ux * 160 + uy * 60]], '#f3bf3f'); } }); };
+  // a real arm in a wide court sleeve: shoulder, elbow, wrist, hand; the fore-arm shows between the cuff and the hand
+  const sleeve = (s, h, pose, hold) => { const sh = [s * 268, -286 + br], d0 = Math.hypot(h[0] - sh[0], h[1] - sh[1]), l = Math.max(168, d0 * .515), sk = '#e8a273'; const { E, H } = solveArm(sh, h, l, l, s), fx_ = H[0] - E[0], fy = H[1] - E[1], fl = Math.hypot(fx_, fy) || 1, ux = fx_ / fl, uy = fy / fl, ang = Math.atan2(fy, fx_), wr = [H[0] - ux * 52, H[1] - uy * 52], C_ = [E[0] + ux * (fl - 104), E[1] + uy * (fl - 104)], dn = uy > .5 ? 0 : 1, sd = ux * s >= 0 ? 1 : -1;
+    const fore = noodle([C_[0] - ux * 6, C_[1] - uy * 6], wr, 0, 70, 62), up = noodle(sh, E, 0, 168, 150), wide = sp([[E[0] - uy * 74, E[1] + ux * 74], [C_[0] - uy * 92, C_[1] + ux * 92], [C_[0] - uy * 50 + ux * 12, C_[1] + ux * 50 + uy * 12], [C_[0] + uy * 50 + ux * 12, C_[1] - ux * 50 + uy * 12], [C_[0] + uy * 92, C_[1] - ux * 92], [E[0] + uy * 74, E[1] - ux * 74], [E[0] - ux * 70, E[1] - uy * 70]]);
+    for (const q of [up, wide]) shape(q, { fill: '#d5382c', lw: 16, boil: .4 }); fillOnly(up, '#d5382c', { boil: .4 }); fillOnly(wide, '#d5382c', { boil: .4, shade: () => { const n = 34; flat([[C_[0] - uy * 160 - ux * n, C_[1] + ux * 160 - uy * n], [C_[0] + uy * 160 - ux * n, C_[1] - ux * 160 - uy * n], [C_[0] + uy * 160 + ux * 60, C_[1] - ux * 160 + uy * 60], [C_[0] - uy * 160 + ux * 60, C_[1] + ux * 160 + uy * 60]], '#f3bf3f'); } });
+    push(); translate(C_[0] - ux * 4, C_[1] - uy * 4); rotate(ang); shape(ell(0, 0, 15, 66, 26), { fill: '#7c1712', lw: 6, boil: .4 }); pop();   // the mouth of the sleeve
+    if (hold && pose === 'grip') hold(H[0], H[1]);
+    hand(H[0], H[1], ang, 62, sk, pose, 8, s * Math.sin(ang) + Math.cos(ang) * .2 < 0 ? -s : s, { ink: () => shape(fore, { fill: sk, lw: 14, boil: .4 }), paint: () => fillOnly(fore, sk, { boil: .4 }) }); if (hold && pose !== 'grip') hold(H[0], H[1]); };
   // robe
   shape(sp([[-360, 60], [-372, -120], [-300, -330 + br], [-120, -398 + br], [120, -398 + br], [300, -330 + br], [372, -120], [360, 60]]), { fill: '#d5382c', lw: 9, shade: () => { flat(sp([[-420, 80], [-420, -380], [-190, -420], [-210, 80]]), '#a3241d'); flat([[-54, -420], [54, -420], [66, 100], [-66, 100]], '#f3bf3f'); for (let i = 0; i < 5; i++) st(arc(0, -250 + i * 80, 30, 30, 0, TAU, 20), '#c98c1e', 7); } });
   sleeve(-1, armL, poseL, holdL); sleeve(1, armR, poseR, holdR);

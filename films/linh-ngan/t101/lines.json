@@ -1,0 +1,73 @@
+[
+ {
+  "id": "a1",
+  "who": "khoa",
+  "say": "Con xin thú thật! Xe con bán cho Minh, hư thắng rồi ạ!",
+  "cap": "Con xin thú thật! | Xe con bán cho Minh… hư thắng rồi ạ!"
+ },
+ {
+  "id": "a2",
+  "who": "minh",
+  "say": "Hả? Xe hư thắng hả?!"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "parts": [
+   "en3:Good faith",
+   "vi:là đức tin tốt! Phải khấn cho thành tâm!"
+  ],
+  "cap": "Good faith là… đức tin tốt! | Phải khấn cho thành tâm!"
+ },
+ {
+  "id": "b2",
+  "who": "minh",
+  "parts": [
+   "vi:Không phải đâu!",
+   "en3:Good faith",
+   "vi:là thiện chí, trung thực."
+  ],
+  "cap": "Không phải! | Good faith là thiện chí, trung thực."
+ },
+ {
+  "id": "b3",
+  "who": "minh",
+  "say": "Nghĩa là làm ăn thẳng thắn, không gài bẫy nhau.",
+  "cap": "Nghĩa là làm ăn thẳng thắn, | không gài bẫy nhau."
+ },
+ {
+  "id": "b4",
+  "who": "khoa",
+  "say": "Thì tao vừa nói thật xong đó!"
+ },
+ {
+  "id": "c1",
+  "who": "minh",
+  "say": "Mày nói thật với chùa. Mà hợp đồng, mày ký với tao!",
+  "cap": "Mày nói thật với chùa. | Mà hợp đồng, mày ký với tao!"
+ },
+ {
+  "id": "c2",
+  "who": "khoa",
+  "say": "Minh ơi, tao xin lỗi. Để tao sửa thắng cho mày.",
+  "cap": "Minh ơi… tao xin lỗi. | Để tao sửa thắng cho mày.",
+  "style": "(sincere, quiet, remorseful)"
+ },
+ {
+  "id": "c3",
+  "who": "minh",
+  "say": "Ừ. Sửa xong, chở tao về quê luôn.",
+  "cap": "Ừ. | Sửa xong, chở tao về quê luôn."
+ },
+ {
+  "id": "d1",
+  "who": "linh",
+  "say": "Thấy chưa? Khấn linh thiệt mà!"
+ },
+ {
+  "id": "d2",
+  "who": "linh",
+  "say": "Chúc mừng năm mới! Nhớ nói thật với nhau nha!",
+  "cap": "Chúc mừng năm mới! | Nhớ nói thật với nhau nha!"
+ }
+]

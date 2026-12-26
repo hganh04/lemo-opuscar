@@ -36,9 +36,13 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 
 **Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
 
-**Arms, hands and English were settled again there** (the owner's notes of 2026-12-25: arms that came apart at the shoulder and the wrist, unfinished hands, English terms read with an accent). Take these for the next episode and for repairs of the older ones:
-- `films/linh-dau/engine/chars.js`, `act.js`, `core.js`, `RIG.md`: **character rig 3**. Poses keep their meaning, so an old `main.js` runs on it; look at every shot again (`tools/big.sh`), above all at props held in two hands and at hands drawn with `hand()` in a close-up (use `bigArm`).
-- `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py`: an English term is recorded by a voice described as native American, then given the character's own voice (OpenVoice V2 converter, MIT). `putenglish.py` lists the files that `timbre.py` needs; if a reading sits more than two semitones above the character, bring it down (`PITCH`).
+**One engine for every episode** (since 26 December 2026): `films/linh-series/engine`. It holds rig 3 and everything the episodes had added to their own copies (all the people, sets and props of episodes 1 to 13 and the short ones). Change it there, never in an episode's own `engine/`, then run `films/linh-series/tools/sync.sh [episode …]`, which copies it into the episodes. A new episode starts from this folder. The owner's notes of 25 December (arms that came apart at the shoulder and the wrist, unfinished hands, things held by nobody) were worked through in all twenty films that night: `TIENDO.md` lists what was wrong in each, and is the list to check a new episode against.
+
+**English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`).
+
+**The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`.
+
+**Covers**: `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
 
 ## 2. The cast
 
@@ -55,7 +59,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 
 ## 3. Starting
 
-Copy `films/linh-attorney` to `films/linh-<term>` without `out/`, `voice/`, `events.json`, `poster.jpg`, `subtitles_vi.srt`, `CREDITS`, and take the newest `engine/` from `films/linh-series/engine` once `films/linh-series/engine/RIG.md` exists (character rig 2: arms and legs with bones, bodies that face where they go, a straw that reaches the lips). **Do not animate people on the old rig**: hands and faces came out bent. Until rig 2 is there, write, record, compose and build sets. `git fetch origin claude/gracious-davinci-18ec9a` shows whether it has landed.
+Copy `films/linh-silent` to `films/linh-<term>` without `out/`, `voice/`, `events.json`, `poster.jpg`, `subtitles_vi.srt`, `CREDITS`, then `films/linh-series/tools/sync.sh linh-<term>` for the newest engine.
 
 `films/` is ignored by git: `git add -f`, without `out/` and without mp4 files.
 
@@ -82,7 +86,7 @@ Viewers notice a broken body before anything else. For every shot, step through 
 1. **Bones**: upper arm, forearm, thigh and shin keep their length. Elbows and knees bend one way only. Nothing curves like a noodle, no hand grows out of a sleeve, no arm crosses the face unless it means to.
 2. **One direction**: feet, knees, hips, chest, arms and face agree. Somebody who walks left has feet, knees and nose pointing left. A turn starts with the eyes and passes down to the feet.
 3. **Faces**: both corners of the mouth level unless it is a smirk; four clean mouth shapes; features stay inside the outline; a face in profile is drawn as a profile (nose, then lips that stand out from the edge, then chin).
-4. **Contact**: a straw ends between the lips, a pen on the line, a hand on the handle, feet on the floor, fists on the wood. Weight goes down before it goes up.
+4. **Contact**: a straw ends between the lips, a pen on the line, a hand on the handle, feet on the floor, fists on the wood. Weight goes down before it goes up. **Nothing hangs in the air**: every sheet, tin, phone, sign and calculator is held by a whole hand with an arm behind it (`holdSheet`, `holdBig`, `bigArm`, `fingerAt`; RIG.md). Loose fingers drawn at the edge of a phone were the fault viewers saw most.
 5. **Depth**: nobody stands inside a wall, a table or another person. Long walls are cut into pieces so that they sort properly.
 6. **Hands** in front of the chest or beside the body when they do nothing; they move from pose to pose and rest there, never on a sine wave.
 7. **Smoothness**: no limb jumps between two drawings unless there is a cut or a smear.
@@ -100,4 +104,4 @@ Check every claim. Vietnamese law sites may be blocked: use search results, cite
 
 ## 6. Delivering
 
-Watch the finished file frame by frame (contact sheet, no black frames, length, −14 LUFS), then send the mp4, the subtitles and a poster made from the strongest frame. Commit the sources to your own branch and push. Report in Vietnamese, briefly: what to check by ear, which articles to verify, which credit line must be pasted (anything that is not CC0).
+Watch the finished file frame by frame (`tools/fin.sh film.mp4 out .27 .5 14 140`: a picture every half second, look at every hand; then `tools/grab.sh` for the doubtful ones, large; no black frames, length, −14 LUFS), then send the mp4, the subtitles and a poster made from the strongest frame. Commit the sources to your own branch and push. Report in Vietnamese, briefly: what to check by ear, which articles to verify, which credit line must be pasted (anything that is not CC0).

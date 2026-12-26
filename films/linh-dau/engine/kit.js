@@ -1,8 +1,8 @@
 // kit.js — what every short episode (4.1 … 10.1) shares: one import, the small title, stamps, rays, speed lines, the poster lettering
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js'; import * as K from './core.js';
-import { person, milktea, hand, bigArm, C, VY, sweat } from './chars.js'; import { act, walkP, runP, land, shiver, flail } from './act.js'; import * as A10 from './cast10.js'; import * as A9 from './cast9.js';
-export { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, person, milktea, hand, bigArm, C, sweat, act, walkP, runP, land, shiver, flail, A10, A9 };
+import { person, milktea, hand, bigArm, sleevedArm, C, VY, sweat } from './chars.js'; import { act, walkP, runP, land, shiver, flail } from './act.js'; import * as A10 from './cast10.js'; import * as A9 from './cast9.js';
+export { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, person, milktea, hand, bigArm, sleevedArm, C, sweat, act, walkP, runP, land, shiver, flail, A10, A9 };
 export const { W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha } = Tn;
 export const { X, q, vo, vEnd, inV, popS, fig, shoot, rail, glide, orbit, vertigo, hitShake, card, BG, BA, VT, CUP, SIP, placeTag } = K, { SH } = X, { P3, put, actor, putFn, decal, face, box, seg3, depth, sorted } = R, PI = Math.PI;
 export const no = { stroke: false, boil: 0 };

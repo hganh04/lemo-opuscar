@@ -1,0 +1,5 @@
+// Lists every elbow that jumps between two drawings: node films/linh-consideration/tools/elbows.mjs <from s> <to s>
+import { openDemo, closeServer } from '../../../core/render/page.mjs';
+const [a, b] = process.argv.slice(2).map(Number); const { browser, page } = await openDemo(new URL('..', import.meta.url).pathname, { w: 1080, h: 1920, q: '', warnings: false });
+const r = await page.evaluate(([a, b]) => { const out = []; let prev = null, ps = null; const sh = t => Object.values(SH).find(s => t >= s.t0 && t < s.t1); for (let k = Math.ceil(a * 12); k < b * 12; k++) { const t = k / 12 + .001, s = sh(t); if (!s) break; globalThis.ARMS = []; render(t); const m = {}; for (const x of ARMS) if (!x[0].startsWith('extra')) m[x[0] + x[1]] = x; if (prev && ps === s.id) for (const q in m) if (prev[q]) { const e = Math.hypot(m[q][2] - prev[q][2], m[q][3] - prev[q][3]), h = Math.hypot(m[q][4] - prev[q][4], m[q][5] - prev[q][5]); if (e > 32 && e > h * 1.5) out.push([s.id, +(t - s.t0).toFixed(2), q, Math.round(e), Math.round(h)]); } prev = m; ps = s.id; } return out; }, [a, b]);
+for (const x of r) console.log(x.join(' ')); await browser.close(); closeServer();

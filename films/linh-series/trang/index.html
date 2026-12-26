@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linh đi thực tập</title>
+<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 13 tập và 7 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1730);--ink:light-dark(#14213d,#eaf0ff);--soft:light-dark(#4a5876,#b3c0de);--panel:light-dark(#eef3fc,#152447);--top:light-dark(#1f4fa3,#173a7a);--hot:#c8410b;--ok:#0a7a3c;--warn:light-dark(#fff0d6,#3d2a0c);--line:light-dark(#c4d2ec,#2c3f6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,button{font-family:"Baloo 2","Be Vietnam Pro",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,46px);font-weight:800}
+h2{font-size:clamp(26px,4.4vw,36px);font-weight:800}
+h3{font-size:21px;font-weight:800}
+p{margin:0;max-width:68ch}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.in{max-width:1160px;margin:auto;display:grid;gap:20px}
+.top{background:var(--top);color:#fff}
+.eps{display:flex;flex-wrap:wrap;gap:8px}
+button{font-size:17px;font-weight:600;min-height:44px;border:0;border-radius:12px;padding:8px 16px;cursor:pointer}
+.eps button{background:#ffffff22;color:#fff}
+.eps button[aria-pressed=true]{background:#fff;color:#1f4fa3}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+input[type=text]{font:16px "Be Vietnam Pro",system-ui,sans-serif;min-height:46px;border:0;border-radius:10px;padding:8px 12px;background:#fff;color:#14213d;width:100%}
+.check{display:flex;align-items:center;gap:10px;min-height:44px}
+.check input{width:22px;height:22px;flex:none;accent-color:#c8410b}
+:focus-visible{outline:3px solid #ffb400;outline-offset:2px}
+.warn{background:var(--warn);border-radius:14px;padding:16px 18px}
+.warn[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:20px;align-items:start}
+.box{background:var(--panel);border-radius:16px;padding:18px;display:grid;gap:12px}
+.head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
+.head small{font-size:14px;color:var(--soft)}
+.copy{background:var(--hot);color:#fff}
+.copy.done{background:var(--ok)}
+pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:15.5px/1.6 "Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);border-radius:10px;padding:14px;border:1px solid var(--line)}
+.stack{display:grid;gap:20px}
+ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:72ch}
+a{color:inherit}
+.muted{color:var(--soft)}
+.lich{background:var(--panel)}
+.lich ol{list-style:none;margin:0;padding:0;display:grid}
+.lich li{display:grid;grid-template-columns:9.5em minmax(0,17em) minmax(0,1fr);gap:4px 18px;padding:12px 14px;border-top:1px solid var(--line);align-items:baseline}
+.lich li.next{background:var(--top);color:#fff;border-radius:12px;border-color:transparent}
+.lich li.next+li{border-color:transparent}
+.lich li.qua{color:var(--soft)}
+.lich b,.lich .t{font-family:"Baloo 2","Be Vietnam Pro",system-ui,sans-serif;font-size:19px;font-weight:600;line-height:1.3}
+.lich .ngan b,.lich .ngan .t{font-size:16px}
+.lich a.t{display:inline-block;padding:6px 0;margin:-6px 0}
+.moc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 28px}
+.top a{color:#fff;font-weight:600;padding:10px 0}
+.nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
+.eps button{position:relative;display:grid;gap:5px;align-content:start;padding:5px;background:none;text-align:left;font-size:14px;line-height:1.2;border-radius:14px}
+.eps img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;display:block;background:#ffffff22}
+.eps button span{padding:0 2px 3px}
+.eps small{display:block;font-size:13px;font-weight:600;opacity:.85}
+.eps button i{position:absolute;top:11px;left:11px;display:flex;gap:4px;font-style:normal}
+.eps button i b{background:#0a7a3c;color:#fff;border-radius:7px;padding:3px 6px;font-size:13px;line-height:1}
+.phim{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:start}
+.xem{display:grid;gap:12px}
+video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display:block}
+.nut{display:grid;gap:10px}
+.tai{background:var(--hot);color:#fff;font-variant-numeric:tabular-nums}
+.phu{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.dang{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dang button[aria-pressed=true]{background:var(--ok);color:#fff;border-color:transparent}
+.loi{display:grid;gap:20px}
+.phim .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.phim label{color:var(--ink)}
+.phim input[type=text]{border:1px solid var(--line)}
+@media(max-width:660px){.phim{grid-template-columns:minmax(0,1fr)}.xem{max-width:330px;width:100%;margin:auto}}
+@media(max-width:760px){.lich li{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+  <h1>Linh đi thực tập</h1>
+  <p>Đủ 13 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
+  <nav class="nav"><a href="#lich">Lịch đăng</a><a href="#thu-xin-phep">Thư xin phép trường</a><a href="#khi-dang">Khi bấm đăng</a></nav>
+  <div class="eps" id="eps" role="group" aria-label="Chọn tập"></div>
+</div></header>
+
+<main>
+<section class="band"><div class="in">
+  <h2 id="ten"></h2>
+  <p class="muted" id="khi"></p>
+  <p class="warn" id="canhbao" hidden><strong>Nên gửi thư cho trường trước khi đăng tập này.</strong> Phim có logo DUE vẽ lại, tên trường, áo đồng phục và giảng đường. Là sinh viên thì có lý do để dùng, nhưng logo vẫn là của trường và trường có thể yêu cầu gỡ.</p>
+  <div class="phim"><div class="xem">
+    <video id="v" controls playsinline preload="none"></video>
+    <div class="nut"><button class="tai" id="taiphim"></button><button class="phu" id="taibia">Tải ảnh bìa</button>
+    <div class="dang"><button class="phu" id="dayt" aria-pressed="false">Đã đăng YouTube</button><button class="phu" id="datt" aria-pressed="false">Đã đăng TikTok</button></div></div>
+    <p class="muted" id="bao" role="status"></p>
+  </div><div class="loi">
+  <div class="fields">
+    <label for="kenh">Tên kênh (bỏ trống cũng được)<input type="text" id="kenh" autocomplete="off"></label>
+    <label for="lienhe">Email hoặc Facebook để người ta liên hệ<input type="text" id="lienhe" autocomplete="off"></label>
+  </div>
+  <label class="check" for="dongy"><input type="checkbox" id="dongy"> Trường đã trả lời đồng ý (chỉ bật khi có thật)</label>
+  <div class="grid">
+    <article class="box"><div class="head"><h3>Mô tả YouTube</h3><small id="n-yt"></small><button class="copy" data-for="yt">Chép</button></div><pre id="yt"></pre></article>
+    <div class="stack">
+      <article class="box"><div class="head"><h3>Chú thích TikTok</h3><small id="n-tt"></small><button class="copy" data-for="tt">Chép</button></div><pre id="tt"></pre></article>
+      <article class="box"><div class="head"><h3>Bình luận ghim</h3><small id="n-bl"></small><button class="copy" data-for="bl">Chép</button></div><pre id="bl"></pre></article>
+    </div>
+  </div></div></div>
+</div></section>
+
+<section class="band lich" id="lich"><div class="in">
+  <h2>Lịch đăng</h2>
+  <p>Đăng lúc <strong>19:30</strong>, YouTube và TikTok cùng giờ. Tập chính vào thứ Ba và thứ Sáu, từ 17/1 có thêm ngoại truyện vào thứ Năm và Chủ nhật. Tuần Tết theo đúng ngày trong phim. Bấm tên tập để lấy lời đăng.</p>
+  <ol id="lichds"></ol>
+  <h3>Việc cần làm</h3>
+  <div class="moc">
+    <p><strong>Thứ Hai 28/12:</strong> gửi thư xin phép trường kèm video tập 3, để trường có khoảng hai tuần trả lời.</p>
+    <p><strong>Chủ nhật 3/1:</strong> xem và nghe xong tập 1 đến 4, tải phim cùng ảnh bìa từ trang này về máy, nhờ giảng viên soát các điều luật.</p>
+    <p><strong>Trước mỗi tập 2 ngày:</strong> tải lên YouTube ở chế độ riêng tư, xem mục bản quyền có báo gì không, rồi hẹn giờ.</p>
+    <p><strong>Tối đăng:</strong> ghim bình luận ngay, trả lời bình luận trong giờ đầu.</p>
+    <p><strong>Thứ Bảy 16/1:</strong> xem số liệu của các tập đã đăng. Người theo dõi hoạt động giờ khác thì dời giờ từ tập 5.</p>
+    <p><strong>Thứ Tư 3/2:</strong> hẹn giờ sẵn tập 10, ngoại truyện Good faith, tập 11, 12 và 13 để Tết khỏi phải canh máy.</p>
+  </div>
+</div></section>
+
+<section class="band" id="thu-xin-phep"><div class="in">
+  <h2>Thư xin phép trường</h2>
+  <p class="muted">Điền chỗ chấm rồi gửi kèm video tập 3.</p>
+  <article class="box"><div class="head"><h3>Gửi fanpage hoặc email của trường</h3><button class="copy" data-for="thu">Chép</button></div><pre id="thu"></pre></article>
+</div></section>
+
+<section class="band" id="khi-dang" style="padding-top:0"><div class="in">
+  <h2>Khi bấm đăng</h2>
+  <ul>
+    <li><strong>Chỉ đăng phim tải từ trang này.</strong> Đây là bản mới nhất, đã sửa tay chân. Các bản cũ trong những đoạn chat trước thì bỏ.</li>
+    <li><strong>Tập 7, 8 và 9 bắt buộc giữ phần nguồn nhạc</strong> trong mô tả. Tác giả cho dùng miễn phí với điều kiện ghi tên.</li>
+    <li><strong>TikTok:</strong> bật nhãn nội dung do AI tạo, vì giọng nói là giọng AI.</li>
+    <li><strong>YouTube:</strong> phim hoạt hình không giống thật thì không bắt buộc khai báo nội dung tổng hợp. Mô tả vẫn ghi rõ giọng AI.</li>
+    <li><strong>Tập 10 nên đăng trước giao thừa</strong> (tối thứ Sáu 5/2/2027), vì cả phim xoay quanh chuyện năm nay không có ngày 30 Tết.</li>
+  </ul>
+</div></section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const OWN='Nhạc nền làm riêng cho tập này.', CC0=OWN+' Hiệu ứng âm thanh từ nguồn miễn phí CC0 (Kenney, OpenGameArt).';
+const PIANO=`${CC0}
+Piano: "Salamander Grand Piano V3" by Alexander Holm, CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/`;
+const E=[
+{n:1,term:'Execute',hook:'Sếp bảo "execute", Linh tưởng phải… xử tử khách hàng! Rồi 2 tỷ bay mất mà hợp đồng chưa ai ký.',
+ sum:'Trong câu "execute the agreement", execute nghĩa là ký kết. Còn thực hiện hợp đồng thì dùng "perform". Luật Việt Nam cũng vậy: hợp đồng bằng văn bản thường tính từ lúc bên cuối cùng ký vào (Điều 400 Bộ luật Dân sự 2015).',
+ fic:'Văn phòng luật Sao Sáng và mười ngàn con vịt không có thật.',
+ school:'ao',music:CC0,
+ bl:'Phim hư cấu để học từ vựng thôi nha! Trước giờ bạn dịch "execute" là gì? Đố bạn: bác bảo vệ trong phim có gì lạ?'},
+{n:2,term:'Without prejudice',hook:'Linh xóa đúng hai chữ trong thư, bên kia đòi luôn 5 tỷ!',
+ sum:'"Without prejudice" không phải là "không định kiến". Nó nghĩa là đề nghị này không làm mất quyền của bên gửi. Ở nhiều nước thông luật, thư hòa giải thật sự có cụm này thường không bị đem ra tòa làm chứng cứ. Còn ở Việt Nam thì đừng mặc định cụm này có tác dụng nha.',
+ fic:'Ly trà sữa khổng lồ và trận chiến của lá thư chỉ là ví von.',
+ school:'ao',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Thấy dòng "without prejudice" trong thư, bạn có xóa như Linh không? Đố bạn: đôi giày đỏ cuối phim là của ai?'},
+{n:3,term:'Time is of the essence',hook:'Trễ đúng một ngày, khách hủy luôn 300 áo!',
+ sum:'"Time is of the essence" không phải là "thời gian là tinh hoa". Nó nghĩa là đúng hạn là điều khoản cốt yếu: ở nhiều nước thông luật, có câu đó mà trễ thì bên kia thường được chấm dứt hợp đồng. Luật Việt Nam cũng gần vậy: trễ tới mức hợp đồng mất hết ý nghĩa thì bên kia được hủy bỏ (Điều 424 Bộ luật Dân sự 2015).',
+ fic:'Giải chạy, bệnh viện và các bạn nhỏ trong phim không có thật.',
+ school:'logo',music:CC0,
+ bl:'Phim hư cấu, không phải video chính thức của DUE nha! Bạn từng trễ hẹn lần nào nhớ đời chưa? Đố bạn: đôi dép tổ ong xuất hiện lần đầu ở tập mấy?'},
+{n:4,term:'Consideration',hook:'Thầy hứa tặng cả lớp trà sữa rồi đổi ý. Kiện được không?',
+ sum:'"Consideration" trong hợp đồng không phải là "sự cân nhắc", mà là thứ mỗi bên đưa ra để đổi lấy lời hứa của bên kia.',
+ school:'set',music:'Nhạc và hiệu ứng âm thanh làm riêng cho tập này.',
+ bl:'Phim hư cấu nha, thầy cô ngoài đời dễ thương hơn nhiều! Bạn từng được hứa bao trà sữa mà hụt chưa?'},
+{n:4.1,term:'Invitation to treat',hook:'Linh uống 12 ly trà sữa vì tưởng quán mời. Hóa đơn: 600 ngàn!',
+ sum:'"Invitation to treat" không phải là "lời mời đãi". Đó là lời mời người khác đưa ra đề nghị: theo luật Anh, hàng bày trên kệ có ghi giá thường chưa phải là lời đề nghị bán.',
+ school:'ao',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Trước giờ bạn dịch "treat" là gì? Đếm giúp mình Linh uống hết mấy ly nha.'},
+{n:5,term:'Act of God',hook:'Đơn trà sữa bị hủy vì "Act of God", nên Linh quyết định kiện Ông Trời!',
+ sum:'"Act of God" không phải là "hành động của Chúa". Đó là thiên tai do tự nhiên gây ra, không có bàn tay con người.',
+ fic:'Ông Trời và cóc lấy cảm hứng từ truyện cổ tích "Cóc kiện Trời".',
+ school:'set',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Bạn đoán ra ai bấm hủy đơn từ giây thứ mấy? Kể mình nghe với.'},
+{n:5.1,term:'Frustration',hook:'Tờ hợp đồng này đang bực bội? Không, nó… chết rồi!',
+ sum:'"Frustration" trong hợp đồng không phải là "sự bực bội". Theo luật Anh, đó là khi có chuyện không do lỗi của ai làm việc đã hứa không thể thực hiện được nữa, và hợp đồng tự chấm dứt. Khác với force majeure là điều khoản hai bên ghi sẵn từ đầu.',
+ fic:'Chuyện rạp hát cháy lấy cảm hứng từ vụ Taylor v Caldwell (1863) ở Anh.',
+ school:'set',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Lý do chưa làm bài tập vô lý nhất bạn từng nghe là gì?'},
+{n:6,term:'Jointly and severally',hook:'Ba người ký chung, sao chỉ mình Linh bị đòi đủ 120 triệu?',
+ sum:'"Severally" không phải là "mỗi người một ít". Đã ký "jointly and severally" thì chủ nợ được đòi bất cứ ai trả toàn bộ.',
+ fic:'Cảnh lẻn vào kho hồ sơ ban đêm chỉ để gây cười, đừng làm theo nha.',
+ school:'set',music:CC0,
+ bl:'Phim hư cấu, đừng lẻn vào kho hồ sơ như trong phim nha! Bạn có dám ký chung giấy nợ với bạn thân không?'},
+{n:6.1,term:'Default',hook:'Tới hạn trả nợ, Khoa đứng im như bị lỗi game!',
+ sum:'"Default" trong hợp đồng không phải là "mặc định". Đó là khi một bên không làm đúng nghĩa vụ, ví dụ tới hạn mà chưa trả nợ.',
+ school:'ao',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Có món nào bạn mượn từ năm nhất mà giờ chưa trả không?'},
+{n:7,term:'Power of attorney',hook:'Linh về nhà, người mở cửa lại là… một Linh khác!',
+ sum:'"Power of attorney" không phải là "quyền lực của luật sư" mà là giấy ủy quyền. Trước khi ký, nhớ đọc kỹ phạm vi và thời hạn.',
+ fic:'Chuyện "bán tên" là ẩn dụ của phim, không có thật ngoài đời.',
+ school:'set',music:PIANO,
+ bl:'Phim hư cấu nha, ngoài đời không ai bán được tên bạn đâu! Lần cuối bạn đọc hết giấy rồi mới ký là khi nào?'},
+{n:7.1,term:'Third party',hook:'Hợp đồng ghi "third party", Linh ôm bóng bay tới dự tiệc!',
+ sum:'"Third party" không phải là "bữa tiệc thứ ba". "Party" trong hợp đồng là một bên ký kết, nên "third party" là người thứ ba, người ngoài hợp đồng. Người thứ ba vẫn có thể được hưởng lợi, nếu hợp đồng ghi như vậy.',
+ school:'ao',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Nếu được làm "người thứ ba" được hưởng lợi, bạn muốn mỗi ngày được giao món gì?'},
+{n:8,term:'Liquidated damages',hook:'Linh mới trễ 12 lần, sao máy ghi tới 1.012 ly trà sữa?',
+ sum:'"Liquidated damages" không phải là "thiệt hại hóa lỏng". Đó là khoản bồi thường hai bên chốt sẵn con số từ lúc ký, để khỏi cãi nhau khi có chuyện. Con số phải hợp lý, đặt ra chỉ để trừng phạt thì tòa ở Anh, ở Mỹ có thể không chấp nhận.',
+ fic:'Vòng lặp thời gian và chiếc máy đền trà sữa cũng là tưởng tượng.',
+ school:'ao',music:PIANO,
+ bl:'Phim hư cấu nha cả nhà! Nếu được quay lại đúng một phút như Linh, bạn sẽ sửa chuyện gì? Nguồn nhạc ở phần mô tả ạ.'},
+{n:8.1,term:'Remedy',hook:'Khoa mặc áo chật thở không nổi, Linh lấy hợp đồng ra chữa bệnh!',
+ sum:'"Remedy" trong hợp đồng không phải là "thuốc chữa bệnh". Đó là biện pháp khắc phục khi bên kia vi phạm: bồi thường, buộc làm đúng, hoặc chấm dứt hợp đồng. Đã chấm dứt thì không đòi buộc làm đúng được nữa.',
+ school:'ao',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Đặt đồ trên mạng mà giao sai cỡ, bạn chọn liều nào: bồi thường, làm lại hay hủy luôn?'},
+{n:9,term:'Quiet enjoyment',hook:'Phòng trọ này chỉ có một luật: ồn một cái là NÓ về!',
+ sum:'"Quiet enjoyment" không phải là "hưởng thụ trong im lặng". Đó là quyền được ở yên của người thuê: không ai được tự ý xông vào hay dọa cho mình bỏ đi.',
+ fic:'Hồn ma trong phim chỉ để kể chuyện cho vui.',
+ school:'ao',music:PIANO,
+ bl:'Phim hư cấu nha, cô chủ trọ ngoài đời dễ thương hơn cô Sáu nhiều! Bạn thấy Yên xuất hiện lần đầu ở giây thứ mấy? Nguồn nhạc ở phần mô tả ạ.'},
+{n:9.1,term:'Fair wear and tear',hook:'Hợp đồng thuê phòng bắt Linh mặc áo cho tới rách?',
+ sum:'"Fair wear and tear" không phải là "mặc cho tới rách". Đó là hao mòn tự nhiên: đồ cũ dần do dùng bình thường thì người thuê thường không phải đền. Còn làm thủng tường thì phải đền nha.',
+ fic:'Hồn ma trong phim chỉ để kể chuyện cho vui.',
+ school:'ao',music:CC0,
+ bl:'Phim hư cấu nha cả nhà! Hồi trả phòng trọ, bạn từng bị trừ cọc vì chuyện gì vô lý nhất?'},
+{n:10,term:'Grace period',hook:'Linh hứa 30 Tết về với mẹ. Mà năm nay làm gì có 30 Tết!',
+ sum:'"Grace period" không phải là "thời kỳ duyên dáng". Đó là thời gian ân hạn: hạn đã qua nhưng người ta vẫn chờ mình thêm một chút. Sắp trễ hạn thì nhớ báo ngay và xin hoãn.',
+ fic:'Ông Trời và Ông Táo lấy cảm hứng từ chuyện dân gian ngày Tết.',
+ school:'ao',music:CC0,tg:' #tet #tet2027',
+ bl:'Phim hư cấu, nhưng Tết này không có ngày 30 là thật nha! Bạn có kịp về nhà trước giao thừa không? Chúc cả nhà năm mới bình an!'},
+{n:10.1,term:'Good faith',hook:'Khoa khấn thật quá, Minh đứng sau nghe hết: xe bán cho Minh hư thắng!',
+ sum:'"Good faith" trong hợp đồng không phải là "đức tin tốt". Đó là thiện chí, trung thực: làm ăn thẳng thắn, không gài bẫy nhau. Bộ luật Dân sự 2015 cũng có nguyên tắc này ở Điều 3.',
+ school:'ao',music:CC0,tg:' #tet #tet2027',
+ bl:'Phim hư cấu nha cả nhà! Cuối năm rồi, bạn có chuyện gì muốn thú thật với bạn thân không? Chúc mừng năm mới!'},
+{n:11,term:'Golden parachute',hook:'Người xông đất nhà Linh vừa bị đuổi việc… mà mừng hết lớn!',
+ sum:'"Golden parachute" không phải là "cái dù bằng vàng". Đó là điều khoản cho sếp: công ty đổi chủ, sếp mất ghế thì được đền một khoản thật lớn. Người lao động mất việc vì công ty thay đổi cơ cấu, sáp nhập cũng có trợ cấp riêng (Điều 47 Bộ luật Lao động 2019), nên đọc thật kỹ trước khi ký "đơn tự nguyện nghỉ việc" nha.',
+ fic:'Công ty May Sao Hôm không có thật.',
+ music:CC0,tg:' #tet #tet2027',
+ bl:'Phim hư cấu nha cả nhà! Mùng Một Tết cha, bạn đã gọi cho ba chưa? Đố bạn: manh mối về ba của Linh xuất hiện lần đầu ở giây thứ mấy?'},
+{n:12,term:'Blind trust',hook:'Tiền lì xì mẹ giữ giùm 21 năm, giờ nó đang ở đâu?',
+ sum:'"Blind trust" không phải là "tin mù quáng". Đó là khi mình giao tài sản cho người khác giữ, và mình không được biết họ làm gì với nó. Còn theo luật Việt Nam thì tiền lì xì là của con, cha mẹ giữ giùm khi con dưới 15 tuổi và phải dùng vì lợi ích của con (Điều 75 đến 77 Luật Hôn nhân và gia đình 2014).',
+ fic:'Chuyện mẹ giữ tiền lì xì chỉ là so sánh cho vui, không phải một blind trust thật theo pháp luật.',
+ music:CC0,tg:' #tet #tet2027 #lixi',
+ bl:'Phim hư cấu, nhưng hộp bánh quy đựng kim chỉ thì nhà nào cũng có đúng không? Tiền lì xì của bạn hồi nhỏ giờ ở đâu rồi?'},
+{n:13,term:'Silent partner',hook:'Trong sổ của thầy có 31 em… mà em nào cũng im lặng!',
+ sum:'"Silent partner" không phải là "người yêu im lặng". Đó là người góp vốn mà không đứng ra làm, cũng thường không lộ mặt. Ở Việt Nam, gần nhất là thành viên góp vốn của công ty hợp danh: được chia lời, chịu nợ trong phần vốn đã cam kết góp, nhưng không được tham gia quản lý công ty (Điều 187 Luật Doanh nghiệp 2020). Ở nước khác, mức chịu nợ của silent partner còn tùy loại công ty.',
+ fic:'Chuyện thầy và Yên "góp vốn, chia lời" là cách nói ví von, không phải một công ty thật.',
+ music:CC0,tg:' #tet #tet2027 #mungbatetthay',
+ bl:'Phim hư cấu nha cả nhà! Đố bạn: trước khi soi gương, người quay phim đã lộ ra mấy lần? Mùng Ba Tết thầy, bạn muốn nhắn ai một câu cảm ơn?'}
+];
+// Số lẻ (4.1, 5.1…) chỉ để xếp thứ tự; trên trang và trong lời đăng luôn ghi Ngoại truyện
+const goi=n=>n%1?'Ngoại truyện':'Tập '+n;
+const DUE='Trường Đại học Kinh tế - Đại học Đà Nẵng (DUE)';
+const tags='#linhdithuctap #tienganhphaply #hocluat #tienganh';
+let cur=1;
+
+// Lịch đăng: [năm, tháng, ngày], tập, tên dự phòng khi tập chưa có trong E, ghi chú
+const LICH=[
+[[2027,1,5],1,'','Mở màn.'],
+[[2027,1,8],2,'',''],
+[[2027,1,12],3,'','Chờ trường trả lời thư. Chưa có thì bỏ trống ngày này, các tập sau vẫn giữ lịch.'],
+[[2027,1,15],4,'',''],
+[[2027,1,17],4.1,'Invitation to treat','Linh tưởng được mời bao trà sữa.'],
+[[2027,1,19],5,'',''],
+[[2027,1,21],5.1,'Frustration','Linh tưởng hợp đồng đang bực bội.'],
+[[2027,1,22],6,'',''],
+[[2027,1,24],6.1,'Default','Linh tưởng là “mặc định”.'],
+[[2027,1,26],7,'',''],
+[[2027,1,28],7.1,'Third party','Linh tưởng là bữa tiệc thứ ba.'],
+[[2027,1,29],8,'','Phim kết bằng con mèo.'],
+[[2027,1,31],8.1,'Remedy','Linh tưởng là thuốc chữa bệnh.'],
+[[2027,2,1],9,'','Còn đúng 5 ngày tới Tết, khớp tờ lịch cuối phim.'],
+[[2027,2,3],9.1,'Fair wear and tear','Linh tưởng là mặc cho tới rách.'],
+[[2027,2,4],10,'','Trước giao thừa một ngày. Phim dài 3 phút 10 nên YouTube xếp vào video thường, không phải Shorts.'],
+[[2027,2,5],10.1,'Good faith','Đăng đúng đêm giao thừa. Linh tưởng là đức tin tốt.'],
+[[2027,2,6],11,'Golden parachute','Mùng 1 Tết, đúng ngày trong phim. Phim dài 2 phút 35.'],
+[[2027,2,7],12,'Blind trust','Mùng 2 Tết, đúng ngày trong phim. Phim dài 2 phút 39.'],
+[[2027,2,8],13,'Silent partner','Mùng 3 Tết, đúng ngày trong phim. Phim dài 2 phút 49.']
+];
+const ma=n=>String(n).replace('.','-'); // 4.1 thành tap-4-1
+// Kho phim: v xem thử, p các phần của phim gốc (ghép lại khi tải), cb số byte, mb cỡ phim, s số giây
+const KHO={"1":{"v":"e0374a5a4ebc98aabebca1ca642fd9e0","p":["3656f94f33d2d0779544dde3a02802ae","c4ccaff8b22fd3e781c98baf88239ccd"],"mb":58,"cb":57666175,"s":146.9,"ten":"linh-tap1-execute"},
+"2":{"v":"23980be5d1233cbdb7bb872ac3817b90","p":["f200032b7c1599e8eeb8b9204d39dc36","1317da8de5de1590be56c22d82a4e021"],"mb":41,"cb":40727468,"s":138.4,"ten":"linh-tap2-without-prejudice"},
+"3":{"v":"929ed642c1137aa9a2bb297b63b552db","p":["d836fe0062cd5aee38b27584f96af832","9eb41800fd1509e10d6245fe1163c061"],"mb":48,"cb":47971655,"s":141.0,"ten":"linh-tap3-time-is-of-the-essence"},
+"4":{"v":"e9567063445bde3cb9e074e17ef06989","p":["183fa4122fb981873c76a4a3335efc43","638d4e0ab61cba30fb4edd73de61c6c4"],"mb":53,"cb":53408788,"s":146.8,"ten":"linh-tap4-consideration"},
+"4-1":{"v":"64c9afc12a6f3fd2d85b76d69216375b","p":["3a5201005b875a689795daf91f45adc2"],"mb":18,"cb":17807784,"s":35.8,"ten":"linh-ngoai-truyen-invitation-to-treat"},
+"5":{"v":"24e8da3638b3d5e7c949fcdd3b689540","p":["f641308e13f3013ecc4186bd92a16b4b","fec8fa17ac7b80ded7a3caf0a4259da0","1f11de230175e40c170d1c9c1021e60e"],"mb":65,"cb":64844843,"s":135.1,"ten":"linh-tap5-act-of-god"},
+"5-1":{"v":"c34756145bf0506826f7ab57ee836916","p":["95337f7c404cf9457db4015a40cecfa7"],"mb":11,"cb":10872216,"s":37.8,"ten":"linh-ngoai-truyen-frustration"},
+"6":{"v":"c596afa9c011c2a6d9a70cfa8df7f315","p":["cd8c1238a71fe1248c6b5f12ff27fce6","723b8d36d3652c1e4aba4c04e351fd7a"],"mb":43,"cb":43410731,"s":120.7,"ten":"linh-tap6-jointly-and-severally"},
+"6-1":{"v":"d9586db742c2d789afe34a484bd20b36","p":["136b3e30e2274e20ee10fc60eb2320a0"],"mb":9,"cb":8666901,"s":31.7,"ten":"linh-ngoai-truyen-default"},
+"7":{"v":"801f3d18e4825179d4871ce8361b43c2","p":["f8284ef49230531514780d1ca47ae2f0","fe78fe5b6054a2357def68d6f541b036"],"mb":53,"cb":53357558,"s":127.9,"ten":"linh-tap7-power-of-attorney"},
+"7-1":{"v":"74947fbb56ff6a12518b492c318769f5","p":["359c6f8bee476db7d52e4ff40c582f0f"],"mb":13,"cb":13306101,"s":36.2,"ten":"linh-ngoai-truyen-third-party"},
+"8":{"v":"3ab4d450648dce281376447b73b342ee","p":["b08569ba1f9ab5e240f331e29af8f37b","54f84de7170f0f11be4654514ea6574d"],"mb":61,"cb":60813717,"s":153.4,"ten":"linh-tap8-liquidated-damages"},
+"8-1":{"v":"06f470d73b86b915728ad35683cce956","p":["2daab3b3f168ba475a9d0bf74fcde928"],"mb":11,"cb":10823994,"s":36.7,"ten":"linh-ngoai-truyen-remedy"},
+"9":{"v":"888f208f020033f50828a7292550a6c4","p":["be97448eb1b5bd8619fb4c76ac76e296","7edbb213d0d6e08cacef89abf4bdf695","305c52b6192ba06812d4093f2e224a3c"],"mb":65,"cb":65360351,"s":153.9,"ten":"linh-tap9-quiet-enjoyment"},
+"9-1":{"v":"dc125f2e6af30076da874a4443148a5e","p":["0778803d2f7898be43fe57a2762d789c"],"mb":16,"cb":16063698,"s":35.5,"ten":"linh-ngoai-truyen-fair-wear-and-tear"},
+"10":{"v":"adaff8ccd47a8b21d8e09c7dc961c5ee","p":["48ac7b6534c7c232bbb82613e1a20fad","0d09fa27d1dea3f39b4a325d7ec65000","d124effcab9dbbd0459421d9a1d6fd86"],"mb":76,"cb":76097513,"s":189.9,"ten":"linh-tap10-grace-period"},
+"10-1":{"v":"d31a61e9786a057247aa387b29304e52","p":["eea6a7e68043b3f164cf7dca8ec25dae"],"mb":12,"cb":12382597,"s":33.3,"ten":"linh-ngoai-truyen-good-faith"},
+"11":{"v":"a9b8245b9333e7323b79a4d7cbd61287","p":["4f60f7a15055f4335e14a40394073f1c","aa83d6eab09af311683c47c42df0abee","1f8c91162fcd4fc71af24b9e3f5ed60e"],"mb":72,"cb":71518047,"s":155.5,"ten":"linh-tap11-golden-parachute"},
+"12":{"v":"63e22987252e133bca0f4143beda5c0b","p":["9860131ad470c494db9df04b74c84e06","d85fda6ea8af045b612bea70ffa97dba"],"mb":49,"cb":49448035,"s":158.9,"ten":"linh-tap12-blind-trust"},
+"13":{"v":"67c912ce2d2f2bdb4093e4d76bb63e31","p":["f61420499fba80708b458a25d18a253a","740f6eb645534fac90e70aee89df859b","86f074c075b24cef8dc2150d01ff9add"],"mb":67,"cb":67344692,"s":168.9,"ten":"linh-tap13-silent-partner"}};
+const O=id=>'/_blob/'+id, phut=x=>Math.floor(x/60)+':'+String(Math.round(x%60)).padStart(2,'0');
+let DB=null,TAI=null;const DADANG={};let dangtai=false;
+const THU=['Chủ nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+const ngay=d=>new Date(d[0],d[1]-1,d[2]), ghi=d=>`${THU[ngay(d).getDay()]} ${d[2]}/${d[1]}`;
+const nay=new Date();nay.setHours(0,0,0,0);
+const NEXT=LICH.find(l=>ngay(l[0])>=nay);
+if(NEXT&&E.some(e=>e.n===NEXT[1]))cur=NEXT[1];
+$('lichds').innerHTML=LICH.map(l=>{const e=E.find(x=>x.n===l[1]),ten=`${goi(l[1])}: ${e?e.term:l[2]}`;
+  return`<li class="${l===NEXT?'next':ngay(l[0])<nay?'qua':''}${l[1]%1?' ngan':''}"><b>${ghi(l[0])}</b>${e?`<a class="t" href="#tap-${ma(l[1])}">${ten}</a>`:`<span class="t">${ten}</span>`}<span>${l===NEXT?'<strong>Tập đăng tiếp theo.</strong> ':''}${l[3]}</span></li>`}).join('');
+$('lichds').addEventListener('click',ev=>{if(ev.target.closest('a'))$('ten').scrollIntoView({block:'start'})});
+
+function make(e,k,lh,ok){
+  const who=k?`Video do ${k} thực hiện`:'Video do mình thực hiện', via=lh?`qua ${lh}`:'qua kênh này';
+  const base=e.school==='logo'
+    ?`Mình là sinh viên ${DUE}. Logo, áo đồng phục và hình ảnh trường được vẽ lại chỉ để cho biết Linh và các bạn trong phim cũng là sinh viên DUE, và đều thuộc về Nhà trường.`
+    :`Mình là sinh viên ${DUE}, nên ${e.school==='ao'?'áo đồng phục':'giảng đường và áo đồng phục'} trong phim lấy cảm hứng từ trường mình. Thầy giáo trong phim là nhân vật hư cấu, không dựa trên thầy cô nào ngoài đời.`;
+  const ask=ok?'Mình cảm ơn Nhà trường đã đồng ý cho mình sử dụng những hình ảnh này.':'Mình xin phép Nhà trường và thầy cô cho mình được dùng những hình ảnh này để chia sẻ kiến thức.';
+  const school=e.school?`🏫 Về nhà trường
+${base} Đây là sản phẩm cá nhân, không phải video chính thức và không đại diện cho Trường.
+${ask} Nếu có chỗ nào chưa phù hợp, xin nhắn mình ${via}, mình sẽ sửa hoặc gỡ ngay ạ.
+
+`:'';
+  const yt=`${e.hook}
+Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
+
+${e.sum}
+
+📌 Phim hư cấu
+Nhân vật, tên công ty, tên quán và mọi tình huống trong phim đều là tưởng tượng, nếu trùng với ai ngoài đời thì chỉ là ngẫu nhiên.${e.fic?' '+e.fic:''} Nội dung để học và tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI, không nhái giọng của ai.
+
+${school}©️ Bản quyền
+${who}, có dùng công cụ AI để dựng hình và lồng tiếng. Bạn cứ chia sẻ link thoải mái, còn muốn đăng lại hoặc cắt ghép thì nhắn mình ${via} trước nha.
+
+🎵 Âm thanh
+${e.music}
+
+${tags}${e.tg||''}`;
+  const sh=e.school?`🏫 Mình là sinh viên ${DUE}. ${e.school==='logo'?'Logo và đồng phục trong phim chỉ để cho biết nhân vật là sinh viên DUE, và thuộc về Nhà trường.':(e.school==='ao'?'Áo đồng phục':'Bối cảnh')+' lấy cảm hứng từ trường mình, còn thầy giáo trong phim là nhân vật hư cấu.'} Đây là sản phẩm cá nhân, không phải video chính thức của Trường. ${ok?'Mình cảm ơn Nhà trường đã đồng ý.':'Mình xin phép Nhà trường và thầy cô ạ.'} Có gì chưa phù hợp xin nhắn mình ${via}, mình sửa hoặc gỡ ngay.
+
+`:'';
+  const tt=`${e.hook}
+Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
+
+📌 Phim hư cấu, nhân vật và tình huống đều là tưởng tượng.${e.fic?' '+e.fic:''} Nội dung để tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.
+
+${sh}©️ ${k||'Video tự làm'}. Muốn đăng lại thì nhắn mình trước nha.
+🎵 ${e.music}
+
+${tags}${e.tg||''}`;
+  return{yt,tt,bl:e.bl};
+}
+const letter=(k,lh)=>`Kính gửi ${DUE},
+
+Em là ……………………, sinh viên lớp ……………………, khoa …………………… của Trường. Em đang làm loạt phim hoạt hình ngắn "Linh đi thực tập", mỗi tập giải thích một cụm tiếng Anh pháp lý dễ hiểu sai. Em dự định đăng trên YouTube và TikTok${k?` ở kênh ${k}`:''}.
+
+Trong phim có hình ảnh của Trường, nên em xin phép trước khi đăng:
+
+1. Tập 3 có tên DUE, logo vẽ lại, áo đồng phục và giảng đường khu A. Em dùng những hình ảnh này để cho biết các nhân vật là sinh viên DUE.
+2. Tập 1, tập 2, tập 4 đến tập 10 và các ngoại truyện không có logo và không nhắc tên Trường, nhưng màu áo và giảng đường khu A (giảng đường chỉ có ở tập 4 đến tập 7 và ngoại truyện Frustration) lấy cảm hứng từ Trường. Thầy giáo trong phim là nhân vật hư cấu, xây dựng theo hướng hài hước.
+
+Em sẽ ghi rõ đây là sản phẩm cá nhân, không phải video chính thức của Trường, và sẽ sửa hoặc gỡ ngay khi Trường yêu cầu. Em gửi kèm video để Trường xem trước.
+
+Kính mong Trường cho em biết có đồng ý cho em dùng những hình ảnh trên không, và có chỗ nào cần chỉnh sửa không ạ.
+
+Em xin chân thành cảm ơn.
+Liên hệ: ${lh||'……………………'}`;
+
+function draw(){
+  const e=E.find(x=>x.n===cur),k=$('kenh').value.trim(),lh=$('lienhe').value.trim(),o=make(e,k,lh,$('dongy').checked);
+  $('ten').textContent=`${goi(e.n)}: ${e.term}`;
+  const f=KHO[ma(e.n)],v=$('v');if(f&&v.dataset.n!==String(e.n)){v.dataset.n=e.n;v.pause();v.poster=`bia/${ma(e.n)}.jpg`;v.src=O(f.v);v.load();if(!dangtai)$('bao').textContent=''}
+  if(!dangtai)$('taiphim').textContent=f?`Tải phim gốc (${phut(f.s)}, ${f.mb} MB)`:'Phim đang dựng';$('taiphim').disabled=!f;
+  veDang();
+  const lich=LICH.find(l=>l[1]===e.n);$('khi').textContent=lich?`Ngày đăng: ${ghi(lich[0])}, 19:30`:'';
+  $('canhbao').hidden=!(e.school==='logo'&&!$('dongy').checked);
+  for(const i of['yt','tt','bl']){$(i).textContent=o[i];$('n-'+i).textContent=[...o[i]].length.toLocaleString('vi')+' ký tự'}
+  $('thu').textContent=letter(k,lh);
+  for(const b of $('eps').children)b.setAttribute('aria-pressed',+b.dataset.n===cur);
+}
+// đã đăng ở đâu: lưu theo trang, mở máy nào cũng thấy
+function veDang(){
+  const d=DADANG[ma(cur)]||{};for(const [i,k] of[['dayt','yt'],['datt','tt']]){$(i).setAttribute('aria-pressed',!!d[k]);$(i).disabled=!DB}
+  for(const b of $('eps').children){const x=DADANG[ma(b.dataset.n)]||{};b.querySelector('i').innerHTML=(x.yt?'<b>YT</b>':'')+(x.tt?'<b>TT</b>':'')}
+}
+async function doiDang(k){
+  if(!DB)return;const id=ma(cur),d={tap:id,yt:!!DADANG[id]?.yt,tt:!!DADANG[id]?.tt};d[k]=!d[k];
+  try{await DB.doc('dadang/tap-'+id).set(d);DADANG[id]=d;veDang()}catch{$('bao').textContent='Chưa lưu được dấu “đã đăng”. Bạn bấm lại giúp mình nha.'}
+}
+const saoKhongTai={declined:'Bạn đã bấm không lưu. Muốn tải thì bấm lại.',host_unavailable:'Ứng dụng này không lưu được file. Bạn mở trang bằng trình duyệt hoặc máy tính nha.',rate_limited:'Đang có một lần lưu khác. Chờ chút rồi bấm lại.'};
+async function tai(ids,ten,tong,khiChay){
+  const L=[];let co=0;for(const u of ids){const r=await fetch(u);if(!r.ok)throw new Error('mang');const d=r.body.getReader();for(;;){const{done,value}=await d.read();if(done)break;L.push(value);co+=value.length;khiChay?.(tong?Math.min(99,Math.round(co/tong*100)):0)}}
+  await TAI.save({filename:ten,data:new Blob(L)});
+}
+async function bamTai(phim){
+  const f=KHO[ma(cur)],nut=$('taiphim');if(phim&&!f||dangtai)return;
+  if(!TAI){$('bao').textContent='Chỗ này không tải file được. Bạn mở trang trên claude.ai bằng trình duyệt nha.';return}
+  dangtai=true;$('bao').textContent=phim?'Đang lấy phim, đừng đóng trang.':'';
+  try{await tai(phim?f.p.map(O):[`bia/${ma(cur)}.jpg`],(f?.ten||'linh-bia-'+ma(cur))+(phim?'.mp4':'.jpg'),phim?f.cb:0,p=>{if(phim)nut.textContent=`Đang lấy phim: ${p}%`});$('bao').textContent=phim?'Đã lưu phim về máy.':'Đã lưu ảnh bìa về máy.'}
+  catch(e){$('bao').textContent=saoKhongTai[e?.code]||'Tải chưa được. Bạn kiểm tra mạng rồi bấm lại nha.'}
+  dangtai=false;draw();
+}
+const save=()=>{try{localStorage.setItem('linh-mota',JSON.stringify({k:$('kenh').value,l:$('lienhe').value,d:$('dongy').checked}))}catch{}};
+try{const s=JSON.parse(localStorage.getItem('linh-mota')||'{}');$('kenh').value=s.k||'';$('lienhe').value=s.l||'';$('dongy').checked=!!s.d}catch{}
+$('eps').innerHTML=E.map(e=>{return`<button data-n="${e.n}"><img src="nho/${ma(e.n)}.jpg" alt="" loading="lazy"><i></i><span><small>${goi(e.n)}</small>${e.term}</span></button>`}).join('');
+$('eps').addEventListener('click',()=>setTimeout(()=>{const y=$('ten').getBoundingClientRect().top;if(y<0||y>innerHeight*.6)$('ten').scrollIntoView({block:'start'})},60));
+$('taiphim').addEventListener('click',()=>bamTai(true));$('taibia').addEventListener('click',()=>bamTai(false));
+$('dayt').addEventListener('click',()=>doiDang('yt'));$('datt').addEventListener('click',()=>doiDang('tt'));
+$('eps').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)location.hash='tap-'+ma(b.dataset.n)});
+const route=()=>{const m=/^#tap-(\d+(?:-\d+)?)$/.exec(location.hash),n=m&&+m[1].replace('-','.');if(E.some(e=>e.n===n))cur=n;draw()};
+addEventListener('hashchange',route);
+for(const i of['kenh','lienhe','dongy'])$(i).addEventListener('input',()=>{save();draw()});
+document.addEventListener('click',async ev=>{
+  const b=ev.target.closest('.copy');if(!b)return;const p=$(b.dataset.for);
+  let ok=true;try{await navigator.clipboard.writeText(p.textContent)}catch{ok=false;const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r)}
+  b.textContent=ok?'Đã chép':'Đã bôi đen, giữ để chép';b.classList.toggle('done',ok);
+  setTimeout(()=>{b.textContent='Chép';b.classList.remove('done')},2200);
+});
+route();
+(async()=>{TAI=await window.claude?.use?.('downloads')??null})();
+(async()=>{DB=await window.claude?.use?.('db')??null;if(!DB)return;DB.collection('dadang').onSnapshot(sn=>{for(const x of sn.docs){const d=x.data();if(d?.tap)DADANG[d.tap]=d}veDang()},()=>{});veDang()})();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

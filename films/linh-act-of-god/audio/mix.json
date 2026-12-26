@@ -1,0 +1,5 @@
+{"music": 0.86, "duck": 0.5, "sfx": 0.62, "drive": 1.15, "giant": "troi",
+ "voice": {"app": 0.8, "narrator": 1.05, "troi": 1.12, "ship": 1.0}, "line": {"a2": 1.3, "c8": 0.85, "h2": 0.92, "h3": 0.92, "f1": 0.85},
+ "pan": {"linh": -0.06, "khoa": -0.14, "thay": 0.08, "ship": 0.1},
+ "wet": {"heaven": 0.26, "class": 0.1, "day": 0.1, "gates": 0.32, "dark": 0.3, "alley": 0.1, "quiz": 0.05, "yard": 0.08},
+ "air": {"heaven": 0.012, "class": 0.012, "day": 0.01, "gates": 0.006, "dark": 0.004, "alley": 0.012, "yard": 0.014, "lift": 0.02}}

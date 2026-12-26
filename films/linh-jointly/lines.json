@@ -1,0 +1,234 @@
+[
+ {
+  "id": "a1",
+  "who": "vy",
+  "say": "Linh. Một trăm hai mươi triệu. Một mình em trả.",
+  "cap": "Linh. 120 triệu. | Một mình em trả."
+ },
+ {
+  "id": "a2",
+  "who": "linh",
+  "say": "Nhưng tụi em có ba người mà!",
+  "style": "(running, out of breath, terrified)"
+ },
+ {
+  "id": "a3",
+  "who": "vy",
+  "say": "Nhưng chị chọn em.",
+  "cap": "Nhưng chị… chọn em."
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "parts": [
+   "en3:Severally",
+   "vi:là mỗi người một ít! Chia ba, mỗi đứa bốn mươi triệu."
+  ],
+  "cap": "Severally là mỗi người một ít! | Chia ba, mỗi đứa 40 triệu."
+ },
+ {
+  "id": "b2",
+  "who": "khoa",
+  "say": "Ký chung thì chịu chung!"
+ },
+ {
+  "id": "b3",
+  "who": "minh",
+  "say": "Ai trốn, người đó làm chó!"
+ },
+ {
+  "id": "c1",
+  "who": "khoa",
+  "say": "Linh ơi... mình xin lỗi. Đừng tìm tụi mình.",
+  "cap": "Linh ơi… mình xin lỗi. | Đừng tìm tụi mình.",
+  "style": "(a hushed, guilty voice message, almost crying)"
+ },
+ {
+  "id": "c2",
+  "who": "linh",
+  "say": "Khoa ơi? Minh ơi?",
+  "style": "(calling out in an empty hall, frightened)"
+ },
+ {
+  "id": "d1",
+  "who": "vy",
+  "say": "Chào Linh. Chị là Vy, luật sư của Trà Sữa hai bốn giờ.",
+  "cap": "Chào Linh. Chị là Vy, | luật sư của Trà Sữa 24H."
+ },
+ {
+  "id": "d2",
+  "who": "linh",
+  "say": "Em trả phần của em! Bốn mươi triệu!",
+  "cap": "Em trả phần của em! 40 triệu!"
+ },
+ {
+  "id": "d3",
+  "who": "vy",
+  "parts": [
+   "en3:Jointly",
+   "vi:là cùng nhau."
+  ],
+  "cap": "Jointly là cùng nhau."
+ },
+ {
+  "id": "d4",
+  "who": "vy",
+  "parts": [
+   "en3:Severally",
+   "vi:là từng người một."
+  ],
+  "cap": "Severally là từng người một."
+ },
+ {
+  "id": "d5",
+  "who": "vy",
+  "say": "Nghĩa là chị đòi ai cũng được. Và đòi hết."
+ },
+ {
+  "id": "d6",
+  "who": "linh",
+  "say": "Sao lại là em?!",
+  "style": "(running, out of breath, terrified)"
+ },
+ {
+  "id": "d7",
+  "who": "vy",
+  "say": "Vì em là người duy nhất không trốn."
+ },
+ {
+  "id": "e1",
+  "who": "narrator",
+  "say": "Khoan! Linh phải trả bao nhiêu? Bạn có năm giây."
+ },
+ {
+  "id": "e2",
+  "who": "narrator",
+  "say": "Đủ một trăm hai mươi. Luật Việt Nam gọi đây là nghĩa vụ liên đới.",
+  "cap": "Đủ 120 triệu. | Luật Việt Nam gọi đây là nghĩa vụ liên đới."
+ },
+ {
+  "id": "e3",
+  "who": "narrator",
+  "say": "Chủ nợ được đòi bất cứ ai trả toàn bộ."
+ },
+ {
+  "id": "f1",
+  "who": "vy",
+  "say": "Ký giấy trả góp đi. Mười năm thôi.",
+  "cap": "Ký giấy trả góp đi. 10 năm thôi."
+ },
+ {
+  "id": "f2",
+  "who": "linh",
+  "say": "Mình cứ tưởng... tụi mình là bạn.",
+  "cap": "Mình cứ tưởng… tụi mình là bạn.",
+  "style": "(whispering, heartbroken, holding back tears)"
+ },
+ {
+  "id": "f3",
+  "who": "khoa",
+  "say": "Khoan! Khoan đã!",
+  "style": "(yelling at the top of his lungs, bursting in)"
+ },
+ {
+  "id": "f4",
+  "who": "linh",
+  "say": "Tụi bây trốn rồi mà?"
+ },
+ {
+  "id": "f5",
+  "who": "khoa",
+  "say": "Trốn đâu! Tụi mình đi trộm... à, đi tìm bản gốc!",
+  "cap": "Trốn đâu! Tụi mình đi trộm… | à, đi tìm bản gốc!"
+ },
+ {
+  "id": "f6",
+  "who": "minh",
+  "say": "Tờ giấy này... còn một nếp gấp.",
+  "cap": "Tờ giấy này… còn một nếp gấp."
+ },
+ {
+  "id": "g1",
+  "who": "linh",
+  "say": "Chị Vy. Chị chọn ai cũng được, phải không?",
+  "cap": "Chị Vy. | Chị chọn ai cũng được, phải không?",
+  "style": "(slow, confident, with a smile)"
+ },
+ {
+  "id": "g2",
+  "who": "vy",
+  "say": "Phải."
+ },
+ {
+  "id": "g3",
+  "who": "linh",
+  "say": "Vậy mời chị chọn lại.",
+  "style": "(slow, confident, with a smile)"
+ },
+ {
+  "id": "g4",
+  "who": "vy",
+  "say": "Vậy chị chọn... thầy.",
+  "cap": "Vậy chị chọn… thầy."
+ },
+ {
+  "id": "g5",
+  "who": "thay",
+  "say": "Khoan khoan khoan khoan!",
+  "style": "(panicking, begging, very fast)"
+ },
+ {
+  "id": "h1",
+  "who": "khoa",
+  "say": "Đã nói rồi. Ký chung thì chịu chung."
+ },
+ {
+  "id": "h2",
+  "who": "thay",
+  "say": "Rồi. Thầy trả hết rồi.",
+  "style": "(hoarse and defeated)"
+ },
+ {
+  "id": "h3",
+  "who": "thay",
+  "say": "Giờ... tới lượt thầy đòi.",
+  "cap": "Giờ… tới lượt thầy đòi.",
+  "style": "(slow, sly, triumphant)"
+ },
+ {
+  "id": "h4",
+  "who": "thay",
+  "say": "Ai trả thay, thì được đòi lại. Mỗi đứa ba mươi triệu!",
+  "cap": "Ai trả thay thì được đòi lại. | Mỗi đứa 30 triệu!"
+ },
+ {
+  "id": "i1",
+  "who": "vy",
+  "say": "Muốn kiếm ba mươi triệu không?",
+  "cap": "Muốn kiếm 30 triệu không?"
+ },
+ {
+  "id": "i2",
+  "who": "vy",
+  "cap": "Ký vào đây thôi. | Power of attorney.",
+  "en": true,
+  "parts": [
+   "vi:Ký vào đây thôi.",
+   "en3:Power of attorney"
+  ]
+ },
+ {
+  "id": "i3",
+  "who": "linh",
+  "parts": [
+   "en3:Power of attorney",
+   "vi:là... quyền lực của luật sư ạ?!"
+  ],
+  "cap": "Power of attorney là… | quyền lực của luật sư ạ?!"
+ },
+ {
+  "id": "i4",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]

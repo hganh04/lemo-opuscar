@@ -60,7 +60,7 @@ Not used before in the series: a lateral take through a cutaway house, pop-up pa
 
 ## 5. Sound
 
-Drum and bass at 172 with a toy piano: the tune of a music lesson at double speed for the heist, plucked bass, brushed breakbeat, whispers and tongue clicks. Under the ledger the same tune at half speed on a real piano with cellos: liquid, no drums; the break comes back under the hands. Mum's sentence is a sample: "giữ cho" cut on the beat.
+A Tết remix without words, asked for by the owner: a cha-cha-cha at 124 in G major pentatonic. Congas, cowbell, güiro, accordion and trumpets under đàn tranh and bamboo flute. The robbers tiptoe on "cha, cha, cha" and freeze when it freezes. Under the account book the same tune at half speed on a piano and a two-string fiddle, no drums; when the hand is taken the dance comes back, softly, then all of it. The last three clicks of the film are "cha, cha, cha" from the empty side of the table.
 Silence: the drop in the air; after Na's question; the first seconds of the chat.
 
 ## 6. Type
