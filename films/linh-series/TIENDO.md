@@ -12,7 +12,7 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 1 Execute | từ điển không tay cầm, ngón tay che chữ "quyết", vệt tô nổi lệch dòng, thẻ cuối đè phụ đề; 26/12: thêm cảnh trại vịt (`farm`, `ask`) vì người dùng thấy khó hiểu ai bấm nhận tiền, cánh vịt bấm nút nay là của chính con vịt trong khung | xong, rà bản cuối sạch |
 | 2 Without prejudice | đơn đòi bồi thường không tay giữ, tay đè lên chữ trên khiên, ngón tay rời đánh móng đỏ, tay cầm ly không có cánh tay, thẻ cuối đè phụ đề | xong, rà bản cuối sạch |
 | 3 Time is of the essence | thẻ cuối đè phụ đề; tay chân đã dựng bằng rig 3 | xong, rà bản cuối sạch |
-| 4 Consideration | bàn tay cầm hạt tiêu, hai cánh tay trao đổi, tay người ngoài hành tinh, bàn tay cầm điện thoại, mảng đen sau lâu đài; người chuyển động 24 hình/giây | xong, rà bản cuối sạch |
+| 4 Consideration | dựng lại ngày 26/12 ở `films/linh-dau/t4` bằng bộ máy của tập 1 đến 3 (ánh sáng, ống kính, phụ đề, câu đố, nhạc mới); môn học đổi thành Luật Thương mại 2 (cả câu của Thầy cuối tập 3) | xem `linh-dau/t4` |
 | 5 Act of God | ngón tay rời quanh điện thoại (2 cảnh), tay cụt cầm cuộn giấy, tay và tay áo trong cảnh góc máy 2, tay cầm bút, tờ giấy và bảng tên không ai cầm, tay áo Ông Trời | xong, rà bản cuối sạch |
 | 6 Jointly and severally | ngón tay rời quanh điện thoại, tay cầm bút, Khoa ba tay trong kho, giấy của Minh, ví của Thầy, heo đất lơ lửng, tay cô Vy, ghế trạm xe cắt ngang người Linh | xong, rà bản cuối sạch |
 | 7 Power of attorney | tay cầm bút (2 cảnh), tay đưa giấy, ngón bấm nút, tay thừa trên tay lái xe, kính lúp không ai cầm | xong, rà bản cuối sạch |
@@ -28,8 +28,8 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 **Cách rà.** Mỗi bản cuối: một ảnh mỗi nửa giây (bản dựng lại lần hai: một ảnh mỗi giây), phóng to các tay đáng nghi, tìm khớp nhảy bằng `bones.mjs`, đo −14 LUFS, so độ dài hình và tiếng. Rà bằng ảnh tách từ phim, chưa có người xem liền mạch từ đầu tới cuối.
 
-**Trang quản lý**: `trang/`, bản riêng tư trên claude.ai "Linh đi thực tập". 20 phim gốc tải từ trang khớp từng byte với bản cuối. Trang đang dùng 1.035 trong 1.074 MB, nên tập 14 chỉ vừa khi bỏ bớt bản xem thử hoặc nén lại các tập cũ.
+**Trang quản lý**: `trang/`, bản riêng tư trên claude.ai "Linh đi thực tập". 20 phim gốc tải từ trang khớp từng byte với bản cuối. Dung lượng hiện tại: xem mục con vịt bên dưới.
 
-**Con vịt ở cuối mỗi phim (26/12, người dùng yêu cầu).** Cả 20 phim có vịt với một thẻ riêng; bảng thẻ ở `GUIDE.md`, mã ở `engine/sign.js`. Đã gộp cả bản tập 1 có cảnh trại vịt (`claude/youthful-dirac-i2aczm`) và bản sửa Invitation to treat (`claude/bold-newton-eagl8h`). Hình và tiếng phải dựng lại cả 20 phim; trang quản lý chưa thay phim.
+**Con vịt ở cuối mỗi phim (26/12, người dùng yêu cầu).** Cả 20 phim có vịt với một thẻ riêng; bảng thẻ ở `GUIDE.md`, mã ở `engine/sign.js`. Nhánh `claude/eager-goodall-1wek7k` đã gộp `claude/youthful-dirac-i2aczm` (tập 1 có trại vịt), `claude/bold-newton-eagl8h` (Invitation to treat) và `claude/loving-franklin-dcz7ft` (tập 3, tập 4 mới ở `linh-dau/t4`). Cả 20 phim đã dựng lại và thay trên trang; mỗi phim được đo độ dài, −14 LUFS, và soi 14 khung cả phim cùng 7 khung ở đoạn cuối. Trang dùng 938 trong 1.074 MB, còn trống khoảng 136 MB.
 
 **Còn để bạn quyết**: các điều luật trong phim chưa so với văn bản gốc; logo DUE ở tập 3 chờ trường trả lời.

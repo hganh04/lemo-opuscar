@@ -20,7 +20,7 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 1 | Execute | a law office, a scaffold in her head, ten thousand ducks | electro swing 128 |
 | 2 | Without prejudice | a paper battlefield: the letter without his shield | UK garage 132, harpsichord, war drums |
 | 3 | Time is of the essence | an empty finish line, a perfume commercial, a children's ward | afrobeats 104, kalimba |
-| 4 | Consideration | lecture hall, five imagined worlds | – |
+| 4 | Consideration | lecture hall, five imagined worlds; the course is Luật Thương mại 2 | dembow 96, clarinet and marimba, a king's brass, harpsichord |
 | 5 | Act of God | Linh sues the Sky; Heaven | lion-dance drums, đàn tranh, trap, 144 |
 | 6 | Jointly and severally | corridor horror, cliff, night roof, vault | drift phonk, western, music box |
 | 7 | Power of attorney | a second Linh, clock tower, falling set | synthwave, crooked waltz |
@@ -34,7 +34,7 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 
 Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith.
 
-**Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
+**Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`, and since 2026-12-26 `t4`, which replaces `films/linh-consideration`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
 
 **One engine for every episode** (since 26 December 2026): `films/linh-series/engine`. It holds rig 3 and everything the episodes had added to their own copies (all the people, sets and props of episodes 1 to 13 and the short ones). Change it there, never in an episode's own `engine/`, then run `films/linh-series/tools/sync.sh [episode …]`, which copies it into the episodes. A new episode starts from this folder. The owner's notes of 25 December (arms that came apart at the shoulder and the wrist, unfinished hands, things held by nobody) were worked through in all twenty films that night: `TIENDO.md` lists what was wrong in each, and is the list to check a new episode against.
 
@@ -53,7 +53,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
 
-Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 3 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
+Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 4 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
 
 **English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`).
 
