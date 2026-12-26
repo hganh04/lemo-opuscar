@@ -1,6 +1,6 @@
 # TREATMENT · Linh đi thực tập, tập 14: Cooling-off period (Vì sao Yên thành ma)
 
-Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, khoảng 3 phút 15.
+Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 3 phút 46.
 Nối tập 13 bằng một câu ("Cooling-off period là… chiến tranh lạnh ạ?") và một vật: hộp quà hình tim không ghi tên.
 Yêu cầu của người dùng: quá khứ của Yên, lý do Yên phải trở thành ma, thật kịch tính.
 
@@ -40,7 +40,7 @@ Theme: silence also has a deadline.
 **The formula turned over**: Thầy teaches everybody to be on time (3, 8, 10). Today we learn what he was late for.
 **The villain**: nobody. The villain is seven days.
 **Shocks**: she tells us she is going to die, laughing · the bicycle was the school fee · the wrong guess was right · "con đổi ý rồi" · Vy is the baby · the letter had been in the film's own cast for eight episodes · it is still the seventh day · the bell.
-**For the second viewing**: the bicycle leans outside the window of the shop from day 1 of the ice; Vy's bag has a small red piece of plastic on its ring; Thầy looks at his watch in every shot; in the hook the counter already says 7; in the split picture the two halves always do the same thing at the same drawing; the puddle in front of room 9 shows Yên before the bell rings.
+**For the second viewing**: the bicycle leans outside the window of the shop from day 1 of the ice; Vy's bag has a small red piece of plastic on its ring; in the hook the counter already says 7; in the split picture the two halves always do the same thing at the same drawing; the puddle in front of room 9 shows Yên before the bell rings.
 
 **Continuity**: 9 (he did not know she was in room 9; the exam she never sat; "có ai báo chấm dứt hợp đồng đâu"), 13 (she paid his fee; she left on Mùng 3, 8/2/2027; 8/2 to 14/2 is seven days), 7 (Vy), 8 ("trễ một phút, đền một ly").
 
