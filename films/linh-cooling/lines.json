@@ -1,0 +1,326 @@
+[
+ {
+  "id": "a1",
+  "who": "yen",
+  "say": "Mình là Yên. Bảy ngày nữa, mình sẽ thành ma.",
+  "cap": "Mình là Yên. | Bảy ngày nữa… | mình sẽ thành ma.",
+  "style": "(bright, smiling, warm young woman, clear voice)"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "say": "Hộp quà này là của Khoa hả?",
+  "cap": "Hộp quà này… | là của Khoa hả?"
+ },
+ {
+  "id": "b2",
+  "who": "khoa",
+  "say": "Đâu có! Ai mà thèm tặng Linh!",
+  "cap": "Đâu có! | Ai mà thèm tặng Linh!",
+  "style": "(panicking, defensive, loud)"
+ },
+ {
+  "id": "b3",
+  "who": "linh",
+  "parts": [
+   "vi:Được rồi!",
+   "en3:Cooling-off period",
+   "vi:Chiến tranh lạnh, bảy ngày!"
+  ],
+  "cap": "Được rồi! | Cooling-off period! | Chiến tranh lạnh, bảy ngày!"
+ },
+ {
+  "id": "c2",
+  "who": "khoa",
+  "say": "Minh ơi, nói với người bên kia, là Khoa không có lạnh!",
+  "cap": "Minh ơi, nói với người bên kia… | là Khoa KHÔNG CÓ lạnh!"
+ },
+ {
+  "id": "c3",
+  "who": "linh",
+  "say": "Nói lại giùm, là Linh cũng không thèm lạnh!",
+  "cap": "Nói lại giùm… | là Linh cũng KHÔNG THÈM lạnh!"
+ },
+ {
+  "id": "d1",
+  "who": "thay",
+  "say": "Mấy ngày rồi hả em?"
+ },
+ {
+  "id": "d2",
+  "who": "linh",
+  "parts": [
+   "vi:Dạ, bảy ngày!",
+   "en3:Cooling-off period",
+   "vi:là chiến tranh lạnh mà thầy!"
+  ],
+  "cap": "Dạ, bảy ngày! | Cooling-off period | là chiến tranh lạnh mà thầy!"
+ },
+ {
+  "id": "d3",
+  "who": "thay",
+  "parts": [
+   "en3:Cooling-off period",
+   "vi:là thời gian được đổi ý. Ký rồi, vẫn rút lại được."
+  ],
+  "cap": "Cooling-off period | là thời gian được đổi ý. | Ký rồi, vẫn rút lại được."
+ },
+ {
+  "id": "q1",
+  "who": "narrator",
+  "say": "Khoan! Mua bảo hiểm nhân thọ, về nhà đổi ý. Bạn có mấy ngày để rút lại? Bạn có năm giây.",
+  "cap": "Khoan! Mua bảo hiểm nhân thọ, | về nhà đổi ý. | Bạn có mấy ngày để rút lại? | Bạn có năm giây."
+ },
+ {
+  "id": "q2",
+  "who": "narrator",
+  "say": "Hai mươi mốt ngày, tính từ ngày nhận hợp đồng. Nhưng không phải hợp đồng nào cũng có. Và hết hạn, là hết quyền.",
+  "cap": "21 ngày, tính từ ngày nhận hợp đồng. | Nhưng không phải hợp đồng nào cũng có. | Và hết hạn… là hết quyền."
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Vậy lỡ hết hạn rồi, thì sao hả thầy?",
+  "cap": "Vậy lỡ hết hạn rồi… | thì sao hả thầy?"
+ },
+ {
+  "id": "e2",
+  "who": "thay",
+  "say": "Thì giống thầy. Ba chục năm, chưa rút lại được một câu.",
+  "cap": "Thì giống thầy. | Ba chục năm… | chưa rút lại được một câu.",
+  "style": "(quiet, tired, bitter)"
+ },
+ {
+  "id": "f1",
+  "who": "young",
+  "say": "Mình ráp từ đồ ve chai đó. Tặng cậu!",
+  "cap": "Mình ráp từ đồ ve chai đó. | Tặng cậu!"
+ },
+ {
+  "id": "f6",
+  "who": "yen",
+  "say": "Trời ơi, có cả chuông nữa nè!",
+  "style": "(delighted, laughing, bright young woman)"
+ },
+ {
+  "id": "f2",
+  "who": "chu",
+  "say": "Bảy ngày nghen con. Đổi ý thì đem tiền lại, chú trả xe.",
+  "cap": "Bảy ngày nghen con. | Đổi ý thì đem tiền lại, | chú trả xe."
+ },
+ {
+  "id": "f3",
+  "who": "yen",
+  "say": "Mình bán xe, để đóng học phí cho cậu ấy.",
+  "cap": "Mình bán xe… | để đóng học phí cho cậu ấy."
+ },
+ {
+  "id": "f4",
+  "who": "young",
+  "say": "Cậu bán quà của mình? Chỉ vì tiền thôi hả?",
+  "cap": "Cậu bán quà của mình? | Chỉ vì tiền thôi hả?",
+  "style": "(hurt, angry, raising his voice)"
+ },
+ {
+  "id": "f5",
+  "who": "young",
+  "say": "Từ nay, coi như không quen biết!",
+  "cap": "Từ nay… | coi như không quen biết!",
+  "style": "(hurt, shouting angrily)"
+ },
+ {
+  "id": "g1",
+  "who": "yen",
+  "say": "Nói ra, thì cậu ấy trả tiền lại. Rồi bỏ học luôn.",
+  "cap": "Nói ra… | thì cậu ấy trả tiền lại. | Rồi bỏ học luôn."
+ },
+ {
+  "id": "g2",
+  "who": "young",
+  "say": "Chú ơi, con chuộc xe! Còn kịp không chú?",
+  "cap": "Chú ơi, con chuộc xe! | Còn kịp không chú?",
+  "style": "(out of breath, urgent)"
+ },
+ {
+  "id": "g3",
+  "who": "chu",
+  "say": "Ngày cuối cùng đó! Lẹ lên con!",
+  "cap": "Ngày cuối cùng đó! | Lẹ lên con!"
+ },
+ {
+  "id": "h1",
+  "who": "ghe",
+  "say": "Lên ghe đi con! Nước lên tới nơi rồi!",
+  "cap": "Lên ghe đi con! | Nước lên tới nơi rồi!",
+  "style": "(shouting over a storm, urgent)"
+ },
+ {
+  "id": "h2",
+  "who": "yen",
+  "say": "Khoan chú ơi. Con đổi ý rồi.",
+  "cap": "Khoan chú ơi. | Con đổi ý rồi.",
+  "style": "(calm, sudden decision, gentle young woman)"
+ },
+ {
+  "id": "h3",
+  "who": "yen",
+  "say": "Đi trước nha bé. Chị chờ ở đây.",
+  "cap": "Đi trước nha bé. | Chị chờ ở đây.",
+  "style": "(tender whisper, smiling through tears)"
+ },
+ {
+  "id": "i1",
+  "who": "young",
+  "say": "Yên ơi! Mình rút lại! Mình rút lại câu đó!",
+  "cap": "Yên ơi! | Mình rút lại! | Mình rút lại câu đó!",
+  "style": "(desperate, crying out, voice breaking)"
+ },
+ {
+  "id": "i2",
+  "who": "thay",
+  "say": "Thầy tới trễ, mười phút.",
+  "cap": "Thầy tới trễ… | mười phút.",
+  "style": "(quiet, broken)"
+ },
+ {
+  "id": "j1",
+  "who": "yen",
+  "say": "Mình hứa chờ cậu ấy ở phòng số chín. Nên mình chờ.",
+  "cap": "Mình hứa chờ cậu ấy ở phòng số 9. | Nên mình chờ."
+ },
+ {
+  "id": "j2",
+  "who": "yen",
+  "say": "Mà cậu ấy, đâu có nhận được thư.",
+  "cap": "Mà cậu ấy… | đâu có nhận được thư."
+ },
+ {
+  "id": "k1",
+  "who": "vy",
+  "say": "Cái chậu đó, màu đỏ, phải không thầy?",
+  "cap": "Cái chậu đó… | màu đỏ, phải không thầy?",
+  "style": "(quiet, voice trembling)"
+ },
+ {
+  "id": "k2",
+  "who": "vy",
+  "say": "Đứa bé trong chậu, chính là tôi.",
+  "cap": "Đứa bé trong chậu… | chính là tôi.",
+  "style": "(quiet, holding back tears)"
+ },
+ {
+  "id": "k3",
+  "who": "vy",
+  "say": "Trong chậu có một lá thư. Ba chục năm, tôi không biết phải đưa cho ai.",
+  "cap": "Trong chậu có một lá thư. | Ba chục năm… | tôi không biết phải đưa cho ai."
+ },
+ {
+  "id": "k4",
+  "who": "yen",
+  "say": "Hết chiến tranh lạnh nha. Mình chờ cậu, ở phòng số chín.",
+  "cap": "“Hết chiến tranh lạnh nha. | Mình chờ cậu ở phòng số 9.”",
+  "style": "(warm, smiling, soft young woman)"
+ },
+ {
+  "id": "k5",
+  "who": "thay",
+  "say": "Cậu chờ ba chục năm, là vì lá thư này hả Yên?",
+  "cap": "Cậu chờ ba chục năm… | là vì lá thư này hả Yên?",
+  "style": "(whispering, about to cry)"
+ },
+ {
+  "id": "l1",
+  "who": "linh",
+  "say": "Thầy ơi! Chị Yên đi hôm Mùng Ba. Hôm nay mới là ngày thứ bảy!",
+  "cap": "Thầy ơi! Chị Yên đi hôm Mùng Ba. | Hôm nay mới là ngày thứ BẢY!"
+ },
+ {
+  "id": "l2",
+  "who": "khoa",
+  "say": "Còn trong hạn mà thầy! Chạy đi thầy!",
+  "cap": "Còn trong hạn mà thầy! | Chạy đi thầy!",
+  "style": "(urgent, excited, shouting)"
+ },
+ {
+  "id": "m1",
+  "who": "thay",
+  "say": "Yên ơi. Mình rút lại câu đó.",
+  "cap": "Yên ơi… | mình rút lại câu đó.",
+  "style": "(out of breath, soft, voice breaking)"
+ },
+ {
+  "id": "m2",
+  "who": "yen",
+  "say": "Trong bảy ngày, mình được đổi ý mà.",
+  "cap": "Trong bảy ngày… | mình được đổi ý mà."
+ },
+ {
+  "id": "m3",
+  "who": "yen",
+  "say": "Chở mình đi một vòng nha.",
+  "style": "(soft, happy, smiling)"
+ },
+ {
+  "id": "n1",
+  "who": "thay",
+  "say": "Ngủ yên nha, Yên.",
+  "style": "(very soft, tender)"
+ },
+ {
+  "id": "o1",
+  "who": "linh",
+  "say": "Linh rút lại hết đó!",
+  "style": "(shouting, urgent)"
+ },
+ {
+  "id": "o2",
+  "who": "khoa",
+  "say": "Khoa rút lại hết đó!",
+  "style": "(shouting, urgent)"
+ },
+ {
+  "id": "o3",
+  "who": "khoa",
+  "say": "Hộp quà đó, là của Khoa.",
+  "cap": "Hộp quà đó… | là của Khoa.",
+  "style": "(shy, quiet)"
+ },
+ {
+  "id": "o4",
+  "who": "linh",
+  "say": "Biết lâu rồi. Nắp hộp dính trà sữa mà.",
+  "cap": "Biết lâu rồi. | Nắp hộp dính trà sữa mà."
+ },
+ {
+  "id": "p1",
+  "who": "narrator",
+  "say": "Có câu nào bạn muốn rút lại không? Nhắn đi. Còn trong hạn đó.",
+  "cap": "Có câu nào bạn muốn rút lại không? | Nhắn đi. Còn trong hạn đó."
+ },
+ {
+  "id": "r1",
+  "who": "linh",
+  "say": "Phiếu trà sữa, hết hạn lúc nửa đêm hả?!",
+  "cap": "Phiếu trà sữa… | hết hạn lúc nửa đêm hả?!"
+ },
+ {
+  "id": "r2",
+  "who": "vy",
+  "say": "Trễ một phút, đền một ly.",
+  "cap": "Trễ một phút, đền một ly."
+ },
+ {
+  "id": "s1",
+  "who": "linh",
+  "parts": [
+   "en3:Skeleton argument",
+   "vi:là, cãi lộn với bộ xương ạ?"
+  ],
+  "cap": "Skeleton argument là… | cãi lộn với bộ xương ạ?"
+ },
+ {
+  "id": "s2",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]
