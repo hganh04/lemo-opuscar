@@ -1,5 +1,6 @@
 // Linh đi thực tập · Tập 13: Silent partner (Mùng Ba Tết thầy) — every shot, its camera, its acting, and the sound events
 // Until the mirror every picture is what Yên sees: flo() for the drawn ones, hh for the ones in the set. After it the camera stands on a tripod.
+import { vitKy } from './engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as A from './engine/cast10.js'; import * as Y from './engine/sets10.js'; import * as B from './engine/cast11.js'; import * as G from './engine/cast12.js'; import * as V from './engine/sets13.js';
 import { person, hand, C, sweat, VY, milktea } from './engine/chars.js'; import { act, walkP, shiver } from './engine/act.js';
@@ -253,4 +254,5 @@ function sounds() {
 }
 K.layCaptions({ ...Object.fromEntries(Object.entries(X.VO).map(([id, t]) => [id, K.shotAt(t).t1])), f3: vEnd('f3') + .5, b1: SH.why.t1, g1: SH.here.t1, i2: vEnd('i2') + .7 });
 const cover = t => { if (!POSTER) return; reset(); const ln = (s_, y, z, fill, o = 28) => { text(s_, 540, y + 9, { font: BG(z), fill: INK, outlineW: o }); text(s_, 540, y, { font: BG(z), fill, outlineW: o }); }; ln('31 EM IM LẶNG', 165, 112, '#fff6dd'); ln('CỦA THẦY LÀ AI?', 310, 100, '#ffd23f'); push(); translate(540, 1772); rotate(-.02); shape(rr(-470, -112, 940, 224, 34), { fill: '#b93a62', lw: 12 }); text('LINH ĐI THỰC TẬP · TẬP 13', 0, -46, { font: BG(52), fill: '#fff6dd' }); text('SILENT PARTNER', 0, 44, { font: BG(84), fill: '#ffe27a' }); pop(); };
+vitKy({ tag: 'GÓP VỐN\nIM RU', x: 270, y: 1700, a: .3, pose: { look: [.6, -.5] } });   // the duck: its tag is this film's
 K.roll({ top: cover, noCap: () => POSTER, cap: (t, s) => ({ two: { y: 1650 }, crowd: { y: 1640 }, bow: { y: 1640 } })[s.id], shots: D, blur: () => [], events: () => ({ ev: [...K.baseEvents(), ...sounds()].sort((a, b) => a.t - b.t) }).ev });

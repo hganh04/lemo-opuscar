@@ -1,4 +1,5 @@
 // Linh đi thực tập · Tập 10: Grace period (Tết) — every shot, its camera, its acting, and the sound events
+import { vitKy } from './engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as Z from './engine/sets5.js'; import * as A from './engine/cast10.js'; import * as Y from './engine/sets10.js'; import { onto, lay } from './engine/sets7.js'; import { star4 } from './engine/worlds.js';
 import { person, milktea, hand, bigArm, sleevedArm, C, sweat, VY } from './engine/chars.js'; import { act, walkP, runP, shiver } from './engine/act.js';
@@ -260,4 +261,5 @@ function sounds() {
 K.layCaptions({ d3: vEnd('d3') + .7, f5: vEnd('f5') + .9, h1: vEnd('h1') + .5, h4: vEnd('h4') + .5 });
 const POSTER = new URLSearchParams(location.search).has('poster');   // index.html?poster&t=…: the cover, drawn over a frame of the film
 const cover = t => { if (!POSTER) return; reset(); const ln = (s_, y, z, fill, o = 26) => { text(s_, 540, y + 9, { font: BG(z), fill: INK, outlineW: o }); text(s_, 540, y, { font: BG(z), fill, outlineW: o }); }; ln('NĂM NAY', 190, 118, '#fff6dd'); ln('KHÔNG CÓ 30 TẾT', 325, 96, '#ffd23f'); push(); translate(540, 1690); rotate(-.02); shape(rr(-470, -112, 940, 224, 34), { fill: '#d8232f', lw: 12 }); text('LINH ĐI THỰC TẬP · TẬP 10', 0, -46, { font: BG(52), fill: '#fff6dd' }); text('GRACE PERIOD', 0, 44, { font: BG(94), fill: '#ffe27a' }); pop(); Y.petals(3.3, 46); };
+vitKy({ tag: 'XIN THÊM\n1 NGÀY', x: 560, y: 1690, in: 1.7, pose: { look: [0, -.6] } });   // the duck: its tag is this film's
 K.roll({ noCap: () => POSTER, top: cover, shots: D, blur: () => [[MA() - .2, MA() + .2, 5, 1 / 20], [MB() - .2, MB() + .2, 5, 1 / 20], [T0('face'), T0('face') + .16, 4, 1 / 24], [T0('last'), T0('last') + .2, 4, 1 / 24]], events: () => ({ dur: +X.DUR.toFixed(3), ev: [...K.baseEvents(), ...sounds()].sort((a, b) => a.t - b.t) }).ev });

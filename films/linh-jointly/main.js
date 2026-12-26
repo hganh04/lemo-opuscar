@@ -1,4 +1,5 @@
 // Linh đi thực tập · Tập 6: Jointly and severally — every shot, its camera, its acting, and the sound events
+import { vitKy } from './engine/sign.js';
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as R from './engine/room.js'; import * as Q from './engine/sets6.js'; import * as Z from './engine/sets5.js'; import { star4 } from './engine/worlds.js';
 import { person, snail, milktea, hand, bigArm, sleevedArm, holdBig, holdSheet, limb, C, sweat, VY } from './engine/chars.js'; import { act, walkP, runP, flail, land, shiver } from './engine/act.js';
@@ -251,4 +252,5 @@ const events = () => {
   add('crickets', s('bench'), { d: e('poa') - s('bench') }); add('neon', s('bench'), { d: e('poa') - s('bench') }); for (let i = 0; i < 4; i++) add('heel', s('bench') + .4 + i * .42, { v: .6 }); add('paper', s('poa') + .05); add('scrollOpen', inV('i2', .3)); add('zap', inV('i3', .52)); add('burst', inV('i3', .52)); add('scribS', s('end') + .3, { d: 1.6 }); add('pop', vo('i4') + .1); add('titleHit2', vEnd('i4') + .2); add('stinger', vEnd('i4') + .55); add('glitch', vEnd('i4') + .55); add('neon', s('end'), { d: SH.end.d });
   return ev.sort((a, b) => a.t - b.t);
 };
+vitKy({ tag: 'CON NỢ\nSỐ 5', x: 760, y: 1700, a: -.3, pose: { sad: 1 } });   // the duck: its tag is this film's
 K.roll({ shots: D, over, events, blur: () => [[T0('heels') + 1.42, T0('heels') + 1.78, 7, 1 / 16], [T0('joint'), T0('joint') + .5, 5], [T0('several') + .5, T0('several') + .74, 4], [T0('several') + .92, T0('several') + 1.16, 4], [T0('hide'), T0('hide') + .3, 8, 1 / 16], [T0('share') + .2, T0('share') + 1.1, 2], [T0('pick'), T0('pick') + .14, 4], [T0('beg'), T1('beg'), 3]] });

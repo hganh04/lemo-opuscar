@@ -129,3 +129,5 @@ lg("sewRoom", .14, lambda d: pad2(sew(d, 13, 13), dl(sew(d, 11, 11), .031)[:int(
 fx("paperTick", .5, lambda: rec("kenney-rpg-book-flip2", 1, b=.16, rate=1.5)); fx("yearT", .4, lambda: pad2(ding(int(rng.choice([79, 82, 84, 86, 89, 91])), .3)*.6, rec(OW("cloth-cloth-04"), .3, b=.2, rate=1.6))); fx("chuteS", .5, lambda: pad2(rec(OW("cloth-cloth-04"), .8, rate=float(rng.uniform(.9, 1.5))), nswp(500, 2200, .25)*hann(.25)*.4), True)
 fx("roosterS", .22, lambda: lp(pad2(*[dl(fd(sum(np.sin(2*np.pi*k*np.cumsum(f*(1+b*np.sin(np.pi*T(L)/L)))/SR)/k for k in (1, 2, 3, 4)), .02, .05)*g, x) for f, b, L, x, g in ((520, .15, .16, 0, .7), (640, .2, .18, .2, .8), (760, .25, .22, .42, .9), (700, .35, .75, .68, 1.))]), 3000), True)
 fx("scribbleS", .45, lambda: scribble(.45))
+def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(I.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
+fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film

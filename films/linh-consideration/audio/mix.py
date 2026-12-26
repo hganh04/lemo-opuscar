@@ -56,6 +56,8 @@ FX = {"slam": (lambda: pad2(gavel()*.6, thump(62, .16), bp(nz(.3), 300, 2500)*xp
   "clap": (lambda: pad2(lp(hclap(), 2500), thump(110, .03, .2)), .4), "flick": (lambda: pad2(*[dl(norm(hp(nz(.03), 2500)*xp(.03, .005)), x) for x in (0, .09, .15, .31)]), .28), "thunder": (thunder, .95), "buzz": (buzz, .3), "blip": (lambda: swp(700, 1100, .09)*hann(.09), .3)}
 LONG = {"slurp": (slurp, .34), "slurpEnd": (slurp_end, .5), "chalk": (chalk, .3), "chalkSpiral": (chalk_spiral, .3), "wind": (lambda d: windy(d, 300, 1500), .5), "moth": (moth, .32), "fly2": (fly2, .4), "fire": (fire, .22), "scrub": (scrub, .24), "fall": (fall, .3), "wipeBoard": (wipeb, .4), "swirl": (swirl, .55), "rain": (rain, .1), "gust": (lambda d: windy(d, 200, 900), .26)}
 sfx, room, vo, amb = Bus(N), Bus(N), Bus(N), Bus(N)
+def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(inst.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
+FX["vitQuac"] = (lambda: np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7]), .55)   # the duck at the end
 for e in E["ev"]:
     ty, t, v = e["type"], e["t"], e.get("v", 1.); pan = float(rng.uniform(-.2, .2))
     if ty == "tick": sfx.add(norm(wood(79 if e["n"] % 2 == 0 else 74)+.4*thump(300, .02, .12)), t, .5+.07*e["n"])

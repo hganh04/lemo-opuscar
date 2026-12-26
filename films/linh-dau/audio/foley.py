@@ -146,3 +146,6 @@ import foley4 as _f4
 for _k, _v in _f4.FX.items(): FX.setdefault(_k, (_v[0], _v[1], _k in _f4.ROOM))
 for _k, _v in _f4.LONG.items(): LONG.setdefault(_k, (_v[0], _v[1]))
 fx("slam", .95, lambda: pad2(rec(K("wood-heavy-002")), rec(K("plank-medium-000"), .6), _f4.FX["slam"][0]()*.7, boom(.5, 60)*.6), True); fx("gavel", .95, lambda: pad2(rec(K("wood-heavy-000"), 1, rate=1.15), _f4.gavel()*.8, dl(rec(K("wood-medium-001"), .35), .085)), True); fx("stampGood", .75, lambda: pad2(rec(K("wood-heavy-001"), .8), _f4.stamp(True)), True); fx("tvDuck", .5, lambda: pad2(rec(OW("cloth-cloth-04"), .5), popq()))
+
+def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(I.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
+fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film
