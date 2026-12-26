@@ -12,14 +12,15 @@ for f in [a for a in A if "=" not in a]:
     for l in json.load(open(B/f/"lines.json")):
         w = l["who"]; vo = VOICE.get(w, w)
         def src(name): s, _, u = CH.get(name, "1").partition(":"); return O/f"{name}-{s}.wav", int(u or -1)
-        if w == "sep" and (O/f"sep-{f}.{l['id']}-1.wav").exists():
-            s, _ = src(f"sep-{f}.{l['id']}"); d = cut(s, vo, B/f/f"out/takes/{l['id']}-en.wav", whole=True); pk[l["id"]] = [f"{l['id']}-en~0.35"]; print(f, l["id"], w, f"{d:.2f}s"); continue
+        line = {"t4.a5": "thay-t3.h3"}.get(f"{f}.{l['id']}", f"{w}-{f}.{l['id']}")
+        if (O/f"{line}-1.wav").exists():
+            s, _ = src(line); d = cut(s, vo, B/f/f"out/takes/{l['id']}-en.wav", whole=True); pk[l["id"]] = [f"{l['id']}-en~0.35"]; print(f, l["id"], w, f"{d:.2f}s"); continue
         for i, p in enumerate(l.get("parts", [])):
             if not p.startswith("en3"): continue
             name = f"{w}-{p[4:].lower().strip(' .').replace(' ', '-')}"; s, u = src(name); d = cut(s, vo, B/f/f"out/takes/{l['id']}.{i}-en.wav", u); q = pk[l["id"]]; j = [x for x, v in enumerate(q) if isinstance(v, str) and v.startswith(f"{l['id']}.{i}-")][0]; q[j] = f"{l['id']}.{i}-en"; print(f, l["id"], name, f"{d:.2f}s")
     json.dump(pk, open(P, "w"), ensure_ascii=False, indent=0)
 # a native reading that sits higher than the character speaks is brought down with its formants kept: name -> semitones
-PITCH = {"t1/out/takes/q1.1-en.wav": -1.3, "t1/out/takes/q2.0-en.wav": -2.5, "t1/out/takes/q2.2-en.wav": -3, "t3/out/takes/q2.0-en.wav": -1.5, "t1/out/takes/b2-en.wav": -1.8, "t1/out/takes/j1-en.wav": -1.2, "t1/out/takes/b3.1-en.wav": -.8, "t1/out/takes/c1.0-en.wav": -.8, "t1/out/takes/h2.1-en.wav": -.8, "t1/out/takes/j2.0-en.wav": -.8, "t2/out/takes/c3.0-en.wav": -.8}
+PITCH = {"t4/out/takes/a6.0-en.wav": 0, "t1/out/takes/q1.1-en.wav": -1.3, "t1/out/takes/q2.0-en.wav": -2.5, "t1/out/takes/q2.2-en.wav": -3, "t3/out/takes/q2.0-en.wav": -1.5, "t1/out/takes/b2-en.wav": -1.8, "t1/out/takes/j1-en.wav": -1.2, "t1/out/takes/b3.1-en.wav": -.8, "t1/out/takes/c1.0-en.wav": -.8, "t1/out/takes/h2.1-en.wav": -.8, "t1/out/takes/j2.0-en.wav": -.8, "t2/out/takes/c3.0-en.wav": -.8}
 import subprocess
 for k, st in PITCH.items():
     if k.split("/")[0] in A and (B/k).exists(): t = str(B/k)+".tmp.wav"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(B/k), "-af", f"rubberband=pitch={2**(st/12):.5f}:formant=preserved:pitchq=quality", "-ar", "48000", "-c:a", "pcm_s24le", t], check=True); os.replace(t, B/k)

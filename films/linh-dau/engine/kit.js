@@ -1,8 +1,8 @@
 // kit.js — what every short episode (4.1 … 10.1) shares: one import, the small title, stamps, rays, speed lines, the poster lettering
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './toon.js'; import * as F from './film.js'; import * as R from './room.js'; import * as K from './core.js';
-import { person, milktea, hand, bigArm, sleevedArm, C, VY, sweat } from './chars.js'; import { act, walkP, runP, land, shiver, flail } from './act.js'; import * as A10 from './cast10.js'; import * as A9 from './cast9.js';
-export { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, person, milktea, hand, bigArm, sleevedArm, C, sweat, act, walkP, runP, land, shiver, flail, A10, A9 };
+import { person, prayer, milktea, hand, bigArm, sleevedArm, C, VY, sweat } from './chars.js'; import { act, walkP, runP, land, shiver, flail } from './act.js'; import * as A10 from './cast10.js'; import * as A9 from './cast9.js';
+export { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU, Tn, F, R, K, person, prayer, milktea, hand, bigArm, sleevedArm, C, sweat, act, walkP, runP, land, shiver, flail, A10, A9 };
 export const { W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, text, st, flat, sp, group, alpha } = Tn;
 export const { X, q, vo, vEnd, inV, popS, fig, shoot, rail, glide, orbit, vertigo, hitShake, card, BG, BA, VT, CUP, SIP, placeTag } = K, { SH } = X, { P3, put, actor, putFn, decal, face, box, seg3, depth, sorted } = R, PI = Math.PI;
 export const no = { stroke: false, boil: 0 };
@@ -29,5 +29,5 @@ export const POSTER = new URLSearchParams(location.search).has('poster');   // i
 export const coverOf = (lines, no_, term) => () => { if (!POSTER) return; reset(); lines.forEach(([s, y, z, fill_]) => { for (const [d, f] of [[9, INK], [0, fill_]]) text(s, 540, y + d, { font: BG(z), fill: f, outlineW: 26 }); }); let z = 90; const g = Tn.g; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(z); while (g.measureText(term).width > 840) { z -= 2; g.font = BG(z); } push(); translate(540, 1690); rotate(-.02); shape(rr(-470, -112, 940, 224, 34), { fill: '#2b3f9b', lw: 12 }); text('LINH ĐI THỰC TẬP · ' + no_, 0, -46, { font: BG(45), fill: '#fff6dd' }); text(term, 0, 44, { font: BG(z), fill: '#ffd23f' }); pop(); };
 // sound events
 export const E = [], ev = (type, t, o = {}) => E.push({ type, t: +t.toFixed(3), ...o }), lg = (type, t, d, o = {}) => ev(type, t, { d: +d.toFixed(3), ...o });
-export const go = ({ shots, sounds, no: n, term, cover, blur, cut, cap }) => { K.layCaptions(cut || {}); K.roll({ cap, noCap: () => POSTER, top: coverOf(cover, n, term), shots, blur, events: () => { sounds(); return [...K.baseEvents(), ...E].sort((a, b) => a.t - b.t); } }); };
+export const go = ({ shots, sounds, no: n, term, cover, blur, cut, cap, over }) => { K.layCaptions(cut || {}); K.roll({ cap, over, noCap: () => POSTER, top: coverOf(cover, n, term), shots, blur, events: () => { sounds(); return [...K.baseEvents(), ...E].sort((a, b) => a.t - b.t); } }); };
 export const boot = async PLAN => { Tn.init(document.getElementById('c')); await K.load(PLAN); };

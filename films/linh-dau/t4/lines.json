@@ -1,0 +1,217 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Thầy hứa tặng cả lớp trà sữa rồi mà!",
+  "cap": "Thầy hứa tặng cả lớp | trà sữa rồi mà!"
+ },
+ {
+  "id": "a2",
+  "who": "thay",
+  "say": "Ừ, thầy hứa. Nhưng thầy đổi ý rồi.",
+  "cap": "Ừ, thầy hứa. | Nhưng thầy đổi ý rồi."
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "say": "Ơ! Vậy em kiện thầy!",
+  "cap": "Ơ! Vậy em kiện thầy!"
+ },
+ {
+  "id": "a4",
+  "who": "thay",
+  "say": "Theo thông luật, em thua chắc.",
+  "cap": "Theo thông luật, em thua chắc."
+ },
+ {
+  "id": "a5",
+  "who": "thay",
+  "say": "No consideration, no contract.",
+  "en": 1,
+  "cap": "No consideration, no contract."
+ },
+ {
+  "id": "a6",
+  "who": "linh",
+  "parts": [
+   "en3:Consideration",
+   "vi:là... sự cân nhắc ạ?"
+  ],
+  "cap": "Consideration là… | sự cân nhắc ạ?"
+ },
+ {
+  "id": "b1",
+  "who": "thay",
+  "say": "Không phải đâu. Nào, đi theo thầy!",
+  "cap": "Không phải đâu. | Nào, đi theo thầy!"
+ },
+ {
+  "id": "c1",
+  "who": "vua",
+  "say": "Trẫm, tặng cho khanh, nửa vương quốc!",
+  "cap": "Trẫm tặng cho khanh | nửa vương quốc!"
+ },
+ {
+  "id": "c2",
+  "who": "khoa",
+  "say": "Thần xin đa tạ bệ hạ!",
+  "cap": "Thần xin đa tạ bệ hạ!"
+ },
+ {
+  "id": "c3",
+  "who": "vua",
+  "say": "À mà thôi, trẫm đổi ý.",
+  "cap": "À mà thôi, trẫm đổi ý."
+ },
+ {
+  "id": "c4",
+  "who": "khoa",
+  "say": "Ơ! Vậy thần kiện ra tòa!",
+  "cap": "Ơ! Vậy thần kiện ra tòa!"
+ },
+ {
+  "id": "d1",
+  "who": "thay",
+  "say": "Khoan! Vì sao Khoa thua kiện? Bạn có năm giây.",
+  "cap": "Khoan! Vì sao Khoa thua kiện? | Bạn có 5 giây."
+ },
+ {
+  "id": "d2",
+  "who": "thay",
+  "say": "Vì Khoa có đưa lại gì đâu. Nhận không, thì đó chỉ là lời hứa tặng.",
+  "cap": "Vì Khoa có đưa lại gì đâu. | Nhận không, thì đó chỉ là lời hứa tặng."
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Cả tòa lâu đài, giá có một hạt tiêu á?",
+  "cap": "Cả tòa lâu đài, | giá có một hạt tiêu á?"
+ },
+ {
+  "id": "e2",
+  "who": "linh",
+  "say": "Em mua luôn!",
+  "cap": "Em mua luôn!"
+ },
+ {
+  "id": "e3",
+  "who": "thay",
+  "say": "Thế là có trao đổi rồi! Tòa thường không hỏi có xứng giá không, chỉ hỏi có đổi hay không.",
+  "cap": "Thế là có trao đổi rồi! | Tòa thường không hỏi có xứng giá không, | chỉ hỏi có đổi hay không."
+ },
+ {
+  "id": "e4",
+  "who": "khoa",
+  "say": "Hắt... hắt... hắt xì!",
+  "cap": "Hắt… hắt… hắt xì!"
+ },
+ {
+  "id": "f1",
+  "who": "thay",
+  "say": "Đổi đồ vật, được!",
+  "cap": "Đổi đồ vật, được!"
+ },
+ {
+  "id": "f2",
+  "who": "thay",
+  "say": "Đổi việc làm, cũng được!",
+  "cap": "Đổi việc làm, cũng được!"
+ },
+ {
+  "id": "f3",
+  "who": "thay",
+  "say": "Lời hứa đổi lời hứa, vẫn được!",
+  "cap": "Lời hứa đổi lời hứa, vẫn được!"
+ },
+ {
+  "id": "g1",
+  "who": "thay",
+  "parts": [
+   "en3:Consideration",
+   "vi:là thứ mỗi bên đưa ra, để đổi lấy lời hứa của bên kia."
+  ],
+  "cap": "Consideration là | thứ mỗi bên đưa ra để đổi lấy | lời hứa của bên kia."
+ },
+ {
+  "id": "g2",
+  "who": "linh",
+  "say": "À! Có qua có lại, mới toại hợp đồng!",
+  "cap": "À! Có qua có lại, | mới toại… hợp đồng!"
+ },
+ {
+  "id": "h1",
+  "who": "khoa",
+  "say": "Còn ở Việt Nam thì sao thầy?",
+  "cap": "Còn ở Việt Nam thì sao thầy?"
+ },
+ {
+  "id": "h2",
+  "who": "linh",
+  "say": "Ủa, đây là phòng học mình mà?",
+  "cap": "Ủa, đây là phòng học mình mà?"
+ },
+ {
+  "id": "h3",
+  "who": "thay",
+  "say": "Thì Việt Nam đây chứ đâu.",
+  "cap": "Thì Việt Nam đây chứ đâu."
+ },
+ {
+  "id": "h4",
+  "who": "thay",
+  "say": "Luật mình không đòi có qua có lại như vậy. Nhưng đồ tặng, thường phải nhận rồi thì hợp đồng mới có hiệu lực.",
+  "cap": "Luật mình không đòi | có qua có lại như vậy. | Nhưng đồ tặng, thường phải nhận rồi | thì hợp đồng mới có hiệu lực."
+ },
+ {
+  "id": "h5",
+  "who": "linh",
+  "say": "Tức là trà sữa... vẫn chưa có.",
+  "cap": "Tức là trà sữa… vẫn chưa có."
+ },
+ {
+  "id": "i1",
+  "who": "linh",
+  "say": "Vậy tụi em lau bảng cả tháng, đổi lấy trà sữa nha thầy?",
+  "cap": "Vậy tụi em lau bảng cả tháng, | đổi lấy trà sữa nha thầy?"
+ },
+ {
+  "id": "i2",
+  "who": "thay",
+  "say": "Ừ, được thôi.",
+  "cap": "Ừ, được thôi."
+ },
+ {
+  "id": "i3",
+  "who": "linh",
+  "say": "Có qua có lại rồi nha thầy!",
+  "cap": "Có qua có lại rồi nha thầy!"
+ },
+ {
+  "id": "i4",
+  "who": "thay",
+  "say": "Thôi, thầy thua.",
+  "cap": "Thôi, thầy thua."
+ },
+ {
+  "id": "j1",
+  "who": "app",
+  "say": "Your order is cancelled. Act of God.",
+  "en": 1,
+  "cap": "Đơn hàng của bạn đã bị hủy. | Lý do: Act of God."
+ },
+ {
+  "id": "j2",
+  "who": "linh",
+  "parts": [
+   "en3:Act of God",
+   "vi:là... hành động của Chúa ạ?"
+  ],
+  "cap": "Act of God là… | hành động của Chúa ạ?"
+ },
+ {
+  "id": "j3",
+  "who": "narrator",
+  "say": "Đúng hay sai? Hẹn bạn ở tập sau!",
+  "cap": "Đúng hay sai? Hẹn bạn ở tập sau!"
+ }
+]
