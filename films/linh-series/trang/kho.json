@@ -83,6 +83,17 @@
   "s": 36.2,
   "ten": "linh-ngoai-truyen-third-party"
  },
+ "8": {
+  "v": "580abb14aa2f98b99a3eb971ea2f45cb",
+  "p": [
+   "d712c698a6df226e7738eb02b66a4bbc",
+   "4c57b68cb04c757daad478eb5b2bbbe6"
+  ],
+  "mb": 57,
+  "cb": 56789724,
+  "s": 153.4,
+  "ten": "linh-tap8-liquidated-damages"
+ },
  "8-1": {
   "v": "f022744ca3b945a0e41dbadb74a18435",
   "p": [
