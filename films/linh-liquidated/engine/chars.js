@@ -413,7 +413,7 @@ export function person(P) {
     stroke([...cap.slice(i1), c1, c2, ...cap.slice(0, i0 + 1)], S.lw, { boil: .4 }); if (own && U.seam) {   // on the shirt the seam is a thread, near its edge the outline of the shoulder
       const deep = cap.map(p => inn(p) && inn([sh[0] + (p[0] - sh[0]) * 1.5, sh[1] + (p[1] - sh[1]) * 1.5])), d0 = deep.indexOf(true), d1 = deep.lastIndexOf(true); if (d0 < 0) return stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
       st(cap.slice(d0, d1 + 1), U.seam, S.lw * .55, { boil: .4 }); if (d0 > i0) stroke(cap.slice(i0, d0 + 1), S.lw * .8, { boil: .4 }); if (i1 > d1) stroke(cap.slice(d1, i1 + 1), S.lw * .8, { boil: .4 }); return; }
-    stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
+    const sm_ = P.sleeve && P.tunicS && !isT ? P.tunicS : null, c_ = cap.slice(i0, i1 + 1); if (sm_) st(c_, sm_, S.lw * .7, { boil: .4 }); else stroke(c_, S.lw * .5, { boil: .4 });   // a coloured shirt has its seam in its own darker colour, not a ring of ink
   };
   const place = (shN, a, side) => { const L = isT ? 1.25 : 1, so = shOld(side), sh = a.cup ? mix2(so, shN, .5) : a.exact || a.front ? so : shN; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;   // a gesture is measured from its own shoulder; what touches something (exact, front, a cup) stays where it always was
     // Thầy's arms are long: at rest they hang straight down. Half bent they stood out like the handles of a jug
@@ -439,7 +439,7 @@ export function person(P) {
       lb.ink(); lb.paint();
       if (over) {   // sewn on: over the jacket the round end of the arm is a seam, not a heavy line
         const R0 = 19.5, l = Math.hypot(E[0] - sh[0], E[1] - sh[1]) || 1, ux = (E[0] - sh[0]) / l, uy = (E[1] - sh[1]) / l, a0 = Math.atan2(uy, ux) + Math.PI * .44, cap = arc(sh[0], sh[1], R0, R0, a0, a0 + Math.PI * 1.12, 40).filter(p => inside([sh[0] + (p[0] - sh[0]) * 1.22, sh[1] + (p[1] - sh[1]) * 1.22], tor));
-        if (cap.length > 5) { fillOnly([...cap, sh], slv, { boil: 0 }); stroke(cap, S.lw * .5, { boil: .4 }); } }
+        if (cap.length > 5) { fillOnly([...cap, sh], slv, { boil: 0 }); const sm_ = P.sleeveLongS ?? P.tunicS; if (sm_) st(cap, sm_, S.lw * .7, { boil: .4 }); else stroke(cap, S.lw * .5, { boil: .4 }); } }
       if (a.behind) a.behind(H[0], H[1], aA); hand(H[0], H[1], ang, r, skin, pose, 5.5, flip);
       push(); translate(Wr[0], Wr[1]); rotate(Math.atan2(Wr[1] - E[1], Wr[0] - E[0])); shape(rr(-9, -17 * wz, 15, 34 * wz, 5), { fill: P.cuffLong ?? slv, lw: 5, boil: .4 }); pop();
     } else if (a.behind) { lb.ink(); lb.paint(); if (!P.noSleeve) sleeve(sh, E, over); a.behind(H[0], H[1], aA); hand(H[0], H[1], ang, r, skin, pose, 5.5, flip, { ink() {}, paint: () => fillOnly(noodle(mix2(Wr, E, .1), Wr, 0, 20 * wz, 19 * wz), skin, { boil: .3 }) }); }

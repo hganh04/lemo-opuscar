@@ -1,4 +1,4 @@
-# Character rig 3
+# Character rig 4
 
 `chars.js` draws people, `act.js` moves them, `core.js` (`fig`) makes them live, `room.js` (`put`, `actor`) places them in the 3D set. Test sheets: `FILM=linh-dau node tools/snap.mjs "test.html?v=2&who=linh" out.png 1900 1800` (every arm pose; `&b=1` for hands near the body and a run; who = linh, thay, sep, khach, carter); the older ones: `node films/linh-series/tools/snap.mjs "test.html?v=0" out.png 1900 1560` (0 turns, 1 walk, 2 run, 3 cup, 4 poses, 5 kneel, 6 reach, 7 faces).
 
@@ -21,6 +21,10 @@
 - **Praying**: `...prayer(who, { y, hold })`, palms pressed together, elbows out; `hold(x, y)` draws the joss sticks between them (episode 10.1). The pose is `pray`.
 - On a scooter the hands hold the grips: `rideSide`, `rideFront` (`sets10.js`), `twoUp`, `sideScoot` (`sets7.js`) place them. Ông Trời's sleeves (`troi` in `sets5.js`) hold a real arm.
 - Good hands: at rest `[±12, 140]` `relax`; fists `[±46, 40]`; explaining `[±60, 36]`; surprise `[±84, −92]`; pointing sideways `[96, −30]`; phone `[30, −60]` `grip`.
+
+**Shoulders** (rig 4, 27 December 2026; the owner: "nhìn cái tay méo"). Until rig 3 the two shoulders slid towards the middle of the chest and *past each other* as the body turned, so that at `body` .6 to 1 both arms grew out of the front of the shirt and covered its print. Now they are two points on a chest that turns: the nearer one stays on the side we look at, the farther one goes behind the far edge of the chest, and only in profile (`body` over 1.05) do both lie in the middle. A gesture is measured from its own shoulder; what touches something (`exact`, `front`, half way for a cup) is still measured from the old place, so nothing that was in contact has moved. Look at `test.html?v=10&who=linh` (turns × poses, also `&side=-1`, `&back=1`) and `?v=11` (large) after every change.
+- **Sh!** `armL: { lips: true }`: the finger stands on the lips, wherever the head is. Never aim a pointing hand at a mouth by numbers.
+- **One gold tooth**: `mouth(…, { gold: .22 })` or `P.gold` colours one tooth of the row. Never lay a square over a mouth.
 
 **Legs**: standing needs nothing. `legL` / `legR: [dx, dy]` move an ankle (y up is negative); the knee bends the right way. `kneel: true` is one knee on the floor, towards the side the body faces. `heels: true` for heeled shoes.
 
