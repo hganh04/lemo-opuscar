@@ -73,3 +73,7 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 **Công cụ mới.** `tools/addvoice.py <film> [id …]`: thu thêm vài câu cho một tập cũ (bản thu cũ không nằm trong git nên không chạy lại `voice.py` cho cả tập được). `tools/sfxfrom.py <film>`: tập dùng một tiếng lần đầu thì chép bản thu và nguồn từ tập khác.
 
 **Ý để dành cho ngoại truyện Third party (người dùng, 27/12):** có thể dùng nhạc trend với meme để gây hài.
+
+**Kiểm và giao (27/12).** Bảy phim dựng xong, mỗi phim soi một ảnh mỗi giây, đo độ dài hình và tiếng, đo −14 LUFS, cho máy nghe lại các câu mới trong bản trộn: tập 5 (135 giây), 6 (133), 8 (171), 9 (154), 10 (193), 13 (173), ngoại truyện 23 tháng Chạp (49). Chưa có người xem liền mạch từ đầu tới cuối. Ngoại truyện đã lên trang quản lý, lịch 30/1/2027; sáu tập còn lại trên trang vẫn là bản cũ, chờ người dùng đồng ý cho xóa file cũ (cách thay: mục "Waiting" trong `trang/README.md`).
+
+**Cần người biết luật xem lại**: khoản 2 Điều 387 Bộ luật Dân sự 2015 trong ngoại truyện mới (đọc qua kết quả tìm kiếm, chưa so văn bản gốc).
