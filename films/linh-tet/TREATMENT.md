@@ -76,3 +76,8 @@ As in the series: Baloo 2 captions word by word at y ≈ 1500, Bungee cards, VT3
 ## 7. Where they are
 
 Central Việt Nam: "ba mẹ", "chén", bánh tét, bánh tổ, gà luộc, dưa món, thịt ngâm mắm, yellow mai (not đào). Early February: cool and dry. The town and the village are not named.
+
+## 8. Changes of 27 December 2026
+
+- **The gate.** Linh's mother: "Thầy ơi! Nhà còn dư một cái chén nè! Vào ăn đi thầy!" He looks at the bowl, and hears another mother: a memory in sepia (NĂM ĐÓ · GIAO THỪA, NHÀ THẦY), an old woman at a door with a bowl: "Con ơi! Vào ăn đi con!" Then he answers, to her: "Dạ… con về liền." Before, the answer had only Linh's mother to go to.
+- **The last shot** shows the same Sếp Tài under the same gold "9999" dome that episode 11 opens with. (He had been drawn with other clothes and another parachute.)

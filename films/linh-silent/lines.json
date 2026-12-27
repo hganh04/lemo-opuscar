@@ -1,23 +1,31 @@
 [
  {
-  "id": "b0",
+  "id": "a1",
   "who": "linh",
-  "say": "Trời ơi! Thầy có người yêu rồi!",
-  "cap": "Trời ơi! | Thầy có người yêu rồi!"
+  "say": "Mùng ba Tết thầy! Tụi em tới chúc Tết thầy ạ!",
+  "cap": "Mùng Ba Tết thầy! | Tụi em tới chúc Tết thầy ạ!",
+  "style": "(cheerful, bright)"
  },
  {
-  "id": "b4",
-  "who": "khoa",
-  "say": "Ủa, sao Linh biết hay vậy?"
+  "id": "a2",
+  "who": "linh",
+  "say": "Ủa? Ghế này đâu có ai. Sao thầy rót dư một ly vậy?",
+  "cap": "Ủa? Ghế này đâu có ai. | Sao thầy rót dư một ly vậy?"
  },
  {
-  "id": "b1",
-  "who": "linh",
+  "id": "a3",
+  "who": "thay",
   "parts": [
-   "vi:Thầy pha tới hai ly trà. Ly này ghi là, dành cho",
+   "vi:Đâu có dư. Ly này, để dành cho",
    "en3:Silent partner"
   ],
-  "cap": "Thầy pha tới hai ly trà. | Ly này ghi là… dành cho | Silent partner!"
+  "cap": "Đâu có dư. | Ly này để dành cho… | Silent partner."
+ },
+ {
+  "id": "a4",
+  "who": "thay",
+  "say": "Mấy đứa ngồi chơi. Thầy đi cắt bánh tét.",
+  "cap": "Mấy đứa ngồi chơi. | Thầy đi cắt bánh tét."
  },
  {
   "id": "b5",
@@ -29,34 +37,29 @@
   "cap": "Silent partner | là người yêu im lặng đó!"
  },
  {
-  "id": "a1",
-  "who": "na",
-  "say": "Chị ơi, sao chị không nói gì hết vậy?",
-  "cap": "Chị ơi… | sao chị không nói gì hết vậy?"
- },
- {
-  "id": "a2",
-  "who": "linh",
-  "say": "Na ơi, em nói chuyện với ai vậy?"
- },
- {
-  "id": "a3",
-  "who": "na",
-  "say": "Dạ, em nói với chị này nè!",
-  "cap": "Dạ, với chị này nè!"
- },
- {
-  "id": "b2",
+  "id": "b6",
   "who": "khoa",
-  "say": "Hay là chị Yên, con ma ở phòng số chín?",
-  "cap": "Hay là chị Yên, | con ma ở phòng số 9?"
+  "say": "Hả? Thầy có người yêu hả?",
+  "cap": "Hả?! Thầy có người yêu hả?!",
+  "style": "(shocked, loud)"
  },
  {
-  "id": "b3",
+  "id": "a5",
+  "who": "na",
+  "say": "Dạ có mà! Có chị áo trắng ngồi đây nè!",
+  "cap": "Dạ có mà! | Có chị áo trắng ngồi đây nè!"
+ },
+ {
+  "id": "a6",
   "who": "linh",
-  "say": "Hết Tết là chị ấy hết hợp đồng, chắc đi rồi.",
-  "cap": "Hết Tết là chị ấy hết hợp đồng… | chắc đi rồi.",
-  "style": "(a little sad)"
+  "say": "Làm gì có ai đâu Na.",
+  "style": "(laughing softly)"
+ },
+ {
+  "id": "c0",
+  "who": "minh",
+  "say": "Khoan! Có cuốn sổ nè. Thầy ghi cho người đó!",
+  "cap": "Khoan! Có cuốn sổ nè. | Thầy ghi cho người đó!"
  },
  {
   "id": "c1",
@@ -113,14 +116,14 @@
  {
   "id": "e2",
   "who": "khoa",
-  "say": "Khoan! Biên lai học phí của em nè. Người đóng, không ghi tên.",
-  "cap": "Khoan! Biên lai học phí của em nè. | Người đóng: KHÔNG GHI TÊN."
+  "say": "Khoan! Năm hai lăm, có tên em nè! Năm đó, có người đóng học phí giùm em!",
+  "cap": "Khoan! 2025… có tên em nè! | Năm đó có người đóng học phí giùm em!"
  },
  {
   "id": "e3",
   "who": "vy",
-  "say": "Mười năm trước, học phí của tôi cũng vậy.",
-  "cap": "Mười năm trước… | học phí của tôi cũng vậy."
+  "say": "Chúc Tết thầy ạ! Mười năm trước, cũng có người đóng giùm tôi.",
+  "cap": "Chúc Tết thầy ạ! | Mười năm trước, cũng có người đóng giùm tôi."
  },
  {
   "id": "e4",
@@ -141,6 +144,12 @@
   "cap": "Năm 96, thầy hết tiền, định bỏ học. | Có người đóng giùm… | mà không ghi tên."
  },
  {
+  "id": "f4",
+  "who": "thay",
+  "say": "Người đó góp vốn cho thầy. Nên mỗi năm, thầy chia lời, là đóng học phí cho một em.",
+  "cap": "Người đó góp vốn cho thầy. | Nên mỗi năm thầy chia lời, | là đóng học phí cho một em."
+ },
+ {
   "id": "f3",
   "who": "thay",
   "say": "Ba chục năm rồi, thầy vẫn không biết là ai. Tết nào, thầy cũng rót thêm một ly, để mời người đó.",
@@ -150,8 +159,8 @@
  {
   "id": "g1",
   "who": "na",
-  "say": "Là chị này nè! Chị đứng đây từ đầu tới giờ luôn!",
-  "cap": "Là chị này nè! | Chị đứng đây từ đầu tới giờ luôn!"
+  "say": "Là chị này nè! Chị ngồi đây từ đầu tới giờ luôn!",
+  "cap": "Là chị này nè! | Chị ngồi đây từ đầu tới giờ luôn!"
  },
  {
   "id": "g2",
@@ -188,8 +197,8 @@
  {
   "id": "i1",
   "who": "yen",
-  "say": "Hết Tết rồi đó. Hợp đồng của mình, tới đây thôi nha.",
-  "cap": "Hết Tết rồi đó. | Hợp đồng của mình… | tới đây thôi nha.",
+  "say": "Mùng ba, người ta đưa ông bà đi. Mình cũng tới giờ rồi.",
+  "cap": "Mùng Ba, người ta đưa ông bà đi. | Mình cũng tới giờ rồi.",
   "style": "(gentle, moved)"
  },
  {
@@ -204,17 +213,6 @@
   "who": "narrator",
   "say": "Có người góp cho bạn, mà không ghi tên. Viết tên người đó xuống đây đi.",
   "cap": "Có người góp cho bạn, | mà không ghi tên. | Viết tên người đó xuống đây đi."
- },
- {
-  "id": "j1",
-  "who": "linh",
-  "say": "Ủa, vậy giờ ai quay phim đây?",
-  "cap": "Ủa… vậy giờ ai quay phim đây?"
- },
- {
-  "id": "j2",
-  "who": "na",
-  "say": "Dạ, để em quay cho!"
  },
  {
   "id": "j3",

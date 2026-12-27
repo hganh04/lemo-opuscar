@@ -61,3 +61,13 @@ Theme: agree on a number for what can be counted, so that nobody has to fight wh
 ## 5. Sound
 
 Jersey club, D minor, 140 BPM: the triplet kick, chopped "ú" vocals, a door-bell ding on the one. The bell is the theme: four notes of an office clock. Every rewind is the band played backwards. The first morning has no music, only the street. Khoa's thousand mornings: felt piano and a ticking hi-hat. The flood: the same club beat in F major, wide open. No sound world from episodes 1–7 returns.
+
+## 6. Second version of the script (27 December 2026)
+
+The owner found it hard to follow: it did not show that the mysterious person **saves** Linh. What changed:
+
+- **The person is on the screen before anybody asks.** In the first loop a hooded, masked man lays the banana peel, and the viewer sees what Linh does not: at 8:00 the clock falls on the empty doormat.
+- **The question is asked aloud** (new shot `who`): "Ai mà trả giùm em tới một nghìn ly vậy chị?" "Một người bịt mặt. Sáng nào cũng đứng chờ em, ngay trước cửa." The security camera shows him with the counter.
+- **The answer comes in three short sentences, in this order**: "Không phải phá! Tao cứu mày đó! Đừng đứng dưới cái đồng hồ!" · "Đúng tám giờ là nó rơi. Mà lần đầu tiên, mày tới đúng giờ." · "Đền một ly thì phút đó quay lại. Nên tao đền."
+- **Why late?** "Tao thử một nghìn lần. Chỉ có một cách: làm mày trễ một phút." Then a new shot (`saves`) with the sum: TRỄ 1 PHÚT = CÒN SỐNG.
+- At the refund Vy says what comes back (1.012 ly), and in the flood it is Linh who holds out her hand: "Khoa ơi! Nắm tay tao!" He saved her a thousand times; she pulls him out once.

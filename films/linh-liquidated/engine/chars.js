@@ -100,10 +100,10 @@ export function fingerAt(from, tx, ty, r, col, { lw = 11, flip, nail, w0 = 1.75,
 export function prone(P, x, y, s = 1, { shirt = shirtOf(P).shirt, shirtS = shirtOf(P).shirtS, sleeve = shirtOf(P).sleeve, cuff = shirtOf(P).cuff, collar = shirtOf(P).collar, a = 0 } = {}) {
   const [skin, skinS] = P.skinCol ?? SKIN[P.who], amp0 = S.amp; S.amp = amp0 * .5; push(); translate(x, y); scale(s);
   shape(sp([[-96, 214], [-104, 150], [-70, 92], [0, 74], [70, 92], [104, 150], [96, 214], [0, 226]]), { fill: shirt, shade: () => flat(sp([[-130, 230], [-120, 70], [-52, 80], [-58, 230]]), shirtS) });
-  shape(sp([[-46, 96], [0, 128], [46, 96], [40, 82], [0, 100], [-40, 82]]), { fill: collar, lw: 5 });
+  { const U = shirtOf(P); fillOnly(ell(0, 226, 176, 20, 30), 'rgba(10,6,30,.45)', { boil: 0 }); shape(sp([[-96, 214], [-104, 150], [-70, 92], [0, 74], [70, 92], [104, 150], [96, 214], [0, 226]]), { fill: shirt, shade: () => { flat(sp([[-130, 230], [-120, 70], [-52, 80], [-58, 230]]), shirtS); st(sp([[-90, 196], [0, 210], [90, 196]], false), shirtS, 6); } }); for (const k of [-1, 1]) shape([[k * 6, 118], [k * 60, 92], [k * 74, 124], [k * 26, 152]], { fill: collar, lw: 5, shade: () => U.stripe && flat([[k * 20, 146], [k * 72, 116], [k * 74, 126], [k * 26, 154]], U.stripe) }); shape(rr(-9, 124, 18, 74, 4), { fill: U.stripe ? shirt : C.blue, lw: 4.5 }); dot(0, 146, 3.6, U.stripe || '#fff'); dot(0, 172, 3.6, U.stripe || '#fff'); }
   for (const k of [-1, 1]) {
     const sh = [k * 82, 122], E = [k * 132, 214], H = [k * 40, 112], ang = Math.atan2(H[1] - E[1], H[0] - E[0]) + k * .12, r = 25, W0 = [H[0] - Math.cos(ang) * r * .82, H[1] - Math.sin(ang) * r * .82], up = noodle(sh, E, k * -6, 52, 40), fore = noodle(E, W0, 0, 34, 23);
-    shape(up, { fill: sleeve, shade: () => { const m = [lerp(sh[0], E[0], .74), lerp(sh[1], E[1], .74)], d = [E[0] - sh[0], E[1] - sh[1]], l = Math.hypot(...d), u = [d[0] / l, d[1] / l]; flat([[m[0] - u[1] * 50, m[1] + u[0] * 50], [m[0] + u[1] * 50, m[1] - u[0] * 50], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11]], cuff); flat([[m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 90, m[1] - u[0] * 50 + u[1] * 90], [m[0] - u[1] * 50 + u[0] * 90, m[1] + u[0] * 50 + u[1] * 90]], skin); } });
+    shape(up, { fill: sleeve, shade: () => { const m = [lerp(sh[0], E[0], .74), lerp(sh[1], E[1], .74)], d = [E[0] - sh[0], E[1] - sh[1]], l = Math.hypot(...d), u = [d[0] / l, d[1] / l]; flat([[m[0] - u[1] * 50, m[1] + u[0] * 50], [m[0] + u[1] * 50, m[1] - u[0] * 50], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11]], shirtOf(P).stripe || cuff); flat([[m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 90, m[1] - u[0] * 50 + u[1] * 90], [m[0] - u[1] * 50 + u[0] * 90, m[1] + u[0] * 50 + u[1] * 90]], skin); } });
     hand(H[0], H[1], ang, r, skin, 'relax', 5.5, k, { ink: () => shape(fore, { fill: skin, lw: S.lw * 1.75, boil: .4 }), paint: () => fillOnly(fore, skin, { boil: .4 }) });
   }
   push(); rotate(a + (P.headTilt || 0)); scale(DIM[P.who]?.head ?? 1); HEAD[P.who](P); if (P.hat) P.hat(P); if (P.sweat != null) { const u = P.sweat % 1; sweat(-104, -40 + u * 46, 1.1); } pop(); pop(); S.amp = amp0;
@@ -388,7 +388,7 @@ export function person(P) {
   if (drop) translate(0, drop);
   if (P.cape && !P.only) P.cape(P, D);
   if (!P.sit && !P.kneel && !P.noLegs && !P.only) for (const sx of order) {
-    const lg = (sx < 0 ? P.legL : P.legR) || [0, 0], G = sx < 0 ? P.gL : P.gR, own = sx < 0 ? P.legL : P.legR, dd = G && !own ? G.d : lg, A = [sx * hx, hipY + 14], B0 = [sx * D.hip * .56 * lerp(1, .3, v.k) + dd[0], -20 + dd[1]], { K, B } = solveLeg(A, B0, LL * 1.03, v.d, v.k, sx); if (globalThis.RIG) RIG.push([who + (P.seed ?? ''), sx < 0 ? 'legL' : 'legR', K[0] - A[0], K[1] - A[1], B[0] - A[0], B[1] - A[1], v.b, !!P.back]);
+    const lg = (sx < 0 ? P.legL : P.legR) || [0, 0], G = sx < 0 ? P.gL : P.gR, own = sx < 0 ? P.legL : P.legR, dd = G && !own ? G.d : lg, A = [sx * hx, hipY + 14], B0 = [sx * D.hip * .56 * lerp(1, .3, v.k) + dd[0], -20 + dd[1]], { K, B } = solveLeg(A, B0, LL * (G || own ? 1.03 : 1.006), v.d, v.k, sx); if (globalThis.RIG) RIG.push([who + (P.seed ?? ''), sx < 0 ? 'legL' : 'legR', K[0] - A[0], K[1] - A[1], B[0] - A[0], B[1] - A[1], v.b, !!P.back]);
     limb(A, K, B, w0, (w0 + w2) / 2, w2, sx === order[0] ? pantS : pant); const air = own ? clamp(-own[1] / 60) : 0; foot(B[0], B[1], v.k > .25 ? v.d : sx, v.k > .25 ? lerp(.35, 1, v.k) : .35, G && !own ? G.a : air * .45 * (v.k > .25 ? 1 : .4), P, isT);
   }
   push(); translate(0, hipY); rotate(P.lean ?? 0); translate(0, -hipY);
@@ -412,6 +412,8 @@ export function person(P) {
     stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
   };
   const place = (sh, a, side) => { const L = isT ? 1.25 : 1; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;
+    // Thầy's arms are long: at rest they hang straight down. Half bent they stood out like the handles of a jug
+    if (isT && !a.cup && !a.exact && !a.hold && !a.behind) { const hg = ss(clamp((a.h[1] - 100) / 34)) * ss(clamp((36 - Math.abs(a.h[0])) / 12)); hp[1] = lerp(hp[1], sh[1] + D.a1 + D.a2 + 6, hg); hp[0] = lerp(hp[0], sh[0] + side * 6, hg); }
     // a hand thrown up goes past the head on the outside, never into the hair behind it (front: true or exact: 1 keep it where it was said)
     if (!a.front && !a.exact && !a.back && !P.back && !P.only) { const u = ss(clamp((-a.h[1] * L - 96) / 34)) * (1 - v.k * .7), min = (isT ? 104 : 118) * D.head + 22 - D.sh; if (u > 0 && side * a.h[0] * L < min) hp[0] = sh[0] + side * lerp(side * a.h[0] * L, min, u); }
     if (a.cup) {   // k 0: held in front of the chest … 1: at the lips

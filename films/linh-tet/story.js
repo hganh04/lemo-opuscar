@@ -34,7 +34,7 @@ export const PLAN = [
   ['save', 'sky', { pre: 1.35, vo: ['i1'], post: .4 }],
   ['boom', 'home', { min: 4.0 }],
   ['gate', 'home', { pre: 1.0, vo: ['i2'], post: .35 }],
-  ['mother', 'home', { pre: 2.95, vo: ['i3'], post: 1.2 }],
+  ['mother', 'home', { pre: 1.35, vo: ['i4', 'i3'], at: { i3: 1.15 }, post: 1.2 }],
   ['meal', 'home', { pre: .45, vo: ['j1', 'j2'], at: { j2: .3 }, post: 1.1 }],
   ['doors', 'doors', { pre: .7, vo: ['j3'], post: .5, min: 4.5 }],
   ['toast', 'home', { pre: .35, vo: ['j4'], post: 1.2 }],

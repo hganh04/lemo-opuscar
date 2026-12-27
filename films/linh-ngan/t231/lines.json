@@ -1,0 +1,91 @@
+[
+ {
+  "id": "a1",
+  "who": "linh",
+  "say": "Khoan! Ông Táo khoan bay đã!",
+  "style": "(shouting urgently)"
+ },
+ {
+  "id": "a2",
+  "who": "tao",
+  "say": "Buông ra! Hai mươi ba tháng Chạp, ta phải lên trời báo cáo!",
+  "cap": "Buông ra! 23 tháng Chạp, | ta phải lên trời báo cáo!"
+ },
+ {
+  "id": "b1",
+  "who": "linh",
+  "parts": [
+   "vi:Vậy ông ký cho con tờ",
+   "en3:Non-disclosure agreement",
+   "vi:này trước đi!"
+  ],
+  "cap": "Vậy ông ký cho con tờ | Non-disclosure agreement này trước đi!"
+ },
+ {
+  "id": "b2",
+  "who": "tao",
+  "say": "Nôn cái gì? Là cấm đóng bếp hả?",
+  "cap": "“Nôn” cái gì? | Là cấm đóng bếp hả?"
+ },
+ {
+  "id": "b3",
+  "who": "linh",
+  "say": "Là thỏa thuận bảo mật! Chuyện con trễ hẹn với mẹ, ông không được kể ai nghe.",
+  "cap": "Là thỏa thuận bảo mật! | Chuyện con trễ hẹn với mẹ, | ông không được kể ai nghe."
+ },
+ {
+  "id": "b4",
+  "who": "tao",
+  "say": "Có chè trôi nước hả? Đưa đây, ta ký!",
+  "cap": "Có chè trôi nước hả? | Đưa đây, ta ký!"
+ },
+ {
+  "id": "c1",
+  "who": "troi",
+  "say": "Táo! Con Linh, có giữ lời hứa với mẹ không?",
+  "cap": "Táo! | Con Linh có giữ lời hứa với mẹ không?"
+ },
+ {
+  "id": "c2",
+  "who": "tao",
+  "say": "Dạ... thần lỡ ký bảo mật rồi ạ!",
+  "cap": "Dạ… thần lỡ ký bảo mật rồi ạ!",
+  "style": "(nervous, trembling)"
+ },
+ {
+  "id": "c3",
+  "who": "troi",
+  "say": "Trời hỏi, mà cũng giấu hả?",
+  "cap": "Trời hỏi… | mà cũng giấu hả?"
+ },
+ {
+  "id": "d1",
+  "who": "narrator",
+  "say": "Thỏa thuận bảo mật không che được hết. Luật buộc phải khai, thì vẫn phải khai.",
+  "cap": "Thỏa thuận bảo mật không che được hết. | Luật buộc phải khai | thì vẫn phải khai."
+ },
+ {
+  "id": "d2",
+  "who": "tao",
+  "say": "Dạ khai! Ba cái Tết, ba lần trễ hẹn!",
+  "cap": "Dạ khai! | Ba cái Tết, ba lần trễ hẹn!"
+ },
+ {
+  "id": "e1",
+  "who": "linh",
+  "say": "Ông Táo ơi! Con đãi chè rồi mà!",
+  "style": "(shouting at the sky, betrayed)"
+ },
+ {
+  "id": "e2",
+  "who": "tao",
+  "say": "Chè thì ngon. Mà trời hỏi, ta phải khai!",
+  "cap": "Chè thì ngon. | Mà trời hỏi, ta phải khai!"
+ },
+ {
+  "id": "e3",
+  "who": "narrator",
+  "say": "Cách giữ bí mật tốt nhất, là đừng trễ hẹn với mẹ.",
+  "cap": "Cách giữ bí mật tốt nhất | là đừng trễ hẹn với mẹ."
+ }
+]

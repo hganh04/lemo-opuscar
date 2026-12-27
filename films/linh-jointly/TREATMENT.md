@@ -56,3 +56,11 @@ Clues for a second viewing: "Ký chung thì chịu chung" (Khoa says it twice); 
 ## 5. Sound
 
 Drift phonk, E minor, 144 BPM: a cowbell riff that enters one beat late, like somebody following. Breaks: ukulele (oath), music box (friends gone), western guitar and harmonica (stand-off), spy bass (heist), electric piano (bus stop). No sound from episodes 1–5 returns as music.
+
+## 6. After "chị chọn thầy" (27 December 2026)
+
+The roof scene stopped on "Thầy?" and the next picture was already the morning. Three shots now finish the choice, and they are the beginning of the film with another victim:
+
+- `chase`: the same corridor, 23:58, lamps going out; the runner is Thầy. "Thầy. Một trăm hai mươi triệu. Một mình thầy trả." "Nhưng mà có tới bốn người ký mà!" The first line of the film was Linh's version of the same protest.
+- `lips2`: the mouth at the ear again: "Nhưng tôi… chọn thầy."
+- `pay`: the bank app. 120.034.000 đ → 34.000 đ, stamp ĐÃ TRẢ ĐỦ. So the morning after has a reason: he has paid it all, and may ask each of the others for thirty million.

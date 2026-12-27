@@ -33,7 +33,7 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 14 | Cooling-off period | why Yên became a ghost: the bicycle, seven days in two halves of the picture, the flood, the red basin, the letter nobody could deliver | one melody at 124: ballad at half time (62), ice, melodic techno |
 | 15 | Skeleton argument (Linh: "cãi lộn với bộ xương ạ?") | to be made; Vy gives Linh a paper from her office | to be made |
 
-Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith.
+Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith, Non-disclosure agreement (23 tháng Chạp, ska 152).
 
 **Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`, and since 2026-12-26 `t4`, which replaces `films/linh-consideration`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
 
@@ -53,7 +53,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 8 | TRỄ LÀ PHẠT | Remedy | KÊ ĐƠN: QUẠC |
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
-| 14 | CÒN TRONG HẠN (swims: `swim`) | | |
+| 14 | CÒN TRONG HẠN (swims: `swim`) | 23 tháng Chạp | KÍN MỎ |
 
 Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 4 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
 

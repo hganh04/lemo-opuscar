@@ -54,3 +54,22 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 13 | Khoa ở quầy trà sữa, sáu học trò trong 31 em | sáu học trò |
 | 14 | Linh, Khoa ở quán | |
 | Ngoại truyện | Invitation to treat, Third party, Remedy, Fair wear and tear: Linh (và Khoa); Frustration: Khoa, nửa lớp; Default: Khoa, Minh; Good faith: Khoa | Frustration, Default: Linh; Good faith: Minh |
+
+## 27/12, buổi chiều: sửa theo lời người dùng sau khi xem lại cả loạt
+
+Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis8u`).
+
+| Tập | Người dùng thấy | Đã làm |
+|---|---|---|
+| 13 | "phần bắt đầu vẫn còn lộn xộn", kịch bản "không có logic ở nhiều chỗ" | Viết lại lần ba: việc gì cũng có nguyên nhân người xem đã thấy, mỗi lúc chỉ một câu hỏi. Thầy rót ly thứ hai trước mặt mọi người và nói để dành cho silent partner; thầy đi cắt bánh tét nên mới quay lại bắt gặp; ly trà tự vơi; cuốn sổ do Minh thấy cạnh ly; "góp vốn, chia lời" có hình; bỏ ý "ai quay phim"; thời gian chỉ đi một chiều sáng, chiều, tối. Bảng câu hỏi và chỗ trả lời: mục 8 trong `linh-silent/TREATMENT.md` |
+| 23 tháng Chạp | "Thiếu ngoại truyện 23 Tết" | Phim mới `linh-ngan/t231`: Non-disclosure agreement, thẻ vịt KÍN MỎ, đăng thứ Bảy 30/1/2027 |
+| 10, 11 | Sếp ở hai tập khác nhau | Cảnh cuối tập 10 dùng đúng Sếp Tài và chiếc dù vòm vàng "9999" của đầu tập 11 |
+| 10 | Đoạn thầy trả lời mẹ Linh chưa hợp | Mẹ Linh mời thầy; hiện lên mẹ thầy năm đó: "Con ơi! Vào ăn đi con!"; rồi thầy mới "Dạ… con về liền." |
+| 9 | Một số cảnh chưa hoàn thiện | Cảnh ngã, dưới gầm giường, trượt chân, thìa rơi, vòi nước, kéo khóa, tia sáng: vẽ đủ người, đủ sàn, đủ đồ; đèn và cửa phòng vẽ lại. Lời và nhạc giữ nguyên |
+| 5 | Dáng người kỳ | Người đúng tỉ lệ ở cảnh mở đầu, chân thẳng, tay thầy buông thẳng, tay cầm ly là tay của chính Khoa (từng dư một cánh tay), tay cầm điện thoại đủ hai tay. Lời và nhạc giữ nguyên |
+| 6 | Sau "chị chọn thầy" bị cắt ngang | Thêm ba cảnh: thầy chạy trong hành lang, "Nhưng tôi… chọn thầy.", ứng dụng ngân hàng trừ 120 triệu, ĐÃ TRẢ ĐỦ |
+| 8 | Chưa thấy người bí ẩn cứu Linh | Người bịt mặt có mặt từ vòng lặp đầu, đồng hồ rơi xuống chỗ trống; Linh hỏi thẳng ai trả giùm; Khoa nói ba câu ngắn theo thứ tự; cảnh mới TRỄ 1 PHÚT = CÒN SỐNG; cuối phim Linh nắm tay kéo Khoa |
+
+**Công cụ mới.** `tools/addvoice.py <film> [id …]`: thu thêm vài câu cho một tập cũ (bản thu cũ không nằm trong git nên không chạy lại `voice.py` cho cả tập được). `tools/sfxfrom.py <film>`: tập dùng một tiếng lần đầu thì chép bản thu và nguồn từ tập khác.
+
+**Ý để dành cho ngoại truyện Third party (người dùng, 27/12):** có thể dùng nhạc trend với meme để gây hài.

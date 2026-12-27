@@ -150,7 +150,7 @@ const vw = b => { const k = clamp((Math.abs(b) - .45) / .75); return { k: k * k 
 export function touch(who, x, z, dir, w, side, y0 = 0) { const K = lens(), D = DIMS[who], f = P3(x, y0, z), p = P3(...w), s = f[2] / U, v = Math.atan2(x - K.x, -(z - K.z)), b = clamp(Math.sin(dir - v) * 1.45, -1.5, 1.5), q = vw(b), near = q.d > 0 || q.k < .3 ? 1 : -1, sx = lerp(side * D.sh * .92, side === near ? -4 * q.d : 13 * q.d, q.k), L = who === 'thay' ? 1.25 : 1; return [((p[0] - f[0]) / s - sx) / L, ((p[1] - f[1]) / s + D.leg + D.tor - 34) / L]; }
 // an arm that comes into the picture from outside: the sleeve of the shirt he wears. (x, y) is the hand, a the direction it points, s its size
 export function sleeveArm(x, y, a, s = 1, pose = 'grip', o = {}) {   // Khoa's
-  const sl = sleeveOf('khoa');
+  const sl = o.sl ?? sleeveOf('khoa');   // o.sl: another sleeve, the hood of episode 8
   const ux = Math.cos(a), uy = Math.sin(a), q = (d, w) => [x - ux * d * s - uy * w * s, y - uy * d * s + ux * w * s]; if (o.under) o.under();
 bigArm(q(330, 0), x, y, a, 27 * s, C.skinK, pose, 7, o.flip ?? 1, 2.1, 1.0); shape([q(150, -40), q(620, -58), q(620, 58), q(150, 40)], { fill: sl.fill, lw: 8, shade: () => { flat([q(150, 14), q(620, 20), q(620, 70), q(150, 60)], sl.shade); if (!sl.stripe) flat([q(140, -80), q(188, -80), q(188, 80), q(140, 80)], sl.cuff); else flat([q(172, -80), q(194, -80), q(194, 80), q(172, 80)], sl.stripe); } }); if (o.hold) o.hold();
 }

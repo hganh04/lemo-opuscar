@@ -142,3 +142,7 @@ def whis(d, ms=(86, 90, 88, 83, 86)):   # somebody who has nothing to do with it
 lg("whistle", .12, whis)
 def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(I.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
 fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film
+
+def pourW(d):   # tea into a cup: the note rises as it fills
+    t = np.arange(int(round(d*SR)))/SR; k = t/d; f = 420+520*k**1.4; am = .55+.45*np.sin(2*np.pi*17*t+3*np.sin(2*np.pi*5.3*t)); return fd(norm(bp(nz(d+.01)[:len(t)], 1200, 6500)*.35+np.sin(2*np.pi*np.cumsum(f*(1+.03*np.sin(2*np.pi*23*t)))/SR)*am*.5), .04, .07)
+lg("pourS", .2, pourW)

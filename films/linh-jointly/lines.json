@@ -178,6 +178,24 @@
   "style": "(panicking, begging, very fast)"
  },
  {
+  "id": "g6",
+  "who": "vy",
+  "say": "Thầy. Một trăm hai mươi triệu. Một mình thầy trả.",
+  "cap": "Thầy. 120 triệu. | Một mình thầy trả."
+ },
+ {
+  "id": "g7",
+  "who": "thay",
+  "say": "Nhưng mà, có tới bốn người ký mà!",
+  "style": "(panicking, out of breath)"
+ },
+ {
+  "id": "g8",
+  "who": "vy",
+  "say": "Nhưng tôi chọn thầy.",
+  "cap": "Nhưng tôi… chọn thầy."
+ },
+ {
   "id": "h1",
   "who": "khoa",
   "say": "Đã nói rồi. Ký chung thì chịu chung."

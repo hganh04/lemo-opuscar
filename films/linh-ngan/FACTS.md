@@ -50,3 +50,11 @@ Dấu thập trên mũ Linh màu xanh, vì chữ thập đỏ là biểu tượn
 | BLDS 2015, Điều 3 | Khoản 3 Điều 3: xác lập, thực hiện, chấm dứt quyền, nghĩa vụ dân sự một cách thiện chí, trung thực · https://luatminhkhue.vn/cac-nguyen-tac-co-ban-cua-luat-dan-su-2015.aspx | Cần so lại câu chữ với văn bản gốc |
 
 Ngoại truyện Good faith diễn ra buổi sáng, trước cảnh văn phòng 17:45 của tập 10. Phim không nói hôm đó là ngày nào, nên không lộ bất ngờ "không có 30 Tết".
+
+## Ngoại truyện 23 tháng Chạp: Non-disclosure agreement
+| Phim nói | Nguồn | Ghi chú |
+|---|---|---|
+| Non-disclosure agreement (NDA) là thỏa thuận bảo mật: bên nhận thông tin hứa không tiết lộ | https://www.law.cornell.edu/wex/nondisclosure_agreement | |
+| Luật buộc phải khai thì vẫn phải khai | NDA thường ghi rõ ngoại lệ "disclosure required by law"; thỏa thuận riêng không miễn được nghĩa vụ khai báo theo luật | Phim dùng Ông Trời thay cho cơ quan có thẩm quyền; đây là câu đùa để nhớ ngoại lệ |
+| "Khoản 2 Điều 387 BLDS 2015" (chữ trên hình) | Bên nhận được thông tin bí mật của bên kia khi giao kết hợp đồng có trách nhiệm bảo mật; vi phạm thì bồi thường (khoản 3) · https://luatduonggia.com/dan-su/trach-nhiem-cung-cap-thong-tin-va-bao-mat-thong-tin-trong-qua-trinh-giao-ket-hop-dong.html · https://pbgdpl.haiphong.gov.vn/Nghien-cuu-trao-doi/Nghia-vu-tien-hop-dong-theo-quy-dinh-cua-Bo-luat-Dan-su-65680.html | Đọc qua kết quả tìm kiếm, **chưa so với văn bản gốc**. Điều này nói về giai đoạn giao kết; một tờ NDA riêng thì ràng buộc theo chính thỏa thuận đó |
+| 23 tháng Chạp là ngày Ông Táo cưỡi cá chép về trời | Tín ngưỡng phổ biến | Năm nay rơi vào thứ Bảy 30/1/2027 (tháng Chạp thiếu: 29 ngày, Mùng 1 là 6/2/2027) |
