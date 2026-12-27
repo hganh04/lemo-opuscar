@@ -19,7 +19,7 @@ Linh misses New Year's Eve because this year skipped a day, and comes home forty
 - Turn 1: no 30th. Last bus at six. Turn 2: the bus leaves. Turn 3: Heaven refuses ("Nợ ai, xin người đó"), and there is a report: three years, three broken promises. The villain is Linh.
 - Turn 4: Mum on the phone: "Cả nhà ăn rồi." Turn 5: Thầy, alone in the bus station: his mother said the same; the year he came on time, nobody was waiting. "Ân hạn nào cũng có ngày cuối."
 - Turn 6: midnight strikes on the road. Turn 7: nobody has eaten. The clock says 23:59; the battery is in Dad's hand. "Mẹ chờ, thì con chưa trễ": article 354 in Mum's words.
-- Turn 8: the extra bowl is for whoever comes. "Dạ… con về liền", says Thầy, to a mother.
+- Turn 8: the extra bowl is for whoever comes. "Dạ… con vô liền", says Thầy, to a mother.
 - Last: everybody at one table; then a golden parachute.
 
 Theme: a grace period is the time somebody goes on waiting for you, and it ends. Opening image: a page torn off, a day missing. Ending image: a table with one chair too many, filled.
@@ -79,5 +79,5 @@ Central Việt Nam: "ba mẹ", "chén", bánh tét, bánh tổ, gà luộc, dưa
 
 ## 8. Changes of 27 December 2026
 
-- **The gate.** Linh's mother: "Thầy ơi! Nhà còn dư một cái chén nè! Vào ăn đi thầy!" He looks at the bowl, and hears another mother: a memory in sepia (NĂM ĐÓ · GIAO THỪA, NHÀ THẦY), an old woman at a door with a bowl: "Con ơi! Vào ăn đi con!" Then he answers, to her: "Dạ… con về liền." Before, the answer had only Linh's mother to go to.
+- **The gate.** Linh's mother: "Thầy ơi! Nhà còn dư một cái chén nè! Vào ăn đi thầy!" He looks at the bowl, and hears another mother: a memory in sepia (NĂM ĐÓ · GIAO THỪA, NHÀ THẦY), an old woman at a door with a bowl: "Con ơi! Vào ăn đi con!" Then he answers, to her: "Dạ… con vô liền." (Not "con về liền": she says come in, he is standing at the gate.) Before, the answer had only Linh's mother to go to.
 - **The last shot** shows the same Sếp Tài under the same gold "9999" dome that episode 11 opens with. (He had been drawn with other clothes and another parachute.)

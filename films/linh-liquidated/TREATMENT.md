@@ -71,3 +71,4 @@ The owner found it hard to follow: it did not show that the mysterious person **
 - **The answer comes in three short sentences, in this order**: "Không phải phá! Tao cứu mày đó! Đừng đứng dưới cái đồng hồ!" · "Đúng tám giờ là nó rơi. Mà lần đầu tiên, mày tới đúng giờ." · "Đền một ly thì phút đó quay lại. Nên tao đền."
 - **Why late?** "Tao thử một nghìn lần. Chỉ có một cách: làm mày trễ một phút." Then a new shot (`saves`) with the sum: TRỄ 1 PHÚT = CÒN SỐNG.
 - At the refund Vy says what comes back (1.012 ly), and in the flood it is Linh who holds out her hand: "Khoa ơi! Nắm tay tao!" He saved her a thousand times; she pulls him out once.
+- **She screams his name.** (The owner: "đoạn Khoa bị rớt đồng hồ thì phải hét Khoaaaaaaaa".) New shot `scream` after the crash: Linh on her knees beside the wreck, the letters KHOAAAAA! come out as long as her breath lasts, 2.3 seconds with an echo; only then the silence and the rolling cup.

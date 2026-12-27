@@ -64,7 +64,7 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 | 13 | "phần bắt đầu vẫn còn lộn xộn", kịch bản "không có logic ở nhiều chỗ" | Viết lại lần ba: việc gì cũng có nguyên nhân người xem đã thấy, mỗi lúc chỉ một câu hỏi. Thầy rót ly thứ hai trước mặt mọi người và nói để dành cho silent partner; thầy đi cắt bánh tét nên mới quay lại bắt gặp; ly trà tự vơi; cuốn sổ do Minh thấy cạnh ly; "góp vốn, chia lời" có hình; bỏ ý "ai quay phim"; thời gian chỉ đi một chiều sáng, chiều, tối. Bảng câu hỏi và chỗ trả lời: mục 8 trong `linh-silent/TREATMENT.md` |
 | 23 tháng Chạp | "Thiếu ngoại truyện 23 Tết" | Phim mới `linh-ngan/t231`: Non-disclosure agreement, thẻ vịt KÍN MỎ, đăng thứ Bảy 30/1/2027 |
 | 10, 11 | Sếp ở hai tập khác nhau | Cảnh cuối tập 10 dùng đúng Sếp Tài và chiếc dù vòm vàng "9999" của đầu tập 11 |
-| 10 | Đoạn thầy trả lời mẹ Linh chưa hợp | Mẹ Linh mời thầy; hiện lên mẹ thầy năm đó: "Con ơi! Vào ăn đi con!"; rồi thầy mới "Dạ… con về liền." |
+| 10 | Đoạn thầy trả lời mẹ Linh chưa hợp | Mẹ Linh mời thầy; hiện lên mẹ thầy năm đó: "Con ơi! Vào ăn đi con!"; rồi thầy mới "Dạ… con vô liền." |
 | 9 | Một số cảnh chưa hoàn thiện | Cảnh ngã, dưới gầm giường, trượt chân, thìa rơi, vòi nước, kéo khóa, tia sáng: vẽ đủ người, đủ sàn, đủ đồ; đèn và cửa phòng vẽ lại. Lời và nhạc giữ nguyên |
 | 5 | Dáng người kỳ | Người đúng tỉ lệ ở cảnh mở đầu, chân thẳng, tay thầy buông thẳng, tay cầm ly là tay của chính Khoa (từng dư một cánh tay), tay cầm điện thoại đủ hai tay. Lời và nhạc giữ nguyên |
 | 6 | Sau "chị chọn thầy" bị cắt ngang | Thêm ba cảnh: thầy chạy trong hành lang, "Nhưng tôi… chọn thầy.", ứng dụng ngân hàng trừ 120 triệu, ĐÃ TRẢ ĐỦ |
@@ -77,3 +77,9 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 **Kiểm và giao (27/12).** Bảy phim dựng xong, mỗi phim soi một ảnh mỗi giây, đo độ dài hình và tiếng, đo −14 LUFS, cho máy nghe lại các câu mới trong bản trộn: tập 5 (135 giây), 6 (133), 8 (171), 9 (154), 10 (193), 13 (173), ngoại truyện 23 tháng Chạp (49). Chưa có người xem liền mạch từ đầu tới cuối. Ngoại truyện đã lên trang quản lý, lịch 30/1/2027; sáu tập còn lại trên trang vẫn là bản cũ, chờ người dùng đồng ý cho xóa file cũ (cách thay: mục "Waiting" trong `trang/README.md`).
 
 **Cần người biết luật xem lại**: khoản 2 Điều 387 Bộ luật Dân sự 2015 trong ngoại truyện mới (đọc qua kết quả tìm kiếm, chưa so văn bản gốc).
+
+**Sửa lần hai cùng ngày (27/12, người dùng xem xong và góp ý):**
+- Tập 8: lúc đồng hồ rơi trúng Khoa, Linh hét "KHOAAAAA!" (cảnh mới `scream`).
+- Tập 10: thầy đáp "Dạ… con vô liền!" (câu cũ "con về liền" sai ngữ cảnh, vì mẹ gọi vào ăn).
+- Tập 5: "Act of God" từng mất chữ "Act" ở câu của Linh và Ông Trời, đã thu lại; thêm cảnh chạy về lớp hỏi "Thầy ơi! Sao thầy hủy đơn của tụi em?", thầy giả bộ "Hủy… đơn nào ta?" rồi mới bị vạch ra.
+- Công cụ mới: `tools/enhead.py` thay riêng cụm tiếng Anh ở đầu một câu cũ khi bản thu gốc không còn.

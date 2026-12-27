@@ -26,7 +26,7 @@ def comp(x, thr=.22, ratio=3.2): e = np.sqrt(uniform_filter1d(x**2, int(.012*SR)
 for e in E["ev"]:
     if e["type"] != "vo": continue
     y, _ = sf.read(H/"voice"/f"{e['id']}.wav"); y = comp(norm(y)); v = np.abs(y) > .05; y = y/np.sqrt((y[v]**2).mean())*.155; w = [s for s in S if s["t"] <= e["t"]+.01][-1]["world"]
-    g = CFG["voice"].get(e["who"], 1.)*CFG.get("line", {}).get(e["id"], 1.); vo.add(y, e["t"], g, CFG["pan"].get(e["who"], 0)); hallB.add(y, e["t"], CFG["wet"].get(w, .05)*g*(2.2 if e["who"] == CFG.get("giant") else 1))
+    g = CFG["voice"].get(e["who"], 1.)*CFG.get("line", {}).get(e["id"], 1.); vo.add(y, e["t"], g, CFG["pan"].get(e["who"], 0)); hallB.add(y, e["t"], CFG["wet"].get(w, .05)*CFG.get("hall", {}).get(e["id"], 1)*g*(2.2 if e["who"] == CFG.get("giant") else 1))
 vox = vo.b+reverb(hallB.b, 1.6, .42); sfxb = sfx.b+room.b+reverb(room.b, 1.3, .35)*.3; amb = np.zeros((N, 2))
 for s in S:
     a, L = int(s["t"]*SR), int(s["d"]*SR); amb[a:a+L] += fd(lp(nz(s["d"]+.01), 320), .05, .05)[:min(L, N-a)][:, None]*CFG["air"].get(s["world"], .01)

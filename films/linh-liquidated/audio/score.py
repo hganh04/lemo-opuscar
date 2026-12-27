@@ -106,7 +106,8 @@ slow(A("saves")+.1, Z("saves"), MIN, PN, 76, -25, 0, .25)
 slow(A("four")+.2, Z("four")-.2, MAJ, [(0, 65), (0, 72), (1, 69), (2, 76), (3, 74), (4, 60), (4, 72), (5, 67), (6, 69), (8, 62), (8, 77), (9, 74), (10, 72), (11, 69)], 70, -25, 0, .22, 0, .5)
 # —— four seconds ——
 c = Cue(N, A("strike"), ev("clockHit")[-1]-.02 if ev("clockHit") else Z("strike"), B, wet=.35, tau=.6); d = c.t1-c.t0; [c.at(sub(.5, 26, 1), x*d, .9) for x in (0, .25, .5, .75)]; c.at(I.trem(d, (50, 56, 62, 65, 71), 1, 5, 2800, 14), 0, .4); c.at(riser(d, 150, 7000, .6), 0, .6); [c.at(bell(74, .8), x*d, .5) for x in (0, .25, .5, .75)]; c.out(M, -19, .01)
-# "silence": nothing
+# his name: the strings hold their breath with her and stop when she does; then "silence": nothing
+c = Cue(N, V["f6"]-.1, X("f6")+.12, B, wet=.6, tau=1.1); d = c.t1-c.t0; c.at(I.trem(d, (50, 57, 62, 65, 69, 77), 1, 6, 3200, 13), 0, .5); c.at(sub(min(1.6, d), 26, 1), 0, .8); c.at(I.pad(d, (38, 50, 53), 1, 700, .3), 0, .4); c.out(M, -23, .04)
 c = Cue(N, A("blank")+.3, Z("noprice"), 72, wet=.55, tau=.9); n = bt(c); [c.p(felt(2.4, m, .4), q, .7) for q, m in ((0, 50), (2, 57), (4, 62), (5.5, 65), (7, 61), (9, 50), (10, 62)) if q < n-.5]; c.at(I.pad(c.t1-c.t0, (38, 45, 50), 1, 260, .8), 0, .3); c.out(M, -28, .1)
 # —— argument, clause by clause ——
 c = Cue(N, A("argue"), Z("argue"), B, wet=.14); n = bt(c); low(c, 0, n, MIN, .8, (0, 1.5)); club(c, 0, n, .7, 0, .2, 0, (0, 2)); club(c, 8, n, .4, .7, .2, .5); [c.p(I.trem(4*b, MIN[int(x//4) % 4][1:], 1, 0, 1200+300*x/4, 9.33), x, .35) for x in np.arange(0, n, 4)]; c.at(riser(1.6, 300, 7000, .5), c.t1-c.t0-1.6, .5); c.out(M, -22, .02)
