@@ -8,5 +8,65 @@
   "cb": 19016861,
   "s": 37.5,
   "ten": "linh-ngoai-truyen-invitation-to-treat"
+ },
+ "5-1": {
+  "v": "fb3f19debb051549ddb652213b4cd49c",
+  "p": [
+   "79485f07c24acf026d6e6ef2c77afae7"
+  ],
+  "mb": 11,
+  "cb": 11191168,
+  "s": 37.8,
+  "ten": "linh-ngoai-truyen-frustration"
+ },
+ "6-1": {
+  "v": "dba0468d267a8ccf954c9c0582b2440f",
+  "p": [
+   "476faeaa1f3658e013486ba04d4c394b"
+  ],
+  "mb": 9,
+  "cb": 9346731,
+  "s": 31.7,
+  "ten": "linh-ngoai-truyen-default"
+ },
+ "7-1": {
+  "v": "2e04757a46b325610729ca05bf056219",
+  "p": [
+   "5df8a3c5a9a0c14d80c04cf0c5bbc5fb"
+  ],
+  "mb": 14,
+  "cb": 13832840,
+  "s": 36.2,
+  "ten": "linh-ngoai-truyen-third-party"
+ },
+ "8-1": {
+  "v": "f022744ca3b945a0e41dbadb74a18435",
+  "p": [
+   "6838a465e9014336ca84ebe717c457b3"
+  ],
+  "mb": 11,
+  "cb": 11060627,
+  "s": 36.7,
+  "ten": "linh-ngoai-truyen-remedy"
+ },
+ "9-1": {
+  "v": "531a9f403d6a9999d7ca961fca9ea5d3",
+  "p": [
+   "2bd0edfdbaff59eca69c914b0ba152a2"
+  ],
+  "mb": 17,
+  "cb": 16636528,
+  "s": 35.5,
+  "ten": "linh-ngoai-truyen-fair-wear-and-tear"
+ },
+ "10-1": {
+  "v": "8190081aee2204a36e205215fac53bdd",
+  "p": [
+   "089ab349b3954c4bc344160b0fc91577"
+  ],
+  "mb": 13,
+  "cb": 12907570,
+  "s": 33.3,
+  "ten": "linh-ngoai-truyen-good-faith"
  }
 }
