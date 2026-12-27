@@ -10,4 +10,4 @@ There are **three pages**:
 
 New or repaired films: `tools/sound.sh <film>` when the words changed, then `WEB=<folder> tools/queue.sh <film> …` (picture and files; it skips a film whose `out/video.mp4` exists). Files over 31 MiB are cut into parts, which the page joins again when the owner presses "Tải phim gốc". The upload tool takes files from the project folder only (`films/linh-series/web/`, ignored by git), 64 MiB a call. Then `tools/thay.py <key> <name> <light id> <part id …>` writes `kho.json`, builds `index.html` and prints the ids nothing uses any more: publish `index.html` first, delete those after. Covers: `tools/covers.sh`, then publish `bia/` and `nho/`. New texts go into the arrays `E` and `LICH` in `goc.html`. `kho.py` rebuilds `kho.json` from a list of assets.
 
-A page may hold 1 GiB of assets; one page holds the 21 films once (1.06 GB), so a film is replaced one at a time, and episode 15 needs room made first.
+A page may hold 1 GiB of assets; one page holds the 21 films once (1.055 GB of 1.074), so a film is replaced one at a time, and episode 15 needs room made first.
