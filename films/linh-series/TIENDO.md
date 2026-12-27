@@ -83,3 +83,12 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 - Tập 10: thầy đáp "Dạ… con vô liền!" (câu cũ "con về liền" sai ngữ cảnh, vì mẹ gọi vào ăn).
 - Tập 5: "Act of God" từng mất chữ "Act" ở câu của Linh và Ông Trời, đã thu lại; thêm cảnh chạy về lớp hỏi "Thầy ơi! Sao thầy hủy đơn của tụi em?", thầy giả bộ "Hủy… đơn nào ta?" rồi mới bị vạch ra.
 - Công cụ mới: `tools/enhead.py` thay riêng cụm tiếng Anh ở đầu một câu cũ khi bản thu gốc không còn.
+
+**Khung nhân vật 4 (27/12, tối; người dùng: "nhìn cái tay méo cái người chán luôn").** Ở khung cũ, khi thân xoay từ .6 tới 1 thì hai vai trượt vào giữa ngực rồi đi qua nhau, nên cả hai tay mọc ra giữa áo và che chữ Khoa Luật. Nay vai là hai điểm trên một lồng ngực xoay thật. Đã chép vào mọi tập bằng `sync.sh`, soi một khung mỗi cảnh ở đủ 14 tập và 8 ngoại truyện. Cách thử: `test.html?v=10` và `?v=11`, ghi ở `engine/RIG.md`.
+
+**Tập 9, sửa theo góp ý cùng lúc:**
+- "Im lặng như vậy, đủ rồi nha!" bị đọc thành "I am lặng". Đổi thành "Nãy giờ im lặng đủ rồi nha!". Đừng để câu nào bắt đầu bằng chữ "Im".
+- Cô Sáu đổi thành **cô Ba** (trưởng khoa ngoài đời tên Sáu). Trong mã vẫn là `sau`. Răng vàng nay là một chiếc trong hàm, không phải miếng vuông đè lên miệng.
+- Bỏ phần "thi nốt câu cuối": không khớp với chuyện của Yên ở tập 13 và 14. Thay bằng cô Ba cãi "Quiet gì đó… là cấm ồn!", Yên "Cô hiểu sai rồi cô ơi.", và thầy hỏi "Ba chục năm qua, cậu chờ ai vậy?", Yên "Chờ một người tới trễ. Mà… tới rồi."
+- Vali để cạnh chân; ngón tay "suỵt" đặt đúng môi.
+- Tập 14, cảnh 00:00: tay thầy nắm đúng ghi đông.
