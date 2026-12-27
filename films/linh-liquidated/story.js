@@ -22,6 +22,8 @@ export const PLAN = [
   ['dont', 'street', { pre: .15, vo: ['e3'], post: .2 }],
   ['because', 'street', { pre: .5, vo: ['e4'], post: .55 }],
   ['first', 'street', { min: 4.6 }],
+  ['scan', 'ruin', { min: 3.6 }],
+  ['one', 'ruin', { min: 3.2 }],
   ['deal', 'office', { pre: .8, vo: ['f1'], post: .5 }],
   ['thousand', 'street', { pre: .8, vo: ['f2'], post: .9 }],
   ['four', 'street', { pre: .4, vo: ['f3', 'f4'], gap: .5, post: .9 }],
