@@ -146,5 +146,16 @@
   "cb": 12907570,
   "s": 33.3,
   "ten": "linh-ngoai-truyen-good-faith"
+ },
+ "11": {
+  "v": "1946520f3e5d768d99a28b6e86a68bf1",
+  "p": [
+   "3d18aa5c879e991e08b59c1b4c301d17",
+   "13c19f1b4c795a9fae42b8708c1cae53"
+  ],
+  "mb": 53,
+  "cb": 53221498,
+  "s": 155.5,
+  "ten": "linh-tap11-golden-parachute"
  }
 }
