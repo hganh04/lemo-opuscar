@@ -168,5 +168,16 @@
   "cb": 44577592,
   "s": 158.9,
   "ten": "linh-tap12-blind-trust"
+ },
+ "13": {
+  "v": "20da7ee7244b74bee86725033fe1801f",
+  "p": [
+   "6691c922d1fea512486ab67374a11ef8",
+   "1e36bb9a3c581edd08ec273ac9429621"
+  ],
+  "mb": 60,
+  "cb": 60312841,
+  "s": 168.9,
+  "ten": "linh-tap13-silent-partner"
  }
 }
