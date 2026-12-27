@@ -125,6 +125,18 @@
   "s": 35.5,
   "ten": "linh-ngoai-truyen-fair-wear-and-tear"
  },
+ "10": {
+  "v": "ca449a3ce55057701a43b984362d5666",
+  "p": [
+   "95c382a79f10c501f871399eccd53c9c",
+   "8e4ab2b4931e3dcb2d68100acecf1833",
+   "d5b134978fbb1021b126bc3b8c2eba68"
+  ],
+  "mb": 69,
+  "cb": 68528453,
+  "s": 189.9,
+  "ten": "linh-tap10-grace-period"
+ },
  "10-1": {
   "v": "8190081aee2204a36e205215fac53bdd",
   "p": [
