@@ -62,6 +62,17 @@
   "s": 31.7,
   "ten": "linh-ngoai-truyen-default"
  },
+ "7": {
+  "v": "eea12cbab24d7f3aceb05c97bc384bba",
+  "p": [
+   "18ee8f112597390188b59fd66b499bc7",
+   "9ebde884fcece1862b9e2b2f0e72e759"
+  ],
+  "mb": 51,
+  "cb": 51256217,
+  "s": 127.9,
+  "ten": "linh-tap7-power-of-attorney"
+ },
  "7-1": {
   "v": "2e04757a46b325610729ca05bf056219",
   "p": [
