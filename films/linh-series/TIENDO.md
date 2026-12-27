@@ -88,7 +88,9 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 
 **Tập 9, sửa theo góp ý cùng lúc:**
 - "Im lặng như vậy, đủ rồi nha!" bị đọc thành "I am lặng". Đổi thành "Nãy giờ im lặng đủ rồi nha!". Đừng để câu nào bắt đầu bằng chữ "Im".
-- Cô Sáu đổi thành **cô Ba** (trưởng khoa ngoài đời tên Sáu). Trong mã vẫn là `sau`. Răng vàng nay là một chiếc trong hàm, không phải miếng vuông đè lên miệng.
+- Cô Sáu đổi thành **cô Ba** (tên cũ trùng tên người thật ở Khoa). Trong mã vẫn là `sau`. Răng vàng nay là một chiếc trong hàm, không phải miếng vuông đè lên miệng.
 - Bỏ phần "thi nốt câu cuối": không khớp với chuyện của Yên ở tập 13 và 14. Thay bằng cô Ba cãi "Quiet gì đó… là cấm ồn!", Yên "Cô hiểu sai rồi cô ơi.", và thầy hỏi "Ba chục năm qua, cậu chờ ai vậy?", Yên "Chờ một người tới trễ. Mà… tới rồi."
 - Vali để cạnh chân; ngón tay "suỵt" đặt đúng môi.
 - Tập 14, cảnh 00:00: tay thầy nắm đúng ghi đông.
+
+**Dựng lại cả loạt (27/12, đêm).** Cả 14 tập và 8 ngoại truyện đã dựng lại với khung nhân vật 4 và gửi người dùng. Mỗi phim đo độ dài hình và tiếng, âm lượng khoảng −14 LUFS, và soi ảnh rải đều cả phim. Các câu mới ở tập 5 và 10 được máy nghe lại trong bản trộn. Tiếng hét ở tập 8 là giọng máy kéo dài, cần tai người nghe. Trên trang quản lý vẫn là phim cũ: cách thay ở `trang/README.md`.
