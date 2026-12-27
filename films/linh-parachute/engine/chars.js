@@ -415,7 +415,7 @@ export function person(P) {
       st(cap.slice(d0, d1 + 1), U.seam, S.lw * .55, { boil: .4 }); if (d0 > i0) stroke(cap.slice(i0, d0 + 1), S.lw * .8, { boil: .4 }); if (i1 > d1) stroke(cap.slice(d1, i1 + 1), S.lw * .8, { boil: .4 }); return; }
     const sm_ = P.sleeve && P.tunicS && !isT ? P.tunicS : null, c_ = cap.slice(i0, i1 + 1); if (sm_) st(c_, sm_, S.lw * .7, { boil: .4 }); else stroke(c_, S.lw * .5, { boil: .4 });   // a coloured shirt has its seam in its own darker colour, not a ring of ink
   };
-  const place = (shN, a, side) => { const L = isT ? 1.25 : 1, so = shOld(side), sh = a.cup ? mix2(so, shN, .5) : a.exact || a.front ? so : shN; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;   // a gesture is measured from its own shoulder; what touches something (exact, front, a cup) stays where it always was
+  const place = (shN, a, side) => { const L = isT ? 1.25 : 1, so = shOld(side), sh = a.cup ? mix2(so, shN, .5) : a.exact || a.front || a.pose === 'grip' && !a.hold && !a.behind && !a.under ? so : shN; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;   // a gesture is measured from its own shoulder; what touches something (exact, front, a cup, a closed hand with nothing of its own in it) stays where it always was
     // Thầy's arms are long: at rest they hang straight down. Half bent they stood out like the handles of a jug
     if (isT && !a.cup && !a.exact && !a.hold && !a.behind) { const hg = ss(clamp((a.h[1] - 100) / 34)) * ss(clamp((36 - Math.abs(a.h[0])) / 12)); hp[1] = lerp(hp[1], sh[1] + D.a1 + D.a2 + 6, hg); hp[0] = lerp(hp[0], sh[0] + side * 6, hg); }
     // a hand thrown up goes past the head on the outside, never into the hair behind it (front: true or exact: 1 keep it where it was said)
