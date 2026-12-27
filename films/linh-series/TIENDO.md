@@ -37,9 +37,11 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 
 **Áo Khoa Luật ở mọi tập (26/12, người dùng yêu cầu).** Tập nào cũng có người mặc áo Khoa, xen với áo trường tùy cảnh; bảng phân áo là dòng `wardrobe(...)` đầu `main.js` của từng phim, cách làm ở mục "The shirts" trong `GUIDE.md`. Bản thử đầu ở tập 4 bị chê logo ngực áo "cứng cứng": chữ nay là nét vẽ cong theo ngực, rung cùng nét, kéo theo tay, có nếp vải. Góp ý tiếp theo cùng ngày: ở cảnh xa hai dòng "Trường Đại học Kinh tế", "Đại học Đà Nẵng" từng bị thay bằng nét gạch, nay luôn hiện đủ ba dòng, chữ to hơn; thẻ thực tập, ống nghe, miếng vá, vết trà sữa đều dời khỏi chữ. Thoại, nhạc, độ dài không đổi (events.json giống hệt). Riêng tập 4, cảnh lau bảng mở đầu sát huy hiệu sau lưng.
 
+**Áo Khoa Luật may lại (27/12, người dùng chê bản đầu "nhìn xấu quá", chọn phương án A).** Vẫn trắng viền xanh, chữ bên ngực trái. Chữ dùng kiểu hẹp có sẵn nên không bị bóp méo, không chạy vào dưới tay áo; cổ, nẹp cúc, đường may vai, lai áo vẽ lại. Thẻ thực tập đeo dây hai bên và nằm dưới chữ, bảng tên LINH, ống nghe, miếng vá, vết trà sữa, tờ hợp đồng thuê ở tập 9 đều dời khỏi chữ; phụ đề hạ xuống dưới chữ ở 38 cảnh (đo bằng `tools/seen.mjs`). Cả 21 phim dựng lại; thoại, nhạc, độ dài không đổi. Phim nằm ở trang thứ ba "Linh đi thực tập: áo Khoa Luật mới", hai trang cũ giữ nguyên.
+
 | Tập | Ai mặc áo Khoa | Ai mặc áo trường |
 |---|---|---|
-| 1, 2 | Linh (thẻ thực tập đeo lệch sang bên kia) | |
+| 1, 2 | Linh (thẻ thực tập nằm dưới chữ) | |
 | 3 | Linh ở xưởng, bãi biển, lớp; Khoa ở bệnh viện và lớp | Khoa, Minh ở xưởng và bãi biển; Linh ở bệnh viện (có logo DUE) |
 | 4, 5 | Linh, Khoa, nửa lớp | Minh, nửa lớp |
 | 6 | Khoa; Minh từ hôm sau; Linh ở sân | Linh từ hôm sau; Minh ở sân |

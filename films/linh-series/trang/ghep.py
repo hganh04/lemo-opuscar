@@ -4,7 +4,7 @@ H = pathlib.Path(__file__).parent; s = (H/"goc.html").read_text("utf-8"); K = js
 def rep(a, b, n=1):
     global s
     assert s.count(a) == n, (s.count(a), a[:90]); s = s.replace(a, b)
-rep("<title>Mô tả Linh đi thực tập</title>", "<title>Linh đi thực tập: áo Khoa Luật</title>")
+rep("<title>Mô tả Linh đi thực tập</title>", "<title>Linh đi thực tập: áo Khoa Luật mới</title>")
 s = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 14 tập và 7 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">', s, count=1)
 rep(".top a{color:#fff;font-weight:600;padding:10px 0;justify-self:start}", """.top a{color:#fff;font-weight:600;padding:10px 0}
 .nav{display:flex;flex-wrap:wrap;gap:4px 22px}
@@ -30,7 +30,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 @media(max-width:660px){.phim{grid-template-columns:minmax(0,1fr)}.xem{max-width:330px;width:100%;margin:auto}}""")
 i = s.index('  <h1>Mô tả cho “Linh đi thực tập”</h1>'); j = s.index('</div></header>', i)
 s = s[:i] + """  <h1>Linh đi thực tập</h1>
-  <p>Đủ 14 tập và 7 ngoại truyện, bản đã sửa tay chân ngày 26/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
+  <p>Đủ 14 tập và 7 ngoại truyện, bản áo Khoa Luật may lại ngày 27/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
   <nav class="nav"><a href="#lich">Lịch đăng</a><a href="#thu-xin-phep">Thư xin phép trường</a><a href="#khi-dang">Khi bấm đăng</a></nav>
   <div class="eps" id="eps" role="group" aria-label="Chọn tập"></div>
 """ + s[j:]
@@ -56,7 +56,7 @@ rep("""<button class="copy" data-for="bl">Chép</button></div><pre id="bl"></pre
   </div></div></div>
 </div></section>""")
 rep('<section class="band"><div class="in">\n  <h2>Thư xin phép trường</h2>', '<section class="band" id="thu-xin-phep"><div class="in">\n  <h2>Thư xin phép trường</h2>')
-rep('<section class="band" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n', '<section class="band" id="khi-dang" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n    <li><strong>Chỉ đăng phim tải từ trang này.</strong> Đây là bản mới nhất, đã sửa tay chân. Các bản cũ trong những đoạn chat trước thì bỏ.</li>\n')
+rep('<section class="band" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n', '<section class="band" id="khi-dang" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n    <li><strong>Chỉ đăng phim tải từ trang này.</strong> Đây là bản mới nhất, áo Khoa Luật may lại. Các bản ở hai trang trước và trong những đoạn chat trước thì bỏ.</li>\n')
 s = re.sub(r"    <li><strong>Tập 1, 2 và 3 dùng bản dựng lại</strong>.*?</li>\n", "", s); s = re.sub(r"    <li><strong>Tập 8 dùng bản mới nhất</strong>.*?</li>\n", "", s)
 rep("Người theo dõi", "Người theo dõi"); rep("tải phim cùng ảnh bìa về máy", "tải phim cùng ảnh bìa từ trang này về máy")
 # notes of the timetable that pointed at one version or another
