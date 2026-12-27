@@ -6,5 +6,5 @@ P() { local o=$WORK/st/pk_${1//\//_}; rm -rf $o; node core/render/still.mjs film
 $C linh-act-of-god 2.362 "TẬP 5" "ACT OF GOD" "LINH KIỆN~190~112~#fff6dd|ÔNG TRỜI?!~325~112~#ffd23f"
 $C linh-jointly 41.953 "TẬP 6" "JOINTLY AND SEVERALLY" "BA NGƯỜI KÝ~190~112~#fff6dd|SAO MÌNH LINH TRẢ?!~325~78~#ffd23f"
 $C linh-attorney 7.0 "TẬP 7" "POWER OF ATTORNEY" "AI ĐANG Ở~190~112~#fff6dd|NHÀ CỦA LINH?!~325~106~#ffd23f"
-$C linh-liquidated 135.41 "TẬP 8" "LIQUIDATED DAMAGES" "TRỄ 1 PHÚT~190~112~#fff6dd|= 1 LY TRÀ SỮA~325~100~#ffd23f"
+$C linh-liquidated 145.87 "TẬP 8" "LIQUIDATED DAMAGES" "TRỄ 1 PHÚT~190~112~#fff6dd|= 1 LY TRÀ SỮA~325~100~#ffd23f"
 $C linh-quiet 3.262 "TẬP 9" "QUIET ENJOYMENT" "ĐỪNG NHAI!~215~134~#ffd23f"; wait; films/linh-series/trang/bia.sh

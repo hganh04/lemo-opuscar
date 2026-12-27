@@ -118,6 +118,34 @@
   "style": "(quiet, trembling, holding back tears)"
  },
  {
+  "id": "m1",
+  "who": "linh",
+  "say": "Vậy, sao giờ tao còn đứng đây?",
+  "cap": "Vậy… sao giờ tao còn đứng đây?",
+  "style": "(shaken, small trembling voice, confused)"
+ },
+ {
+  "id": "m2",
+  "who": "khoa",
+  "say": "Vì tao coi hết mọi tương lai rồi.",
+  "cap": "Vì tao coi hết mọi tương lai rồi.",
+  "style": "(low, slow, very serious and mysterious, like a wizard)"
+ },
+ {
+  "id": "m3",
+  "who": "khoa",
+  "say": "Có đúng một lần, mày an toàn. Là lần mày tới trễ.",
+  "cap": "Có đúng một lần mày an toàn. | Là lần mày tới trễ.",
+  "style": "(low, slow, very serious, clear, dramatic)"
+ },
+ {
+  "id": "m4",
+  "who": "linh",
+  "say": "Mày coi phim nhiều quá rồi đó.",
+  "cap": "Mày coi phim nhiều quá rồi đó.",
+  "style": "(flat, deadpan, not impressed at all)"
+ },
+ {
   "id": "f1",
   "who": "khoa",
   "say": "Tao ghi một ly, vì trong túi tao chỉ đủ một ly.",

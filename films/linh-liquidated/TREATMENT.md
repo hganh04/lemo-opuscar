@@ -62,11 +62,18 @@ Theme: agree on a number for what can be counted, so that nobody has to fight wh
 
 Jersey club, D minor, 140 BPM: the triplet kick, chopped "ú" vocals, a door-bell ding on the one. The bell is the theme: four notes of an office clock. Every rewind is the band played backwards. The first morning has no music, only the street. Khoa's thousand mornings: felt piano and a ticking hi-hat. The flood: the same club beat in F major, wide open. No sound world from episodes 1–7 returns.
 
-## 6. Two shots added on 27 December 2026 (the owner's wish: a well-known reaction picture, played by Khoa)
+## 6. Khoa tells it (added on 27 December 2026; the owner's wish: a well-known reaction picture, played by Khoa)
 
-Between `first` (the clock has fallen) and `deal` ("Tao ghi một ly…"), 6.8 s, no words. Everything is in `meme.js`.
+Between `first` (the clock has fallen) and `deal` ("Tao ghi một ly…"). The first version cut straight to a cloak and ruins, and the owner found that it came from nowhere. Now somebody asks, and it is a story inside the story:
 
-- `scan`: ruins, a red cloak, grey temples, a small beard, a green cup of tea that floats between two hands with rings of clock marks round the wrists. His head shakes too fast to follow, with other faces of his beside it (each one another morning), while the counter runs to 14.000.605 and "LINH AN TOÀN" stays at 0. It stops, and he gasps.
-- `one`: close, eyes on her, a hand that comes up from below and trembles, one finger, his lips say "một". "LINH AN TOÀN: 1". Cut to the pen that writes "1 ly": the finger is the number in the contract.
+| Shot | What happens | Why it is there |
+|---|---|---|
+| `why` | Linh looks up at the clock, at her own two hands, at him: "Vậy… sao giờ tao còn đứng đây?" | the question everybody has after `first` |
+| `tell` | "Vì tao coi hết mọi tương lai rồi." His hands come up, his eyes close, the picture draws back, a red cloth goes over it | the cloak has a reason: this is how he sees himself |
+| `scan` | the same head in the same place, now in the ruins. Tag: KHOA KỂ LẠI, CÓ THÊM MẮM MUỐI. 14.000.605 futures, LINH AN TOÀN: 0 | exaggeration, and the film says so |
+| `one` | one finger: "Có đúng một lần mày an toàn. Là lần mày tới trễ." LINH AN TOÀN: 1 | the point of the whole episode: late is safe. So he writes a price for being late |
+| `real` | the street again, the same finger, no cloak. Linh: "Mày coi phim nhiều quá rồi đó." The finger comes down | the joke is on him, and the quiet afterwards belongs to `deal` |
+
+- `meme.js` draws `scan`, `one`, the cloth and the hand with one finger. His hair is his own (the owner's wish); only the cloak and the small beard belong to the story.
 - Pose and timing are the reference; the street, the clock, the cup, the numbers and the drawing are ours. No film's picture, sound or music is used.
 - Four exposures in one picture smear the head only: shirt and number are drawn on the picture's own time, so they stay readable.

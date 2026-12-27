@@ -100,9 +100,11 @@ def slow(t0, t1, ch, notes, bpm=76, lv=-24, tick=0, strs=0, rise=0, tail=.3):
     if tick: [c.p(hat(1), q*.25, tick*(.5+q*.25/n*rise)*(1 if q % 4 == 0 else .5), .2) for q in range(int(n*4))]
     c.out(M, lv, tail)
 # fourteen million mornings in under three seconds: every bell of the film at once, running away; then hardly anything, and one note
-t0 = A("scan"); c = Cue(N, t0, t0+2.82, B, wet=.4, tau=.7); d = c.t1-c.t0; c.at(I.trem(d, (38, 50, 56, 62, 69), 1, 9, 2600, 13), 0, .5); c.at(riser(d-.4, 160, 8000, .6), .4, .55); [c.at(bell((86, 81, 84, 88, 74, 79)[i % 6]+(12 if i > 26 else 0), .35+.02*i, .7), .3+(d-.32)*(1-(1-i/40)**.62), .34, .4*(-1)**i) for i in range(40)]; [c.at(sub(.3, 26, 1), .55+i*.5*.93**i, .6) for i in range(6)]; c.out(M, -19.5, .01)
-c = Cue(N, t0+2.82, A("one"), B, wet=.6, tau=1.2); c.at(sub(.7, 26, 1), 0, .8); c.at(lp(bell(62, 1., 2.), 1400), 0, .5); c.out(M, -25, .05)
-t0 = A("one"); c = Cue(N, t0, Z("one"), 72, wet=.6, tau=1.1); d = c.t1-c.t0; c.at(I.pad(d, (38, 45, 50), 1, 420, .5), 0, .4); c.at(felt(2.2, 57, .4), .3, .5); c.at(felt(2.4, 74, .6), 1.62, .8); c.at(felt(2.4, 62, .5), 1.62, .6); c.at(bell(86, .4, 1.4), 1.62, .3); c.out(M, -26, .35)
+slow(A("why")+.35, Z("tell")-.5, MIN, PN, 72, -28)
+t0 = A("scan"); c = Cue(N, t0-.3, t0, B, wet=.2); c.at(riser(.3, 400, 6000, .6), 0, .6); c.out(M, -22, .01); c = Cue(N, t0, t0+2.5, B, wet=.4, tau=.7); d = c.t1-c.t0; c.at(I.trem(d, (38, 50, 56, 62, 69), 1, 9, 2600, 13), 0, .5); c.at(riser(d-.4, 160, 8000, .6), .4, .55); [c.at(bell((86, 81, 84, 88, 74, 79)[i % 6]+(12 if i > 26 else 0), .35+.02*i, .7), .3+(d-.32)*(1-(1-i/40)**.62), .34, .4*(-1)**i) for i in range(40)]; [c.at(sub(.3, 26, 1), .55+i*.5*.93**i, .6) for i in range(6)]; c.out(M, -19.5, .01)
+c = Cue(N, t0+2.5, A("one"), B, wet=.6, tau=1.2); c.at(sub(.7, 26, 1), 0, .8); c.at(lp(bell(62, 1., 2.), 1400), 0, .5); c.out(M, -25, .05)
+t0 = A("one"); c = Cue(N, t0, Z("one"), 72, wet=.35, tau=.7); d = c.t1-c.t0; y_ = X("m3", .14)-t0; c.at(I.pad(d, (38, 45, 50), 1, 420, .5), 0, .4); c.at(felt(2.2, 57, .4), .3, .5); c.at(felt(2.4, 74, .6), y_, .8); c.at(felt(2.4, 62, .5), y_, .6); c.at(bell(86, .4, 1.4), y_, .3); c.out(M, -26, .02)
+# "real": nothing. Birds, and her face
 slow(A("deal")+.5, Z("deal"), MIN, PN, 76, -26, 0, .2)
 slow(A("thousand"), Z("thousand"), MIN, [(q*.5, m+(12 if q % 2 else 0)) for q, m in enumerate((62, 65, 69, 72, 62, 65, 69, 74, 58, 62, 65, 70, 58, 62, 65, 77, 55, 62, 65, 70, 55, 62, 67, 74, 57, 62, 64, 69, 57, 61, 64, 76))], 80, -21, .5, .4, 1.2, .3)
 slow(A("four")+.2, Z("four")-.2, MAJ, [(0, 65), (0, 72), (1, 69), (2, 76), (3, 74), (4, 60), (4, 72), (5, 67), (6, 69), (8, 62), (8, 77), (9, 74), (10, 72), (11, 69)], 70, -25, 0, .22, 0, .5)

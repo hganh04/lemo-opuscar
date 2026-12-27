@@ -107,6 +107,7 @@ Files of a film: `story.js` (one timeline: shots, lines, pauses), `lines.json`, 
 | Look | `films/linh-series/tools/look.sh X sheet.jpg` (every shot with its name); `$T/shots.sh X .55 a.jpg`, `W=300 $T/strip.sh X b.jpg shot:0:2:.083` |
 | Text | `node $T/read.mjs films/X .125 4` (reading time) |
 | Build | the sound `films/linh-series/tools/sound.sh X`, then picture and files for the page `films/linh-series/tools/queue.sh X Y …`; or `$T/make.sh X` in the background, about 5 min |
+| Repair one shot | picture only, same length: `node films/linh-series/tools/patch.mjs X <shot> …`, then `tools/publish.sh X <name>` (a minute and a half instead of a whole render) |
 | Hear the mix | `$TTSPY $T/mixhear.py $WORK/tts/wm out/mix.wav 0 60` |
 
 Never record and render at the same time. Voice at least 7 dB over the music; no big hit on the key word of a line. −14 LUFS.

@@ -55,6 +55,6 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 14 | Linh, Khoa ở quán | |
 | Ngoại truyện | Invitation to treat, Third party, Remedy, Fair wear and tear: Linh (và Khoa); Frustration: Khoa, nửa lớp; Default: Khoa, Minh; Good faith: Khoa | Frustration, Default: Linh; Good faith: Minh |
 
-## 27/12/2026: tập 8 thêm hai cảnh meme
+## 27/12/2026: tập 8, Khoa kể lại
 
-Theo lời người dùng, Khoa diễn hai ảnh phản ứng quen thuộc (soi 14.000.605 tương lai, rồi giơ một ngón tay). Hai cảnh `scan` và `one` nằm giữa `first` và `deal`, dài 6,8 giây, không lời; hình vẽ ở `films/linh-liquidated/meme.js`. Phim dài 160 giây. Đây là bản thử: phim trên ba trang chưa thay.
+Theo lời người dùng, Khoa diễn hai ảnh phản ứng quen thuộc (soi 14.000.605 tương lai, rồi giơ một ngón tay). Bản đầu cắt thẳng vào cảnh áo choàng, người dùng thấy chưa hợp logic, nên giờ là lời Khoa kể: năm cảnh `why`, `tell`, `scan`, `one`, `real` giữa `first` và `deal`, bốn câu mới m1 đến m4. Tóc Khoa để bình thường (lời người dùng). Hình vẽ ở `films/linh-liquidated/meme.js`. Đây là bản thử: phim trên ba trang chưa thay.
