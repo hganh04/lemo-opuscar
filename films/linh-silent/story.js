@@ -21,7 +21,7 @@ export const PLAN = [
   ['crowd', 'yard', { pre: .75, vo: ['e4'], post: .6 }],
   ['notme', 'home', { pre: .5, vo: ['f1'], post: .35 }],
   ['past', 'past', { pre: .6, vo: ['f2'], post: .75 }],
-  ['gain', 'stall', { pre: .3, vo: ['f4'], post: 1.0 }],
+  ['gain', 'stall', { pre: .8, vo: ['f4'], post: 1.0 }],
   ['photos', 'home', { pre: .4, vo: ['f3'], post: .7 }],
   ['here', 'home', { pre: .5, vo: ['g1'], post: .25 }],
   ['stare', 'hush', { min: 3.6 }],
@@ -33,7 +33,7 @@ export const PLAN = [
   ['ember', 'dusk', { pre: .7, vo: ['i1'], post: .5 }],
   ['leave', 'dusk', { pre: .5, vo: ['i2'], post: 3.2 }],
   ['names', 'night', { pre: .4, vo: ['n1'], post: .7 }],
-  ['gift', 'yard', { pre: .6, vo: ['j3'], post: .75 }],
+  ['gift', 'yard', { pre: .6, vo: ['j3'], post: 1.35 }],
   ['cool', 'yard', { pre: .35, vo: ['j4'], post: .75 }],
   ['end', 'yard', { pre: .3, vo: ['j5'], post: 3.0 }],
 ];

@@ -33,7 +33,7 @@ export const PLAN = [
   ['beg', 'roof', { pre: .1, vo: ['g5'], post: .1 }],
   ['chase', 'hall', { pre: .6, vo: ['g6', 'g7'], post: .12, gap: .15 }],
   ['lips2', 'hall', { pre: .55, vo: ['g8'], post: .7 }],
-  ['pay', 'hall', { min: 3.9 }],
+  ['pay', 'hall', { min: 5.1 }],
   ['bump', 'dawn', { pre: .5, vo: ['h1'], post: .75 }],
   ['paid', 'dawn', { pre: .55, vo: ['h2'], post: .7 }],
   ['turn', 'dawn', { pre: .5, vo: ['h3'], post: .35 }],

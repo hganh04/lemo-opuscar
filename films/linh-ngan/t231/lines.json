@@ -2,8 +2,9 @@
  {
   "id": "a1",
   "who": "linh",
-  "say": "Khoan! Ông Táo khoan bay đã!",
-  "style": "(shouting urgently)"
+  "say": "Khoan đã, Ông Táo ơi! Khoan bay!",
+  "style": "(shouting urgently)",
+  "cap": "Khoan đã, Ông Táo ơi! | Khoan bay!"
  },
  {
   "id": "a2",
@@ -67,14 +68,15 @@
  {
   "id": "d2",
   "who": "tao",
-  "say": "Dạ khai! Ba cái Tết, ba lần trễ hẹn!",
-  "cap": "Dạ khai! | Ba cái Tết, ba lần trễ hẹn!"
+  "say": "Dạ, thần khai hết! Ba cái Tết, ba lần trễ hẹn!",
+  "cap": "Dạ, thần khai hết! | Ba cái Tết, ba lần trễ hẹn!"
  },
  {
   "id": "e1",
   "who": "linh",
-  "say": "Ông Táo ơi! Con đãi chè rồi mà!",
-  "style": "(shouting at the sky, betrayed)"
+  "say": "Ông Táo ơi! Con mời ông ăn chè rồi mà!",
+  "style": "(shouting at the sky, betrayed)",
+  "cap": "Ông Táo ơi! | Con mời ông ăn chè rồi mà!"
  },
  {
   "id": "e2",
