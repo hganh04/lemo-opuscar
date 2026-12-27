@@ -8,7 +8,7 @@ export const PLAN = [
   ['sign', 'bep', { pre: .35, vo: ['b4'], post: .95 }],
   ['ask', 'troi', { pre: .75, vo: ['c1'], post: .25 }],
   ['sweat', 'troi', { pre: .5, vo: ['c2'], post: .35 }],
-  ['loom', 'troi', { pre: .3, vo: ['c3'], post: .4 }],
+  ['loom', 'troi', { pre: .3, vo: ['c3'], post: .95 }],
   ['rule', 'quiz', { pre: .2, vo: ['d1'], post: .6 }],
   ['spill', 'troi', { pre: .35, vo: ['d2'], post: .7 }],
   ['ouch', 'bep', { pre: .3, vo: ['e1'], post: .2 }],

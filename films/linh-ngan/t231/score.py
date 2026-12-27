@@ -34,7 +34,7 @@ c = Cue(N, q, A("ask")-.05, B, .16); ska(c, 0, c.n, .9); seq(c, tr, TH, .8, .1);
 c = Cue(N, A("ask"), A("sweat")+.1, 66, .6, 1.6); gongs(c); [c.p(hit("frame_drum", None, .5), k, .35) for k in range(2, int(c.n)+1)]
 seq(c, lambda m, d: note("erhu", m, d, .7, .08), [(.3, 74, 1), (1.3, 76, .5), (1.8, 81, 1.4), (3.2, 78, .5), (3.7, 76, 1.4), (5.1, 74, 1.4)], .5, .1); c.p(note("cellos", 38, c.n*c.b, .5, .4), 0, .4); c.p(note("cellos", 45, c.n*c.b, .5, .4), 0, .3); c.out(M, -26, .1)
 c = Cue(N, A("sweat"), A("loom"), 132, .3); [c.p(note("contrabass_pizz", 38, .3, .9 if k % 2 == 0 else .6), k, .7 if k % 2 == 0 else .4) for k in range(int(c.n))]; c.p(note("violins_trem", 86, c.n*c.b, .4, .3), 0, .16, .3); c.out(M, -29, .1)
-h = V["c3"]+D["c3"]*.5
+h = X("c3")+.04
 c = Cue(N, A("loom"), A("rule")-.02, 66, .5, 1.4); gongs(c, .7); [c.at(note("timpani", 41, .5, .3+.5*k/12), max(0, h-c.t0-.9)+k*.07, .35) for k in range(12)]; c.at(braam(1.5, (26, 38, 45), .8), h-c.t0, .55); c.at(hit("gong2", None, .9, 3.), h-c.t0, .4); c.out(M, -23.5, .1)
 # the wall with one door
 c = Cue(N, A("rule"), A("spill")-.02, B/2, .22); n = c.n; [c.p(note("ukulele", m, .25, .7), k*.5+.25+j*.01, .34, -.2) for k in range(int(n*2)) for j, m in enumerate(CH[(k//8) % 4][1])]; [c.p(note("contrabass_pizz", CH[(k//4) % 4][0]+(0, 7)[k % 2], .5, .8), k, .6) for k in range(int(n))]; seq(c, tr, [(q_/2, m, d/2) for q_, m, d in TH], .34, .2, 4 if n > 8 else 0); c.out(M, -28, .05)

@@ -20,7 +20,7 @@ Build: `tools/setup.sh` once, then `tools/make.sh t41` (or `voice`, `sound`, `pi
 
 ## Ngoại truyện 23 tháng Chạp: Non-disclosure agreement (`t231`, 27 December 2026)
 
-Asked for by the owner: the series had no film for the day the Kitchen God goes to Heaven (23 tháng Chạp = Saturday 30 January 2027, between episode 8 and episode 9). About 55 seconds; it is a prologue to the Heaven scene of episode 10, where Ông Trời reads out three years of late homecomings.
+Asked for by the owner: the series had no film for the day the Kitchen God goes to Heaven (23 tháng Chạp = Saturday 30 January 2027, between episode 8 and episode 9). 49 seconds; it is a prologue to the Heaven scene of episode 10, where Ông Trời reads out three years of late homecomings.
 
 **Structures considered.** (a) Every character bribes his own Kitchen God: five sketches, no story. (b) Ông Táo reads the whole law office's sins: it would give away episode 10. (c) **Chosen: Linh makes him sign a promise of secrecy before he takes off, and Heaven asks.** The wrong meaning ("Nôn cái gì? Là cấm đóng bếp hả?") takes four seconds; the turn is the one thing everybody should know about an NDA: it does not hold where the law makes you speak.
 
