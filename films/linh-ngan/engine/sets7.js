@@ -1,7 +1,7 @@
 // sets7.js — the rented room on the second floor, the flight over the city, the chase, the clock-tower office, a set that falls down
 import { clamp, lerp, hash, vnoise, seg, ss, eo, ei, back, TAU } from '/core/lib.js';
 import { W, H, INK, S, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, spline, rr, rect, noodle, quad, dot, text, st, flat, sp, weight, group, alpha } from './toon.js';
-import * as Tn from './toon.js'; import * as F from './film.js'; import { C, hand, milktea, person, chestX } from './chars.js'; import * as R from './room.js'; import { rain } from './sets5.js';
+import * as Tn from './toon.js'; import * as F from './film.js'; import { C, hand, milktea, person, chestX, viewOf } from './chars.js'; import * as R from './room.js'; import { rain } from './sets5.js'; import { shirtOf } from './uniform.js';
 const { face, box, seg3, putFn, decal, P3, depth, sorted } = R, no = { stroke: false, boil: 0 };
 const mk = () => { const c = document.createElement('canvas'); c.width = W; c.height = H; return c.getContext('2d'); }, PL = {};
 const raw = c => { c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; c.filter = 'none'; return c; };
@@ -108,7 +108,9 @@ export function sideWall(x0, dir, a, { z0 = .05, z1 = 2.4, h = 5.2 } = {}) { con
 // a mask of Linh: paint, elastic, no eyes behind it. origin: middle of the face
 export function maskL(x, y, s = 1, a = 0, sm = .8) { group(x, y, a, s, s, () => { stroke(sp([[-96, -10], [-150, 10], [-176, 60]], false), 5); stroke(sp([[96, -10], [150, 10], [170, 70]], false), 5); shape(sp([[-100, 60], [-120, -40], [-80, -120], [0, -142], [84, -118], [120, -40], [102, 60], [56, 104], [0, 116], [-56, 104]]), { fill: C.skinL, lw: 8, shade: () => { flat(sp([[-140, -40], [-70, -20], [-60, 60], [-20, 130], [-140, 130]]), C.skinLs); flat(ell(-58, 42, 18, 11, 14), C.blush); flat(ell(60, 42, 18, 11, 14), C.blush); } }); shape(sp([[-108, 40], [-124, -50], [-80, -128], [6, -146], [88, -122], [124, -40], [110, 40], [92, -30], [50, -76], [-10, -66], [-80, -48], [-96, 0]]), { fill: C.hairL, lw: 7 }); for (const k of [-1, 1]) shape(ell(k * 34, 0, 27, 31, 26), { fill: '#0d0914', lw: 7 }); st(quad([-34, 58], [0, 58 + 34 * sm], [36, 56], 12), INK, 7); }); }
 export const badge = (x, y, s = 1, a = 0) => group(x, y, a, s, s, () => { shape(rr(-46, -18, 92, 40, 7), { fill: '#fffef9', lw: 5 }); flat(rr(-42, -15, 84, 11, 4), '#e0341f'); text('LINH', 0, 9, { font: '800 27px "Baloo 2"', fill: INK }); });
-export const badgeOn = (P, D) => { if (P.back) return; const y = -(D.leg + D.tor), bx = chestX(P); badge(-34 + bx, y + 72, .62, -.04); };
+// where the name badge sits: on the wearer's right chest, but below the print of the faculty's shirt as long as that is in sight
+export const badgeAt = (P, D) => { const y = -(D.leg + D.tor), bx = chestX(P), k = shirtOf(P).chest && !P.tunic ? 1 - ss(clamp((viewOf(P).b - .7) / .4)) : 0; return [bx + lerp(-34, -18, k), y + lerp(72, 113, k)]; };
+export const badgeOn = (P, D) => { if (!P.back) badge(...badgeAt(P, D), .62, -.04); };
 
 // a face that breaks like porcelain: plate `front` is cut in shards that fly off plate `back` underneath
 export function shatter(front, k, c = [540, 800], R0 = 420) {   // k(i) 0 whole … 1 gone

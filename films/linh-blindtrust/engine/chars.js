@@ -406,7 +406,10 @@ export function person(P) {
       else across(11, -30, cf); if (own && U.stripe) across(13.5, 7.5, U.stripe); } });
     if (!over) return; const inn = p => inside(p, tor), i0 = cap.findIndex(inn); let i1 = -1; cap.forEach((p, i) => { if (inn(p)) i1 = i; });
     if (i0 < 0) { stroke([...cap, c1, c2, cap[0]], S.lw, { boil: .4 }); return; }
-    stroke([...cap.slice(i1), c1, c2, ...cap.slice(0, i0 + 1)], S.lw, { boil: .4 }); stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
+    stroke([...cap.slice(i1), c1, c2, ...cap.slice(0, i0 + 1)], S.lw, { boil: .4 }); if (own && U.seam) {   // on the shirt the seam is a thread, near its edge the outline of the shoulder
+      const deep = cap.map(p => inn(p) && inn([sh[0] + (p[0] - sh[0]) * 1.5, sh[1] + (p[1] - sh[1]) * 1.5])), d0 = deep.indexOf(true), d1 = deep.lastIndexOf(true); if (d0 < 0) return stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
+      st(cap.slice(d0, d1 + 1), U.seam, S.lw * .55, { boil: .4 }); if (d0 > i0) stroke(cap.slice(i0, d0 + 1), S.lw * .8, { boil: .4 }); if (i1 > d1) stroke(cap.slice(d1, i1 + 1), S.lw * .8, { boil: .4 }); return; }
+    stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
   };
   const place = (sh, a, side) => { const L = isT ? 1.25 : 1; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;
     // a hand thrown up goes past the head on the outside, never into the hair behind it (front: true or exact: 1 keep it where it was said)
@@ -462,9 +465,9 @@ export function person(P) {
   } else {
     // the shade of a round belly runs down the dark side and on under it, thinner and thinner; the hem below it lies in its shadow
     const o = bs(sd), n = bs(-sd), shadeB = c => flat(sp([[sd * (w + 24), shY - 20], [sd * w * .56, shY], [sd * w * .6, shY + D.tor * .36], [sd * o * .74, by - 8], [sd * o * .62, by + 24], [sd * o * .2, hipY - 4], [-sd * n * .4, hipY - 5], [-sd * n * .8, by + 26], [-sd * (n + 8), by + 14], [-sd * n * .9, hipY + 60], [sd * o * .9, hipY + 60], [sd * (o + 30), by]]), c);
-    shape(tor, { fill: P.tunic ?? U.shirt, shade: () => { (bl ? shadeB : shadeT)(P.tunicS ?? U.shirtS); if (P.tunic) return; if (P.back) U.back?.(P, D); else U.chest?.(P, D, bx, v); } });
+    shape(tor, { fill: P.tunic ?? U.shirt, shade: () => { (bl ? shadeB : shadeT)(P.tunicS ?? U.shirtS); if (P.tunic) return; U.hem?.(P, D, hw); if (P.back) U.back?.(P, D); else U.chest?.(P, D, bx, v); } });
     if (bl) st(sp([[-(hw + 3), hipY + 7], [-hw * .6, hipY + 15], [2, hipY + 18], [hw * .6, hipY + 15], [hw + 3, hipY + 7]], false), INK, 4);   // where the belly ends and the hem begins
-    if (!P.tunic && !P.back) { push(); translate(bx, 0); if (U.placket) U.placket(shY); else { shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); } pop(); if (P.stain) { push(); if (U.chest) translate(-5 * tw, 17);   // below the print of the faculty's shirt
+    if (!P.tunic && !P.back) { push(); translate(bx, 0); if (U.placket) U.placket(shY); else { shape(rr(-9, shY + 14, 26, 70, 4), { fill: C.blue, lw: 4.5 }); dot(4, shY + 36, 3.5, '#fff'); dot(4, shY + 60, 3.5, '#fff'); } pop(); if (P.stain) { push(); if (U.chest) translate(-7 * tw, 27);   // below the print of the faculty's shirt
       shape(sp([[-48, shY + 96], [-22, shY + 78], [4, shY + 98], [16, shY + 126], [-14, shY + 142], [-44, shY + 128]].map(([x, y]) => [x * tw, y])), { fill: '#c98f55', lw: 0.01, stroke: false }); dot(26 * tw, shY + 140, 6, '#c98f55'); dot(-52 * tw, shY + 146, 4, '#c98f55'); pop(); } }
   }
   if (P.emblem) P.emblem(P, D);
@@ -474,6 +477,7 @@ export function person(P) {
   if (!P.tunic || P.collar) {
     if (isT) { if (!P.back) { shape([[-32, shY - 8], [-4, shY + 6], [-16, shY + 26], [-38, shY + 8]], { fill: C.shirtT, lw: 5 }); shape([[38, shY - 8], [12, shY + 6], [24, shY + 26], [44, shY + 8]], { fill: C.shirtT, lw: 5 }); } else shape(rr(-34, shY - 12, 72, 22, 8), { fill: C.shirtT, lw: 5 }); }
     else if (P.back) shape(rr(-36, shY - 12, 74, 26, 9), { fill: U.collar, lw: 5, shade: () => U.stripe && flat(rect(-60, shY + 2, 120, 5.5), U.stripe) });
+    else if (U.neck && !P.collar) U.neck(shY);
     else for (const [a, b, c, d] of [[-34, 0, -14, -46], [40, 8, 22, 52]]) shape([[a, shY - 12], [b, shY + 10], [c, shY + 36], [d, shY + 10]], { fill: U.collar, lw: 5, shade: () => {   // the line runs beside the outer edge of the flap
       if (!U.stripe) return; const x = c - d, l = Math.hypot(x, 26), n = [26 / l * Math.sign(x), -Math.abs(x) / l], e = (u, w) => [lerp(d, c, u) + n[0] * w, shY + lerp(10, 36, u) + n[1] * w]; flat([e(-.5, 5), e(1.5, 5), e(1.5, 10.5), e(-.5, 10.5)], U.stripe); } });
   }

@@ -314,7 +314,7 @@ D_.sad = (t, tq, s) => {
     actor(4.62, 3.1, Thay(t, { face: 1, turn: .5, lid: .52, look: a.k > .6 ? [-.3, -.3] : [.7, .4], armR: a }))) });
 };
 D_.idea = (t, tq, s) => {
-  const u = t - s.t0, k = eio(seg(u, 0, .9)), i = tq > s.t0 + .6; cam(2.81, lerp(1.2, 1.26, k), 1.3, Math.PI, lerp(-.08, -.0, k), lerp(1500, 3000, k));
+  const u = t - s.t0, k = eio(seg(u, 0, .9)), i = tq > s.t0 + .6; cam(2.81, lerp(1.2, 1.25, k), 1.3, Math.PI, lerp(-.08, -.0, k), lerp(1500, 3000, k));
   cls(t, { rows: 2, extra: () => ({ brow: 1, mouth: { sm: -.8 } }), items: items(seat('linh', { t, turn: 0, lid: i ? 0 : .3, brow: i ? 0 : 1, browUp: i ? 1 : 0, eyeS: i ? 1.12 : 1, noBlink: true, look: u < .35 ? [0, .5] : i ? [.75, 0] : [.75, .1], mouth: { sm: i ? .8 : -.8 }, headDy: lerp(36, 0, k) }), seat('khoa', { t, face: 1, brow: 1 }), seat('minh', { t, face: -1, brow: 1 })) });
 };
 D_.tray = (t, tq, s) => {
@@ -446,5 +446,5 @@ function sounds() {
   add('wipeBoard', s('wipe') + .05, { d: SH.wipe.d - .3 }); add('clap', s('wipe') + .4); add('clap', s('wipe') + 1.1); add('clap', s('wipe') + 1.8); add('cough', s('wipe') + 1.35, { v: .7 }); add('flick', s('wipe') + 2.1); FLASH.forEach((x, i) => add('thunder', x + (i === 1 ? .05 : .15), { v: i === 1 ? 1 : .7 }));
   add('buzz', s('phone') + .02); add('stampBad', s('phone') + .5, { v: .5 }); add('pop', inV('j1', .5)); [.15, .5, .75, 1.05].forEach(x => add('fly', s('window') + x)); add('rain', s('wipe'), { d: DUR - s('wipe') }); add('gust', s('window'), { d: 2.2 }); add('gust', s('end') + .9, { d: 2 }); add('fly2', s('end') + 1.55, { d: .9 }); add('pop', s('end') + .2); add('slurp', s('end') + .5, { d: .9, v: .5 }); add('fly', END() + .05); add('catchH', END() + .62); add('duckOne', END() + .8); add('titleHit2', END() + .85); add('slurp', END() + 1.3, { d: 1.2, v: .9 }); add('gulp', END() + 2.6);
 }
-const TALL = { slam: { y: 1640 }, sue: { y: 1640 }, guess: { y: 1660 }, ask: { y: 1660 }, phone: { y: 1700 }, quiz: { y: 1575 }, pWide: { y: 1600 }, pGift: { y: 1600 }, reason: { y: 1600 }, def: { y: 1640 }, sad: { y: 1600 }, land: { y: 1600 }, end: { y: 1600 }, cScale: { y: 1640 }, offer: { y: 1600 }, stone: { y: 1600 }, sea: { y: 1600 }, orbit: { y: 1600 } };
+const TALL = { slam: { y: 1640 }, sue: { y: 1640 }, guess: { y: 1715 }, prov: { y: 1665 }, gotcha: { y: 1675 }, ask: { y: 1660 }, phone: { y: 1700 }, quiz: { y: 1575 }, pWide: { y: 1600 }, pGift: { y: 1600 }, reason: { y: 1600 }, def: { y: 1640 }, sad: { y: 1600 }, land: { y: 1600 }, end: { y: 1600 }, cScale: { y: 1640 }, offer: { y: 1600 }, stone: { y: 1600 }, sea: { y: 1600 }, orbit: { y: 1600 } };
 Q.go({ cap: (t, s) => TALL[s.id], over, shots, sounds, no: 'TẬP 4', term: 'CONSIDERATION', cover: [['THẦY HỨA TRÀ SỮA', 176, 92, '#fff6dd'], ['RỒI ĐỔI Ý?!', 316, 118, '#ffd23f']], blur: () => [], cut: { ...Object.fromEntries(Object.entries(VO).map(([id, t]) => [id, K.shotAt(t).t1])), d1: vEnd('d1') + .12 } });

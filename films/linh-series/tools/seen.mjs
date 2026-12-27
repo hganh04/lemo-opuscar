@@ -1,0 +1,9 @@
+// seen.mjs <film dir under films> [step .5]: can the print of the faculty's shirt be read? Per shot the largest print: seconds in the picture, how much of that time the subtitle covers more than a fifth of it, and how much of that time the edge of the picture cuts it; a covered print says how far down the subtitle has to go (`cap` in main.js)
+import { openDemo, closeServer } from '../../../core/render/page.mjs';
+const [f, st = '.5'] = process.argv.slice(2), { browser, page } = await openDemo('films/' + f, { w: 1080, h: 1920, q: '', gl: false });
+const r = await page.evaluate(STEP => { const out = {}; for (let t = STEP / 2; t < window.DUR; t += STEP) {
+  globalThis.PRINTS = []; const tx = window.CAPS(t), box = p => [Math.min(p[0], p[2]), Math.min(p[1], p[3]), Math.max(p[0], p[2]), Math.max(p[1], p[3]), p[4]], ar = b => Math.max(0, b[2] - b[0]) * Math.max(0, b[3] - b[1]), cut = (a, b) => [Math.max(a[0], b[0]), Math.max(a[1], b[1]), Math.min(a[2], b[2]), Math.min(a[3], b[3])];
+  const P = globalThis.PRINTS.map(box).filter(b => ar(cut(b, [0, 0, 1080, 1920])) > 0).sort((a, b) => ar(b) - ar(a))[0]; if (!P || P[2] - P[0] < 90) continue;
+  const id = Object.entries(window.SH).find(([, s]) => t >= s.t0 && t < s.t1)?.[0] ?? '?', o = out[id] ??= { n: 0, cap: 0, edge: 0, w: 0, who: P[4], box: null }; o.n++; o.w = Math.max(o.w, P[2] - P[0]); if (ar(cut(P, [0, 0, 1080, 1920])) < ar(P) * .93) o.edge++;
+  if (tx.reduce((m, x) => m + ar(cut(P, x)), 0) / ar(P) > .2) { o.cap++; o.low = Math.max(o.low ?? 0, P[3] - tx[0][1] + 12); } o.box = P.slice(0, 4).map(Math.round); } return out; }, +st);
+for (const [id, o] of Object.entries(r)) console.log([f, id, o.who, Math.round(o.w) + 'px', (o.n * st).toFixed(2) + 's', 'covered ' + Math.round(100 * o.cap / o.n) + '%', 'cut ' + Math.round(100 * o.edge / o.n) + '%', o.low ? 'lower the subtitle by ' + Math.ceil(o.low) : '', 'last at ' + o.box].join('\t')); await browser.close(); closeServer?.(); process.exit(0);

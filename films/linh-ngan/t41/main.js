@@ -76,4 +76,4 @@ function sounds() {
   ev('doorBell', s('again') + .1); lg('scrub', s('again'), SH.again.d + .1); steps(s('again') + .15, s('again') + 1.0, .28); ev('dripTea', s('again') + .6); lg('slurp', s('scream') + .35, .9, { v: 1.3 }); { const f = vEnd('d2') + .1; for (let i = 0; i < 6; i++) ev('click', f + i * .11, { v: .7 }); ev('kaching', f + .72); }
 }
 vitKy({ tag: 'UỐNG\nLY 13', x: 780, y: 1872, s: 1.5, a: -.3, pose: { happy: true } });   // the duck: its tag is this film's
-go({ shots: D, sounds, no: NT, term: 'INVITATION TO TREAT', cover: [['UỐNG 12 LY', 190, 112, '#fff6dd'], ['VÌ “ĐƯỢC MỜI”?', 325, 92, '#ffd23f']], blur: () => [[vEnd('c4') + .02, T1('deal'), 3, 1 / 30]] });
+go({ shots: D, sounds, cap: (t, s) => ({ what: { y: 1670 }, sign: { y: 1615 } })[s.id], no: NT, term: 'INVITATION TO TREAT', cover: [['UỐNG 12 LY', 190, 112, '#fff6dd'], ['VÌ “ĐƯỢC MỜI”?', 325, 92, '#ffd23f']], blur: () => [[vEnd('c4') + .02, T1('deal'), 3, 1 / 30]] });

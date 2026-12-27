@@ -22,8 +22,7 @@ def line(txt, wt, n, font=None):   # font: a file with one weight only, else Mon
         if ch != " ": out.append([round(x+w/2), [[c for p in q for c in (round(p[0]-w/2), round(-p[1]))] for q in pen.out]])   # each letter round its own middle
         x += w
     return {"w": x, "g": out}
-T = {"khoa": line("KHOA LUẬT", 800, 4), "truong": line("TRƯỜNG ĐẠI HỌC KINH TẾ", 700, 2), "dn": line("ĐẠI HỌC ĐÀ NẴNG", 700, 2), "motto": line("TỰ CHỦ - NHÂN VĂN - LẼ PHẢI", 700, 2), "uni": line("UNIVERSITY OF ECONOMICS", 700, 2), "law": line("FACULTY OF LAW", 700, 2), "udn": line("UDN", 800, 2),
-     # the second cut of the shirt: a face that is narrow by design, so the long line is not squeezed
-     "khoa2": line("KHOA LUẬT", 0, 4, "BarlowCondensed-800.ttf"), "truong2": line("TRƯỜNG ĐẠI HỌC KINH TẾ", 0, 3, "BarlowCondensed-700.ttf"), "dn2": line("ĐẠI HỌC ĐÀ NẴNG", 0, 3, "BarlowCondensed-700.ttf")}
+N7, N8 = "BarlowCondensed-700.ttf", "BarlowCondensed-800.ttf"   # the front: a face that is narrow by design, so the long line is not squeezed
+T = {"khoa": line("KHOA LUẬT", 0, 4, N8), "truong": line("TRƯỜNG ĐẠI HỌC KINH TẾ", 0, 3, N7), "dn": line("ĐẠI HỌC ĐÀ NẴNG", 0, 3, N7), "motto": line("TỰ CHỦ - NHÂN VĂN - LẼ PHẢI", 700, 2), "uni": line("UNIVERSITY OF ECONOMICS", 700, 2), "law": line("FACULTY OF LAW", 700, 2), "udn": line("UDN", 800, 2)}
 o = "// print.js — made by tools/print.py: letters as outlines. w: width of the line, g: [middle, [contour, …]] per letter; 1000 units to the em, capitals 700 high, baseline 0, y down. Montserrat and Barlow Condensed, SIL OFL 1.1\nexport default "+json.dumps(T, separators=(",", ":"))+";\n"
 (B/"engine/print.js").write_text(o, "utf-8"); print(len(o), {k: (v["w"], sum(len(c)//2 for g in v["g"] for c in g[1])) for k, v in T.items()})

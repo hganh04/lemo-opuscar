@@ -100,9 +100,10 @@ export function captions(t, { y = 1500, size = 66, max = 940 } = {}) {
   const s = SUBS.find(x => t >= x.t0 && t < x.t1); if (!s) return; const g = Tn.g; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BA(size); const sp_ = g.measureText(' ').width, wd = s.words.map(w => g.measureText(w.x).width), tot = wd.reduce((a, b) => a + b, 0) + sp_ * (wd.length - 1), lines = [];
   if (tot <= max) lines.push([0, wd.length]); else { let best = null; for (let i = 1; i < wd.length; i++) { const a = wd.slice(0, i).reduce((x, y) => x + y + sp_, -sp_), b = wd.slice(i).reduce((x, y) => x + y + sp_, -sp_), m = Math.max(a, b); if (!best || m < best[0]) best = [m, i]; } lines.push([0, best[1]], [best[1], wd.length]); }
   const [nm, col] = WHO[s.who], y0 = y - (lines.length - 1) * size * .56, p = /\.[1-9]/.test(s.id) ? 1 : back(seg(t, s.t0, s.t0 + .12), 2); reset(); g.font = BA(34); const nw = g.measureText(nm).width + 46;
+  X.CAP = [[540 - nw / 2, y0 - size * 1.2 - 28, 540 + nw / 2, y0 - size * 1.2 + 28]];   // for tools/seen.mjs: the name, then the lines
   push(); translate(540, y0 - size * 1.2); scale(p); shape(rr(-nw / 2, -28, nw, 56, 18), { fill: col, lw: 5.5 }); text(nm, 0, 3, { font: BA(34), fill: '#fff' }); pop();
   let k = -1; s.words.forEach((w, i) => { if (t >= w.s - .03) k = i; });
-  lines.forEach(([a, b], li) => { const w = wd.slice(a, b).reduce((x, y) => x + y + sp_, -sp_), fit = Math.min(1, max / w); let x = 540 - w * fit / 2; const yy = y0 + li * size * 1.12;
+  lines.forEach(([a, b], li) => { const w = wd.slice(a, b).reduce((x, y) => x + y + sp_, -sp_), fit = Math.min(1, max / w); let x = 540 - w * fit / 2; const yy = y0 + li * size * 1.12; (X.CAP ??= []).push([540 - w * fit / 2, yy - size * .5, 540 + w * fit / 2, yy + size * .45]);
     for (let i = a; i < b; i++) { const on = i === k, z = on ? 1 + .13 * Math.exp(-(t - s.words[i].s) * 9) : 1, en = s.enOk !== false && isEn(s, i) && marks(s).has(i); reset(); translate(x + wd[i] * fit / 2, yy); scale(z * fit); text(s.words[i].x, 0, 0, { font: BA(size), fill: on ? '#ffe14a' : en ? '#8df1ff' : '#ffffff', outlineW: 18 }); x += (wd[i] + sp_) * fit; } });
 }
 const isEn = (s, i) => { const L = X.LINE[s.id.split('.')[0]]; return !!(L.parts || L.en); };
@@ -113,7 +114,7 @@ let FILM = null;
 export function roll(film) {
   FILM = film; const draw = t => { t = clamp(t, 0, X.DUR - 1e-4); X.TX = []; const s = shotAt(t); nowIn(s); const b = (film.blur?.() || []).find(b => t >= b[0] && t < b[1]);
     F.exposure(t, b ? b[2] : 1, b ? (b[3] ?? 1 / 24) : 0, u => { u = clamp(u, s.t0, s.t1 - 1e-4); X.TX = []; Tn.frame(t); R.setPal(R.DAY); film.shots[s.id](u, q(u), s); }); reset(); film.over?.(t, s); reset(); X.sign?.(t); reset(); if (!film.noCap?.(t) && !location.search.includes('poster')) captions(t, film.cap?.(t, s)); reset(); film.top?.(t, s); };
-  window.render = draw; window.DUR = +X.DUR.toFixed(3); window.SH = X.SH; window.TEXTS = t => { draw(t); return X.TX.map(x => ({ ...x })); };
+  window.render = draw; window.DUR = +X.DUR.toFixed(3); window.SH = X.SH; window.TEXTS = t => { draw(t); return X.TX.map(x => ({ ...x })); }; window.CAPS = t => { X.CAP = []; draw(t); return X.CAP; };
   window.EV = X.signEv ? [...film.events(), ...X.signEv()].sort((a, b) => a.t - b.t) : film.events(); draw(parseFloat(new URLSearchParams(location.search).get('t') ?? '1')); window.READY = true;
 }
 export function baseEvents() { const ev = []; for (const [id, t] of Object.entries(X.VO)) ev.push({ type: 'vo', t: +t.toFixed(3), id, who: X.LINE[id].who }); for (const x of SUBS) ev.push({ type: 'sub', t: +x.t0.toFixed(3), t1: +x.t1.toFixed(3), text: x.text }); for (const x of Object.values(X.SH)) ev.push({ type: 'shot', t: +x.t0.toFixed(3), id: x.id, world: x.world, d: +x.d.toFixed(3) }); return ev; }

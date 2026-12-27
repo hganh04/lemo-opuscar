@@ -291,6 +291,6 @@ const events = () => {
   add('splashBig', s('sugar') + .1); add('seaS', s('sugar'), { d: e('quiet') - s('sugar') }); add('spit', s('sugar') + .55); for (let i = 0; i < 4; i++) add('slapH', s('half') + .15 + i * .286, { v: .45 }); add('slapH', vEnd('h2') + .36, { v: .8 }); add('sparkle', vEnd('h2') + .36, { v: .6 }); add('slurp', s('prof') + .05, { d: .5 }); add('squeak', s('prof') + .4, { v: .5 }); add('waterS', s('lease') + .1); add('paper', inV('j1', .42)); add('glint', s('quiet') + .15); add('zipS', s('end') + .02); add('slurp', s('end') + .35, { d: .3 }); add('pop', vo('j3') + .1); add('stampS', vEnd('j3') + .1, { v: .7 }); add('stinger', CAT, { v: .3 }); add('shh', CAT + .62);
   return ev.sort((a, b) => a.t - b.t);
 };
-const LOWCAP = { fixed: 1650, price: 1640, blank: 1650, lever: 1640, prof: 1650, end: 1650, quiet: 1640, sugar: 1600, half: 1600 };
+const LOWCAP = { because: 1580, four: 1575, dont: 1575, argue: 1675, fixed: 1650, price: 1640, blank: 1650, lever: 1640, prof: 1650, end: 1650, quiet: 1640, sugar: 1600, half: 1600 };
 vitKy({ tag: 'TRỄ LÀ\nPHẠT', x: 880, y: 1588, s: 1.45, a: -.5, pose: { look: [-.6, -.5] } });   // the duck: its tag is this film's
 K.roll({ cap: (t, s) => ({ y: LOWCAP[s.id] ?? 1500 }), shots: D, events, blur: () => [[vo('c2') - .12, vo('c2') + .16, 12], [T0('pay') + 1.5, T1('pay'), 5, 1 / 40], [T0('thousand') + .4, T1('thousand') - .9, 4, 1 / 90], [T0('mask'), T0('mask') + .12, 4]] });
