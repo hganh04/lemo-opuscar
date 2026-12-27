@@ -179,5 +179,17 @@
   "cb": 60312841,
   "s": 168.9,
   "ten": "linh-tap13-silent-partner"
+ },
+ "14": {
+  "v": "e13a724c15d9e3c2c296e9d15a5842b4",
+  "p": [
+   "b204eec3c7f252b536766d3452d4f11f",
+   "3a01b1459e0dd4d0ba651be9262efeef",
+   "d547058833a5eabec6034f5499ca1d12"
+  ],
+  "mb": 83,
+  "cb": 82807100,
+  "s": 227.6,
+  "ten": "linh-tap14-cooling-off-period"
  }
 }
