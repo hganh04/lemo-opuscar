@@ -30,12 +30,13 @@ export function eye(cx, cy, rx, ry, { lid = 0, look = [0, 0], pupil = 5, skin = 
   });
 }
 // o open 0..1 (screams go above 1), w width, sm smile/frown. Both corners are always level with each other; skew only leans the whole mouth.
-export function mouth(cx, cy, mw, { o = 0, w = 1, sm = 0, skew = 0, lw = 5.5, teeth = true, gap = 0 } = {}) {
+export function mouth(cx, cy, mw, { o = 0, w = 1, sm = 0, skew = 0, lw = 5.5, teeth = true, gap = 0, gold = null } = {}) {
   const hw = mw * w / 2, k = mw * .2; push(); translate(cx, cy); if (skew) rotate(-skew * .16);
   if (o < .1) { stroke(quad([-hw, -sm * k * .6], [0, sm * k * 1.1], [hw, -sm * k * .6], 14), lw); pop(); return; }
   const h = mw * (.16 + .55 * o), c = -sm * k * .55, up = -h * .16 + Math.max(0, -sm) * k * -.5;   // a soft bean: flat-ish upper lip, round lower lip
   shape(spline([[-hw, c], [-hw * .55, up - h * .05], [0, up + Math.max(0, sm) * k * .25], [hw * .55, up - h * .05], [hw, c], [hw * .82, h * .46], [hw * .38, h * .84], [0, h * .92], [-hw * .38, h * .84], [-hw * .82, h * .46]], true, 7), {
-    fill: C.mouthIn, lw, shade: () => { flat(ell(0, h * .86, hw * .62, h * .34, 20), C.tongue); if (teeth && o > .34) { if (!gap) flat(rect(-hw * 1.3, -h, hw * 2.6, h * 1.14), C.white); else { const l = hw * .04, r = l + hw * gap; flat(rect(-hw * 1.3, -h, hw * 1.3 + l, h * 1.14), C.white, { boil: 0 }); flat(rect(r, -h, hw * 1.3 - r, h * 1.14), C.white, { boil: 0 }); } } },
+    fill: C.mouthIn, lw, shade: () => { flat(ell(0, h * .86, hw * .62, h * .34, 20), C.tongue); if (teeth && o > .34) { if (!gap) flat(rect(-hw * 1.3, -h, hw * 2.6, h * 1.14), C.white); else { const l = hw * .04, r = l + hw * gap; flat(rect(-hw * 1.3, -h, hw * 1.3 + l, h * 1.14), C.white, { boil: 0 }); flat(rect(r, -h, hw * 1.3 - r, h * 1.14), C.white, { boil: 0 }); }
+      if (gold != null) { const x = hw * gold, w_ = hw * .3; flat(rect(x, -h, w_, h * 1.14), '#ffc93f', { boil: 0 }); for (const e of [x, x + w_]) st([[e, -h], [e, h * .14]], '#c9923a', 3); } } },   // one tooth of the row is gold
   });
   pop();
 }
@@ -100,10 +101,10 @@ export function fingerAt(from, tx, ty, r, col, { lw = 11, flip, nail, w0 = 1.75,
 export function prone(P, x, y, s = 1, { shirt = shirtOf(P).shirt, shirtS = shirtOf(P).shirtS, sleeve = shirtOf(P).sleeve, cuff = shirtOf(P).cuff, collar = shirtOf(P).collar, a = 0 } = {}) {
   const [skin, skinS] = P.skinCol ?? SKIN[P.who], amp0 = S.amp; S.amp = amp0 * .5; push(); translate(x, y); scale(s);
   shape(sp([[-96, 214], [-104, 150], [-70, 92], [0, 74], [70, 92], [104, 150], [96, 214], [0, 226]]), { fill: shirt, shade: () => flat(sp([[-130, 230], [-120, 70], [-52, 80], [-58, 230]]), shirtS) });
-  shape(sp([[-46, 96], [0, 128], [46, 96], [40, 82], [0, 100], [-40, 82]]), { fill: collar, lw: 5 });
+  { const U = shirtOf(P); fillOnly(ell(0, 226, 176, 20, 30), 'rgba(10,6,30,.45)', { boil: 0 }); shape(sp([[-96, 214], [-104, 150], [-70, 92], [0, 74], [70, 92], [104, 150], [96, 214], [0, 226]]), { fill: shirt, shade: () => { flat(sp([[-130, 230], [-120, 70], [-52, 80], [-58, 230]]), shirtS); st(sp([[-90, 196], [0, 210], [90, 196]], false), shirtS, 6); } }); for (const k of [-1, 1]) shape([[k * 6, 118], [k * 60, 92], [k * 74, 124], [k * 26, 152]], { fill: collar, lw: 5, shade: () => U.stripe && flat([[k * 20, 146], [k * 72, 116], [k * 74, 126], [k * 26, 154]], U.stripe) }); shape(rr(-9, 124, 18, 74, 4), { fill: U.stripe ? shirt : C.blue, lw: 4.5 }); dot(0, 146, 3.6, U.stripe || '#fff'); dot(0, 172, 3.6, U.stripe || '#fff'); }
   for (const k of [-1, 1]) {
     const sh = [k * 82, 122], E = [k * 132, 214], H = [k * 40, 112], ang = Math.atan2(H[1] - E[1], H[0] - E[0]) + k * .12, r = 25, W0 = [H[0] - Math.cos(ang) * r * .82, H[1] - Math.sin(ang) * r * .82], up = noodle(sh, E, k * -6, 52, 40), fore = noodle(E, W0, 0, 34, 23);
-    shape(up, { fill: sleeve, shade: () => { const m = [lerp(sh[0], E[0], .74), lerp(sh[1], E[1], .74)], d = [E[0] - sh[0], E[1] - sh[1]], l = Math.hypot(...d), u = [d[0] / l, d[1] / l]; flat([[m[0] - u[1] * 50, m[1] + u[0] * 50], [m[0] + u[1] * 50, m[1] - u[0] * 50], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11]], cuff); flat([[m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 90, m[1] - u[0] * 50 + u[1] * 90], [m[0] - u[1] * 50 + u[0] * 90, m[1] + u[0] * 50 + u[1] * 90]], skin); } });
+    shape(up, { fill: sleeve, shade: () => { const m = [lerp(sh[0], E[0], .74), lerp(sh[1], E[1], .74)], d = [E[0] - sh[0], E[1] - sh[1]], l = Math.hypot(...d), u = [d[0] / l, d[1] / l]; flat([[m[0] - u[1] * 50, m[1] + u[0] * 50], [m[0] + u[1] * 50, m[1] - u[0] * 50], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11]], shirtOf(P).stripe || cuff); flat([[m[0] - u[1] * 50 + u[0] * 11, m[1] + u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 11, m[1] - u[0] * 50 + u[1] * 11], [m[0] + u[1] * 50 + u[0] * 90, m[1] - u[0] * 50 + u[1] * 90], [m[0] - u[1] * 50 + u[0] * 90, m[1] + u[0] * 50 + u[1] * 90]], skin); } });
     hand(H[0], H[1], ang, r, skin, 'relax', 5.5, k, { ink: () => shape(fore, { fill: skin, lw: S.lw * 1.75, boil: .4 }), paint: () => fillOnly(fore, skin, { boil: .4 }) });
   }
   push(); rotate(a + (P.headTilt || 0)); scale(DIM[P.who]?.head ?? 1); HEAD[P.who](P); if (P.hat) P.hat(P); if (P.sweat != null) { const u = P.sweat % 1; sweat(-104, -40 + u * 46, 1.1); } pop(); pop(); S.amp = amp0;
@@ -148,7 +149,7 @@ export function eyesOf(P, fx, y, gap, rx, ry, skin, o = {}) {
     eye(fx + s * gap + dx, y, rx * (P.eyeS ?? 1) * far, ry * (P.eyeS ?? 1) * (.5 + .5 * far) , { lid: P.blink ? 1 : P.lid ?? 0, low: P.low ?? 0, look: [lk[0] + jit, lk[1]], pupil: P.pupil ?? 5.5, skin, happy: P.happy, closed: P.closed, ...o }); }
 }
 const purse = (x, y, col = C.mouthIn) => { shape(ell(x, y + 3, 10, 9, 16), { fill: col, lw: 5 }); for (const s of [-1, 1]) stroke(quad([x + s * 15, y - 4], [x + s * 19, y + 3], [x + s * 15, y + 10], 6), 3.5); };
-export const mouthOf = (P, x, y, w, o = {}) => { const m = P.mouth || {}; if (P.sipping) return purse(x, y); mouth(x, y, w * (P.mouthS ?? 1), { o: m.o || 0, w: m.w ?? 1, sm: m.sm ?? .5, skew: m.skew || 0, ...o }); };
+export const mouthOf = (P, x, y, w, o = {}) => { const m = P.mouth || {}; if (P.sipping) return purse(x, y); mouth(x, y, w * (P.mouthS ?? 1), { o: m.o || 0, w: m.w ?? 1, sm: m.sm ?? .5, skew: m.skew || 0, gold: P.gold ?? null, ...o }); };
 
 function headLinh(P) {
   const fx = T(P), f0 = F0(P), hs = P.hairSwing ?? 0;
@@ -388,12 +389,15 @@ export function person(P) {
   if (drop) translate(0, drop);
   if (P.cape && !P.only) P.cape(P, D);
   if (!P.sit && !P.kneel && !P.noLegs && !P.only) for (const sx of order) {
-    const lg = (sx < 0 ? P.legL : P.legR) || [0, 0], G = sx < 0 ? P.gL : P.gR, own = sx < 0 ? P.legL : P.legR, dd = G && !own ? G.d : lg, A = [sx * hx, hipY + 14], B0 = [sx * D.hip * .56 * lerp(1, .3, v.k) + dd[0], -20 + dd[1]], { K, B } = solveLeg(A, B0, LL * 1.03, v.d, v.k, sx); if (globalThis.RIG) RIG.push([who + (P.seed ?? ''), sx < 0 ? 'legL' : 'legR', K[0] - A[0], K[1] - A[1], B[0] - A[0], B[1] - A[1], v.b, !!P.back]);
+    const lg = (sx < 0 ? P.legL : P.legR) || [0, 0], G = sx < 0 ? P.gL : P.gR, own = sx < 0 ? P.legL : P.legR, dd = G && !own ? G.d : lg, A = [sx * hx, hipY + 14], B0 = [sx * D.hip * .56 * lerp(1, .3, v.k) + dd[0], -20 + dd[1]], { K, B } = solveLeg(A, B0, LL * (G || own ? 1.03 : 1.006), v.d, v.k, sx); if (globalThis.RIG) RIG.push([who + (P.seed ?? ''), sx < 0 ? 'legL' : 'legR', K[0] - A[0], K[1] - A[1], B[0] - A[0], B[1] - A[1], v.b, !!P.back]);
     limb(A, K, B, w0, (w0 + w2) / 2, w2, sx === order[0] ? pantS : pant); const air = own ? clamp(-own[1] / 60) : 0; foot(B[0], B[1], v.k > .25 ? v.d : sx, v.k > .25 ? lerp(.35, 1, v.k) : .35, G && !own ? G.a : air * .45 * (v.k > .25 ? 1 : .4), P, isT);
   }
   push(); translate(0, hipY); rotate(P.lean ?? 0); translate(0, -hipY);
-  const shx = sx => lerp(sx * D.sh * 1.02, sx === order[1] ? -4 * v.d : 13 * v.d, v.k), shB = [shx(-1), shY + 34], shF = [shx(1), shY + 34], rest = D.a1 + D.a2 - 12, slv = P.sleeveLong;
-  const armB = { h: [-12, rest], ...(P.armL || { pose: 'relax' }) }, armF = { h: [12, rest], ...(P.armR || { pose: 'relax' }) };
+  // shoulders (rig 4): two points on a chest that turns. The nearer one is on the side we look at, the other goes behind the far edge; they never pass each other.
+  // Only when the body is in profile (k > .8) both lie in the middle, and the arm on the side of the face is taken for the near one, as every scene has it
+  const th = v.k * Math.PI / 2, near = P.back ? v.d : -v.d, kp = ss(clamp((v.k - .8) / .15)), shw = D.sh * (isT ? 1.08 : 1.12), shx = sx => lerp(sx * shw * Math.cos(th) + v.d * (sx === near ? -3 : 8) * Math.sin(th), sx === order[1] ? -4 * v.d : 13 * v.d, kp), shB = [shx(-1), shY + 34], shF = [shx(1), shY + 34],
+    shOld = sx => [lerp(sx * D.sh * 1.02, sx === order[1] ? -4 * v.d : 13 * v.d, v.k), shY + 34], profile_ = v.k > .87, aorder = profile_ ? order : [-near, near],   /* shOld: where hands are measured from, so that a hand that touches something still touches it */ rest = D.a1 + D.a2 - 12, slv = P.sleeveLong;
+  const sh_ = a => a?.lips ? { pose: 'point', ang: -Math.PI / 2, front: true, h: [0, -50], ...a } : a, armB = { h: [-12, rest], ...(sh_(P.armL) || { pose: 'relax' }) }, armF = { h: [12, rest], ...(sh_(P.armR) || { pose: 'relax' }) };
   // the mouth, seen from the body: the cup is placed from here so that the straw always ends between the lips
   const headAt = [5 + (P.headX || 0), shY - D.neck * D.head + (P.headDy || 0)], hr = P.headTilt ?? 0, hsc = D.head * (P.headS ?? 1), mo = (MOUTH[who] ?? MOUTH.extra)(P), mouthAt = [headAt[0] + (mo[0] * Math.cos(hr) - mo[1] * Math.sin(hr)) * hsc, headAt[1] + (mo[0] * Math.sin(hr) + mo[1] * Math.cos(hr)) * hsc];
   // short sleeve: orange with a green cuff for the students, cream for thầy. It is sewn to the shirt: over the shirt only a thin seam closes it, the heavy line is kept for the outside of the arm
@@ -411,9 +415,12 @@ export function person(P) {
       st(cap.slice(d0, d1 + 1), U.seam, S.lw * .55, { boil: .4 }); if (d0 > i0) stroke(cap.slice(i0, d0 + 1), S.lw * .8, { boil: .4 }); if (i1 > d1) stroke(cap.slice(d1, i1 + 1), S.lw * .8, { boil: .4 }); return; }
     stroke(cap.slice(i0, i1 + 1), S.lw * .5, { boil: .4 });
   };
-  const place = (sh, a, side) => { const L = isT ? 1.25 : 1; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;
+  const place = (shN, a, side) => { const L = isT ? 1.25 : 1, so = shOld(side), sh = a.cup ? mix2(so, shN, .5) : a.exact || a.front ? so : shN; let hp = [sh[0] + a.h[0] * L, sh[1] + a.h[1] * L], cup = null;   // a gesture is measured from its own shoulder; what touches something (exact, front, a cup) stays where it always was
+    // Thầy's arms are long: at rest they hang straight down. Half bent they stood out like the handles of a jug
+    if (isT && !a.cup && !a.exact && !a.hold && !a.behind) { const hg = ss(clamp((a.h[1] - 100) / 34)) * ss(clamp((36 - Math.abs(a.h[0])) / 12)); hp[1] = lerp(hp[1], sh[1] + D.a1 + D.a2 + 6, hg); hp[0] = lerp(hp[0], sh[0] + side * 6, hg); }
     // a hand thrown up goes past the head on the outside, never into the hair behind it (front: true or exact: 1 keep it where it was said)
     if (!a.front && !a.exact && !a.back && !P.back && !P.only) { const u = ss(clamp((-a.h[1] * L - 96) / 34)) * (1 - v.k * .7), min = (isT ? 104 : 118) * D.head + 22 - D.sh; if (u > 0 && side * a.h[0] * L < min) hp[0] = sh[0] + side * lerp(side * a.h[0] * L, min, u); }
+    if (a.lips) { const r = isT ? 28 : 25; hp = [mouthAt[0] - (a.lips === true ? 0 : a.lips) + side * r * .82, mouthAt[1] + r * 1.55]; }   // sh! the finger stands on the lips
     if (a.cup) {   // k 0: held in front of the chest … 1: at the lips
       const c = a.cup, k = c.k ?? 0, s = c.s ?? .92, ca = lerp(.07, .02, k) * side, off = strawTip(0, 0, s, ca, side), low = [sh[0] + side * 42 + (c.dx || 0), sh[1] + (isT ? 84 : 70) + (c.dy || 0)], sip = [mouthAt[0] - off[0], mouthAt[1] - off[1]], at = [lerp(low[0], sip[0], k), lerp(low[1], sip[1], k)]; cup = { at, s, ca, c, k }; hp = [at[0] + side * 13, at[1] + 20]; }
     return { hp, cup }; };
@@ -449,8 +456,8 @@ export function person(P) {
   const both = sx => { if ((sx < 0 ? armB : armF).hide) return; const ov = !P.back && !P.only && front(sx); sx < 0 ? arm(shB, armB, -1, ov) : arm(shF, armF, 1, ov); };
   if (P.only === 'arms' || P.only === 'hands') { both(-1); both(1); pop(); pop(); S.amp = amp0; return; }
   // an arm goes behind the body only if it is the far one and its hand is not in front of the chest (or if it says so)
-  const front = sx => { const a = sx < 0 ? armB : armF; if (a.back) return false; if (sx === order[1] || v.k < .02) return true; if (v.k > .6 && !a.front && !a.cup) return false; if (a.front || a.cup) return true; const { hp } = place(sx < 0 ? shB : shF, a, sx); return Math.abs(hp[0]) < D.sh * .9 && hp[1] < hipY - 10 || a.h[1] < 20 && a.h[0] * sx < 40; };
-  if (P.noArms) { /* drawn later, over the desk */ } else if (P.back) { both(-1); both(1); } else for (const sx of order) if (!front(sx)) both(sx);
+  const front = sx => { const a = sx < 0 ? armB : armF; if (a.back) return false; if (sx === aorder[1] || v.k < .1) return true; if (profile_ && !a.front && !a.cup) return false; if (a.front || a.cup || !profile_ && (a.hold || a.behind)) return true; const { hp } = place(sx < 0 ? shB : shF, a, sx); return Math.abs(hp[0]) < D.sh * .9 && hp[1] < hipY - 10 || a.h[1] < 20 && a.h[0] * sx < 40; };
+  if (P.noArms) { /* drawn later, over the desk */ } else if (P.back) { both(-1); both(1); } else for (const sx of aorder) if (!front(sx)) both(sx);
   // torso
   const sd = P.back ? 1 : v.b < -.5 ? 1 : -1;   // sd: the side in shadow is the one turned away
   if (P.under) P.under(P, D); const shadeT = c => flat(sp([[sd * (w + 20), shY - 20], [sd * w * .54, shY], [sd * w * .58, hipY + 45], [sd * (w + 20), hipY + 50]]), c);
@@ -483,7 +490,7 @@ export function person(P) {
   }
   // arms raised past the chin go up beside the head, not across the face (say front: true for a hand that must cover it)
   const high = sx => { const a = sx < 0 ? armB : armF; return !a.front && !a.cup && a.h[1] * (isT ? 1.25 : 1) < -112; };
-  if (!P.back && !P.noArms) for (const sx of order) if (front(sx) && high(sx)) both(sx);
+  if (!P.back && !P.noArms) for (const sx of aorder) if (front(sx) && high(sx)) both(sx);
   // head
   push(); translate(...headAt); rotate(hr); scale(hsc);
   const sipping = P.strawOnly || [armF, armB].some(a => a.cup && (a.cup.k ?? 0) > .93); HEAD[who](sipping ? { ...P, sipping } : P); if (P.hat) P.hat(P);
@@ -491,7 +498,7 @@ export function person(P) {
   pop();
   if (P.strawOnly) straw(mouthAt[0] + 34, mouthAt[1] + 66, mouthAt[0], mouthAt[1]);
   if (P.mid) P.mid(P, D);
-  if (!P.back && !P.noArms) for (const sx of order) if (front(sx) && !high(sx)) both(sx);
+  if (!P.back && !P.noArms) for (const sx of aorder) if (front(sx) && !high(sx)) both(sx);
   if (P.over) P.over(P, D);
   pop(); pop(); S.amp = amp0;
 }

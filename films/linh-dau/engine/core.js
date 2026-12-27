@@ -86,7 +86,7 @@ export function seriesTitle(t, t0, line, out = 1, y0 = 520) {
 }
 
 // ———————————————— captions: the word being said lights up ————————————————
-export const WHO = { linh: ['LINH', '#f47a20'], khoa: ['KHOA', '#0e9f4f'], minh: ['MINH', '#8a5a2a'], thay: ['THẦY', '#7d3757'], app: ['APP', '#3b6fd6'], narrator: ['NGƯỜI DẪN', '#2b3f9b'], vy: ['LUẬT SƯ VY', '#b5162f'], ship: ['ANH SHIPPER', '#e0432f'], sau: ['CÔ SÁU', '#8e5bb8'], yen: ['YÊN', '#5a7fd0'], young: ['THẦY, NĂM 20 TUỔI', '#7d3757'], chu: ['CHÚ TIỆM XE', '#41628a'], ghe: ['CHÚ CHÈO GHE', '#5a4a3a'] };
+export const WHO = { linh: ['LINH', '#f47a20'], khoa: ['KHOA', '#0e9f4f'], minh: ['MINH', '#8a5a2a'], thay: ['THẦY', '#7d3757'], app: ['APP', '#3b6fd6'], narrator: ['NGƯỜI DẪN', '#2b3f9b'], vy: ['LUẬT SƯ VY', '#b5162f'], ship: ['ANH SHIPPER', '#e0432f'], sau: ['CÔ BA', '#8e5bb8'], yen: ['YÊN', '#5a7fd0'], young: ['THẦY, NĂM 20 TUỔI', '#7d3757'], chu: ['CHÚ TIỆM XE', '#41628a'], ghe: ['CHÚ CHÈO GHE', '#5a4a3a'] };
 let SUBS = []; export const subs = () => SUBS;
 export function layCaptions(cut = {}) {   // cut: {line: time} clears a caption before a silent beat
   const order = Object.entries(X.VO).sort((a, b) => a[1] - b[1]); SUBS = [];

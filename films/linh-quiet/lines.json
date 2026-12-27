@@ -65,8 +65,8 @@
  {
   "id": "d2",
   "who": "linh",
-  "say": "Im lặng như vậy, đủ rồi nha!",
-  "cap": "Im lặng vậy đủ rồi nha!",
+  "say": "Nãy giờ im lặng, đủ rồi nha!",
+  "cap": "Nãy giờ im lặng đủ rồi nha!",
   "style": "(fierce, triumphant)"
  },
  {
@@ -130,19 +130,25 @@
  },
  {
   "id": "q1",
-  "who": "thay",
-  "parts": [
-   "vi:Vậy thi nốt câu cuối nha.",
-   "en3:Quiet enjoyment",
-   "vi:nghĩa là gì hả Yên?"
-  ],
-  "cap": "Vậy thi nốt câu cuối nha. | Quiet enjoyment nghĩa là gì hả Yên?"
+  "who": "sau",
+  "say": "Hợp đồng ghi rõ mà! Quai ợt gì đó, là cấm ồn!",
+  "cap": "Hợp đồng ghi rõ mà! | Quiet gì đó… là cấm ồn!"
+ },
+ {
+  "id": "q5",
+  "who": "yen",
+  "say": "Cô hiểu sai rồi, cô ơi.",
+  "cap": "Cô hiểu sai rồi cô ơi."
  },
  {
   "id": "q2",
   "who": "narrator",
-  "say": "Trả lời giúp Yên đi! Bạn có năm giây.",
-  "cap": "Trả lời giúp Yên đi! Bạn có 5 giây."
+  "parts": [
+   "vi:Khoan! Vậy, cụm từ",
+   "en3:Quiet enjoyment",
+   "vi:nghĩa là gì? Bạn có năm giây."
+  ],
+  "cap": "Khoan! Vậy cụm từ | Quiet enjoyment nghĩa là gì? | Bạn có 5 giây."
  },
  {
   "id": "q3",
@@ -160,9 +166,14 @@
  {
   "id": "g1",
   "who": "thay",
-  "say": "Đậu rồi đó Yên! Cậu tốt nghiệp rồi đó.",
-  "cap": "Đậu rồi đó Yên! | Cậu tốt nghiệp rồi đó.",
-  "style": "(soft, moved, smiling)"
+  "say": "Yên nè. Ba chục năm qua, cậu chờ ai vậy?",
+  "cap": "Yên nè. | Ba chục năm qua, cậu chờ ai vậy?"
+ },
+ {
+  "id": "g5",
+  "who": "yen",
+  "say": "Chờ một người tới trễ. Mà... tới rồi.",
+  "cap": "Chờ một người tới trễ. | Mà… tới rồi."
  },
  {
   "id": "g2",

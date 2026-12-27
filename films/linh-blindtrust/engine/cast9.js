@@ -1,4 +1,4 @@
-// cast9.js — cô Sáu and Yên (episode 9), moved out of chars.js so that they live with the newest rig
+// cast9.js — cô Ba (`sau` in the code: she was called cô Sáu until 27 December 2026) and Yên (episode 9), moved out of chars.js so that they live with the newest rig
 import { clamp, lerp, hash, ss, TAU } from '/core/lib.js';
 import { INK, S, push, pop, translate, rotate, scale, shape, fillOnly, stroke, ell, arc, rr, rect, noodle, quad, dot, st, flat, sp, group } from './toon.js';
 import { C, HEAD, SKIN, DIM, MOUTH, viewOf, chestX, brows, eyesOf, mouthOf, sweat } from './chars.js';
@@ -25,7 +25,7 @@ function headSau(P) {   // the landlady: four rollers, a mole, a gold tooth, a s
   shape(sp([[-86 + f0 * .2, -40], [-94 + f0 * .3, 26], [-66 + f0 * .5, 84], [4 + f0 * .8, 106], [72 + f0 * .5, 82], [96 + f0 * .3, 24], [88 + f0 * .2, -40], [4, -106]]), { fill: sk, shade: () => { flat(sp([[-112, -60], [-70 + f0, -40], [-80 + f0, 40], [-40 + f0, 112], [-120, 112]]), skS); flat(ell(fx - 52, 44, 24, 14, 16), '#ef8a86'); flat(ell(fx + 60, 44, 23, 14, 16), '#ef8a86'); } });
   eyesOf({ ...P, lid: P.lid ?? .3 }, fx + 3, 0, 33, 28, 28, sk, { lidCol: '#7fa8d8' }); st(arc(fx - 30, 30, 18, 8, .3, 2.7, 8), skS, 5); st(arc(fx + 36, 30, 18, 8, .3, 2.7, 8), skS, 5);
   shape(sp([[fx - 8, 26], [fx + 6, 20], [fx + 24, 32], [fx + 16, 46], [fx - 6, 44]]), { fill: sk, lw: 5.5 }); dot(fx + 46, 58, 6, '#4a2a22');
-  const m = P.mouth || {}, o = m.o || 0, sm = m.sm ?? .6; if (o < .08) { st(quad([fx - 32, 70 - sm * 16], [fx + 4, 70 + sm * 24], [fx + 42, 70 - sm * 16], 12), INK, 17); st(quad([fx - 32, 70 - sm * 16], [fx + 4, 70 + sm * 24], [fx + 42, 70 - sm * 16], 12), '#e0243a', 9); } else { mouthOf({ ...P, mouth: { ...m, sm: sm * .7 } }, fx + 4, 68, 60); flat(rect(fx + 10, 68 - sm * 4, 10, 10 + 3 * o), '#ffc93f'); }
+  const m = P.mouth || {}, o = m.o || 0, sm = m.sm ?? .6; if (o < .08) { st(quad([fx - 32, 70 - sm * 16], [fx + 4, 70 + sm * 24], [fx + 42, 70 - sm * 16], 12), INK, 17); st(quad([fx - 32, 70 - sm * 16], [fx + 4, 70 + sm * 24], [fx + 42, 70 - sm * 16], 12), '#e0243a', 9); } else mouthOf({ ...P, gold: .22, mouth: { ...m, sm: sm * .7 } }, fx + 4, 68, 60);
   shape(sp([[-96, 6], [-108, -56], [-64, -114], [6, -124], [74, -112], [110, -56], [98, 6], [88, -38], [44, -74], [0, -66], [-48, -76], [-86, -38]]), { fill: hc }); curlers.forEach(roll); brows(P, fx + 3, -42, 14, 34, '#5a2a30', 6);
 }
 export function wig(P, open = 0) {   // black hair to the waist with nobody in it
