@@ -6,8 +6,8 @@ const linh = { who: 'linh', ...base }, khoa = { who: 'khoa', ...base }, minh = {
 if (v === 'mat') { go(3.35); person({ ...linh, x: 776 / 3.35, y: 2004 / 3.35, s: 1.13, turn: .12, body: .1, look: [1, -.12], brow: .55, armR: SIP({ level: .62 }), armL: { h: [-12, 140], pose: 'relax' } }); }
 if (v === 'nhom') { go(1.3); const p = (P, x, y, s) => person({ ...P, x: x / 1.3, y: y / 1.3, s: s / 1.3 }), rest = { armL: { h: [-12, 140], pose: 'relax' }, armR: { h: [12, 140], pose: 'relax' } };
   Tn.group(228 / 1.3, 838 / 1.3, 0, .8 / 1.3, .8 / 1.3, () => Tn.weight(.62, () => ly(.24, { pearls: 7, level: .8, back: () => Tn.shape([[-20, -470], [34, -470], [34, -190], [-20, -190]], { fill: '#e2452f', lw: 18, shade: () => Tn.flat([[12, -480], [60, -480], [60, -100], [12, -100]], '#b92f1e') }) })));
-  p({ who: 'vy', t, ...VY, turn: -.5, body: -.35, lid: .36, look: [-.8, .05], mouth: { sm: .45 }, armL: { h: [40, 92], pose: 'fist' }, armR: { h: [-36, 78], pose: 'fist' } }, 2436, 1196, 1.14);
-  p({ who: 'thay', t, turn: -.3, body: -.2, lid: .46, look: [-.8, .1], armL: SIP({ level: .5 }), armR: { h: [12, 140], pose: 'relax' } }, 2216, 1236, .99);
+  p({ who: 'vy', t, ...VY, turn: -.5, body: -.35, lid: .36, look: [-.8, .05], mouth: { sm: .45 }, armL: { h: [40, 92], pose: 'fist' }, armR: { h: [-36, 78], pose: 'fist' } }, 2444, 1196, 1.12);
+  p({ who: 'thay', t, turn: -.3, body: -.2, lid: .46, look: [-.8, .1], armL: SIP({ level: .5 }), armR: { h: [12, 140], pose: 'relax' } }, 2232, 1236, .98);
   p({ ...khoa, turn: .45, body: .3, lid: .3, look: [.85, .05], brow: -.1, mouth: { sm: -.35, w: .8 }, ...rest }, 1352, 1168, 1.12);
   p({ ...minh, turn: -.4, body: -.25, brow: 1, look: [-.7, .05], mouth: { o: 1, sm: -.3 }, armL: { h: [-30, 52], pose: 'open' }, armR: { h: [10, 58], pose: "open" } }, 1880, 1152, 1.12);
   p({ ...linh, turn: .1, body: .05, happy: true, brow: .4, mouth: { o: .62, sm: .9 }, armR: { h: [52, -84], pose: 'point', ang: -1.5 }, armL: { h: [-44, 84], pose: 'fist' } }, 1616, 1164, 1.22); }
