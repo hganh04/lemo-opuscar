@@ -98,3 +98,11 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 ## 27 và 28/12/2026: tập 8, Khoa kể lại
 
 Nhánh `claude/serene-gauss-9wv381` (gộp `claude/eloquent-galileo-swhcev`, khung nhân vật 4). Theo lời người dùng, Khoa diễn hai ảnh phản ứng quen thuộc (soi 14.000.605 tương lai, rồi giơ một ngón tay), tóc để bình thường, và đoạn này phải hợp logic. Trong kịch bản mới nó trả lời câu "sao phải làm Linh trễ?": bốn cảnh `ask`, `scan`, `one`, `real` sau `deal`, bốn câu mới m1 đến m4. Bảng TRỄ 1 PHÚT = CÒN SỐNG chuyển vào cảnh `one`; cảnh `saves` và câu f5 "Tao thử một nghìn lần…" được thay, câu f2 về lại trên nền một nghìn buổi sáng (`thousand`) để phim không quá 3 phút (YouTube Shorts). Hình vẽ ở `films/linh-liquidated/meme.js`.
+
+## 28/12/2026: tập 1, mở đầu mới và meme
+
+Nhánh `claude/charming-cannon-y0locj` (nối tiếp `claude/serene-gauss-9wv381`). Người dùng muốn tập 1 mở đầu thật ấn tượng vì là phim đầu của cả chuỗi, và thêm meme hài cả trong hình lẫn trong lời.
+- Mở đầu mới (`t1/open.js`): mặt anh khách trong lưỡi rìu, rìu chém xuống thì phim đứng hình, Linh tự giới thiệu, 11 cảnh của tập 2 đến 12 cắt theo nhịp trống, tên phim. Thay hai cảnh `block`, `hood`.
+- Meme (`t1/meme.js`): EXE + CUTE (`math`), "Đọc STK đây" (`call`), máy quay giật ba nấc vào mặt vịt (`ask`), vịt đeo kính đen khiêng "sự nghiệp của Linh" (`coffin`), "Mọi thứ vẫn ổn" (`fine`). Mọi hình đều tự vẽ, nhạc tự viết, không dùng clip hay nhạc gốc. Bảng lý do từng meme: `linh-dau/TREATMENT.md`.
+- Khung hình của các tập khác trong đoạn giới thiệu nằm ở `t1/clips/`; tập nào vẽ lại cảnh đó thì chạy lại `t1/clips.sh`. Tham số mới `?nocap=1` tắt phụ đề khi xuất ảnh.
+- Phim dài 175,75 giây, vẫn dưới 3 phút của YouTube Shorts.

@@ -8,7 +8,20 @@
  {
   "id": "a2",
   "who": "linh",
-  "say": "Sếp ơi… em không làm được đâu!"
+  "say": "Đúng rồi, là tôi đó.",
+  "cap": "Đúng rồi, là tôi đó."
+ },
+ {
+  "id": "a3",
+  "who": "linh",
+  "say": "Chắc bạn đang thắc mắc, vì sao tôi ra nông nỗi này.",
+  "cap": "Chắc bạn đang thắc mắc, | vì sao tôi ra nông nỗi này."
+ },
+ {
+  "id": "a4",
+  "who": "linh",
+  "say": "Tôi là Linh, sinh viên Luật. Và đây mới chỉ là ngày đầu tôi đi thực tập!",
+  "cap": "Tôi là Linh, sinh viên Luật. | Và đây mới chỉ là | ngày đầu tôi đi thực tập!"
  },
  {
   "id": "b1",
@@ -40,6 +53,12 @@
   "who": "app",
   "say": "Thuê bao quý khách vừa gọi, hiện đang bay.",
   "cap": "Thuê bao quý khách vừa gọi, | hiện đang bay."
+ },
+ {
+  "id": "b5",
+  "who": "linh",
+  "say": "E xe… cộng cute… là phần mềm dễ thương hả ta?",
+  "cap": "EXE + CUTE… | là phần mềm dễ thương hả ta?"
  },
  {
   "id": "c1",
@@ -84,8 +103,8 @@
  {
   "id": "d2",
   "who": "khach",
-  "say": "Ô kê em! Anh chuyển hai tỷ liền!",
-  "cap": "OK em! Anh chuyển 2 tỷ liền!"
+  "say": "Ô kê em! Đọc ét tê ca đây, anh chuyển hai tỷ liền!",
+  "cap": "OK em! Đọc STK đây, | anh chuyển 2 tỷ liền!"
  },
  {
   "id": "r1",
@@ -124,6 +143,12 @@
   "id": "e4",
   "who": "sep",
   "say": "Lỡ người ta ôm tiền chạy mất thì sao?!"
+ },
+ {
+  "id": "e5",
+  "who": "linh",
+  "say": "Thôi xong! Sự nghiệp của mình!",
+  "cap": "Thôi xong! Sự nghiệp của mình!"
  },
  {
   "id": "q1",
@@ -166,6 +191,12 @@
   "id": "f3",
   "who": "tam",
   "say": "Thì vịt quay nè! Quay đi tụi con!"
+ },
+ {
+  "id": "x1",
+  "who": "linh",
+  "say": "Không sao. Mọi thứ vẫn ổn.",
+  "cap": "Không sao. | Mọi thứ vẫn ổn."
  },
  {
   "id": "g1",

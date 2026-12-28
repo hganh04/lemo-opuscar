@@ -73,6 +73,8 @@ The print must look printed on cloth, not stuck on (the owner's note on the firs
 
 **The subtitle stays below the print** as well: `node films/linh-series/tools/seen.mjs <film>` measures every shot and says by how much to lower it (`cap` in `main.js`). The intern's badge hangs low by both corners, the name badge LINH sits under the print (`badgeAt` in `sets7.js`).
 
+**Memes** (the owner asks for them since 27 December 2026): play the format with our own people, drawing, words and music, never the clip, the picture or the tune of the original; the characters keep their own hair; a line or a cause leads into it and the story comes back afterwards; none on the quiet scene of a film. Used so far: 1 the stopped film, the sums in the air, the jumping lens, the dancing bearers, the drink in a room that goes under (`linh-dau/t1/open.js`, `meme.js`); 8 fourteen million futures. Frames without captions, for a trailer: `?nocap=1`.
+
 **Covers**: `tools/covers.sh` draws all covers with a student's shirt again; `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
 
 ## 2. The cast

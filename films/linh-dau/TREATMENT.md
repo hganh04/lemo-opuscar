@@ -13,7 +13,7 @@ The first three episodes were made with another tool (flat cards, one intern, a 
 
 **Structures considered**: (1) the dictionary with three pages; (2) a trial of a contract; (3) one hour while the boss is in the air. **Chosen: 1 inside the clock of 3.** The first page is absurd (to put to death), the second is reasonable and wrong (to carry out), the third is on the next page and she has already run off. The viewer laughs at page one and makes the mistake of page two together with her.
 
-- Hook: a client with his head on the block: "Nhanh tay giùm anh nha em! Ba giờ anh còn họp." The hangman lifts the hood: Linh.
+- Hook: a client with his head on the block: "Nhanh tay giùm anh nha em! Ba giờ anh còn họp." The hangman lifts the hood: Linh. (The opening was made anew on 28 December 2026, see "The opening and the memes" below.)
 - Turn 1: "Sếp bắt em xử tử khách hàng?!" Turn 2: page two, "thực hiện". The client sends two billion. Turn 3: the boss lands: nobody has signed. "Lỡ người ta ôm tiền chạy mất thì sao?!"
 - Between turns 2 and 3, **who is paid** (added 26 December 2026; a viewer could not tell whose phone it was): the bundle comes down at "TRẠI VỊT ANH TÁM". His arms are full of ducklings: "Ba đang bận tay, con bấm nhận giùm ba!" The duck looks at us, then presses. The phone names the payer and, in small letters, "Mua vịt quay". From here the viewer knows more than the boss, who imagines a thief.
 - Turn 4: nobody runs. The other side is so honest that he has delivered already: ten thousand ducks. Turn 5: "Anh đặt vịt quay mà!" – "Thì vịt quay nè! Quay đi tụi con!" (*quay*: roast, and to turn round). A word nobody wrote down has two meanings.
@@ -21,6 +21,23 @@ The first three episodes were made with another tool (flat cards, one intern, a 
 - Turn 7: she does it again, properly: "Mời hai anh… execute!" and ten thousand ducks put their wings up. Clause one: nobody is executed.
 - Button: the guard's third meaning; a duck signs the next letter with its foot.
 - Second viewing: there are two ducks in the crowd round the scaffold; the phone already says "Mua vịt quay", among living ducks; "(còn nữa ở trang sau)" at the foot of both pages; the guard shows us the empty signature line before anybody asks.
+
+### The opening and the memes (28 December 2026)
+
+The owner: "tập 1 bắt đầu phải ấn tượng vì mở đầu cho chuỗi series", with funny memes in the picture and in the script. Every meme is played by our own people and ducks, with our words, drawing and music: no clip, picture or tune of an original is in the film. Each one has a line or a cause that leads to it, and a way back (the owner's rule since episode 8).
+
+| Shot | Picture | Line | Why it is there |
+|---|---|---|---|
+| `blade` | the first frame is an axe as large as the screen; in the steel, a man who smiles | "Nhanh tay giùm anh nha em! 3 giờ anh còn họp." | a question in the first second |
+| `swing`, `freeze`, `hello` | the axe comes down, a record scratches, everybody stands still but Linh; she lets go and the axe stays in the air. "TÔI NÈ!" | "Đúng rồi, là tôi đó. Chắc bạn đang thắc mắc, vì sao tôi ra nông nỗi này." "Tôi là Linh, sinh viên Luật…" | the joke of the stopped film ("yep, that's me") introduces the heroine of the series and leads into "một tiếng trước" |
+| `season` | eleven shots of episodes 2 to 12 in seven beats, one term each, then the title: HIỂU SAI 1 TỪ LÀ TOANG! | "…và đây mới chỉ là ngày đầu tôi đi thực tập!" | she has a whole season in front of her. Frames: `t1/clips.sh` |
+| `math` | formulas in the air, EXE + CUTE | "E-xe… cộng cute… là phần mềm dễ thương hả ta?" | the boss cannot be reached, so she works it out herself; it fails, so she opens the dictionary, and "cute" makes "xử tử" worse |
+| `call` | ĐỌC STK ĐÂY! | "OK em! Đọc STK đây, anh chuyển 2 tỷ liền!" | how the client says that he trusts her |
+| `ask` | the lens jumps to the duck's face in three steps | | before it presses the button for two billion |
+| `coffin` | ducks in black glasses dance with a coffin: SỰ NGHIỆP CỦA LINH, 13:00 – 14:02 | "Thôi xong! Sự nghiệp của mình!" | what the boss's question means for her; the narrator's "Khoan!" stops the band |
+| `fine` | she drinks her milk tea, ducks up to the ceiling | "Không sao. Mọi thứ vẫn ổn." | between the flood and anh Tám, who shows that nothing is |
+
+No meme touches "Thì em nói… nên anh tin." to "Em xin lỗi." Other sessions hold: episode 4 "dự án ma", episode 5 a frog, episode 8 fourteen million futures.
 
 ## Tập 2 · Without prejudice
 
@@ -50,6 +67,8 @@ The first three episodes were made with another tool (flat cards, one intern, a 
 
 | Tập | Move | Why |
 |---|---|---|
+| 1 | a face in the blade, then the blade leaves and the scaffold stands behind it | the first second |
+| 1 | time stands still and the camera goes on, round an axe that hangs in the air | she has time to explain |
 | 1 | out of the lift, over his shoulder; the doors are the edges of the picture | the answer closes in her face |
 | 1 | a flight with the money across the river, through the dragon's fire | two billion leave in four seconds |
 | 1 | down with the money through a farm gate, then over a duck's shoulder | who is paid, and who presses |
