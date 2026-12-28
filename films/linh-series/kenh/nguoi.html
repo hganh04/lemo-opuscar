@@ -3,12 +3,13 @@ import * as Tn from '../engine/toon.js'; import { person, VY, milktea, straw } f
 const PI = Math.PI, Q = new URLSearchParams(location.search), cv = document.getElementById('c'), v = Q.get('v'); cv.width = innerWidth; cv.height = innerHeight; Tn.init(cv); await document.fonts.load('800 40px "Baloo 2"');
 const t = 1.3, base = { t, ao: 'luat' }, go = (k, amp = 1.1) => { Tn.frame(.1, { amp: amp * k }); Tn.S.lwScale = k; Tn.reset(); Tn.scale(k); };
 const linh = { who: 'linh', ...base }, khoa = { who: 'khoa', ...base }, minh = { who: 'minh', ...base };
-if (v === 'nhom') { go(1.3); 
-  // everybody on a sheet of their own: the films' warm edge of light from the left, a shadow to the right
-  const out = Tn.g, mk = () => { const c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; return c.getContext('2d'); }, lit = fn => { const a = mk(), back = Tn.target(a); fn(); Tn.target(back); const tint = col => { const m = mk(); m.drawImage(a.canvas, 0, 0); m.globalCompositeOperation = 'source-in'; m.fillStyle = col; m.fillRect(0, 0, cv.width, cv.height); return m.canvas; }, rim = tint('#fff4cf'), sh = tint('rgba(20,20,30,.42)');
-    out.setTransform(1, 0, 0, 1, 0, 0); out.globalAlpha = 1; out.save(); out.filter = 'blur(9px)'; out.drawImage(sh, 8, 10); out.restore(); for (const [dx, dy] of [[-5, -1], [-4, -4], [-2, -5], [1, -5], [3, -4]]) out.drawImage(rim, dx, dy); out.drawImage(a.canvas, 0, 0); };
-  const p = (P, x, y, s) => lit(() => { Tn.reset(); Tn.scale(1.3); person({ ...P, x: x / 1.3, y: y / 1.3, s: s / 1.3 }); }), rest = { armL: { h: [-12, 140], pose: 'relax' }, armR: { h: [12, 140], pose: 'relax' } };
-  const toe = { lid: 0, brow: .1, browUp: .6, mouth: { o: .75, sm: 1, w: 1.08 } }, vay = (side, dx = 62, dy = -92) => ({ h: [side * dx, dy], pose: 'open', ang: -PI / 2 + side * .2 });   // everybody laughs and waves; nobody's hand before a face or before the print on a shirt
+const K = +(Q.get('k') || 1.3); go(K);
+// everybody on a sheet of their own: the films' warm edge of light from the left, a shadow to the right
+const out = Tn.g, mk = () => { const c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; return c.getContext('2d'); }, lit = fn => { const a = mk(), back = Tn.target(a); fn(); Tn.target(back); const tint = col => { const m = mk(); m.drawImage(a.canvas, 0, 0); m.globalCompositeOperation = 'source-in'; m.fillStyle = col; m.fillRect(0, 0, cv.width, cv.height); return m.canvas; }, rim = tint('#fff4cf'), sh = tint('rgba(20,20,30,.42)');
+  out.setTransform(1, 0, 0, 1, 0, 0); out.globalAlpha = 1; out.save(); out.filter = 'blur(9px)'; out.drawImage(sh, 8, 10); out.restore(); for (const [dx, dy] of [[-5, -1], [-4, -4], [-2, -5], [1, -5], [3, -4]]) out.drawImage(rim, dx, dy); out.drawImage(a.canvas, 0, 0); };
+const p = (P, x, y, s) => lit(() => { Tn.reset(); Tn.scale(K); person({ ...P, x: x / K, y: y / K, s: s / K }); }), rest = { armL: { h: [-12, 140], pose: 'relax' }, armR: { h: [12, 140], pose: 'relax' } };
+const toe = { lid: 0, brow: .1, browUp: .6, mouth: { o: .75, sm: 1, w: 1.08 } }, vay = (side, dx = 62, dy = -92) => ({ h: [side * dx, dy], pose: 'open', ang: -PI / 2 + side * .2 });   // everybody laughs and waves; nobody's hand before a face or before the print on a shirt
+if (v === 'nhom') {
   lit(() => { Tn.reset(); Tn.scale(1.3); Tn.group(228 / 1.3, 838 / 1.3, 0, .8 / 1.3, .8 / 1.3, () => Tn.weight(.62, () => ly(.24, { pearls: 7, level: .8, back: () => Tn.shape([[-20, -470], [34, -470], [34, -190], [-20, -190]], { fill: '#e2452f', lw: 18, shade: () => Tn.flat([[12, -480], [60, -480], [60, -100], [12, -100]], '#b92f1e') }) }))); });
   // Thầy and Vy share the 500 px between what a phone keeps and the edge: a little smaller, his cup close to his chest
   p({ who: 'vy', t, ...VY, turn: -.3, body: -.25, look: [-.3, .05], ...toe, brow: .35, armL: rest.armL, armR: vay(1, 80, -80) }, 2404, 1054, .86);
@@ -16,5 +17,17 @@ if (v === 'nhom') { go(1.3);
   p({ ...khoa, turn: .15, body: .1, look: [0, .05], ...toe, armL: vay(-1, 66, -88), armR: rest.armR }, 1331, 1108, 1);
   p({ ...minh, turn: -.15, body: -.1, look: [0, .05], ...toe, armL: rest.armL, armR: vay(1, 66, -88) }, 1872, 1096, 1);
   p({ ...linh, turn: .05, body: .05, look: [0, .05], ...toe, armL: vay(-1), armR: { h: [14, 140], pose: 'relax' } }, 1604, 1064, 1.05); }
+// the big cup by itself, k px per unit
+const coc = (x, y, k, a = .24) => lit(() => { Tn.reset(); Tn.group(x, y, 0, k, k, () => Tn.weight(k * 1.0, () => ly(a, { pearls: 7, level: .8, back: () => Tn.shape([[-20, -470], [34, -470], [34, -190], [-20, -190]], { fill: '#e2452f', lw: 18, shade: () => Tn.flat([[12, -480], [60, -480], [60, -100], [12, -100]], '#b92f1e') }) }))); });
+// a group photo: Thầy and Vy stand behind, on the right as on the cover. x, y: Linh's feet; z: size
+const chup = (x, y, z) => { const cot = { h: [-12, 140], pose: 'relax' };
+  p({ who: 'vy', t, ...VY, turn: -.2, body: -.15, look: [-.15, .1], ...toe, brow: .35, armL: cot, armR: vay(1, 72, -84) }, x + 396 * z, y - 118 * z, 1.0 * z);
+  p({ who: 'thay', t, turn: -.1, body: -.05, look: [-.1, .1], ...toe, armL: vay(-1, 52, -84), armR: rest.armR }, x + 150 * z, y - 62 * z, .96 * z);
+  p({ ...khoa, turn: .15, body: .1, look: [0, .05], ...toe, armL: vay(-1, 66, -88), armR: rest.armR }, x - 272 * z, y + 30 * z, z);
+  p({ ...minh, turn: -.15, body: -.1, look: [0, .05], ...toe, armL: rest.armL, armR: vay(1, 66, -88) }, x + 278 * z, y + 24 * z, z);
+  p({ ...linh, turn: .05, body: .05, look: [0, .05], ...toe, armL: vay(-1), armR: { h: [14, 140], pose: 'relax' } }, x, y + 26 * z, 1.05 * z); };
+if (v === 'fb') { coc(88, 470, .66); chup(1500, 1166, 1.17); }
+if (v === 'dung') chup(+Q.get('x'), +Q.get('y'), +Q.get('z'));   // on its own, for the posters
+if (v === 'ly') coc(innerWidth * .475, innerHeight * .625, innerWidth / 880, .24);   // the cup alone: YouTube's watermark
 window.READY = true;
 </script>
