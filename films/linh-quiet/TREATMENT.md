@@ -81,3 +81,14 @@ Yên's theme: five notes hummed, đàn bầu and a soft electric piano, D pentat
 | Ly nào? | – | one drip | none |
 | Yên | crickets | cup, paper | đàn bầu, keys |
 | End | birds | crunch | the theme, danced |
+
+## Second version of the end (27 December 2026)
+
+The owner: "Vì sao thi nốt câu cuối nhỉ, bạn xem ngữ cảnh của 14 tập thì phần này bất hợp lý." Right: since episode 14 we know what stands between these two (thirty years ago he said one sentence he could never take back, and she has been waiting in room 9 for him). He would not hold an exam. The exam, the ten out of ten and the graduation cap are gone.
+
+- `wrong`: cô Ba defends her lease, which she has never understood: "Hợp đồng ghi rõ mà! Quiet gì đó… là cấm ồn!" Yên: "Cô hiểu sai rồi cô ơi." So the quiz has a reason, and Yên's answer (with the landlady breaking in, and the false ghost, both crossed out) is addressed to the person who did it.
+- `wait`: "Yên nè. Ba chục năm qua, cậu chờ ai vậy?" "Chờ một người tới trễ. Mà… tới rồi." She looks at him; he looks round for somebody else. Episodes 13 and 14 answer it.
+- Then the light: "Vậy là… Yên đi luôn hả?" "Đi đâu? Hợp đồng còn tới Tết lận mà!" as before, but now she could go because the one she waited for has come.
+- The landlady is **cô Ba** (was cô Sáu; there is a real person of that name at the faculty). In the code she is still `sau`.
+- "Im lặng như vậy, đủ rồi nha!" had come out as "I am lặng": a sentence must not begin with "Im". Now: "Nãy giờ im lặng đủ rồi nha!"
+- The hook: her finger on her lips (`lips`), the suitcase beside her legs, not in front of them.

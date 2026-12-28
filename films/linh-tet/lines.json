@@ -207,14 +207,20 @@
  {
   "id": "i2",
   "who": "me",
-  "say": "Thầy ơi! Nhà còn dư một cái chén nè!",
-  "cap": "Thầy ơi! | Nhà còn dư một cái chén nè!"
+  "say": "Thầy ơi! Nhà còn dư một cái chén nè! Vào ăn đi thầy!",
+  "cap": "Thầy ơi! | Nhà còn dư một cái chén nè! | Vào ăn đi thầy!"
+ },
+ {
+  "id": "i4",
+  "who": "noi",
+  "say": "Con ơi! Vào ăn đi con!",
+  "cap": "Con ơi! | Vào ăn đi con!"
  },
  {
   "id": "i3",
   "who": "thay",
-  "say": "Dạ... con về liền.",
-  "cap": "Dạ… con về liền."
+  "say": "Dạ... con vô liền!",
+  "cap": "Dạ… con vô liền!"
  },
  {
   "id": "j1",

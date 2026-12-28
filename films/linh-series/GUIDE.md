@@ -33,7 +33,7 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 14 | Cooling-off period | why Yên became a ghost: the bicycle, seven days in two halves of the picture, the flood, the red basin, the letter nobody could deliver | one melody at 124: ballad at half time (62), ice, melodic techno |
 | 15 | Skeleton argument (Linh: "cãi lộn với bộ xương ạ?") | to be made; Vy gives Linh a paper from her office | to be made |
 
-Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith.
+Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith, Non-disclosure agreement (23 tháng Chạp, ska 152).
 
 **Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`, and since 2026-12-26 `t4`, which replaces `films/linh-consideration`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
 
@@ -53,13 +53,13 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 8 | TRỄ LÀ PHẠT | Remedy | KÊ ĐƠN: QUẠC |
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
-| 14 | CÒN TRONG HẠN (swims: `swim`) | | |
+| 14 | CÒN TRONG HẠN (swims: `swim`) | 23 tháng Chạp | KÍN MỎ |
 
 Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 4 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
 
-**English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`). Then run `tools/twice.py <film dir>`: two readings less than .2 s apart come through as one, and episode 1 said "execute the agreement" twice; a speech recogniser does not notice.
+**English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`). Then run `tools/twice.py <film dir>`: two readings less than .2 s apart come through as one, and episode 1 said "execute the agreement" twice; a speech recogniser does not notice. The other way round happens too: a short first word with a stop inside ("Act" of "Act of God") is cut off when the take is split into utterances; episode 5 said "of God" twice until the owner heard it. Let the recogniser read every line with English in it **in English** after `voice.py`, and compare the words. An old line whose takes are gone gets a new term in front with `tools/enhead.py`.
 
-**The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`.
+**The crowd** (laughs, gasps, cheers, screams) is recorded from `crowd.json` with the episode's own cast and kept in the episode's `crowd/` as FLAC, in git. In the night of 26 December nine episodes were mixed again without it, because the recordings had only been in `out/`, and nobody was told: the mix stops now when they are missing. A new sound under a finished picture: `tools/resound.sh <film> <name>`. A film that uses a sound for the first time: `tools/sfxfrom.py <film>` brings the recording and its credit from another film.
 
 **The shirts** (`engine/uniform.js`, since 26 December 2026, the owner's wish): the students have two. **Somebody wears the shirt of the Faculty of Law in every film**, short ones and new ones included (`luat`: white polo, a blue line on collar and sleeves, KHOA LUẬT on the wearer's left chest, the round emblem on the back); the shirt of the university (`cam`: orange sleeves, green cuff, blue collar) may be mixed in, as the scene suggests. One line per film, after the imports of `main.js`:
 
@@ -103,7 +103,7 @@ Files of a film: `story.js` (one timeline: shots, lines, pauses), `lines.json`, 
 | Sound library | clone `hganh04/stickman-video-director` (attach it with read access) and set `SFXLIB=<clone>/skills/directing-stickman-videos/assets/b-audio-library`. Without it, use the `sfx/` folders of episodes 5–7 and synthesis. Keep to CC0 sounds |
 | Record | `. films/linh-series/tools/env.sh; cd films/X/tools; $TTSPY takes.py --seeds 1` (about 20 s a line; one process only, two run out of memory) |
 | Hear | `$TTSPY $T/hear.py $WORK/tts/wm out/takes/*.wav`: retake what comes back wrong with other seeds, or reword it. Lines under three syllables come out garbled: add words. English terms: a part `"en3:Term"` says it three times; pick with `"id-1#1"` |
-| Voice | `$T/prov.py <film dir>` → `out/prov.json` → `picks.json`; `tools/voice.py`; delete `voice/words.json`, then `$TTSPY tools/words.py $WORK/tts/wm` |
+| Voice | `$T/prov.py <film dir>` → `out/prov.json` → `picks.json`; `tools/voice.py`; delete `voice/words.json`, then `$TTSPY tools/words.py $WORK/tts/wm`. A few new lines in a finished episode (its older takes are not in git): record them, add them to `picks.json`, then `$TTSPY $T/addvoice.py X id …` |
 | Look | `films/linh-series/tools/look.sh X sheet.jpg` (every shot with its name); `$T/shots.sh X .55 a.jpg`, `W=300 $T/strip.sh X b.jpg shot:0:2:.083` |
 | Text | `node $T/read.mjs films/X .125 4` (reading time) |
 | Build | the sound `films/linh-series/tools/sound.sh X`, then picture and files for the page `films/linh-series/tools/queue.sh X Y …`; or `$T/make.sh X` in the background, about 5 min |

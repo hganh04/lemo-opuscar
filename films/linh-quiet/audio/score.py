@@ -94,10 +94,10 @@ q0 = A("quiz"); go = X("q2")+.2; c = Cue(N, q0, Z("quiz"), 120, .12)
 for i in range(5): t_ = go-q0+i; c.at(I.bass(.3, 38+(0, 3, 5, 7, 10)[i], 1, 1600), t_, .7); c.at(bau(.4, 74+(0, 3, 5, 7, 10)[i], 1, 0), t_, .4); [c.at(fxs("tapeClick"), t_+j*(.5 if i < 3 else .25), .2) for j in range(2 if i < 3 else 4)]; c.at(I.kick(1), t_, .7)
 c.at(riser(1.8, 500, 9000), c.t1-c.t0-1.82, .3); c.out(M, -23, .03)
 soft(A("answer"), A("rule"), 66, -26.5, beat0=.3, gu=.2, st=.22, lg_=.5)
-c = Cue(N, A("rule"), A("pass"), 96, .16); n = c.n
+c = Cue(N, A("rule"), A("wait"), 96, .16); n = c.n
 for i in range(int(n/4)+1): r = CH[i % 4]; [c.p(I.rhodes(.5*c.b, m), i*4+q, .22) for q in (0, 1.5, 2.5) for m in r[1:] if i*4+q < n]; [c.p(note("jazz_bass", r[0], .5, .8), i*4+q, .5) for q in (0, 1.5, 2) if i*4+q < n]; [c.p(I.kick(1), i*4+q, .6) for q in (0, 2.5) if i*4+q < n]; [c.p(snap_(1), i*4+q, .32) for q in (1, 3) if i*4+q < n]
 c.out(M, -26, .05)
-soft(A("pass")+.34, A("rise"), 72, -25.5, beat0=0, gu=.24, st=.2, lg_=.5, tail=.01)
+soft(A("wait"), A("rise"), 72, -25.5, beat0=0, gu=.24, st=.2, lg_=.5, tail=.01)
 c = Cue(N, A("rise"), A("stay")+.22, 72, .7, 1.8); n = c.n; d = c.t1-c.t0; [c.at(note("violins", m, d, .6, .6), 0, .24, -.3+.2*i) for i, m in enumerate((74, 78, 81))]; [c.at(note("cellos", m, d, .6, .6), 0, .26, .2) for m in (38, 50, 57)]; theme(c, .2, n, lambda dd, m: I.cel(dd, m+12), .42); theme(c, .2, n, lambda dd, m: bau(dd, m), .4); c.at(note("violins_trem", 86, d*.5, .6), d*.5, .12); c.out(M, -23, .004)
 c = Cue(N, V["g3"]-.05, X("g3")+.1, 104, .12); n = c.n; [c.p(note("violins_pizz", m, .22, .8), q, .4) for q, m in ((0, 74), (.5, 78), (1, 81), (2, 79), (2.5, 78), (3, 76), (4, 74)) if q < n-.1]; [c.p(note("jazz_bass", m, .3, .8), q, .45) for q, m in ((0, 38), (2, 43), (3, 45), (4, 38)) if q < n-.1]; c.out(M, -27, .01)
 c = Cue(N, A("knock")+.6, A("tet"), 92, .14); sly(c, 0, c.n, .6); c.out(M, -27.5, .02)

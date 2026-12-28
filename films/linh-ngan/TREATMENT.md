@@ -17,3 +17,16 @@
 Engine and tools are shared (`engine/`, `audio/`, `tools/`, `cast/`, `sfx/`); an episode is `tNN/`: `story.js`, `lines.json`, `picks.json`, `main.js`, `score.py`, `mix.json`, `voice/`.
 
 Build: `tools/setup.sh` once, then `tools/make.sh t41` (or `voice`, `sound`, `picture`). Record: `tools/rec.sh "t41" 1`; hear: `tools/hear.py`; look: `tools/sheet.sh linh-ngan/t41 out .25`, `tools/strip.sh`, `tools/bones.mjs`, `tools/read.mjs`.
+
+## Ngoại truyện 23 tháng Chạp: Non-disclosure agreement (`t231`, 27 December 2026)
+
+Asked for by the owner: the series had no film for the day the Kitchen God goes to Heaven (23 tháng Chạp = Saturday 30 January 2027, between episode 8 and episode 9). 49 seconds; it is a prologue to the Heaven scene of episode 10, where Ông Trời reads out three years of late homecomings.
+
+**Structures considered.** (a) Every character bribes his own Kitchen God: five sketches, no story. (b) Ông Táo reads the whole law office's sins: it would give away episode 10. (c) **Chosen: Linh makes him sign a promise of secrecy before he takes off, and Heaven asks.** The wrong meaning ("Nôn cái gì? Là cấm đóng bếp hả?") takes four seconds; the turn is the one thing everybody should know about an NDA: it does not hold where the law makes you speak.
+
+- Grab: she holds the carp's tail at the kitchen window. Price of silence: a bowl of chè trôi nước.
+- Heaven: "Con Linh có giữ lời hứa với mẹ không?" "Dạ… thần lỡ ký bảo mật rồi ạ!" "Trời hỏi… mà cũng giấu hả?"
+- He tells everything: the scroll of episode 10 (TẾT 2024, 2025, 2026: TRỄ).
+- Last: "Cách giữ bí mật tốt nhất là đừng trễ hẹn với mẹ." She writes to her mother: "30 Tết con về! Con hứa!" A card: this year has no 30 Tết. That is where episode 10 begins.
+
+Music: ska, D major, 152 (guitar on the off-beats, trombone, trumpet, sax, đàn tranh with the tune); Heaven has gongs, a frame drum and an erhu at 66. The duck: KÍN MỎ.

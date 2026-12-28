@@ -84,6 +84,7 @@ c = Cue(N, A("luck"), Z("luck"), B, wet=.12); n = bt(c); low(c, 0, n, MIN, .8, (
 c = Cue(N, A("count"), Z("count"), 70, wet=.4, tau=.6); [c.p(lp(bell(m-12), 1800), q*.5, .5) for q, m in BELL if q*.5 < bt(c)]; pads(c, 0, bt(c), [(38, 50, 53, 57, 60)]*4, .4, 420); c.out(M, -28, .1)
 t0 = X("d2", .98); c = Cue(N, t0, Z("wall"), B, wet=.4, tau=.7); d = Z("wall")-t0; c.at(I.trem(d, (50, 57, 62, 65, 69, 76), 1, 7, 2400, 11), 0, .6); c.at(riser(d, 200, 5000, .5), 0, .5); [c.at(bell(74+i, .5), d*(1-(1-i/20)**.6), .3) for i in range(20)]; c.out(M, -19, .02)
 # —— quiz ——
+c = Cue(N, A("who")+.1, Z("who"), 70, wet=.4, tau=.6); pads(c, 0, bt(c), [(38, 50, 53, 57, 60)]*4, .4, 420); [c.p(I.pizz(.2, m), q, .5) for q, m in enumerate((50, 57, 53, 56, 50, 57, 53, 56, 50, 57)) if q < bt(c)-.3]; c.out(M, -28, .1)
 c = Cue(N, A("quiz"), X("q1")+.15, B, wet=.12); n = bt(c); stabs(c, 0, n, MIN, .5); club(c, 0, n, .5, 0, .16, .3, (0, 2.75)); c.out(M, -27, .05)
 go = X("q1")+.2; c = Cue(N, go, go+5., 120, wet=.15); [c.p(I.pizz(.2, m), q*.5, .6, .2*(-1)**q) for q, m in enumerate((62, 69, 65, 69, 62, 69, 66, 69, 62, 70, 65, 70, 64, 70, 67, 70, 69, 73, 76, 79))]; [c.p(sub(.3, 38, 1, tau=.16), q, .6) for q in range(10)]; [c.p(I.hat(1), q*.25, .16) for q in range(40)]; c.at(riser(4.9, 300, 5000, .4), 0, .4); c.out(M, -22, .04)
 c = Cue(N, A("rule"), Z("viet"), B, wet=.16); n = bt(c); stabs(c, 0, n, MAJ, .45); club(c, 0, n, .5, 0, .14, .2, (0, 1, 2.75)); low(c, 0, n, MAJ, .45, (0, 2.75)); tune(c, 8, n, BELLM, .2, -12, lambda m: I.vibes(.3, m, .5)); c.out(M, -26, .06)
@@ -100,17 +101,18 @@ def slow(t0, t1, ch, notes, bpm=76, lv=-24, tick=0, strs=0, rise=0, tail=.3):
     if tick: [c.p(hat(1), q*.25, tick*(.5+q*.25/n*rise)*(1 if q % 4 == 0 else .5), .2) for q in range(int(n*4))]
     c.out(M, lv, tail)
 # fourteen million mornings in under three seconds: every bell of the film at once, running away; then hardly anything, and one note
-slow(A("why")+.35, Z("tell")-.5, MIN, PN, 72, -28)
-t0 = A("scan"); c = Cue(N, t0-.3, t0, B, wet=.2); c.at(riser(.3, 400, 6000, .6), 0, .6); c.out(M, -22, .01); c = Cue(N, t0, t0+2.5, B, wet=.4, tau=.7); d = c.t1-c.t0; c.at(I.trem(d, (38, 50, 56, 62, 69), 1, 9, 2600, 13), 0, .5); c.at(riser(d-.4, 160, 8000, .6), .4, .55); [c.at(bell((86, 81, 84, 88, 74, 79)[i % 6]+(12 if i > 26 else 0), .35+.02*i, .7), .3+(d-.32)*(1-(1-i/40)**.62), .34, .4*(-1)**i) for i in range(40)]; [c.at(sub(.3, 26, 1), .55+i*.5*.93**i, .6) for i in range(6)]; c.out(M, -19.5, .01)
-c = Cue(N, t0+2.5, A("one"), B, wet=.6, tau=1.2); c.at(sub(.7, 26, 1), 0, .8); c.at(lp(bell(62, 1., 2.), 1400), 0, .5); c.out(M, -25, .05)
+slow(A("ask")+.1, Z("ask")-.4, MIN, PN, 72, -28)
+t0 = A("scan"); c = Cue(N, t0-.3, t0, B, wet=.2); c.at(riser(.3, 400, 6000, .6), 0, .6); c.out(M, -22, .01); c = Cue(N, t0, t0+2.2, B, wet=.4, tau=.7); d = c.t1-c.t0; c.at(I.trem(d, (38, 50, 56, 62, 69), 1, 9, 2600, 13), 0, .5); c.at(riser(d-.4, 160, 8000, .6), .4, .55); [c.at(bell((86, 81, 84, 88, 74, 79)[i % 6]+(12 if i > 26 else 0), .35+.02*i, .7), .3+(d-.32)*(1-(1-i/40)**.62), .34, .4*(-1)**i) for i in range(40)]; [c.at(sub(.3, 26, 1), .55+i*.5*.93**i, .6) for i in range(6)]; c.out(M, -19.5, .01)
+c = Cue(N, t0+2.2, A("one"), B, wet=.6, tau=1.2); c.at(sub(.7, 26, 1), 0, .8); c.at(lp(bell(62, 1., 2.), 1400), 0, .5); c.out(M, -25, .05)
 t0 = A("one"); c = Cue(N, t0, Z("one"), 72, wet=.35, tau=.7); d = c.t1-c.t0; y_ = X("m3", .14)-t0; c.at(I.pad(d, (38, 45, 50), 1, 420, .5), 0, .4); c.at(felt(2.2, 57, .4), .3, .5); c.at(felt(2.4, 74, .6), y_, .8); c.at(felt(2.4, 62, .5), y_, .6); c.at(bell(86, .4, 1.4), y_, .3); c.out(M, -26, .02)
 # "real": nothing. Birds, and her face
 slow(A("deal")+.5, Z("deal"), MIN, PN, 76, -26, 0, .2)
 slow(A("thousand"), Z("thousand"), MIN, [(q*.5, m+(12 if q % 2 else 0)) for q, m in enumerate((62, 65, 69, 72, 62, 65, 69, 74, 58, 62, 65, 70, 58, 62, 65, 77, 55, 62, 65, 70, 55, 62, 67, 74, 57, 62, 64, 69, 57, 61, 64, 76))], 80, -21, .5, .4, 1.2, .3)
 slow(A("four")+.2, Z("four")-.2, MAJ, [(0, 65), (0, 72), (1, 69), (2, 76), (3, 74), (4, 60), (4, 72), (5, 67), (6, 69), (8, 62), (8, 77), (9, 74), (10, 72), (11, 69)], 70, -25, 0, .22, 0, .5)
 # —— four seconds ——
-c = Cue(N, A("strike"), ev("clockHit")[0]-.02 if ev("clockHit") else Z("strike"), B, wet=.35, tau=.6); d = c.t1-c.t0; [c.at(sub(.5, 26, 1), x*d, .9) for x in (0, .25, .5, .75)]; c.at(I.trem(d, (50, 56, 62, 65, 71), 1, 5, 2800, 14), 0, .4); c.at(riser(d, 150, 7000, .6), 0, .6); [c.at(bell(74, .8), x*d, .5) for x in (0, .25, .5, .75)]; c.out(M, -19, .01)
-# "silence": nothing
+c = Cue(N, A("strike"), ev("clockHit")[-1]-.02 if ev("clockHit") else Z("strike"), B, wet=.35, tau=.6); d = c.t1-c.t0; [c.at(sub(.5, 26, 1), x*d, .9) for x in (0, .25, .5, .75)]; c.at(I.trem(d, (50, 56, 62, 65, 71), 1, 5, 2800, 14), 0, .4); c.at(riser(d, 150, 7000, .6), 0, .6); [c.at(bell(74, .8), x*d, .5) for x in (0, .25, .5, .75)]; c.out(M, -19, .01)
+# his name: the strings hold their breath with her and stop when she does; then "silence": nothing
+c = Cue(N, V["f6"]-.1, X("f6")+.12, B, wet=.6, tau=1.1); d = c.t1-c.t0; c.at(I.trem(d, (50, 57, 62, 65, 69, 77), 1, 6, 3200, 13), 0, .5); c.at(sub(min(1.6, d), 26, 1), 0, .8); c.at(I.pad(d, (38, 50, 53), 1, 700, .3), 0, .4); c.out(M, -23, .04)
 c = Cue(N, A("blank")+.3, Z("noprice"), 72, wet=.55, tau=.9); n = bt(c); [c.p(felt(2.4, m, .4), q, .7) for q, m in ((0, 50), (2, 57), (4, 62), (5.5, 65), (7, 61), (9, 50), (10, 62)) if q < n-.5]; c.at(I.pad(c.t1-c.t0, (38, 45, 50), 1, 260, .8), 0, .3); c.out(M, -28, .1)
 # —— argument, clause by clause ——
 c = Cue(N, A("argue"), Z("argue"), B, wet=.14); n = bt(c); low(c, 0, n, MIN, .8, (0, 1.5)); club(c, 0, n, .7, 0, .2, 0, (0, 2)); club(c, 8, n, .4, .7, .2, .5); [c.p(I.trem(4*b, MIN[int(x//4) % 4][1:], 1, 0, 1200+300*x/4, 9.33), x, .35) for x in np.arange(0, n, 4)]; c.at(riser(1.6, 300, 7000, .5), c.t1-c.t0-1.6, .5); c.out(M, -22, .02)

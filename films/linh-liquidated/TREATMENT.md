@@ -62,18 +62,29 @@ Theme: agree on a number for what can be counted, so that nobody has to fight wh
 
 Jersey club, D minor, 140 BPM: the triplet kick, chopped "ú" vocals, a door-bell ding on the one. The bell is the theme: four notes of an office clock. Every rewind is the band played backwards. The first morning has no music, only the street. Khoa's thousand mornings: felt piano and a ticking hi-hat. The flood: the same club beat in F major, wide open. No sound world from episodes 1–7 returns.
 
-## 6. Khoa tells it (added on 27 December 2026; the owner's wish: a well-known reaction picture, played by Khoa)
+## 6. Second version of the script (27 December 2026)
 
-Between `first` (the clock has fallen) and `deal` ("Tao ghi một ly…"). The first version cut straight to a cloak and ruins, and the owner found that it came from nowhere. Now somebody asks, and it is a story inside the story:
+The owner found it hard to follow: it did not show that the mysterious person **saves** Linh. What changed:
+
+- **The person is on the screen before anybody asks.** In the first loop a hooded, masked man lays the banana peel, and the viewer sees what Linh does not: at 8:00 the clock falls on the empty doormat.
+- **The question is asked aloud** (new shot `who`): "Ai mà trả giùm em tới một nghìn ly vậy chị?" "Một người bịt mặt. Sáng nào cũng đứng chờ em, ngay trước cửa." The security camera shows him with the counter.
+- **The answer comes in three short sentences, in this order**: "Không phải phá! Tao cứu mày đó! Đừng đứng dưới cái đồng hồ!" · "Đúng tám giờ là nó rơi. Mà lần đầu tiên, mày tới đúng giờ." · "Đền một ly thì phút đó quay lại. Nên tao đền."
+- **Why late?** "Tao thử một nghìn lần. Chỉ có một cách: làm mày trễ một phút." Then a new shot (`saves`) with the sum: TRỄ 1 PHÚT = CÒN SỐNG.
+- At the refund Vy says what comes back (1.012 ly), and in the flood it is Linh who holds out her hand: "Khoa ơi! Nắm tay tao!" He saved her a thousand times; she pulls him out once.
+- **She screams his name.** (The owner: "đoạn Khoa bị rớt đồng hồ thì phải hét Khoaaaaaaaa".) New shot `scream` after the crash: Linh on her knees beside the wreck, the letters KHOAAAAA! come out as long as her breath lasts, 2.3 seconds with an echo; only then the silence and the rolling cup.
+
+## 7. Khoa tells it (27 and 28 December 2026; the owner's wish: a well-known reaction picture, played by Khoa)
+
+In the second script he says that he saved her and that a cup gives the minute back. One question is left, and it is the viewer's too: why does she have to be **late**? The reaction picture answers it, as a story inside the story:
 
 | Shot | What happens | Why it is there |
 |---|---|---|
-| `why` | Linh looks up at the clock, at her own two hands, at him: "Vậy… sao giờ tao còn đứng đây?" | the question everybody has after `first` |
-| `tell` | "Vì tao coi hết mọi tương lai rồi." His hands come up, his eyes close, the picture draws back, a red cloth goes over it | the cloak has a reason: this is how he sees himself |
-| `scan` | the same head in the same place, now in the ruins. Tag: KHOA KỂ LẠI, CÓ THÊM MẮM MUỐI. 14.000.605 futures, LINH AN TOÀN: 0 | exaggeration, and the film says so |
-| `one` | one finger: "Có đúng một lần mày an toàn. Là lần mày tới trễ." LINH AN TOÀN: 1 | the point of the whole episode: late is safe. So he writes a price for being late |
-| `real` | the street again, the same finger, no cloak. Linh: "Mày coi phim nhiều quá rồi đó." The finger comes down | the joke is on him, and the quiet afterwards belongs to `deal` |
+| `ask` | "Vậy sao mày cứ làm tao trễ hoài?" His hands come up, his eyes close, the camera leaves her for him, a red cloth goes over the picture | somebody asks first; the cloak is how he sees himself |
+| `scan` | the same head in the same place, now in ruins: "Vì tao coi hết mọi tương lai rồi." 14.000.605 futures, LINH AN TOÀN: 0. Tag: KHOA KỂ LẠI, CÓ THÊM MẮM MUỐI | exaggeration, and the film says so |
+| `one` | one finger: "Có đúng một lần mày an toàn. Là lần mày tới trễ." LINH AN TOÀN: 1, then TRỄ 1 PHÚT = CÒN SỐNG | the point of the episode |
+| `real` | the street, the same finger, no cloak. Linh: "Mày coi phim nhiều quá rồi đó." The finger comes down | the joke is on him, and the quiet afterwards belongs to `thousand` |
 
+- It replaces the shot `saves` and the line "Tao thử một nghìn lần. Chỉ có một cách…": the same fact twice, and the film has to stay under three minutes. "Mày trễ một phút, tao mất một ly…" is back over the thousand mornings.
 - `meme.js` draws `scan`, `one`, the cloth and the hand with one finger. His hair is his own (the owner's wish); only the cloak and the small beard belong to the story.
 - Pose and timing are the reference; the street, the clock, the cup, the numbers and the drawing are ours. No film's picture, sound or music is used.
 - Four exposures in one picture smear the head only: shirt and number are drawn on the picture's own time, so they stay readable.

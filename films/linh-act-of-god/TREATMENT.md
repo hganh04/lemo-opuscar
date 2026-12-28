@@ -80,3 +80,8 @@ Real silences: after "tám rưỡi", the falling cup, "bốn ngàn".
 ## 7. Type
 
 Captions word by word in Baloo 2 ExtraBold, the spoken word in the speaker's colour, above the app's buttons (y ≈ 1500). Title and stamps in Bungee. Place tags in VT323.
+
+## Changes of 27 December 2026
+
+- **"Act of God" is said whole.** In Linh's and Ông Trời's lines the word "Act" had been cut off with the recording (the pause inside "Act" split the utterance). Both have a new English reading (American voice, then their own timbre).
+- **They run back and ask.** The owner: "phải chạy về hỏi thầy sao hủy chớ". After the photo on the phone the story went straight to the accusation. Now: Khoa "Chạy về hỏi thầy liền!", the run through the rain, the classroom door (RẦM!), Linh out of breath "Thầy ơi! Sao thầy hủy đơn của tụi em?", his straw stops; he turns round: "Hả? Hủy… đơn nào ta?" Then the second camera shows his thumb, and "Thì… có bão thiệt mà em."

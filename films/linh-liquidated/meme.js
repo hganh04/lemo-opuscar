@@ -1,5 +1,5 @@
 // meme.js — two shots of episode 8 that the owner asked for (27 December 2026): Khoa looks through 14.000.605 futures, then lifts one finger.
-// It is the way he tells it: Linh has asked why she is still here, he closes his eyes, a red cloth goes over the picture, and afterwards they stand in the street again (D.why, D.tell, D.real in main.js).
+// It is the way he tells it: Linh has asked why he keeps making her late, he closes his eyes, a red cloth goes over the picture, and afterwards they stand in the street again (D.ask, D.real in main.js).
 // The poses and their timing follow two well-known reaction pictures; the ruins, the clock, the green cup of tea and the numbers are ours. Used by D.scan and D.one in main.js
 import { clamp, lerp, seg, ss, eo, ei, eio, back, hash, vnoise, TAU } from '/core/lib.js';
 import * as Tn from './engine/toon.js'; import * as F from './engine/film.js'; import * as Y from './engine/sets8.js'; import * as K from './engine/core.js';
@@ -82,13 +82,15 @@ const lotus = (P, D) => { const h = -D.leg, br = C.pants, bs = C.pantsS; foot(60
 const FACES = [{ closed: true, brow: 1, mouth: { sm: -1, o: .3 } }, { eyeS: 1.24, pupil: 3.6, brow: 1, mouth: { sm: -.4, o: 1 } }, { happy: true, mouth: { sm: 1.2, o: .7 } }, { brow: -1, look: [.8, 0], mouth: { sm: -.8, o: 0 } }, { eyeS: 1.1, look: [-.8, -.6], brow: .8, mouth: { sm: -.9, w: .7, o: .2 } }, { lid: .5, look: [.6, .5], brow: 1, mouth: { sm: -1.1, o: 0 } }];
 
 // ———————————————— 1 · fourteen million mornings ————————————————
-export const LAST = 14000605, SCAN = { on: .16, go: .5, stop: 2.5 };   // seconds inside the shot
+export const LAST = 14000605, SCAN = { on: .1, go: .35, stop: 2.2 };   // seconds inside the shot
 export const seen = u => { const v = clamp((u - SCAN.go + .1) / (SCAN.stop - SCAN.go + .1)); return v >= 1 ? LAST : Math.floor(LAST * Math.pow(v, 2.6)); };
 export const HOME = { y: 1640, s: 1.72 };   // where his feet would be, and how large he is: the shot before ends in the same place
 const dots = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
 export function plate(t, t0, n, ok, y = 172) {   // the only number that counts
   const a = popS(t, t0, .22); if (a <= 0) return; reset(); push(); translate(540, y); scale(a); rotate(-.015); shape(rr(-392, -70, 784, 140, 30), { fill: ok ? '#0e9f4f' : '#fff6dd', lw: 11 }); text('LINH AN TOÀN:', -66, 5, { font: BG(66), fill: ok ? '#fff' : INK }); text(String(n), 312, 5, { font: BG(98), fill: ok ? '#ffe14a' : '#e0341f' }); pop(); X.TX.push({ id: 'pl' + n, text: 'LINH AN TOÀN: ' + n, x0: 148, y0: y - 70, x1: 932, y1: y + 70 });
 }
+// what follows from it, in the same place: the sum of the whole episode
+function sum(t, t0, y = 172) { const a = popS(t, t0, .2); reset(); push(); translate(540, y); scale(a); rotate(-.015); shape(rr(-468, -70, 936, 140, 30), { fill: '#0e9f4f', lw: 11 }); text('TRỄ 1 PHÚT =', -168, 5, { font: BG(66), fill: '#ffe14a' }); text('CÒN SỐNG', 246, 5, { font: BG(66), fill: '#fff' }); pop(); X.TX.push({ id: 'cs', text: 'TRỄ 1 PHÚT = CÒN SỐNG', x0: 72, y0: y - 70, x1: 1008, y1: y + 70 }); }
 export function scan(tr, s, linh) {   // tr runs on inside one picture (four exposures); only the head uses it, so that the smear is his and the shirt and the number stay readable
   const t = clamp(Math.round(tr * 24) / 24, s.t0, s.t1), u = t - s.t0, on = seg(u, SCAN.on, SCAN.on + .4), run = ss(seg(u, SCAN.go - .1, SCAN.go + .5)) * (u < SCAN.stop ? 1 : 0), end = seg(u, SCAN.stop, SCAN.stop + .3), k = seg(u, 0, s.d), hh = F.hand(t, 1);
   ruins(t, { px: lerp(16, -16, k) }); F.blurSelf(5); const cy = HOME.y - 4 + Math.sin(t * 2.2) * 10 - 26 * ss(on) + 34 * eo(end), dk = on * (1 - end);
@@ -109,19 +111,19 @@ export function scan(tr, s, linh) {   // tr runs on inside one picture (four exp
   F.grade({ mul: '#ffd0b0', mulA: .12, vig: .55 }); if (run > 0) F.grade({ scr: '#0d5a34', scrA: .15 * run }); if (end > 0) F.flash('#d9ffe8', .75 * (1 - eo(end)));
   F.reframe({ z: lerp(1.02, 1.1, ss(k)) + .035 * gasp, rot: hh.roll * 1.4, x: hh.x * 500 + (run ? 5 * f(23, 8) * run : 0), y: hh.y * 500 + 5 * f(22, 19) * run, cy: 960 }); if (u < .3) cloth(-1 + 1 * (1 - eo(seg(u, 0, .28))), t);
   const n = seen(u), b = popS(t, s.t0 + SCAN.on, .22) * (u >= SCAN.stop ? 1 + .12 * Math.exp(-(u - SCAN.stop) * 9) : 1); reset(); push(); translate(540, 338); scale(b); text(dots(n), 0, 0, { font: BG(118), fill: '#fff6dd', outlineW: 30 }); text('TƯƠNG LAI ĐÃ XEM', 0, 98, { font: BG(52), fill: '#ffd23f', outlineW: 20 }); pop(); if (u > SCAN.on) X.TX.push({ id: 'sc', text: '14.000.605 TƯƠNG LAI ĐÃ XEM', x0: 80, y0: 270, x1: 1000, y1: 470 });
-  plate(t, s.t0 + SCAN.go, 0, false); K.placeTag(t, s.t0 + .3, s.t1, 'KHOA KỂ LẠI', 'CÓ THÊM MẮM MUỐI', '#fff6dd', INK, { y: 1660, pass: true });
+  plate(t, s.t0 + SCAN.go, 0, false); K.placeTag(t, s.t0 + .24, s.t1, 'KHOA KỂ LẠI', 'CÓ THÊM MẮM MUỐI', '#fff6dd', INK, { y: 1690, pass: true });
 }
 
 // ———————————————— 2 · one ————————————————
-export const ONE = { lift: .1, up: 1.12 };
+export const ONE = { lift: .04, up: .96 };
 export const opened = k => { UP = k; };
-export function one(t, s, say) {   // say: the moment of the word "một"
-  const u = t - s.t0, k = seg(u, 0, s.d), hh = F.hand(t, 1.2), f = (n, o) => (vnoise(t * n + o) - .5) * 2, r = ss(seg(u, ONE.lift, ONE.up)), rise = r + .035 * Math.sin(seg(u, ONE.up - .1, ONE.up + .4) * PI), tr = lerp(.35, 1, r); UP = ss(seg(u, .5, 1.05));
+export function one(t, s, say, late) {   // say, late: the moments of "một" and of "là lần mày tới trễ"
+  const u = t - s.t0, k = seg(u, 0, s.d), hh = F.hand(t, 1.2), f = (n, o) => (vnoise(t * n + o) - .5) * 2, r = ss(seg(u, ONE.lift, ONE.up)), rise = r + .035 * Math.sin(seg(u, ONE.up - .1, ONE.up + .4) * PI), tr = lerp(.35, 1, r); UP = ss(seg(u, .4, .92));
   ruins(t, { px: 60, lit: 0 }); reset(); fillOnly(sp([[640, 300], [780, 210], [960, 250], [1130, 230], [1130, 520], [980, 470], [820, 480], [700, 420]]), '#e8622f', no); fillOnly(sp([[760, 320], [880, 270], [1010, 320], [1130, 310], [1130, 430], [960, 410], [840, 400]]), '#ffc06a', no); F.blurSelf(20); F.grade({ mul: '#7f7f96', mulA: .6 }); alpha(.5 + .22 * f(5, 3), () => {}); embers(t, 20, .8); F.blurSelf(3);
   const v = t - say, nod = .5 * (1 - Math.cos(TAU * seg(v, .1, .6))), br = Math.sin(t * 5.2), look = u < .5 ? [lerp(-.05, -.34, ss(seg(u, .12, .42))), lerp(.62, .04, ss(seg(u, .12, .42)))] : [-.34 + .03 * f(3, 1), .04 + .16 * nod], bl = Math.abs(u - .12) < .06 || Math.abs(v - 1.35) < .06;
   const P = { ...fig('khoa', t, { stain: true, noGest: true, noBlink: true, loud: .72, turn: -.16, body: 0, look, mouth: { o: 0, sm: -.35 + .08 * f(6, 6), w: .76 } }), ...DRESS, wet: 1, blink: bl, turn: -.16 + .02 * f(1.3, 5), body: 0, shadow: false, lid: .09 + .05 * nod, eyeS: 1.06, pupil: 5, brow: .7 + .1 * f(2.2, 7), browUp: .1, headTilt: -.035 + .012 * f(2.4, 2) + .02 * nod, headX: 1.2 * f(7, 4), headDy: 7 * nod + 1.4 * br * .4, x: 398, y: 884 + 408 * 3.2, s: 3.2, sq: 1 + .004 * br,
     armR: { h: [lerp(40, 66, r) + 46 * Math.sin(r * PI) + 1.5 * f(11, 21) * tr, lerp(150, -52, rise) + 1.7 * f(12.5, 33) * tr], pose: 'one', ang: lerp(1.3, -PI / 2 + .08, r) + .032 * f(10.5, 50) * tr, flip: 1, s: 1.62, front: true, exact: 1, e: [lerp(40, 84, r), lerp(76, 72, r)], hold: (x, y, a) => { push(); translate(x, y); rotate(a); oneLines(25 * 1.62, 5); pop(); } } };
   F.lit(() => { reset(); person(P); }, { shade: 'rgba(20,14,54,.42)', dir: 1, from: .35, to: 1.05, rim: { col: '#ffb27a', w: 11 } });
   F.sheet(() => { reset(); fillOnly(sp([[-120, 1900], [-60, 1850], [120, 1872], [300, 1840], [420, 1880], [640, 1856], [800, 1890], [960, 1830], [1200, 1862], [1240, 2100], [-120, 2100]]), '#1d1428', no); }, { blur: 12 }); embers(t + 5, 9, 1, [270, 1330, 600, 1640]); F.grade({ sat: .86, mul: '#c9b8c8', mulA: .3, vig: .62 }); F.reframe({ z: lerp(1.0, 1.06, ss(k)), rot: hh.roll * 1.2, x: hh.x * 420, y: hh.y * 420, cx: 520, cy: 960 }); if (u < .1) F.flash('#d9ffe8', .4 * (1 - u / .1));
-  t < say ? plate(t, s.t0 - 1, 0, false) : plate(t, say, 1, true);
+  t < say ? plate(t, s.t0 - 1, 0, false) : t < late ? plate(t, say, 1, true) : sum(t, late);
 }

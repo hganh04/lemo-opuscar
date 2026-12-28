@@ -12,7 +12,7 @@ Các trang luật Việt Nam không mở được từ máy dựng phim. Nội d
 Không nói trong phim, nên biết:
 - Cam kết quiet enjoyment thường chỉ ràng buộc chủ nhà và người do chủ nhà cho phép; người lạ gây phiền là chuyện khác. Vì vậy phim nói về chủ nhà.
 - Điều 172 Luật Nhà ở 2023: bên thuê được đơn phương chấm dứt khi quyền sử dụng nhà ở bị hạn chế do lợi ích của người thứ ba; nhìn chung phải báo trước ít nhất 30 ngày.
-- Đặt cọc: Điều 328 BLDS 2015. Người thuê tự ý bỏ hợp đồng có thể mất cọc theo thỏa thuận; ở đây người thuê bỏ đi vì bị chủ nhà lừa dọa nên cô Sáu không có lý do giữ cọc.
+- Đặt cọc: Điều 328 BLDS 2015. Người thuê tự ý bỏ hợp đồng có thể mất cọc theo thỏa thuận; ở đây người thuê bỏ đi vì bị chủ nhà lừa dọa nên cô Ba không có lý do giữ cọc.
 - Tự ý vào chỗ ở: Điều 22 khoản 2 Hiến pháp 2013; Điều 158 BLHS 2015 (xâm phạm chỗ ở).
 - "Hợp đồng năm 1996 còn hiệu lực" là chuyện ma. Trên thực tế hợp đồng thuê có thời hạn, và cá nhân chết có thể làm hợp đồng chấm dứt (Điều 422 BLDS 2015).
 

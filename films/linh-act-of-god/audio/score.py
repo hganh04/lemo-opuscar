@@ -72,8 +72,12 @@ for q, ms in ((0, (53, 60, 64)), (4, (55, 58, 65)), (8, (53, 60, 64)), (12, (56,
     if q < n: [c.p(note("vibraphone", m, 1.8, .5), q+.5+i*.04, .2, -.3) for i, m in enumerate(ms)]
 c.out(M, -23.5, .15)
 c = Cue(N, A("drop")+.42, A("drop")+2.25, B, .6, 1.2); [c.at(note("glass", m, 1.8, .5, .2), i*.28, .3, -.4+.27*i) for i, m in enumerate((74, 81, 86, 89))]; c.at(note("violins_trem", 86, 1.7, .4, .2), 0, .14); c.out(M, -28, .05)
+# back to A203 at a run: the lion drums, then a door
+z = X("e5")+.4; c = Cue(N, A("back"), z, B, .2, .5); n = c.n; groove(c, 0, n, (0, .75, 1.5, 2.5), (1, 3), .5, ((3, 4, 1/8),), .8, .6, .3); eight(c, 0, n, [(0, 38, .5, 0), (.75, 38, .5, 0), (1.5, 41, .5, 0), (2, 38, .5, 0), (2.75, 44, .5, 0), (3.25, 41, .5, 0)], .7); [c.p(note("violins_spic", m, .2, .8), i*.5, .4, .2) for i, m in enumerate([74, 74, 77, 74, 80, 79, 77, 74]*3) if i*.5 < n-.2]; c.out(M, -21.5, .02)
+c = Cue(N, z, z+1.2, B, .4, .9); c.at(sub(1.1, 26), 0, .8); c.at(note("trombone", 38, .7, .9), 0, .4); c.out(M, -23, .1)
+c = Cue(N, A("dumb"), Z("dumb"), B, .25); [c.p(note("bassoon_stac", m, .3, .8), q, .6) for q, m in ((1, 50), (2.5, 56), (4.5, 50), (5, 49))]; [c.p(note("violins_pizz", m, .25, .6), q, .3, .3) for q, m in ((1.5, 62), (3, 68), (4.75, 74))]; c.out(M, -27, .1)
 # 8 · A203: a single low string; the same minute again is the ostinato played backwards
-c = Cue(N, A("cold"), Z("cold"), B, .4, .8); c.at(note("cellos", 38, Z("cold")-A("cold"), .5, .3), 0, .5); c.at(note("contrabass", 26, Z("cold")-A("cold"), .5, .3), 0, .4); c.at(note("violins_trem", 81, 1.6, .4, .2), X("f1")-c.t0, .15); c.out(M, -28, .05)
+c = Cue(N, A("cold"), Z("cold"), B, .4, .8); c.at(note("cellos", 38, Z("cold")-A("cold"), .5, .3), 0, .5); c.at(note("contrabass", 26, Z("cold")-A("cold"), .5, .3), 0, .4); c.at(note("violins_trem", 81, 1.6, .4, .2), X("f1", .46)-c.t0, .2); c.out(M, -28, .05)
 c = Cue(N, A("replay"), Z("replay"), B, .2); n = c.n; k = 0
 while k < n: [c.p(rev(tr(m, .45, .7)), k+q, .5, .25-.12*(i % 4)) for i, (q, m) in enumerate([(3.5-q, m) for q, m in OST]) if k+q < n]; k += 4
 h = X("f2", .32)-c.t0; c.at(sub(1.6, 26), h, .9); c.at(note("trombone", 38, .5, .9), h, .5); c.at(note("trombone", 44, .9, .9), h+.0, .3); eight(c, np.ceil(h/b), n, [(0, 38, 1, 0), (1.5, 37, .4, 0), (2, 36, 1.6, 0)], .6); groove(c, np.ceil(h/b), n, (0, 1.5), (2,), .5, (), .6, .5, .2); c.out(M, -22.5, .06)

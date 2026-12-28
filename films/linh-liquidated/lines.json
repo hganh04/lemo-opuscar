@@ -73,6 +73,19 @@
   "cap": "Một nghìn ly kia… | có người trả rồi."
  },
  {
+  "id": "d3",
+  "who": "linh",
+  "say": "Ai mà trả giùm em tới một nghìn ly vậy chị?",
+  "cap": "Ai mà trả giùm em | tới một nghìn ly vậy chị?",
+  "style": "(astonished)"
+ },
+ {
+  "id": "d4",
+  "who": "vy",
+  "say": "Một người bịt mặt. Sáng nào cũng đứng chờ em, ngay trước cửa.",
+  "cap": "Một người bịt mặt. | Sáng nào cũng đứng chờ em, ngay trước cửa."
+ },
+ {
   "id": "q1",
   "who": "narrator",
   "say": "Khoan! Nếu hợp đồng chốt sẵn một tỷ cho một phút trễ thì sao? Bạn có năm giây.",
@@ -106,23 +119,30 @@
  {
   "id": "e3",
   "who": "khoa",
-  "say": "Đừng bước vô đó! Đừng tới đúng giờ!",
-  "cap": "Đừng bước vô đó! | Đừng tới đúng giờ!",
+  "say": "Không phải phá! Tao cứu mày đó! Đừng đứng dưới cái đồng hồ!",
+  "cap": "Không phải phá! | Tao CỨU mày đó! | Đừng đứng dưới cái đồng hồ!",
   "style": "(desperate, shouting, voice cracking)"
  },
  {
   "id": "e4",
   "who": "khoa",
-  "say": "Vì lần đầu tiên, mày tới đúng giờ.",
-  "cap": "Vì lần đầu tiên… | mày tới đúng giờ.",
+  "say": "Đúng tám giờ, là nó rơi. Mà lần đầu tiên, mày tới đúng giờ.",
+  "cap": "Đúng 8 giờ là nó rơi. | Mà lần đầu tiên… | mày tới đúng giờ.",
+  "style": "(quiet, trembling, holding back tears)"
+ },
+ {
+  "id": "f1",
+  "who": "khoa",
+  "say": "Đền một ly, thì phút đó quay lại. Nên tao đền.",
+  "cap": "Đền một ly, thì phút đó quay lại. | Nên tao đền.",
   "style": "(quiet, trembling, holding back tears)"
  },
  {
   "id": "m1",
   "who": "linh",
-  "say": "Vậy, sao giờ tao còn đứng đây?",
-  "cap": "Vậy… sao giờ tao còn đứng đây?",
-  "style": "(shaken, small trembling voice, confused)"
+  "say": "Vậy sao mày cứ làm tao trễ hoài?",
+  "cap": "Vậy sao mày cứ làm tao trễ hoài?",
+  "style": "(shaken, confused, upset)"
  },
  {
   "id": "m2",
@@ -136,7 +156,7 @@
   "who": "khoa",
   "say": "Có đúng một lần, mày an toàn. Là lần mày tới trễ.",
   "cap": "Có đúng một lần mày an toàn. | Là lần mày tới trễ.",
-  "style": "(low, slow, very serious, clear, dramatic)"
+  "style": "(low, very serious, clear, dramatic)"
  },
  {
   "id": "m4",
@@ -144,13 +164,6 @@
   "say": "Mày coi phim nhiều quá rồi đó.",
   "cap": "Mày coi phim nhiều quá rồi đó.",
   "style": "(flat, deadpan, not impressed at all)"
- },
- {
-  "id": "f1",
-  "who": "khoa",
-  "say": "Tao ghi một ly, vì trong túi tao chỉ đủ một ly.",
-  "cap": "Tao ghi một ly… | vì trong túi tao chỉ đủ một ly.",
-  "style": "(quiet, trembling, holding back tears)"
  },
  {
   "id": "f2",
@@ -171,6 +184,13 @@
   "say": "Ừ. Thì bốn giây, một nghìn lần.",
   "cap": "Ừ. Thì bốn giây… | một nghìn lần.",
   "style": "(shy, warm, a small tired laugh)"
+ },
+ {
+  "id": "f6",
+  "who": "linh",
+  "say": "Khoaaaaaaaaaa!",
+  "cap": "KHOAAAAAAAAA!",
+  "style": "(screaming in horror, a long desperate scream)"
  },
  {
   "id": "g1",
@@ -194,8 +214,16 @@
  {
   "id": "g4",
   "who": "vy",
-  "say": "Cãi hay lắm. Đúng luật.",
+  "say": "Cãi hay lắm. Hoàn lại cho em, một nghìn lẻ mười hai ly!",
+  "cap": "Cãi hay lắm. | Hoàn lại cho em 1.012 ly!",
   "style": "(impressed, a slow smile)"
+ },
+ {
+  "id": "h0",
+  "who": "linh",
+  "say": "Khoa ơi! Nắm tay tao!",
+  "cap": "Khoa ơi! Nắm tay tao!",
+  "style": "(shouting urgently)"
  },
  {
   "id": "h1",

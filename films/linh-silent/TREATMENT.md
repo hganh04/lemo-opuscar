@@ -72,3 +72,20 @@ Silence: the walk through the lens (a breath); after "Chị này nè", four seco
 ## 6. Type
 
 As in the series. VT323 tags: 07:00 · MÙNG 3 / NĂM 1996 / 17:58. The notebook is handwriting in Baloo 2.
+
+## 8. Third version of the script (27 December 2026)
+
+The owner found the beginning, and the logic in many places, still messy. The rule for this version: **nothing happens before the viewer has seen its cause, and one question is asked at a time.** Sections 2 and 4 above describe the second version; where they differ, this section wins.
+
+| Question | Where it is asked | Where it is answered |
+|---|---|---|
+| Whose is the second cup? | Thầy pours it in front of everybody, then puts the card: "Ly này để dành cho Silent partner." | the mirror |
+| Is it a lover? | Linh and Khoa, as soon as Thầy has gone to cut the bánh tét (so he can come back and catch them) | "Cũng là người góp vốn cho mình…" |
+| Who sits on the empty chair? | Na sees "chị áo trắng", nobody else does; then the cup drinks by itself | the mirror |
+| Who are the 31 "em"? | the notebook, found by Minh because it lies beside the cup | Khoa's receipt, Vy's, then the yard |
+| What did the silent partner put in? | 1996: his school fee | "Người đó góp vốn cho thầy. Nên mỗi năm thầy chia lời": one pupil's fee a year, a picture with coins and dates |
+| Who is it? | "Là chị này nè!" | half a receipt slides over the table to the other half |
+
+- Taken out: "Ai quay phim đây", Na filming, the lens as a person with hands, the opening on the child and the lens. The film no longer asks the viewer to understand a point of view; only the chair is empty.
+- Time runs one way: morning, dusk (the farewell to the ancestors: "Mùng ba, người ta đưa ông bà đi. Mình cũng tới giờ rồi."), 19:00 (the present). Nobody jumps back.
+- The present closes the film with one question for episode 14: sender without a name, and "COOLING-OFF PERIOD: 7 NGÀY" on the note.

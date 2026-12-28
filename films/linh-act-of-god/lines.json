@@ -131,11 +131,22 @@
   "say": "Nè, còn nguyên hình luôn."
  },
  {
+  "id": "e5",
+  "who": "khoa",
+  "say": "Chạy về hỏi thầy liền!"
+ },
+ {
   "id": "f1",
   "who": "linh",
-  "say": "Thầy ơi...",
-  "cap": "Thầy ơi…",
-  "style": "(very quiet, slow and cold, a detective who has just understood)"
+  "say": "Thầy ơi! Sao thầy hủy đơn của tụi em?",
+  "cap": "Thầy ơi! | Sao thầy hủy đơn của tụi em?",
+  "style": "(out of breath, loud, indignant)"
+ },
+ {
+  "id": "f5",
+  "who": "thay",
+  "say": "Hả? Hủy... đơn nào ta?",
+  "cap": "Hả? | Hủy… đơn nào ta?"
  },
  {
   "id": "f2",

@@ -95,10 +95,10 @@ def full(t0, t1, lv, tail=.05, skip=0, tr=0):
     c = Cue(N, t0, t1, B, .22, .5); n = c.n; c.at(hit("clash", None, 1., 2.2), 0, .55); c.at(hit("gran_cassa", None, 1.), 0, .8); gliss(c, 0, True, .4); house(c, 0, n, .95, .55, .2, .6, tr); lan(c, 0, n, .5); tune(c, 0, n, "tranh", .62, tr, 1., skip); tune(c, 0, n, "violins", .34, tr, 1., skip); tune(c, 0, n, "flute", .28, tr, 1., skip); tune(c, 0, n, "brass", .3, tr, 1., skip); pads(c, 0, n, .2, tr, 4, .8); chords(c, 0, n, .13, tr=tr); c.out(M, lv, tail)
 full(A("boom"), A("gate"), -17.8, .5)
 # 11 · the bowl
-c = Cue(N, A("gate")+.2, A("meal"), 66, .6, 1.5); n = c.n; pads(c, 0, n, .16, 0, 4, .45); prev = 74; m0 = (A("mother")+1.0-c.t0)/c.b
+c = Cue(N, A("gate")+.2, A("meal"), 66, .6, 1.5); n = c.n; pads(c, 0, n, .16, 0, 4, .45); prev = 74; m0 = (A("mother")+.95-c.t0)/c.b
 for q, m, d_ in ((0, 81, 1), (1, 83, 1), (2, 86, 2.6), (4.6, 83, .6), (5.2, 81, 1.4), (6.6, 78, 2)):
     if m0+q < n-.4: c.p(bau(d_*c.b, m-12, 1., prev-12), m0+q, .62); prev = m
-BOX(c, A("mother")+2.1-c.t0, .35); c.out(M, -26, .5)
+BOX(c, X("i4")+.45-c.t0, .35); c.out(M, -26, .5)
 c = Cue(N, A("meal"), A("doors"), 108, .22); n = c.n; tune(c, 0, n, "tranh", .5); [c.p(note("ukulele", m, .3, .65), q+k, .2, .25) for q in np.arange(0, n, 4) for k in (0, 1, 2, 3) for m in [x+12 for x in CH[int(q//4) % 8][1:]] if q+k < n]; [c.p(note("jazz_bass", CH[int(q//4) % 8][0], .8*c.b, .8), q, .5) for q in np.arange(0, n, 2)]; [c.p(I.wood(86), q+.5, .18, .3) for q in np.arange(0, n, 1)]; c.out(M, -25, .1)
 # 12 · four doors, one table
 c = Cue(N, A("doors"), A("toast"), B, .3, .6); n = c.n; pads(c, 0, n, .22, 0, 4, .7); st4 = (Z("doors")-A("doors"))/4; [c.at(I.kick(1), i*st4, 1.) for i in range(4)]; [c.p(I.kick(1), q, .6) for q in np.arange(0, n, 1)]; [c.p(I.clap(1), q, .3) for q in np.arange(n % 1+n//2, n, 1)]; tune(c, 0, n, "tranh", .45); tune(c, 0, n, "violins", .22); c.at(riser(1.6, 300, 9000), c.t1-c.t0-1.6, .35); [c.p(I.snare(1), n-2+i*.25, .1+.05*i) for i in range(8)]; c.out(M, -22, .02)

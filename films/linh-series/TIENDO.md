@@ -55,6 +55,46 @@ Phần thêm đêm nay trong `chars.js`: `bigArm`, `sleevedArm` (tay lớn có t
 | 14 | Linh, Khoa ở quán | |
 | Ngoại truyện | Invitation to treat, Third party, Remedy, Fair wear and tear: Linh (và Khoa); Frustration: Khoa, nửa lớp; Default: Khoa, Minh; Good faith: Khoa | Frustration, Default: Linh; Good faith: Minh |
 
-## 27/12/2026: tập 8, Khoa kể lại
+## 27/12, buổi chiều: sửa theo lời người dùng sau khi xem lại cả loạt
 
-Theo lời người dùng, Khoa diễn hai ảnh phản ứng quen thuộc (soi 14.000.605 tương lai, rồi giơ một ngón tay). Bản đầu cắt thẳng vào cảnh áo choàng, người dùng thấy chưa hợp logic, nên giờ là lời Khoa kể: năm cảnh `why`, `tell`, `scan`, `one`, `real` giữa `first` và `deal`, bốn câu mới m1 đến m4. Tóc Khoa để bình thường (lời người dùng). Hình vẽ ở `films/linh-liquidated/meme.js`. Đây là bản thử: phim trên ba trang chưa thay.
+Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis8u`).
+
+| Tập | Người dùng thấy | Đã làm |
+|---|---|---|
+| 13 | "phần bắt đầu vẫn còn lộn xộn", kịch bản "không có logic ở nhiều chỗ" | Viết lại lần ba: việc gì cũng có nguyên nhân người xem đã thấy, mỗi lúc chỉ một câu hỏi. Thầy rót ly thứ hai trước mặt mọi người và nói để dành cho silent partner; thầy đi cắt bánh tét nên mới quay lại bắt gặp; ly trà tự vơi; cuốn sổ do Minh thấy cạnh ly; "góp vốn, chia lời" có hình; bỏ ý "ai quay phim"; thời gian chỉ đi một chiều sáng, chiều, tối. Bảng câu hỏi và chỗ trả lời: mục 8 trong `linh-silent/TREATMENT.md` |
+| 23 tháng Chạp | "Thiếu ngoại truyện 23 Tết" | Phim mới `linh-ngan/t231`: Non-disclosure agreement, thẻ vịt KÍN MỎ, đăng thứ Bảy 30/1/2027 |
+| 10, 11 | Sếp ở hai tập khác nhau | Cảnh cuối tập 10 dùng đúng Sếp Tài và chiếc dù vòm vàng "9999" của đầu tập 11 |
+| 10 | Đoạn thầy trả lời mẹ Linh chưa hợp | Mẹ Linh mời thầy; hiện lên mẹ thầy năm đó: "Con ơi! Vào ăn đi con!"; rồi thầy mới "Dạ… con vô liền." |
+| 9 | Một số cảnh chưa hoàn thiện | Cảnh ngã, dưới gầm giường, trượt chân, thìa rơi, vòi nước, kéo khóa, tia sáng: vẽ đủ người, đủ sàn, đủ đồ; đèn và cửa phòng vẽ lại. Lời và nhạc giữ nguyên |
+| 5 | Dáng người kỳ | Người đúng tỉ lệ ở cảnh mở đầu, chân thẳng, tay thầy buông thẳng, tay cầm ly là tay của chính Khoa (từng dư một cánh tay), tay cầm điện thoại đủ hai tay. Lời và nhạc giữ nguyên |
+| 6 | Sau "chị chọn thầy" bị cắt ngang | Thêm ba cảnh: thầy chạy trong hành lang, "Nhưng tôi… chọn thầy.", ứng dụng ngân hàng trừ 120 triệu, ĐÃ TRẢ ĐỦ |
+| 8 | Chưa thấy người bí ẩn cứu Linh | Người bịt mặt có mặt từ vòng lặp đầu, đồng hồ rơi xuống chỗ trống; Linh hỏi thẳng ai trả giùm; Khoa nói ba câu ngắn theo thứ tự; cảnh mới TRỄ 1 PHÚT = CÒN SỐNG; cuối phim Linh nắm tay kéo Khoa |
+
+**Công cụ mới.** `tools/addvoice.py <film> [id …]`: thu thêm vài câu cho một tập cũ (bản thu cũ không nằm trong git nên không chạy lại `voice.py` cho cả tập được). `tools/sfxfrom.py <film>`: tập dùng một tiếng lần đầu thì chép bản thu và nguồn từ tập khác.
+
+**Ý để dành cho ngoại truyện Third party (người dùng, 27/12):** có thể dùng nhạc trend với meme để gây hài.
+
+**Kiểm và giao (27/12).** Bảy phim dựng xong, mỗi phim soi một ảnh mỗi giây, đo độ dài hình và tiếng, đo −14 LUFS, cho máy nghe lại các câu mới trong bản trộn: tập 5 (135 giây), 6 (133), 8 (171), 9 (154), 10 (193), 13 (173), ngoại truyện 23 tháng Chạp (49). Chưa có người xem liền mạch từ đầu tới cuối. Ngoại truyện đã lên trang quản lý, lịch 30/1/2027; sáu tập còn lại trên trang vẫn là bản cũ, chờ người dùng đồng ý cho xóa file cũ (cách thay: mục "Waiting" trong `trang/README.md`).
+
+**Cần người biết luật xem lại**: khoản 2 Điều 387 Bộ luật Dân sự 2015 trong ngoại truyện mới (đọc qua kết quả tìm kiếm, chưa so văn bản gốc).
+
+**Sửa lần hai cùng ngày (27/12, người dùng xem xong và góp ý):**
+- Tập 8: lúc đồng hồ rơi trúng Khoa, Linh hét "KHOAAAAA!" (cảnh mới `scream`).
+- Tập 10: thầy đáp "Dạ… con vô liền!" (câu cũ "con về liền" sai ngữ cảnh, vì mẹ gọi vào ăn).
+- Tập 5: "Act of God" từng mất chữ "Act" ở câu của Linh và Ông Trời, đã thu lại; thêm cảnh chạy về lớp hỏi "Thầy ơi! Sao thầy hủy đơn của tụi em?", thầy giả bộ "Hủy… đơn nào ta?" rồi mới bị vạch ra.
+- Công cụ mới: `tools/enhead.py` thay riêng cụm tiếng Anh ở đầu một câu cũ khi bản thu gốc không còn.
+
+**Khung nhân vật 4 (27/12, tối; người dùng: "nhìn cái tay méo cái người chán luôn").** Ở khung cũ, khi thân xoay từ .6 tới 1 thì hai vai trượt vào giữa ngực rồi đi qua nhau, nên cả hai tay mọc ra giữa áo và che chữ Khoa Luật. Nay vai là hai điểm trên một lồng ngực xoay thật. Đã chép vào mọi tập bằng `sync.sh`, soi một khung mỗi cảnh ở đủ 14 tập và 8 ngoại truyện. Cách thử: `test.html?v=10` và `?v=11`, ghi ở `engine/RIG.md`.
+
+**Tập 9, sửa theo góp ý cùng lúc:**
+- "Im lặng như vậy, đủ rồi nha!" bị đọc thành "I am lặng". Đổi thành "Nãy giờ im lặng đủ rồi nha!". Đừng để câu nào bắt đầu bằng chữ "Im".
+- Cô Sáu đổi thành **cô Ba** (tên cũ trùng tên người thật ở Khoa). Trong mã vẫn là `sau`. Răng vàng nay là một chiếc trong hàm, không phải miếng vuông đè lên miệng.
+- Bỏ phần "thi nốt câu cuối": không khớp với chuyện của Yên ở tập 13 và 14. Thay bằng cô Ba cãi "Quiet gì đó… là cấm ồn!", Yên "Cô hiểu sai rồi cô ơi.", và thầy hỏi "Ba chục năm qua, cậu chờ ai vậy?", Yên "Chờ một người tới trễ. Mà… tới rồi."
+- Vali để cạnh chân; ngón tay "suỵt" đặt đúng môi.
+- Tập 14, cảnh 00:00: tay thầy nắm đúng ghi đông.
+
+**Dựng lại cả loạt (27/12, đêm).** Cả 14 tập và 8 ngoại truyện đã dựng lại với khung nhân vật 4 và gửi người dùng. Mỗi phim đo độ dài hình và tiếng, âm lượng khoảng −14 LUFS, và soi ảnh rải đều cả phim. Các câu mới ở tập 5 và 10 được máy nghe lại trong bản trộn. Tiếng hét ở tập 8 là giọng máy kéo dài, cần tai người nghe. Trên trang quản lý vẫn là phim cũ: cách thay ở `trang/README.md`.
+
+## 27 và 28/12/2026: tập 8, Khoa kể lại
+
+Nhánh `claude/serene-gauss-9wv381` (gộp `claude/eloquent-galileo-swhcev`, khung nhân vật 4). Theo lời người dùng, Khoa diễn hai ảnh phản ứng quen thuộc (soi 14.000.605 tương lai, rồi giơ một ngón tay), tóc để bình thường, và đoạn này phải hợp logic. Trong kịch bản mới nó trả lời câu "sao phải làm Linh trễ?": bốn cảnh `ask`, `scan`, `one`, `real` sau `deal`, bốn câu mới m1 đến m4. Bảng TRỄ 1 PHÚT = CÒN SỐNG chuyển vào cảnh `one`; cảnh `saves` và câu f5 "Tao thử một nghìn lần…" được thay, câu f2 về lại trên nền một nghìn buổi sáng (`thousand`) để phim không quá 3 phút (YouTube Shorts). Hình vẽ ở `films/linh-liquidated/meme.js`.
