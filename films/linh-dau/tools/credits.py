@@ -5,7 +5,7 @@ import os; B = Path(__file__).resolve().parents[1]; H = Path(os.environ["FILM"])
 (H/"CREDITS").write_text(f"""LINH ĐI THỰC TẬP · {sys.argv[1]}
 Phim hoạt hình dựng hoàn toàn bằng mã. Nhạc viết riêng cho tập này. / Animated entirely in code. Original score, written for this episode.
 
-Giọng nói / Voices
+{(r("CREDITS.them")+chr(10)*2) if r("CREDITS.them") else ""}Giọng nói / Voices
 - VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
   Mọi giọng đều là giọng nhân tạo, tạo từ mô tả bằng chữ (cast/cast.json), không nhái giọng người thật.
   All voices are synthetic, designed from written descriptions; none imitates a real person.

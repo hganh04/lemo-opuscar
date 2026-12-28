@@ -6,7 +6,11 @@ export const PLAN = [
   ['order', 'shop', { pre: .3, vo: ['b1'], post: .2 }],
   ['wow', 'shop', { pre: .2, vo: ['b2'], post: .1 }],
   ['perfume', 'ad', { pre: 2.1, vo: ['b3'], post: 2.6 }],
-  ['typo', 'shop', { pre: .75, vo: ['c1'], post: .6 }],
+  ['sniff', 'shop', { pre: .75, vo: ['k1'], post: .85 }],
+  ['dance', 'ad', { min: 7.75 }],   // 16 beats at 130 and a little more: caphe.js, SCR
+  ['dj', 'shop', { min: 1.25 }],
+  ['awk', 'shop', { pre: 1.15, vo: ['k2'], post: .3 }],
+  ['typo', 'shop', { pre: .3, vo: ['c1'], post: .6 }],
   ['late', 'shop', { pre: .2, vo: ['c2', 'c3'], at: { c3: .15 }, post: .3 }],
   ['night', 'shop', { min: 7.8 }],
   ['chair', 'beach', { pre: 1.0, vo: ['d1'], post: .5 }],

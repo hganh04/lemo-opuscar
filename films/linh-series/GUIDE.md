@@ -55,6 +55,8 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
 | 14 | CÒN TRONG HẠN (swims: `swim`) | 23 tháng Chạp | KÍN MỎ |
 
+Used in the middle of a film, not to be used again: DJ VỊT (3, at a record player; `deck` in `linh-dau/t3/caphe.js`).
+
 Keep it off the captions (they are drawn over it), faces and the last card. In 1 to 4 the duck was in the last shot already: only its tag is new (`vit(…, { tag })`).
 
 **English terms** are recorded by a voice described as native American, then given the character's own voice: `films/linh-dau/tools/english.py`, `putenglish.py`, `timbre.py` (OpenVoice V2 converter, MIT). If a reading sits more than two semitones above the character, bring it down (`PITCH`). Then run `tools/twice.py <film dir>`: two readings less than .2 s apart come through as one, and episode 1 said "execute the agreement" twice; a speech recogniser does not notice. The other way round happens too: a short first word with a stop inside ("Act" of "Act of God") is cut off when the take is split into utterances; episode 5 said "of God" twice until the owner heard it. Let the recogniser read every line with English in it **in English** after `voice.py`, and compare the words. An old line whose takes are gone gets a new term in front with `tools/enhead.py`.

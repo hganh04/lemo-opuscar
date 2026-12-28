@@ -55,6 +55,9 @@ No meme touches "Thì em nói… nên anh tin." to "Em xin lỗi." Other session
 
 **Structures considered**: (1) the finish line a day late; (2) a perfume commercial that will not end; (3) 24 hours in a print shop. **Chosen: 1**; the commercial of 2 is the wrong meaning, the shop of 3 is the reason.
 
+**Milk and coffee** (28 December 2026, the owner's idea; `t3/caphe.js`, the two dancers in `t3/dancers.js`, model sheet `t3/mau.html`): after the perfume, Khoa smells milk coffee in it, the duck (DJ VỊT) puts a record on, and the two dance the famous condensed-milk commercial: Linh in a gown of milk, Khoa in a coat of coffee, eight seconds, cut on the beat of the song (130). They end hand in hand, no more. The duck stops the record; hand in hand in an ordinary shop; Minh: "Quay lại chủ đề giùm!". No brand is shown.
+Second version, same day, after the owner's notes: the first figures (the series rig in white hair and coffee skin) were ugly, so the dance has figures of its own, five heads tall, with a waist, slender hands, eyes with a colour; the embrace became two hands; the song lost its words. The backing comes from the owner's recording with the voice taken out (`tools/tachloi.py`), the tune is played by violin and flute (`t3/score.py`). The recording is not in git: `t3/out/nen.wav`.
+
 - Hook: slow motion, sunrise, three hundred shirts, the tape. "Tới rồi! Tụi em tới rồi nè!" The same second from the other side: an empty beach. "Hôm qua rồi."
 - Turn 1: "tinh hoa" → beautiful rather than punctual. Turn 2: FUN RUIN. Turn 3: she chooses one day more, for beauty. Turn 4: the contract is over.
 - Turn 5 (the quiet one): "Chạy bữa nào chẳng được hả chú?" – "They only had one morning." The runners were the children of a hospital ward. They ran in bin bags.

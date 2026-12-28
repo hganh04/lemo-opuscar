@@ -27,9 +27,31 @@ c = Cue(N, X("a2")+.1, A("rew"), 60, .6, 1.4); c.at(note("kalimba", 77, .8, .6),
 c = Cue(N, A("order")+.05, A("wow"), B, .16); n = c.n; afro(c, 0, n, .6, kick=.6, lg_=.8); palm(c, 0, n, .26); c.out(M, -26.5, .02)
 c = Cue(N, A("wow"), A("perfume"), 72, .5, 1.6); L = c.t1-c.t0; [c.at(note("harp", 65+i*0+(0, 4, 7, 12, 16, 19, 24, 28)[i % 8], 1.6, .7), .1+i*.09, .3, -.3+.08*i) for i in range(8)]; [c.at(note("harp", 65+(0, 4, 7, 12, 16, 19, 24, 28)[i], 1.6, .7), L-.95+i*.1, .3, -.3+.08*i) for i in range(8)]; [c.at(note("violins", m, L, .4, .6), 0, .14) for m in (69, 72)]; c.out(M, -27, .1)
 p0 = A("perfume"); tt = X("b3")+.35; c = Cue(N, p0, tt, 66, .7, 2.2); n = c.n; [c.p(note("violins", m, 3.8*c.b, .5, .9), q, .24) for q, ms in ((0, (65, 69, 76)), (4, (62, 69, 74))) for m in ms if q < n-1]; [c.p(note("cellos", m, 3.8*c.b, .5, .6), q, .24) for q, m in ((0, 41), (4, 46)) if q < n-1]; [c.p(I.rhodes(1.6, m), q, .22, .1) for q, m in ((1, 81), (1.5, 84), (2.5, 76), (4, 77), (4.75, 81), (5.5, 74)) if q < n-.4]; [c.p(sub(1.2, m, .8), q, .35) for q, m in ((0, 41), (2, 41), (4, 46)) if q < n-.4]; c.out(M, -25.5, .1)
-c = Cue(N, tt, A("typo")+.28, 66, .6, 2.); L = c.t1-c.t0; [c.at(note("harp", m, 2., .8), i*.06, .35, -.3+.05*i) for i, m in enumerate((53, 60, 65, 69, 72, 77, 81, 84, 89))]; [c.at(note("violins", m, L-.2, .7, .1), 0, .24) for m in (69, 72, 77)]; c.at(note("tubular_bells", 77, 2.4, .6), .1, .22); c.at(note("cellos", 41, L-.2, .6, .1), 0, .24); c.out(M, -22.5, .003)
+c = Cue(N, tt, A("sniff")+.25, 66, .6, 2.); L = c.t1-c.t0; [c.at(note("harp", m, 2., .8), i*.06, .35, -.3+.05*i) for i, m in enumerate((53, 60, 65, 69, 72, 77, 81, 84, 89))]; [c.at(note("violins", m, L-.2, .7, .1), 0, .24) for m in (69, 72, 77)]; c.at(note("tubular_bells", 77, 2.4, .6), .1, .22); c.at(note("cellos", 41, L-.2, .6, .1), 0, .24); c.out(M, -22.5, .003)
+# 2b · milk and coffee: a nose, a needle, eight seconds of the owner's commercial without its words (the recording is not in git: it is not ours to hand out), then the duck stops the record
+c = Cue(N, A("sniff")+.3, X("k1")+.04, B, .3); n = c.n; [c.p(note("marimba", m, .25, .7), q, .4, .15) for q, m in enumerate((65, 69, 67, 72, 70, 74, 72, 77)) if q < n-.1]; c.out(M, -30, .003)
+SONG = FILM/"out/nen.wav"   # seconds 8 to 21 of the commercial, the voice taken out
+if not SONG.exists(): raise SystemExit("no song: take the voice out of the Ngôi Sao Phương Nam commercial with films/linh-dau/tools/tachloi.py (seconds 8 to 21) -> "+str(SONG))
+# what the voice sang, for a violin and a flute an octave higher: (beat, note, beats)
+SANG = [(0, 62, .5), (.55, 62, .42), (1, 62, .47), (1.5, 62, 1.02), (2.55, 65, .9), (3.5, 65, 1.05), (4.55, 60, 1.25), (5.85, 60, 1.1), (7.5, 62, .45), (7.95, 63, .65), (8.6, 62, .5), (9.1, 58, .5), (9.6, 62, .27), (9.87, 63, .58), (10.45, 62, .55), (11, 58, .55), (11.55, 62, .35), (11.9, 63, .7), (12.6, 62, .4), (13, 58, 1.5), (14.5, 60, 1.3), (16.05, 60, .42), (16.5, 62, 1.6)]
+def lead(n, beat0, b_=60/130):
+    y = np.zeros((n, 2))
+    for q, m, d in SANG:
+        a = int((beat0+q*b_-.03)*SR); L = d*b_+.07; v = .62+.1*(m >= 63)+.06*(d > 1)
+        for ins, up_, g, p in (("violin", 12, 1., -.12), ("flute", 12, .5, .16), ("violins", 12, .32, 0.)):
+            x = note(ins, m+up_, L, v, .03); x = x if x.ndim == 1 else x.mean(1); e = min(n, a+len(x)); y[a:e] += (x[:e-a, None]*g)*np.array([[1-max(0, p), 1+min(0, p)]])
+    return y+reverb(y, 1.8, .5)[:n]*.22
+def song(d0, ndl, scr=16*60/130+.36, beat0=10.947-8, stop=.62, lv=-18.5):   # d0: the first beat, ndl: the needle comes down, scr: seconds after d0 when the wing lands (SCR in caphe.js), stop: how long it rubs
+    import soundfile as sf
+    x, _ = sf.read(SONG); l_ = lead(len(x), beat0); k0, k1 = int(beat0*SR), int((beat0+7.4)*SR); rms = lambda y: np.sqrt((y[k0:k1]**2).mean()); x = x+l_*(rms(x)/rms(l_))*.8; pre = .62; T0 = d0-pre; n = int((pre+scr+1.1)*SR); t = np.arange(n)/SR-pre; u = np.clip(t-scr, 0, None); pos = np.minimum(t, scr)+.13*np.sin(31*np.minimum(u, stop))*(1-np.minimum(u, stop)/stop*.45); v = np.clip(u-stop, 0, .34); pos = pos+1.1*(v-v**2/.68)
+    i = (beat0+pos)*SR; y = np.stack([np.interp(i, np.arange(len(x)), x[:, k]) for k in (0, 1)], 1); y *= np.clip((stop+.36-u)/.12, 0, 1)[:, None]*np.clip((t+pre)/.25, 0, 1)[:, None]
+    old = np.stack([bp(y[:, k], 420, 2600) for k in (0, 1)], 1)*1.5; w = ss_(np.clip((t+.12)/.12, 0, 1))[:, None]; y = old*(1-w)+y*w   # it comes out of a small horn until the first beat
+    r = np.sqrt((y[int(pre*SR):int((pre+scr)*SR)]**2).mean()); y *= 10**(lv/20)/r; a = int(T0*SR); M[a:a+n] += y
+    k = int((d0-ndl+.1)*SR); cr_ = (rng.random(k) > .9991)*rng.standard_normal(k); cr_ = lp(np.convolve(cr_, np.exp(-np.arange(90)/14), "same"), 7000)*.16+lp(rng.standard_normal(k), 900)*.006; a = int(ndl*SR); M[a:a+k] += (cr_*np.clip((k-np.arange(k))/(.1*SR), 0, 1))[:, None]
+ss_ = lambda q: q*q*(3-2*q)
+song(A("dance"), X("k1")+.1)
 # 3 · one letter too many
-c = Cue(N, A("typo")+.75, X("c1", .55), B, .16); n = c.n; [c.p(note("marimba", m, .3, .8), q+x, .45, .15) for x in np.arange(0, n, 4) for q, m in ((0, 65), (.75, 69), (1.5, 72), (2.5, 69), (3.25, 67)) if q+x < n-.1]; c.out(M, -28, .003)
+c = Cue(N, A("typo")+.05, X("c1", .55), B, .16); n = c.n; [c.p(note("marimba", m, .3, .8), q+x, .45, .15) for x in np.arange(0, n, 4) for q, m in ((0, 65), (.75, 69), (1.5, 72), (2.5, 69), (3.25, 67)) if q+x < n-.1]; c.out(M, -28, .003)
 c = Cue(N, X("c1", .55), A("late"), 60, .4, 1.); [c.at(note("marimba", m, .4, .9), s, .5) for s, m in ((0, 71), (.16, 70), (.32, 69), (.48, 63))]; c.at(note("cellos_spic", 39, .4, .9), .48, .6); c.out(M, -25, .2)
 c = Cue(N, A("late")+.05, A("night"), B, .16); n = c.n; afro(c, 0, n, .6, kick=.8); palm(c, 0, n, .24); [c.p(I.snare(1), q, .05+.35*(q-(n-3))/3) for q in np.arange(max(0, n-3), n, .25)]; c.out(M, -26, .003)
 # 4 · two nights; under the television the floor goes

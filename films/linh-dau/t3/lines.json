@@ -34,6 +34,17 @@
   "style": "(a soft, breathy, seductive whisper of a luxury perfume commercial)"
  },
  {
+  "id": "k1",
+  "who": "khoa",
+  "say": "Trời ơi! Thơm mùi cà phê sữa!"
+ },
+ {
+  "id": "k2",
+  "who": "minh",
+  "say": "Hai người kia! Quay lại chủ đề giùm!",
+  "cap": "Hai người kia! | Quay lại chủ đề giùm!"
+ },
+ {
   "id": "c1",
   "who": "minh",
   "parts": [
