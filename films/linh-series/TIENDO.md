@@ -101,11 +101,14 @@ Nhánh `claude/serene-gauss-9wv381` (gộp `claude/eloquent-galileo-swhcev`, khu
 
 ## 28/12/2026: tập 5, Cóc cười vào mặt Linh
 
-Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`). Người dùng gửi clip con cóc ngồi lì rồi phá lên cười và nhờ thêm vào "tập cóc kiện trời".
+Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`). Người dùng gửi clip con cóc ngồi lì rồi phá lên cười và nhờ thêm vào "tập cóc kiện trời". Làm ba bản:
 
-- **Bản đầu bị chê:** "phải tái tạo như video chứ làm này miễn cưỡng quá". Lỗi: chỉ mượn nhịp, tự vẽ con cóc kiểu khác, tự thêm lời thoại và hai cảnh đùa. Bài học: người dùng gửi meme thì **đồ đúng meme** (dáng, động tác, máy quay, độ dài, nhịp tiếng), đừng chế thêm.
-- **Bản hai:** cảnh `meme` đồ theo từng khung của clip bằng `linh-act-of-god/roto.js` (20 khung mốc, tọa độ theo đúng điểm ảnh của clip, giữa các khung thì tự nội suy); cảnh `flat` là mặt Linh đơ ra. Không dùng hình hay tiếng của clip.
-- **Tiếng cười:** hai lượt thu giọng máy, ghép theo nhịp và cao độ của clip (`audio/cuoi.py`). So bằng đường độ to và cao độ, chưa có tai người nghe.
-- Con cóc trong clip thay con cóc đeo nơ ở mọi cảnh của tập 5. Cảnh cuối: cóc thấy thẻ KIỆN ÔNG TRỜI của vịt rồi cười lại.
-- Phim dài 148,5 giây. Trên trang quản lý vẫn là tập 5 cũ.
-- **Cách đồ một clip:** tách khung, kẻ lưới 40 điểm, chép tọa độ đường viền, miệng, tay, chân cho khoảng 20 khung mốc, rồi đặt hình vẽ cạnh khung gốc để so.
+| Bản | Người dùng nói | Bài học |
+|---|---|---|
+| 1. Mượn nhịp, tự chế thêm cảnh đùa | "phải tái tạo như video chứ làm này miễn cưỡng quá" | Giữ đúng động tác, bối cảnh, góc máy, độ dài, nhịp tiếng của clip |
+| 2. Đồ từng nét theo clip | "tạo hình cóc xấu dữ", và muốn giữ câu "Còn ngươi, có ai?" | Động tác lấy của clip, còn nhân vật phải vẽ cho đẹp: mắt to luôn thấy, màu tươi, tay chân tròn |
+| 3. Cóc thiết kế lại (`linh-act-of-god/coc.js`) diễn đúng động tác clip; trả lại cảnh `allies` với câu của Cóc | bản giao | Vẽ bảng tạo hình (`test-coc.html`) trước khi đưa vào phim |
+
+- Cảnh mới: `meme` (clip), `allies` (cọp, gấu, ong), `flat` (Linh liếc Khoa, Khoa giơ tay). Cuối phim cóc thấy thẻ của vịt rồi cười lại.
+- Tiếng cười: hai lượt thu giọng máy, ghép theo nhịp và cao độ của clip (`audio/cuoi.py`); giọng Cóc: `coc` trong `cast/`. Không dùng hình hay tiếng của clip.
+- Phim dài 153,3 giây, −14,3 LUFS. Trên trang quản lý vẫn là tập 5 cũ.

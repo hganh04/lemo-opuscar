@@ -26,5 +26,9 @@
  "ship": {
   "ref_text": "Alo, em nghe nè! Dạ em tới cổng rồi, mình xuống lấy hàng giúp em nha. Trời mưa quá trời luôn, mà không sao, đơn nào em cũng giao hết!",
   "design": "A cheerful fast-talking twenty-five-year-old male delivery rider, bright, slightly breathless, friendly young male voice, clean studio recording"
+ },
+ "coc": {
+  "ref_text": "Ta là Cóc đây, cậu ruột của Ông Trời. Năm đó hạn hán, ta dẫn cả bọn lên tận cổng trời mà kiện. Kiện một phát là thắng luôn, nể chưa?",
+  "design": "An old grumpy toad, a raspy, croaky, throaty elderly male cartoon voice, low and nasal, smug and mocking, clean studio recording"
  }
 }

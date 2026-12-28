@@ -79,3 +79,5 @@ def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*
 fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film
 def cricket(): d = .62; t = T(d); return fd(norm(np.sin(2*np.pi*4300*t)*(np.sin(2*np.pi*31*t) > .1)*((t % .3) < .17)), .01, .05)
 fx("cricket", .1, cricket)   # the silence before the toad laughs
+def roar(f=92, d=.75): t = T(d); e = np.minimum(1, t/.07)*np.exp(-np.maximum(0, t-.22)/.2); x = I.saw(np.cumsum(f*(1+.55*np.sin(np.pi*np.minimum(1, t/.5)))*(1+.05*rng.standard_normal(len(t))))/SR)*(.55+.45*np.sin(2*np.pi*31*t))+.5*nz(d); return fd(norm((bp(x, 180, 700)+.7*bp(x, 900, 1900)+.5*lp(x, 160))*e), .004, .06)   # the tiger and the bear he took with him
+fx("roar", .5, lambda: pad2(roar(), thump(64, .12)*.7)); fx("roarLow", .55, lambda: pad2(roar(58, .85), thump(48, .16)*.8))

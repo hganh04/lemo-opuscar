@@ -1,6 +1,6 @@
 # TREATMENT · Linh đi thực tập, tập 5: Act of God
 
-Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 2 phút 37.
+Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 2 phút 33.
 Nối tập 4: đơn 40 ly trà sữa bị hủy, lý do ghi "Act of God", Linh đoán là "hành động của Chúa".
 
 ## 1. Three structures
@@ -88,12 +88,15 @@ Captions word by word in Baloo 2 ExtraBold, the spoken word in the speaker's col
 
 ## Changes of 28 December 2026: the toad laughs
 
-The owner sent a reaction clip (a fat toad sits and stares, then rears up into the lens and roars with laughter) and asked for it in "tập cóc kiện trời". The first version borrowed only its timing and added jokes of ours around it (the toad talks, Khoa steps forward, a second laugh). The owner: "phải tái tạo như video chứ làm này miễn cưỡng quá". So:
+The owner sent a reaction clip (a fat toad sits and stares, then rears up into the lens and roars with laughter) and asked for it in "tập cóc kiện trời". Three versions, and what each taught:
 
-- **`meme` is the clip, traced** drawing by drawing into our ink (`roto.js`: 20 key drawings in the clip's own pixels, everything between them glides): old boards, dry leaves, the frown, the grin, the mouth that goes up over our heads, one arm out to the side, the dark palm on his chest, and out through the bottom of the picture. Same length, same camera. No letters, no tag, no music.
-- **The laugh** is new and has the clip's rhythm and pitch: a gasp, four shouts a second around 350 Hz, then out of breath (`audio/cuoi.py`, a synthetic voice). Its loudness moves the jaw (`ha.js`).
-- **What leads in:** her own line at the gate, "Cóc kiện Trời còn thắng, em sợ gì!". **What leads out:** `flat`, her fist still in the air while he goes on laughing off screen; then the court.
-- The toad of the clip is the toad of the whole film now: beside her in the first shot, at the gate, in court.
+1. Its timing only, with jokes of ours around it. "Phải tái tạo như video chứ làm này miễn cưỡng quá."
+2. Traced line by line. "Tạo hình cóc xấu dữ": the clip's toad has no eyes once the mouth opens, wrinkled skin, thin legs, sick colours.
+3. **This one: the clip's acting, our own handsome toad**, and the line the owner missed.
+
+- **`meme`**: old boards, dry leaves, the camera from above, 4 seconds, as in the clip. He stares, grins, rears up into the lens with one arm out to the side, leans back with a hand on his chest, slides out of the bottom of the picture (`coc.js`, `ACT`: his place, size and lean read off the clip). Silence before; no music under the laugh.
+- **The design** (`coc.js`, `coc()`; test sheet `test-coc.html`): round body, big eyes that stay in the picture and squeeze shut when he laughs, warm greens, cream belly, blushing cheeks, chubby arms with round finger tips, his red bow tie. The same toad in every scene of the film.
+- **The laugh** has the clip's rhythm and pitch: a gasp, four shouts a second around 350 Hz, then out of breath (`audio/cuoi.py`, a synthetic voice). Its loudness moves his jaw (`ha.js`).
+- **`allies`**, kept at the owner's wish: "Hồi ta kiện Trời, có cọp, có gấu, có ong! Còn ngươi, có ai?" Three heads out of the clouds, one for each name (the crab and the fox of the tale are left out).
+- **`flat`** answers without a word: her fist still up, her eyes go to Khoa, Khoa puts up a hand. Then the court.
 - **`end`:** the duck hops in with its sign KIỆN ÔNG TRỜI, the toad looks at it, and there he goes again.
-
-The film is 5.5 s longer than before the toad (148.5 s).

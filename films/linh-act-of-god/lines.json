@@ -50,6 +50,12 @@
   "say": "Cóc kiện Trời còn thắng, em sợ gì!"
  },
  {
+  "id": "t1",
+  "who": "coc",
+  "say": "Hồi ta kiện Trời, có cọp, có gấu, có ong! Còn ngươi, có ai?",
+  "cap": "Hồi ta kiện Trời: có cọp, có gấu, có ong! | Còn ngươi… có ai?"
+ },
+ {
   "id": "c2",
   "who": "troi",
   "parts": [
