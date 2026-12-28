@@ -11,7 +11,7 @@
  {"id": "q1", "who": "narrator", "parts": ["vi:Khoan!", "en3:Resolution", "vi:là gì, mà cả thế giới phải biểu quyết? Bạn có năm giây."], "cap": "Khoan! Resolution là gì | mà cả thế giới phải biểu quyết? | Bạn có 5 giây."},
  {"id": "q2", "who": "narrator", "parts": ["vi:Cả ba đều đúng! Nhưng trong luật,", "en3:Resolution", "vi:là nghị quyết: một tập thể biểu quyết, rồi thông qua."], "cap": "Cả ba đều đúng! | Nhưng trong luật, resolution là nghị quyết: | một tập thể biểu quyết rồi thông qua."},
  {"id": "g1", "who": "bv", "say": "Thông qua rồi, là phải làm theo đó con! Muốn sửa thì lẹ lên. Phiếu quyết định, ở New York!", "cap": "Thông qua rồi là phải làm theo đó con! | Muốn sửa thì lẹ lên. | Phiếu quyết định ở New York!"},
- {"id": "g2", "who": "linh", "say": "Rồng ơi! Đi New York!", "style": "(shouting excitedly)"},
+ {"id": "g2", "who": "linh", "say": "Vịt ơi! Đi New York!", "style": "(shouting excitedly)"},
  {"id": "g3", "who": "khoa", "say": "Ủa Linh! Còn mình thì sao?"},
  {"id": "g4", "who": "linh", "say": "Chờ mình năm phút thôi!", "style": "(calling from far away)", "cap": "Chờ mình 5 phút thôi!"},
  {"id": "h1", "who": "thu", "say": "Đu bai, đồng ý! Pa ri, đồng ý!", "cap": "Dubai: đồng ý! | Paris: đồng ý!"},

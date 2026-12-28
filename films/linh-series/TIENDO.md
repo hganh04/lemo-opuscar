@@ -139,7 +139,8 @@ Người dùng hỏi cách đưa meme vào phim, rồi chọn làm thử ở t�
 Nhánh `claude/bold-ritchie-tllnka`: gộp đủ các nhánh tập 1 (`charming-cannon`), 3 (`dazzling-einstein`), 4 (`relaxed-babbage`), 5 (`awesome-rubin`) và kênh (`epic-meitner`), rồi thêm phim mới ở `linh-dau/t21`. Bốn tập đó chưa dựng lại sau khi gộp; phần gộp chỉ đụng khung chung `chars.js` (ly cầm cạnh người, dùng cho logo kênh).
 
 - Người dùng chọn từ Resolution nhưng thấy ý đầu (nghị quyết công ty) "hơi nặng nề ở cái làm việc"; muốn không khí năm mới, pháo hoa ở Big Ben, quảng trường ở Mỹ, cuối phim có ý nghĩa rồi dẫn qua tập 3, dưới 3 phút.
-- Chuyện: Linh viết "Năm mới, mình bỏ trà sữa"; lá thư hiểu "mình" là cả thế giới, đem đi biểu quyết. Đúng 0 giờ đồng hồ nào cũng giơ tay. Linh cưỡi rồng đuổi theo nửa đêm từ Đà Nẵng tới New York, quên mất Khoa đang chờ với hai ly trà sữa. Ý nghĩa: "Giao thừa lỡ ở đây thì còn chỗ khác. Còn người chờ mình, thì chỉ có một thôi."
+- Chuyện: Linh viết "Năm mới, mình bỏ trà sữa"; lá thư hiểu "mình" là cả thế giới, đem đi biểu quyết. Đúng 0 giờ đồng hồ nào cũng giơ tay. Linh cưỡi con vịt đuổi theo nửa đêm từ Đà Nẵng tới New York, quên mất Khoa đang chờ với hai ly trà sữa. Ý nghĩa: "Giao thừa lỡ ở đây thì còn chỗ khác. Còn người chờ mình, thì chỉ có một thôi."
 - Dẫn sang tập 3: Mr Carter nhắc giao 300 áo thứ Hai 8 giờ, "Time is of the essence".
 - Manh mối: hai ly của Khoa, vết trà sữa trên áo Khoa (do Linh phun), điện thoại có cuộc gọi nhỡ của Khoa và tin của MẸ (tập 10), Mr Carter ở quảng trường.
-- Trang quản lý chưa có phim này: trang chỉ còn trống khoảng 6 MB.
+- **Sửa cùng ngày**: bản đầu Linh cưỡi rồng của Cầu Rồng. Người dùng: "cưỡi con khác đi vì cầu rồng ở đà nẵng là biểu tượng linh thiêng nên xây dựng tập này nó nghiêm chút thôi". Nay con vịt uống trà sữa rồi lớn lên chở Linh; rồng nằm yên trên cầu, phun lửa lúc giao thừa, Linh cúi đầu chào khi bay qua. Câu g2 thu lại: "Vịt ơi! Đi New York!".
+- Trang quản lý có lời đăng, ảnh bìa và lịch của phim này (mã 2-1), chưa có file phim vì trang không đủ chỗ.

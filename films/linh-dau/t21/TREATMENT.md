@@ -28,19 +28,21 @@ One misread word starts it (the rule of the series: hiểu sai 1 từ là toang)
 | `news` | the letter on the screen by the river: "“Mình” là… cả thế giới!" | the misread word |
 | `quiz`, `rule` | three answers, all right | |
 | `guard` | the guard hides his own cup: passed is passed; the deciding vote is New York | goal and clock |
-| `takeoff`, `wait` | she rides the dragon (it likes milk tea too). Khoa: "Còn mình thì sao?" "Chờ mình 5 phút thôi!" | the promise she forgets, and we with her |
+| `takeoff`, `wait` | the duck drinks a whole cup and is suddenly big enough to carry her; over the bridge she bows to the dragon, which breathes fire. Khoa: "Còn mình thì sao?" "Chờ mình 5 phút thôi!" | the promise she forgets, and we with her |
 | `chase` | Dubai 03:00, Paris 06:00 (Vietnamese time): clocks up, fireworks. Her phone: KHOA, 3 missed calls | twelve hours do pass |
 | `ben`, `deaf`, `bong` | London. She hangs on the minute hand; he is hard of hearing; hands up | the plan fails |
-| `square`, `stop` | New York: 5, 4, 3, 2… the dragon bites the pole; one second is left | back at the first picture |
+| `square`, `stop` | New York: 5, 4, 3, 2… the duck holds the pole in its beak; one second is left | back at the first picture |
 | `hush`, `metoo`, `hands` | "Con mới uống một ly rồi ạ." Mr Carter: "Me too." All hands go up | the first honest vote of the night |
 | `call` | on all the screens: noon, sun, two cups with no ice. "Năm phút của Linh… sao dài quá vậy?" | the forgotten promise |
 | `quiet` | "Giao thừa lỡ ở đây thì còn chỗ khác. Còn người chờ mình… thì chỉ có một thôi." | **the meaning** |
 | `amend`, `all` | she crosses out and writes: MÌNH HẸN LÀ TỚI ĐÚNG GIỜ. "Lần này “mình” là ai?" "Là tất cả tụi mình!" | the misread word, now meant |
 | `pass`, `earth` | the ball lands, fireworks, the camera leaves the square until the whole earth is one ring of fireworks | |
-| `home` | Đà Nẵng at noon, the dragon lies on its bridge the wrong way round. "Trễ 12 tiếng đó nha." "Đúng giờ New York mà!" | |
+| `home` | Đà Nẵng at noon, the dragon on its bridge, the duck small again and asleep on the rail. "Trễ 12 tiếng đó nha." "Đúng giờ New York mà!" | |
 | `carter`, `end` | "Monday, 8 a.m. Time is of the essence!" – "Dễ ợt!" Narrator: how many days will she keep it? See episode 3 | she is a day late there |
 
-**A second viewing**: Khoa's cups; the missed calls and "MẸ: Năm mới nhớ về nha con" on her phone (episode 10); Mr Carter in the crowd of the first shot; the dragon looks at the cup before anybody speaks of a ban; the whole series is about her being late (3, 8, 10).
+**A second viewing**: Khoa's cups; the missed calls and "MẸ: Năm mới nhớ về nha con" on her phone (episode 10); Mr Carter in the crowd of the first shot; the duck is missing beside Khoa at noon; the whole series is about her being late (3, 8, 10).
+
+**The dragon bridge** (the owner, 28 December 2026: "cầu rồng ở Đà Nẵng là biểu tượng linh thiêng nên xây dựng tập này nó nghiêm chút thôi"). In the first version Linh rode the dragon to New York, it bit the pole and came home the wrong way round. Now it is what it is in the city: steel, still, gold at night, with its fire at midnight. Nobody rides it, stamps on it or stands in its face; she bows as she passes. The duck of the series carries her.
 
 ## Camera: not used before in the series
 

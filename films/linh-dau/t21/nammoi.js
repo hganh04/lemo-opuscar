@@ -44,12 +44,12 @@ export function clockMan(x, y, r, t, { up = 0, rim = '#f3bf3f', face = '#fffaf0'
   });
 }
 
-// ———————————————— the dragon of the bridge ————————————————
+// ———————————————— the dragon of the bridge. A symbol of the city (the owner, 28 December 2026): it lies still on its bridge, breathes fire at midnight, and is never a joke, a mount or a prop ————————————————
 export const GOLD = ['#ffc42e', '#e08a12', '#fff0a8', '#ff7a1f'];
 export const heartP = (x, y, s) => sp([[0, .9], [-.9, 0], [-.8, -.65], [-.35, -.8], [0, -.42], [.35, -.8], [.8, -.65], [.9, 0]].map(([a, b]) => [x + a * s, y + b * s]));
 // the head looks to the right; origin: where the neck begins. Its eye is a heart, as on the real bridge
-export function rongHead(s = 1, t = 0, { o = 0, look = [0, 0], lid = 0, happy = false, brow = 0, wind = 0, bite = false, shock = 0 } = {}) {
-  push(); scale(s); const w = k => 16 * Math.sin(t * 5 + k) * (1 + wind), [g1, g2, g3, g4] = GOLD, J = 58 * o;
+export function rongHead(s = 1, t = 0, { o = 0, look = [0, 0], lid = 0, happy = false, brow = 0, wind = 0, bite = false, shock = 0, still = 0 } = {}) {
+  push(); scale(s); const w = k => still ? 5 * Math.sin(k * 2) : 16 * Math.sin(t * 5 + k) * (1 + wind), [g1, g2, g3, g4] = GOLD, J = 58 * o;
   for (const [a, l, k] of [[-2.5, 170, 0], [-2.85, 190, 1], [3.05, 170, 2], [2.65, 130, 3]]) { const x = 30 + Math.cos(a) * l, y = -40 + Math.sin(a) * l * .8 + w(k); shape(sp([[40, -92 + k * 34], [lerp(40, x, .5), lerp(-80 + k * 30, y, .5) - 22], [x, y], [lerp(40, x, .5), lerp(-60 + k * 30, y, .5) + 20], [40, -50 + k * 32]]), { fill: k % 2 ? g4 : '#ff9a3a', lw: 7 }); }   // mane
   shape(sp([[70, -108], [20, -170], [-60, -214], [-20, -150], [20, -96]]), { fill: '#fff0c8', lw: 7 }); shape(sp([[110, -116], [84, -190], [16, -252], [44, -176], [64, -110]]), { fill: '#fff6dd', lw: 7 });   // horns
   shape(sp([[70, 34], [150, 46 + J * .5], [250, 40 + J], [318, 26 + J], [300, 62 + J], [220, 86 + J], [120, 82 + J * .5], [40, 62]]), { fill: g2, lw: 8 });   // jaw
@@ -71,10 +71,32 @@ export function rongBody(P, w0, w1, t = 0, { side = -1, legs = [], lamp = 1, fin
   for (let i = ring; i < n - 1; i += ring) { const a = off(i, .96), b = off(i, -.96), m = [P[i][0] + (P[Math.min(n - 1, i + 2)][0] - P[i][0]) * .6, P[i][1] + (P[Math.min(n - 1, i + 2)][1] - P[i][1]) * .6]; st(quad(a, m, b, 8), '#c9760c', 6); if (lamp) { const p = off(i, side * .1), on = Math.sin(t * 7 - i * .5) > -.2; dot(p[0], p[1], Math.max(3, wd(i) * .16), on ? '#fffbe0' : '#e8a020'); } }
 }
 export const fireBreath = (s, t, k = 1, cols = ['#ff5a1f', '#ffae2b', '#fff3a8']) => { cols.forEach((c, i) => { const m = 1 - i * .3, f = n => 26 * Math.sin(Math.floor(t * 24) * 1.9 + n * 2 + i) * k; push(); scale(s); shape(sp([[0, -10], [150 * k * m, -84 * m * k + f(0)], [330 * k * m, -130 * m * k + f(1)], [560 * k * m, -70 * m * k + f(2)], [690 * k * m, 10 + f(3)], [520 * k * m, 74 * m * k + f(4)], [300 * k * m, 116 * m * k + f(5)], [140 * k * m, 62 * m * k + f(6)], [0, 22]]), { fill: c, lw: 9, stroke: i === 0 }); pop(); }); };
-// the bridge over the river Hàn, 1 unit = 1 px, origin: the road in the middle. on 1: the dragon lies on it, 0: it has flown, −1: it came home the wrong way round
-export function bridge(t, { on = 1, o = 0, fire = 0, look = [0, 0], night = 1, shock = 0, happy = false, w = 1500, lid = 0 } = {}) {
+// the bridge over the river Hàn, 1 unit = 1 px, origin: the road in the middle. The dragon is steel: only its lights move. fire: 0 … 1
+export function bridge(t, { fire = 0, night = 1, w = 1500 } = {}) {
   const road = night ? '#8f9cc8' : '#f2f5fa', steel = night ? '#5f6ea6' : '#c4cede'; for (let i = 0; i < 6; i++) { const x = -w * .42 + i * w * .168; shape([[x - 24, 34], [x + 24, 34], [x + 34, 200], [x - 34, 200]], { fill: steel, lw: 7 }); } shape(rect(-w, -6, 2 * w, 44), { fill: road, lw: 8, shade: () => flat(rect(-w, 18, 2 * w, 30), steel) }); for (let i = 0; i < 40; i++) dot(-w + i * w / 20, 8, 5, night ? '#ffe9a0' : '#9fb0cc');
-  if (!on) { for (let i = 0; i < 7; i++) st([[-560 + i * 180, -6], [-560 + i * 180, -40]], steel, 9); return; }
-  push(); if (on < 0) scale(-1, 1); const P = sp([[-690, -20], [-600, -96], [-500, -40], [-400, 34], [-290, -60], [-170, -190], [-30, -96], [70, 40], [180, -40], [300, -190], [390, -170], [430, -120]], false, 7).map(([x, y]) => [x, y + 3 * Math.sin(t * 2 + x * .01)]);
-  for (let i = 0; i < 14; i++) { const x = -640 + i * 80; st([[x, -4], [x, -4 - 60 * Math.abs(Math.sin(i * 1.4))]], steel, 6); } rongBody(P, 40, 92, t, { ring: 4, lamp: night }); const e = P.at(-1); push(); translate(e[0] - 6, e[1] + 6); rongHead(.86, t, { o: Math.max(o, fire * .9), look, shock, happy, lid }); if (fire > 0) { translate(300, 30); fireBreath(.8, t, fire); } pop(); pop();
+  const P = sp([[-690, -20], [-600, -96], [-500, -40], [-400, 34], [-290, -60], [-170, -190], [-30, -96], [70, 40], [180, -40], [300, -190], [390, -170], [430, -120]], false, 7); for (let i = 0; i < 14; i++) { const x = -640 + i * 80; st([[x, -4], [x, -4 - 60 * Math.abs(Math.sin(i * 1.4))]], steel, 6); }
+  if (night) { for (const [k, a] of [[150, .07], [110, .1]]) alpha(a, () => st(P, '#ffd977', k)); } rongBody(P, 40, 92, t, { ring: 4, lamp: night }); const e = P.at(-1); push(); translate(e[0] - 6, e[1] + 6); rongHead(.86, t, { still: 1, o: Math.max(.42, fire * .95), look: [.15, 0] }); if (fire > 0) { translate(300, 30); fireBreath(.95, t, fire); } pop();
+}
+
+// ———————————————— the duck of the series in flight, seen from the side, looking to the right. Origin: the middle of its body ————————————————
+export const BEAK = [330, -150];   // where its beak closes
+export const DUCK = ['#fffdf4', '#d6dae8', '#ff9a2a', '#e26a1a'];
+// under(): what is drawn behind the body but before the far side is covered (the rider); over(): her near leg; flap: wing beats a second
+export function vitBay(t, { o = 0, look = [.4, 0], happy = false, closed = false, brow = 0, flap = 2.7, glide = 0, hat, goggles = 1, tired = 0, under, over, blink = true } = {}) {
+  const [c, cS, b1, b2] = DUCK, ph = t * flap * TAU, w = Math.sin(ph), sy = lerp(lerp(-.62, 1.02, (w + 1) / 2), .5 + .1 * w, glide), lift = -8 * Math.cos(ph), bl = blink && !happy && !closed && (t * .7) % 1 > .955;
+  const wing = (x, y, far) => { push(); translate(x, y); rotate((far ? .16 : -.05) + .12 * Math.cos(ph)); scale(far ? .86 : 1, Math.abs(sy) < .1 ? .1 * Math.sign(sy || 1) : sy); shape(sp([[-78, 8], [-150, -96], [-236, -196], [-262, -262], [-206, -252], [-198, -300], [-146, -276], [-122, -318], [-78, -280], [-44, -306], [-12, -250], [30, -150], [66, -40], [40, 16]], true, 6), { fill: far ? cS : c, lw: 9, shade: far ? undefined : () => { flat(sp([[-90, 20], [-150, -80], [-60, -70], [70, -30], [50, 30]]), cS); for (const [a, b_] of [[-186, -236], [-134, -262], [-68, -262]]) st(quad([a, b_], [a * .72, b_ * .62], [a * .3 - 20, b_ * .24], 10), cS, 7); } }); pop(); };
+  push(); translate(0, lift); wing(20, -56, true);
+  for (const k of [0, 1]) { const x = -84 - k * 26, y = 44 + k * 6; stroke([[x, y], [x - 66, y + 34]], 17); st([[x, y], [x - 66, y + 34]], b1, 8); shape(sp([[x - 58, y + 22], [x - 118, y + 26], [x - 132, y + 46], [x - 108, y + 52], [x - 60, y + 46]]), { fill: b1, lw: 6 }); }
+  shape(sp([[-150, -34], [-214, -92], [-262, -112], [-244, -72], [-272, -44], [-222, -22], [-150, 26]]), { fill: c, lw: 9, shade: () => flat(sp([[-280, -40], [-150, -10], [-150, 40], [-280, 20]]), cS) });
+  under?.();
+  shape(noodle([112, -30], [214, -132], -26, 116, 82), { fill: c, lw: 9 });
+  shape(sp([[-176, -8], [-140, -66], [-40, -92], [74, -84], [150, -40], [158, 14], [104, 56], [0, 74], [-104, 54]]), { fill: c, lw: 9, shade: () => flat(sp([[-190, 6], [-60, 38], [80, 30], [170, -10], [170, 90], [-190, 90]]), cS) });
+  fillOnly(noodle([96, -26], [206, -124], -26, 98, 66), c, { boil: .5 });
+  shape(ell(226, -164, 70, 64, 32), { fill: c, lw: 9, shade: () => flat(sp([[140, -140], [226, -112], [300, -140], [300, -80], [140, -80]]), cS) });
+  st(quad([160, -122], [196, -86], [246, -104], 10), INK, 25); st(quad([160, -122], [196, -86], [246, -104], 10), '#e0341f', 14); { const f = k => 14 * Math.sin(t * 13 - k); shape(sp([[168, -112], [110, -120 + f(0)], [44, -146 + f(1.2)], [52, -118 + f(1.2)], [104, -92 + f(.4)], [166, -92]]), { fill: '#e0341f', lw: 6 }); }
+  if (o > .08) shape(sp([[278, -138], [336, -134], [324, -122 + 34 * o], [284, -112 + 30 * o]], true, 5), { fill: b2, lw: 7 }); shape(sp([[276, -186], [304, -178], [346, -156], [350, -142], [330, -134], [278, -136]], true, 6), { fill: b1, lw: 8, shade: () => flat(sp([[270, -146], [360, -148], [360, -120], [270, -120]]), b2) }); dot(312, -160, 4.5);
+  if (happy) stroke(arc(238, -172, 24, 20, PI * 1.05, PI * 1.95, 12), 9); else if (closed || bl) stroke(arc(238, -176, 23, 11, .3, PI - .3, 10), 8.5); else { eye(240, -176, 25, 28, { look, pupil: 8, lid: tired * .5, skin: c, lw: 6.5 }); if (brow) st([[212, -214 + brow * 8], [264, -214 - brow * 8]], INK, 8); }
+  flat(ell(206, -140, 15, 10, 12), '#f9b59a');
+  if (goggles) { st(arc(226, -164, 71, 65, -PI * .98, -PI * .3, 12), INK, 20); st(arc(226, -164, 71, 65, -PI * .98, -PI * .3, 12), '#7a4a2a', 11); shape(ell(262, -224, 27, 22, 18, 0), { fill: '#8fe0ff', lw: 8, shade: () => flat(ell(254, -230, 11, 8, 10), '#ffffff') }); }
+  hat?.(214, -190); over?.(); wing(-34, -52, false); pop(); return lift;
 }

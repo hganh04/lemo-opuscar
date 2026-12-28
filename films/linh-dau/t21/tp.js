@@ -12,15 +12,15 @@ export function towers(t, { w = 1500, n = 13, h0 = 1, sd = 1, cols = ['#2a2f74',
 // ———————————————— Đà Nẵng, the river Hàn ————————————————
 export const DN = { hz: 1130, clock: [186, 760, 86] };
 const clockTower = (t, up, o = {}) => { const [x, y, r] = DN.clock; shape([[x - 62, 1140], [x - 54, y + 70], [x + 54, y + 70], [x + 62, 1140]], { fill: o.day ? '#ffe9c4' : '#4a4a9e', lw: 8, shade: () => flat(rect(x + 14, y, 70, 500), o.day ? '#efcf9a' : '#363784') }); shape([[x - 80, y - 74], [x, y - 156], [x + 80, y - 74]], { fill: '#e0432f', lw: 8 }); clockMan(x, y, r, t, { up, happy: up >= 1, ...o.man }); };
-// up: the clock's hands; sky fireworks come as a list; on: the dragon (1, 0, −1)
-export function songHan(t, { list = [], up = 0, on = 1, fire = 0, o = 0, look = [0, 0], shock = 0, happy = false, lid = 0, clock = 1, bx = 520, bs = .74, man } = {}) {
-  const hz = DN.hz; skyBands(['#0a1040', '#101a58', '#1a2670', '#2a3488', '#46459e', '#6a56ae'], hz, 1200); stars(t, hz, 80); show(t, list, hz); reset(); push(); translate(540, hz); towers(t, { h0: .8, sd: 3 }); pop(); if (clock) { reset(); clockTower(t, up, { man }); } reset(); push(); translate(bx, hz + 26); scale(bs); bridge(t, { on, fire, o, look, shock, happy, lid }); pop();
+// up: the clock's hands; sky fireworks come as a list
+export function songHan(t, { list = [], up = 0, fire = 0, clock = 1, bx = 520, bs = .74, man } = {}) {
+  const hz = DN.hz; skyBands(['#0a1040', '#101a58', '#1a2670', '#2a3488', '#46459e', '#6a56ae'], hz, 1200); stars(t, hz, 80); show(t, list, hz); reset(); push(); translate(540, hz); towers(t, { h0: .8, sd: 3 }); pop(); if (clock) { reset(); clockTower(t, up, { man }); } reset(); push(); translate(bx, hz + 26); scale(bs); bridge(t, { fire }); pop();
   water(t, Tn.tx(0, hz + 92)[1], { tint: '#101a58', a: .6 }); reset(); for (let i = 0; i < 16; i++) { const x = (hash(i * 3) * 1300 + t * 26) % 1300 - 100, y = hz + 120 + hash(i * 7) * 420; st([[x, y], [x + 60 + 60 * hash(i), y]], 'rgba(160,190,255,.5)', 4); }
 }
-export function songTrua(t, { on = 0, look = [0, 0], happy = false, bx = 520, bs = .74, up = 1, clock = 1, lid = 0, o = 0 } = {}) {   // the same place at noon
+export function songTrua(t, { bx = 520, bs = .74, up = 1, clock = 1 } = {}) {   // the same place at noon
   const hz = DN.hz; full('#dcf5fc'); reset(); bands(['#45b4ee', '#67c5f3', '#8dd6f7', '#b5e6fa', '#dcf5fc'], 0, hz); shape(ell(860, 250, 92, 92, 40), { fill: '#ffe14a', line: '#ffb52e', lw: 12 }); for (let i = 0; i < 12; i++) { const a = i / 12 * TAU + t * .15; st([[860 + Math.cos(a) * 118, 250 + Math.sin(a) * 118], [860 + Math.cos(a) * 156, 250 + Math.sin(a) * 156]], '#ffc83a', 12); }
   for (let i = 0; i < 3; i++) { const x = ((i * 520 + t * 12) % 1700) - 300, y = 380 + 160 * (i % 2); shape(sp([[x - 170, y], [x - 120, y - 74], [x - 30, y - 108], [x + 80, y - 84], [x + 160, y - 20], [x + 140, y + 10], [x - 150, y + 12]]), { fill: '#fff', stroke: false }); }
-  push(); translate(540, hz); city(t, { w: 1500, h0: .9, sd: 3 }); pop(); if (clock) { reset(); clockTower(t, up, { day: 1, man: { happy: false, up: 0, m0: 0, h0: 0 } }); } reset(); push(); translate(bx, hz + 26); scale(bs); bridge(t, { on, look, happy, night: 0, lid, o }); pop();
+  push(); translate(540, hz); city(t, { w: 1500, h0: .9, sd: 3 }); pop(); if (clock) { reset(); clockTower(t, up, { day: 1, man: { happy: false, up: 0, m0: 0, h0: 0 } }); } reset(); push(); translate(bx, hz + 26); scale(bs); bridge(t, { night: 0 }); pop();
   reset(); fillOnly(rect(-40, hz + 92, W + 80, H), '#4fb4dc', no); for (let i = 0; i < 22; i++) { const x = (hash(i * 3) * 1300 + t * 30) % 1300 - 100, y = hz + 112 + hash(i * 7) * 460; st([[x, y], [x + 70 + 60 * hash(i), y]], i % 3 ? '#9fe0f5' : '#ffffff', 5); }
 }
 // the promenade in front: rail, paving. y: where the rail stands

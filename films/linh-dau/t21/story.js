@@ -13,7 +13,7 @@ export const PLAN = [
   ['quiz', 'quiz', { pre: .15, vo: ['q1'], post: 5.2 }],
   ['rule', 'quiz', { pre: .2, vo: ['q2'], post: .75 }],
   ['guard', 'dn', { pre: .4, vo: ['g1'], post: .25 }],
-  ['takeoff', 'dn', { pre: .25, vo: ['g2'], post: 1.85 }],
+  ['takeoff', 'dn', { pre: .25, vo: ['g2'], post: 3.0 }],
   ['wait', 'dn', { pre: .3, vo: ['g3', 'g4'], at: { g4: .05 }, post: .75 }],
   ['chase', 'globe', { min: 3.7 }],
   ['dubai', 'dubai', { pre: .2, vo: ['h1'], post: .3 }],
