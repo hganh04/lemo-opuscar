@@ -7,6 +7,6 @@ const list = N.programme(4, .1, 2.6, 9, [140, 160, 960, 700], 190, 330);
   ben: () => { N.full('#125243'); P.bigBen(t, 540, 860, 450, { mh: +(q.get('m') || -.9), hh: +(q.get('h') || 1.3), ear: +(q.get('h') || 1.3) > 1, o: +(q.get('o') || .5) }); },
   square: () => P.square(t, { list, k: .6 }), above: () => { P.above(t, { list }); P.ball(t, 540, 1640, 470); }, globe: () => { P.space(t); P.globe(t, 540, 900, 430, +(q.get('l') || 80), { mid: +(q.get('l') || 80) - 5, sparks: 1, marks: [[108, 16, '#ffd23f'], [0, 51, '#4fe3d2']] }); },
   vit: () => { N.full('#4a63c8'); [0, .1, .2, .3].forEach((d, i) => { Tn.reset(); Tn.translate(300 + (i % 2) * 520, 480 + Math.floor(i / 2) * 520); Tn.scale(.86); N.vitBay(t + d, { o: i === 1 ? .8 : 0, happy: i === 2, glide: i === 3 ? 1 : 0 }); }); Tn.reset(); Tn.translate(540, 1500); Tn.scale(1.5); N.vitBay(t, {}); },
-  rong: () => { N.full('#2a3488'); const pts = Tn.sp([[980, 1500], [860, 1300], [640, 1340], [420, 1240], [360, 1040], [500, 880], [620, 860]], false, 9); N.rongBody(pts, 50, 130, t, { legs: [[30], [44, -1]] }); Tn.push(); Tn.translate(620, 860); N.rongHead(1, t, { o: .6 }); Tn.pop(); },
+  rong: () => { N.full('#2a3488'); Tn.reset(); Tn.translate(-60, 640); Tn.scale(1.5); N.bridge(t, {}); Tn.reset(); Tn.translate(-60, 1400); Tn.scale(1.5); N.bridge(t, { night: 0, fire: 1 }); },
   fw: () => { N.full('#0c1440'); ['mum', 'willow', 'ring', 'heart', 'palm', 'crackle', 'two'].forEach((k, i) => N.shell(k, 280 + (i % 2) * 520, 260 + Math.floor(i / 2) * 460, 220, t, i, i + 1)); } })[v]();
 window.READY = true;
