@@ -111,4 +111,4 @@ Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`)
 
 - Cảnh mới: `meme` (clip), `allies` (cọp, gấu, ong), `flat` (Linh liếc Khoa, Khoa giơ tay). Cuối phim cóc thấy thẻ của vịt rồi cười lại.
 - Tiếng cười: hai lượt thu giọng máy, ghép theo nhịp và cao độ của clip (`audio/cuoi.py`); giọng Cóc: `coc` trong `cast/`. Không dùng hình hay tiếng của clip.
-- Phim dài 153,3 giây, −14,3 LUFS. Trên trang quản lý vẫn là tập 5 cũ.
+- Phim dài 153,3 giây, −14,3 LUFS. Người dùng đã duyệt; tập 5 trên trang quản lý đã thay bằng bản này, kèm ảnh bìa mới.
