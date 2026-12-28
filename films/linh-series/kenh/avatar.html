@@ -41,5 +41,5 @@ const LOOK = {
 Tn.reset(); scale(Z); person({ ...base, ...LOOK[v] });
 const tim = (x, y, s, a, c = '#ff5f57') => { Tn.reset(); group(x, y, a, s, s, () => shape(sp([[0, 40], [-40, 4], [-44, -24], [-24, -40], [0, -22], [24, -40], [44, -24], [40, 4]], true, 7), { fill: c, lw: 6 })); }, sao = (x, y, r) => { Tn.reset(); shape([[x, y - r], [x + r * .24, y - r * .24], [x + r, y], [x + r * .24, y + r * .24], [x, y + r], [x - r * .24, y + r * .24], [x - r, y], [x - r * .24, y - r * .24]], { fill: '#fff', lw: 5 }); };
 tim(196, 560, 1.7, -.3); sao(1412, 520, 82); sao(214, 812, 46);
-Tn.reset(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = NEN[0]; g.beginPath(); g.rect(0, 0, 1600, 1600); g.arc(800, 800, 768, 0, TAU, true); g.fill();   // nothing of her outside the circle the sites cut window.READY = true;
+Tn.reset(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = NEN[0]; g.beginPath(); g.rect(0, 0, 1600, 1600); g.arc(800, 800, 768, 0, TAU, true); g.fill(); /* nothing of her outside the circle the sites cut */ window.READY = true;
 </script>
