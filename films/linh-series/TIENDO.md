@@ -101,9 +101,11 @@ Nhánh `claude/serene-gauss-9wv381` (gộp `claude/eloquent-galileo-swhcev`, khu
 
 ## 28/12/2026: tập 5, Cóc cười vào mặt Linh
 
-Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`). Người dùng gửi clip con cóc ngồi lì rồi phá lên cười và nhờ thêm vào "tập cóc kiện trời". Vẽ mới hoàn toàn theo nét phim, không dùng hình hay tiếng của clip.
+Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`). Người dùng gửi clip con cóc ngồi lì rồi phá lên cười và nhờ thêm vào "tập cóc kiện trời".
 
-- Năm cảnh mới sau `gate`: `meme`, `flat`, `allies`, `brave`, `meme2`; hai câu mới t1 (Cóc), t2 (Khoa); giọng mới `coc` trong `cast/`.
-- Cảnh cuối: Cóc đọc thẻ KIỆN ÔNG TRỜI của vịt rồi cười lần thứ ba.
-- Hình ở `linh-act-of-god/meme.js` (`coc()` là con cóc ngồi, đứng, nằm được; tay chân có khuỷu, vai liền thân), tiếng cười ở `audio/cuoi.py` ghi ra `ha.js` để miệng mở theo tiếng.
-- Phim dài 157,5 giây (trước là 143), −14,3 LUFS, không có khung đen. Câu của Cóc và Khoa được máy nghe lại; tiếng cười và giọng Cóc cần tai người nghe. Trên trang quản lý vẫn là tập 5 cũ.
+- **Bản đầu bị chê:** "phải tái tạo như video chứ làm này miễn cưỡng quá". Lỗi: chỉ mượn nhịp, tự vẽ con cóc kiểu khác, tự thêm lời thoại và hai cảnh đùa. Bài học: người dùng gửi meme thì **đồ đúng meme** (dáng, động tác, máy quay, độ dài, nhịp tiếng), đừng chế thêm.
+- **Bản hai:** cảnh `meme` đồ theo từng khung của clip bằng `linh-act-of-god/roto.js` (20 khung mốc, tọa độ theo đúng điểm ảnh của clip, giữa các khung thì tự nội suy); cảnh `flat` là mặt Linh đơ ra. Không dùng hình hay tiếng của clip.
+- **Tiếng cười:** hai lượt thu giọng máy, ghép theo nhịp và cao độ của clip (`audio/cuoi.py`). So bằng đường độ to và cao độ, chưa có tai người nghe.
+- Con cóc trong clip thay con cóc đeo nơ ở mọi cảnh của tập 5. Cảnh cuối: cóc thấy thẻ KIỆN ÔNG TRỜI của vịt rồi cười lại.
+- Phim dài 148,5 giây. Trên trang quản lý vẫn là tập 5 cũ.
+- **Cách đồ một clip:** tách khung, kẻ lưới 40 điểm, chép tọa độ đường viền, miệng, tay, chân cho khoảng 20 khung mốc, rồi đặt hình vẽ cạnh khung gốc để so.

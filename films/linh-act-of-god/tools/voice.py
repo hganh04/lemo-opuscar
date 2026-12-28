@@ -23,7 +23,7 @@ def clip(name):
         x = np.concatenate(y)
     else: x = fade(x[max(0, u[0][0]-SR//50):u[-1][1]+SR//25])
     v = np.abs(x) > .05*np.abs(x).max(); return x*(.1/np.sqrt(np.mean(x[v]**2)+1e-12))
-TEMPO = {"linh": 1.10, "khoa": 1.08, "minh": 1.08, "thay": 1.08, "narrator": 1.06, "app": 1.03, "troi": 1.0, "ship": 1.06, "coc": 1.06}   # a sitcom talks fast
+TEMPO = {"linh": 1.10, "khoa": 1.08, "minh": 1.08, "thay": 1.08, "narrator": 1.06, "app": 1.03, "troi": 1.0, "ship": 1.06}   # a sitcom talks fast
 LT = {**{}, **(json.loads((H/"tempo.json").read_text()) if (H/"tempo.json").exists() else {})}   # per line, when one take drags
 def tempo(x, k): p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={k}", "-f", "f64le", "-"], input=x.astype("<f8").tobytes(), capture_output=True, check=True); return np.frombuffer(p.stdout, "<f8").copy()
 def giant(y):   # a chest the size of a hill: three semitones down with its formants, a doubled octave below, a little stone around it
@@ -33,7 +33,6 @@ lines = {l["id"]: l for l in json.loads((H/"lines.json").read_text("utf-8"))}; d
 for lid, picks in json.loads((H/(sys.argv[1] if len(sys.argv) > 1 else "picks.json")).read_text("utf-8")).items():
     y = np.concatenate([np.zeros(int(p*SR)) if not isinstance(p, str) else clip(p) for p in picks]); w = lines[lid]["who"]; y = tempo(hp(y, 75), LT.get(lid, TEMPO.get(w, 1.05)))
     if w == "troi": y = giant(y)
-    if w == "coc": y = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"asetrate={int(SR*.96)},aresample={SR},atempo={1/.96:.5f}", "-f", "f64le", "-"], input=y.astype("<f8").tobytes(), capture_output=True, check=True).stdout, "<f8").copy()   # a bigger throat
     if lines[lid]["who"] == "app": y = bp(y, 320, 5200)
     y /= (np.abs(y).max()+1e-9)/.92; sf.write(H/"voice"/f"{lid}.wav", y, SR, subtype="PCM_16"); dur[lid] = round(len(y)/SR, 3)
     f, _, Z = stft(y, SR, nperseg=2400, noverlap=400, nfft=4096); m = np.abs(Z); r = np.sqrt((m**2).sum(0)); p = np.percentile(r, 93)+1e-9; c = (m*f[:, None]).sum(0)/(m.sum(0)+1e-9)

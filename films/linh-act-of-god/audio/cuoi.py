@@ -1,19 +1,13 @@
-"""The toad's laugh -> crowd/coc-a.flac (first time, with a second wind) and crowd/coc-b.flac (second time, quicker). A recorded laugh (Venn Stone, CC0), a little faster and higher, with a croak under every "ha".
-Writes ha.js: when the beats fall (HA) and how loud it is, 24 per second (ENV): the toad's mouth, the shaking and the letters follow them. Run it again only if the laugh changes (SFXLIB for the first run)."""
+"""The toad's laugh -> crowd/coc-a.flac, and ha.js: how loud it is 24 times a second (the toad's mouth and head follow it).
+Two recordings of a synthetic voice laughing (VoxCPM2, "a man laughing hysterically … high-pitched cackling"; crowd/lol-1.flac, lol-2.flac), laid on the rhythm of the owner's clip: a gasp, then four shouts a second, loud for a second and a half, then out of breath. Nothing of the clip's sound is used.
+Seconds count from the gasp (BURST in main.js)."""
 from foley import *
-ID = "venn-evil-laugh-eviljest"
-def beats(x, thr=.3, gap=.09):
-    e = np.sqrt(uniform_filter1d(x**2, int(.03*SR))); e /= e.max(); on = np.flatnonzero((e[1:] > thr*np.clip(1.15-np.arange(len(e)-1)/SR*.22, .3, 1)) & (e[:-1] <= thr*np.clip(1.15-np.arange(len(e)-1)/SR*.22, .3, 1)))/SR; r = []
-    for t in on:
-        if not r or t-r[-1] > gap: r.append(float(t))
-    return r
-def comp(x): e = np.sqrt(uniform_filter1d(x**2, int(.05*SR)))+1e-6; return norm(x*(e/e.max()+.06)**-.45)   # the last "ha"s as loud as the first
-def frog(x, B, f=92): y = np.zeros(len(x)); k = [fd(norm(croak(f*(1+.05*rng.standard_normal())))[:int(.16*SR)], .004, .06) for _ in B]; [y.__setitem__(slice(int(t*SR), int(t*SR)+len(c)), y[int(t*SR):int(t*SR)+len(c)]+c[:max(0, len(y)-int(t*SR))]) for t, c in zip(B, k)]; return norm(x+.2*y)
+def lvl(x, k=.4): e = np.sqrt(uniform_filter1d(x**2, int(.09*SR)))+1e-5; return norm(x*(e/e.max()+.05)**-k)
+def spd(x, k): return soxr.resample(x, SR*k, SR)   # faster and higher together
 if __name__ == "__main__":
-    a = comp(rec(ID, rate=1.14)); second = comp(rec(ID, a=.72, rate=1.05)); n = int(2.72*SR); a = np.concatenate([fd(a[:n], .002, .1), second[:int(1.75*SR)]]); a = fd(a, .002, .4)
-    b = fd(comp(rec(ID, a=.72, rate=1.24))[:int(1.9*SR)], .002, .2)
-    J = {}
-    for k, x in (("a", a), ("b", b)):
-        B = beats(x); y = frog(x, B); (H/"crowd").mkdir(exist_ok=True); sf.write(H/"crowd"/f"coc-{k}.flac", .95*y, SR, subtype="PCM_16"); print(k, round(len(x)/SR, 2), [round(t, 2) for t in B])
-        e = np.sqrt(uniform_filter1d(x**2, int(.03*SR))); e = e/np.percentile(e, 97); J[k] = (B, [round(float(np.clip(e[int(i*SR/24)], 0, 1)), 2) for i in range(int(len(x)/SR*24))])
-    (H/"ha.js").write_text("// written by audio/cuoi.py: the beats of the toad's laugh in seconds, and its loudness 24 times a second\nexport const HA = "+json.dumps({k: [round(t, 2) for t in v[0]] for k, v in J.items()})+";\nexport const ENV = "+json.dumps({k: v[1] for k, v in J.items()})+";\n", "utf-8")
+    a, b = (sf.read(H/"crowd"/f"lol-{i}.flac")[0] for i in (1, 2)); on = lambda x: x[max(0, int(np.flatnonzero(np.abs(x) > .06*np.abs(x).max())[0])-200):]
+    a, b = lvl(on(a)), lvl(on(b)); A_, B_ = spd(a, 1.1), spd(b, 1.16); d = 4.4; y = np.zeros(int(d*SR)); add = lambda x, t, g: y.__setitem__(slice(int(t*SR), int(t*SR)+min(len(x), len(y)-int(t*SR))), y[int(t*SR):int(t*SR)+min(len(x), len(y)-int(t*SR))]+g*x[:min(len(x), len(y)-int(t*SR))])
+    add(fd(A_[:int(.17*SR)], .01, .05), 0, .45); add(A_, .24, 1.); add(B_, .27, .55); add(fd(spd(a, 1.03)[int(.3*SR):], .02, .3), .24+len(A_)/SR-.12, .75)   # one voice in front, a second a hair behind it: the clip's laugh is thick
+    t = np.arange(len(y))/SR; y *= np.interp(t, [0, 1.75, 2.6, 4.4], [1, 1, .62, .4]); y = fd(norm(hp(y, 140)), .003, .4); sf.write(H/"crowd/coc-a.flac", .95*y, SR, subtype="PCM_16")
+    e = np.sqrt(uniform_filter1d(y**2, int(.035*SR))); e = e/np.percentile(e, 96); E_ = [round(float(np.clip(e[int(i*SR/24)], 0, 1)), 2) for i in range(int(d*24))]
+    (H/"ha.js").write_text("// written by audio/cuoi.py: how loud the toad's laugh is, 24 times a second\nexport const ENV = "+json.dumps(E_)+";\n", "utf-8"); print(round(d, 2), E_[:48])

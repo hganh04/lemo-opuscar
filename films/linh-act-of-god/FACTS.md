@@ -10,7 +10,6 @@ Các trang luật Việt Nam không mở được từ máy dựng phim. Nội d
 | Không thực hiện đúng nghĩa vụ do bất khả kháng thì không phải chịu trách nhiệm dân sự | Điều 351 khoản 2 BLDS 2015, trừ khi có thỏa thuận khác hoặc luật quy định khác | Trong phim: cửa cuối ghi "MIỄN TRÁCH NHIỆM" |
 | Tự mình gây ra thì không phải bất khả kháng | Suy ra từ tiêu chí "khách quan"; ở thông luật: hành vi con người góp phần có thể làm mất căn cứ này (https://www.upcounsel.com/act-of-god-legal-term) | Thầy tự bấm hủy |
 | Cóc kiện Trời | Truyện cổ dân gian Việt Nam, thuộc phạm vi công cộng | Hình Ông Trời và Cóc vẽ mới |
-| Cóc đi kiện có Cọp, Gấu, Ong đi cùng; Cóc là cậu ông Trời | Cùng truyện cổ đó: bạn đường của Cóc là Cua, Gấu, Cọp, Ong, Cáo; câu cuối "Con cóc là cậu ông Trời" | Phim chỉ nhắc ba con cho gọn |
 
 Nghĩa vụ của thầy với cả lớp đến từ tập 4: lớp lau bảng cả tháng, đổi lấy trà sữa.
 Mốc giờ: đồng hồ lớp ở tập 4 là 8 giờ 5; "30 phút sau" là khoảng 8 giờ 40. Đơn bị hủy 8 giờ 15, bão tới 8 giờ 30.

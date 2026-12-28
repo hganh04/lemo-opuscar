@@ -88,13 +88,12 @@ Captions word by word in Baloo 2 ExtraBold, the spoken word in the speaker's col
 
 ## Changes of 28 December 2026: the toad laughs
 
-The owner sent a reaction clip (a fat toad sits and stares, then rears up and roars with laughter) and asked for it in "tập cóc kiện trời". It is drawn new, in the look of the film, on the toad who has walked beside Linh since the first shot; nothing of the clip itself is used.
+The owner sent a reaction clip (a fat toad sits and stares, then rears up into the lens and roars with laughter) and asked for it in "tập cóc kiện trời". The first version borrowed only its timing and added jokes of ours around it (the toad talks, Khoa steps forward, a second laugh). The owner: "phải tái tạo như video chứ làm này miễn cưỡng quá". So:
 
-- **What leads in:** her own line at the gate, "Cóc kiện Trời còn thắng, em sợ gì!". The toad she boasts with is standing there.
-- **`meme`:** a doorstep of old planks, the toad stares for 1.25 s in silence (one cricket), grins, stands up in our face, holds its head, slides out of the picture. The laugh is a recording (Venn Stone, CC0), its loudness opens the mouth (`ha.js`).
-- **`flat`:** Linh's fist is still in the air. The laugh goes on outside the picture.
-- **`allies`:** why he laughs. "Hồi ta kiện Trời, có cọp, có gấu, có ong! Còn ngươi, có ai?" (the helpers of the folk tale; the crab and the fox are left out).
-- **`brave`, `meme2`:** Khoa steps forward: "Dạ… có em nè!" The toad does not even wait this time. Cut dead by Ông Trời's first line: back in the case.
-- **`end`:** the duck hops in with its sign KIỆN ÔNG TRỜI, the toad reads it, and laughs for the third time.
+- **`meme` is the clip, traced** drawing by drawing into our ink (`roto.js`: 20 key drawings in the clip's own pixels, everything between them glides): old boards, dry leaves, the frown, the grin, the mouth that goes up over our heads, one arm out to the side, the dark palm on his chest, and out through the bottom of the picture. Same length, same camera. No letters, no tag, no music.
+- **The laugh** is new and has the clip's rhythm and pitch: a gasp, four shouts a second around 350 Hz, then out of breath (`audio/cuoi.py`, a synthetic voice). Its loudness moves the jaw (`ha.js`).
+- **What leads in:** her own line at the gate, "Cóc kiện Trời còn thắng, em sợ gì!". **What leads out:** `flat`, her fist still in the air while he goes on laughing off screen; then the court.
+- The toad of the clip is the toad of the whole film now: beside her in the first shot, at the gate, in court.
+- **`end`:** the duck hops in with its sign KIỆN ÔNG TRỜI, the toad looks at it, and there he goes again.
 
-Drawings in `meme.js`, the laugh in `audio/cuoi.py`. The film is 14.5 s longer (157.5 s in all).
+The film is 5.5 s longer than before the toad (148.5 s).
