@@ -104,3 +104,10 @@ The script, the jokes and the drawings are those of the first version (`films/li
 What is new: the shared rig and timing; a light, a rim and a lens for every world (`WORLD`, `GRADE` in `t4/main.js`), a camera held by a person; captions that light up word by word, English terms in blue; the three-answer quiz over the frozen palace, with thầy as its host; cards and stamps in the lettering of the series; the duck with its badge on Linh's desk, who gets thầy's cup in the last picture; English terms read by an American voice in the character's timbre; a new score.
 
 The score: dembow at 96, D minor. The tune is a question. The king's brass asks it in three and is never answered; wherever something is given back, a second instrument answers. In room A203 there is no music at all between the landing and Linh's idea.
+
+**"Dự án ma" (28 December 2026, a trial the owner asked for).** A phrase that young people in Viet Nam used a great deal in autumn 2026 for a plan that is announced for ever and never happens; it comes from advertised estates that do not exist. Linh's last line at home, "Tức là trà sữa… vẫn chưa có.", is now "Tức là trà sữa của thầy… là dự án ma!". It is led in by thầy's own sentence (a gift that nobody has received has no effect yet), so the joke carries the rule. Three shots:
+- `sad`: the first half of the line, her cheek nearly on the desk;
+- `ma` (`t4/ma.js`): an empty plot at dusk, a board, the three from behind, heads on one side at the same moment. The board reads DỰ ÁN and a blank; MA drops into it with her word. Then the drink itself comes out from behind the board. The duck guards the plot;
+- `caught`: the same frame of the classroom as before, thầy with the straw between his lips, everybody looking at him. The slurp stops.
+In the storm, when the order is cancelled, the ghost cup drifts past the window and waves (`window`).
+The music box plays the film's question out of tune over the plot; where an answer should come there is the ghost.

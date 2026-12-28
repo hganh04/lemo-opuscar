@@ -31,7 +31,9 @@ export const PLAN = [
   ['land', 'home', { pre: 2.0, vo: ['h2'], post: .5 }],
   ['here', 'home', { pre: .45, vo: ['h3'], post: .9 }],
   ['screen', 'home', { pre: .95, vo: ['h4'], post: 1.0 }],
-  ['sad', 'home', { pre: .4, vo: ['h5'], post: 1.15 }],
+  ['sad', 'home', { pre: .4, vo: ['h5'], post: .12 }],
+  ['ma', 'site', { pre: .42, vo: ['h6'], post: 1.75 }],   // the picture of the words: ma.js
+  ['caught', 'home', { min: 1.5 }],
   ['idea', 'home', { min: 1.35 }],
   ['tray', 'home', { min: 1.2 }],
   ['offer', 'home', { pre: .45, vo: ['i1'], post: .15 }],
