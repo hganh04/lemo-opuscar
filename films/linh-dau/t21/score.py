@@ -71,7 +71,7 @@ c = Cue(N, A("quiet")+.35, A("amend"), 58, .5, 1.8); n = c.n; seq(c, U("upright"
 # 9 · amended
 td = A("pass")+1.05; c = Cue(N, A("amend")+.1, td, B, .3, .9); n = c.n; kw = (V["m4"]-c.t0)/b; hb = n-np.ceil(n/4)*4; bars = [x for x in np.arange(hb, n-.1, 4.) if x > -.1]
 for i, x in enumerate(bars): ms = CHORDS[(i+8-len(bars) % 8) % 8]; g = .25+.75*i/max(1, len(bars)-1); [c.p(note("upright", m, 3.6*c.b, .4+.3*g), x, .34) for m in (ms[0],)+ms[1][:3]]; [c.p(note("violins", m, 3.9*c.b, .4+.35*g, .3), x, .16*g, .2) for m in ms[1][1:]]; [c.p(I.clap(1), x+q, .3*g) for q in (1, 3) if i > 1 and x+q < n-.1]; [c.p(I.kick(1), x+q, .5*g) for q in range(4) if i > 2 and x+q < n-.1]
-roll_(c, n-5, n, .7); c.out(M, -25, .003)
+roll_(c, n-5, n, .7); c.out(M, -23.5, .003)
 # 10 · midnight
 c = Cue(N, td, Z("earth"), B, .24, .8); n = c.n; drop(c, 0, n, 1.15, V1+CHO[:0]+[(q+16, m, d) for q, m, d in CHO if q >= -1], .55); [c.p(I.brass(1.7, ms, 1, 4600), q, .26, -.1) for q, ms in ((0, (67, 71, 74)), (4, (66, 69, 74)), (8, (67, 71, 74)), (12, (67, 72, 76))) if q < n-1]; [c.p(note("tubular_bells", m, 1.2, .8), q, .24, .2) for q, m, d in V1 if 0 <= q < n-1]; c.at(hit("clash", None, 1., 2.6), 0, .55); c.at(sub(1.2, 31, 1., -7), 0, .7); c.out(M, -17.5, .5)
 # 11 · noon again
