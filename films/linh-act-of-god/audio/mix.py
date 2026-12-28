@@ -9,7 +9,7 @@ for e in E["ev"]:
     if ty == "tick": sfx.add(norm(pad2(rec(UI("tick-002" if e["n"] % 2 else "tick-004"))*.6, wood(79 if e["n"] % 2 == 0 else 74), .5*thump(200, .02, .12))), t, .5+.08*e["n"])
     elif ty in FX: f, g, wet = FX[ty]; (room if wet else sfx).add(norm(f()), t, g*v, pan)
     elif ty in LONG: f, g = LONG[ty]; sfx.add(f(e["d"]), t, g*v, pan if e["d"] < 2.5 else 0)
-    elif ty not in ("vo", "sub", "shot", "gasp", "laugh", "cheer", "scream"): miss.add(ty)
+    elif ty not in ("vo", "sub", "shot", "cuoi", "gasp", "laugh", "cheer", "scream"): miss.add(ty)
 def take(n): x, _ = sf.read(H/"crowd"/f"{n}.flac"); r = np.flatnonzero(np.abs(x) > .03*np.abs(x).max()); return norm(x[r[0]:r[-1]])
 def crowd(names, n, spread, st=(-3.5, 3.5)):
     out = Bus(int(6*SR)); src = [take(k) for k in names]
@@ -22,6 +22,11 @@ for e in E["ev"]:
         if not ns: raise SystemExit(f"no crowd recordings for {e['type']}: crowd/ is empty (tools/takes.py --lines crowd.json)")
         b = crowd(ns, n, sp); k = min(len(b), int(e.get("d", 1.4)*SR)); b = b[:k].copy(); q = min(k, int(.35*SR)); b[-q:] *= np.linspace(1, 0, q)[:, None]; room.add(b, e["t"], g*e.get("v", 1.))
 for a, b, x in CFG.get("applause", []): pass
+for e in E["ev"]:   # the toad's laugh: one voice, close; from `off` on he is outside the picture
+    if e["type"] != "cuoi": continue
+    x, _ = sf.read(H/"crowd"/f"{e['id']}.flac"); x = norm(x[:int(e["d"]*SR)]); q = min(len(x), int(.12*SR)); x[-q:] *= np.linspace(1, 0, q)
+    if "off" in e: i = int(e["off"]*SR); far = lp(x, 2200)*.6; k = np.clip((np.arange(len(x))-i)/(.05*SR), 0, 1); x = x*(1-k)+far*k
+    vo_ = x*CFG.get("cuoi", .5)*e.get("v", 1.); sfx.add(vo_, e["t"], 1., .05); hallB.add(vo_, e["t"], .22)
 def comp(x, thr=.22, ratio=3.2): e = np.sqrt(uniform_filter1d(x**2, int(.012*SR))+1e-12); g = np.where(e > thr, (thr+(e-thr)/ratio)/e, 1.); return x*uniform_filter1d(g, int(.02*SR))
 for e in E["ev"]:
     if e["type"] != "vo": continue

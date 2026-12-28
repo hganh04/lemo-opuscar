@@ -115,3 +115,17 @@ Người dùng gửi quảng cáo Sữa Đặc Ngôi Sao Phương Nam và nhờ 
 - **Bản quyền**: nhạc nền vẫn là của quảng cáo, chưa có phép. Bản thu không đưa lên git (`linh-dau/t3/out/nen.wav`, thiếu thì `score.py` báo cách làm lại). Lời đăng tập 3 trong `trang/goc.html` đã ghi nguồn, đã có trên trang.
 - Khung chung: `C.hairLd` (màu tối phía trong tóc Linh) để đổi màu tóc trong một cảnh; `addvoice.py` chạy được cho các tập trong `linh-dau`; `credits.py` thêm phần ghi trong `CREDITS.them`.
 - Trang quản lý: đã thay tập 3 mới ngày 28/12, theo lời người dùng (phim, bản xem thử, ảnh bìa, nguồn nhạc).
+
+## 28/12/2026: tập 5, Cóc cười vào mặt Linh
+
+Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`). Người dùng gửi clip con cóc ngồi lì rồi phá lên cười và nhờ thêm vào "tập cóc kiện trời". Làm ba bản:
+
+| Bản | Người dùng nói | Bài học |
+|---|---|---|
+| 1. Mượn nhịp, tự chế thêm cảnh đùa | "phải tái tạo như video chứ làm này miễn cưỡng quá" | Giữ đúng động tác, bối cảnh, góc máy, độ dài, nhịp tiếng của clip |
+| 2. Đồ từng nét theo clip | "tạo hình cóc xấu dữ", và muốn giữ câu "Còn ngươi, có ai?" | Động tác lấy của clip, còn nhân vật phải vẽ cho đẹp: mắt to luôn thấy, màu tươi, tay chân tròn |
+| 3. Cóc thiết kế lại (`linh-act-of-god/coc.js`) diễn đúng động tác clip; trả lại cảnh `allies` với câu của Cóc | bản giao | Vẽ bảng tạo hình (`test-coc.html`) trước khi đưa vào phim |
+
+- Cảnh mới: `meme` (clip), `allies` (cọp, gấu, ong), `flat` (Linh liếc Khoa, Khoa giơ tay). Cuối phim cóc thấy thẻ của vịt rồi cười lại.
+- Tiếng cười: hai lượt thu giọng máy, ghép theo nhịp và cao độ của clip (`audio/cuoi.py`); giọng Cóc: `coc` trong `cast/`. Không dùng hình hay tiếng của clip.
+- Phim dài 153,3 giây, −14,3 LUFS. Người dùng đã duyệt; tập 5 trên trang quản lý đã thay bằng bản này, kèm ảnh bìa mới.

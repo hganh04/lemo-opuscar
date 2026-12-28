@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=fonts/fonts.css><style>body{margin:0;background:#8f8aa0}canvas{display:block}</style><canvas id=c width=2000 height=1500></canvas><script type=module>
+import * as Tn from './engine/toon.js'; import { coc } from './coc.js'; Tn.init(document.getElementById('c'), 2000, 1500); const g = Tn.g; g.setTransform(1,0,0,1,0,0); g.fillStyle = '#8f8aa0'; g.fillRect(0,0,2000,1500); Tn.frame(1);
+const at = (x, y, s, r, P) => { Tn.reset(); Tn.group(x, y, r, s, s, () => coc({ t: 1, ...P })); };
+at(260, 420, 1.35, 0, { mood: 'grump' }); at(760, 420, 1.35, 0, { mood: 'grin' }); at(1240, 420, 1.35, 0, { mood: 'laugh', o: .8, tear: 1 }); at(1740, 420, 1.35, 0, { mood: 'talk', o: .5, lid: .2, look: [0, -.2], armR: [40, -40], angR: -.9 });
+at(330, 1400, 1.55, -.04, { mood: 'laugh', up: 1, o: 1, tear: 1, armL: [-190, -10], armR: [26, 160] }); at(960, 1400, 1.55, .08, { mood: 'laugh', up: 1, o: 1.1, tear: 1, head: .3, armL: [-90, -160], armR: [-130, 60], spR: 1 }); at(1500, 1400, 1.55, .3, { mood: 'laugh', up: 1, o: .8, head: .5, armL: [-70, -170], armR: [-120, 40], spR: 1 }); at(1860, 1300, .7, 0, { mood: 'grump', lid: .3 });
+window.READY = true; </script>
