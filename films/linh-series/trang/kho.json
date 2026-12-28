@@ -22,25 +22,25 @@
   "ten": "linh-tap2-without-prejudice"
  },
  "3": {
-  "v": "61f262cda5ed67845306e8c935e18541",
+  "v": "5a46287be9b810e1f0095ec5b8f4e595",
   "p": [
-   "571353f4d9fe2a14fdc5f67c74899a0f",
-   "887f41442df0dfaa765c90dbe2cc0093"
+   "ecd5710e23ed491f2527475315807b13",
+   "3016dd671edc333d9ac195f369b7abf7"
   ],
-  "mb": 44,
-  "cb": 44175314,
-  "s": 141.5,
+  "mb": 49,
+  "cb": 49289305,
+  "s": 156.6,
   "ten": "linh-tap3-time-is-of-the-essence"
  },
  "4": {
-  "v": "66facebcae12ad27efee64d4c80f92d9",
+  "v": "65f5164e5e589e29134bf898c4b2d495",
   "p": [
-   "d44b85d9c60b62fcc507765537c2b6dd",
-   "c1c5eb303b95d40e007ec79893a9534e"
+   "5cca244badb7c99ee5dfa5851126a300",
+   "33b4817c3b800d953da810de9885224d"
   ],
-  "mb": 49,
-  "cb": 49116019,
-  "s": 146.8,
+  "mb": 52,
+  "cb": 51562074,
+  "s": 150.5,
   "ten": "linh-tap4-consideration"
  },
  "4-1": {
@@ -117,14 +117,14 @@
   "ten": "linh-ngoai-truyen-third-party"
  },
  "8": {
-  "v": "580abb14aa2f98b99a3eb971ea2f45cb",
+  "v": "b91e64b558da429ca904e4d454b016d5",
   "p": [
-   "d712c698a6df226e7738eb02b66a4bbc",
-   "4c57b68cb04c757daad478eb5b2bbbe6"
+   "1d49c327268d9424b27162458f14bc48",
+   "d6529137fc54c5aec25ac68baf4e9915"
   ],
-  "mb": 57,
-  "cb": 56789724,
-  "s": 153.4,
+  "mb": 52,
+  "cb": 52419272,
+  "s": 179.7,
   "ten": "linh-tap8-liquidated-damages"
  },
  "8-1": {
