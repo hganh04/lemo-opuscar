@@ -98,3 +98,12 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 ## 27 và 28/12/2026: tập 8, Khoa kể lại
 
 Nhánh `claude/serene-gauss-9wv381` (gộp `claude/eloquent-galileo-swhcev`, khung nhân vật 4). Theo lời người dùng, Khoa diễn hai ảnh phản ứng quen thuộc (soi 14.000.605 tương lai, rồi giơ một ngón tay), tóc để bình thường, và đoạn này phải hợp logic. Trong kịch bản mới nó trả lời câu "sao phải làm Linh trễ?": bốn cảnh `ask`, `scan`, `one`, `real` sau `deal`, bốn câu mới m1 đến m4. Bảng TRỄ 1 PHÚT = CÒN SỐNG chuyển vào cảnh `one`; cảnh `saves` và câu f5 "Tao thử một nghìn lần…" được thay, câu f2 về lại trên nền một nghìn buổi sáng (`thousand`) để phim không quá 3 phút (YouTube Shorts). Hình vẽ ở `films/linh-liquidated/meme.js`.
+
+## 28/12/2026: tập 5, Cóc cười vào mặt Linh
+
+Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`). Người dùng gửi clip con cóc ngồi lì rồi phá lên cười và nhờ thêm vào "tập cóc kiện trời". Vẽ mới hoàn toàn theo nét phim, không dùng hình hay tiếng của clip.
+
+- Năm cảnh mới sau `gate`: `meme`, `flat`, `allies`, `brave`, `meme2`; hai câu mới t1 (Cóc), t2 (Khoa); giọng mới `coc` trong `cast/`.
+- Cảnh cuối: Cóc đọc thẻ KIỆN ÔNG TRỜI của vịt rồi cười lần thứ ba.
+- Hình ở `linh-act-of-god/meme.js` (`coc()` là con cóc ngồi, đứng, nằm được; tay chân có khuỷu, vai liền thân), tiếng cười ở `audio/cuoi.py` ghi ra `ha.js` để miệng mở theo tiếng.
+- Phim dài 157,5 giây (trước là 143), −14,3 LUFS, không có khung đen. Câu của Cóc và Khoa được máy nghe lại; tiếng cười và giọng Cóc cần tai người nghe. Trên trang quản lý vẫn là tập 5 cũ.

@@ -1,6 +1,6 @@
 # TREATMENT · Linh đi thực tập, tập 5: Act of God
 
-Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, khoảng 2 phút 40.
+Style: Sci-Fi Sitcom Toon (`styles/scifi-toon/STYLE.md`). 1080×1920, 24 fps, tiếng Việt, 2 phút 37.
 Nối tập 4: đơn 40 ly trà sữa bị hủy, lý do ghi "Act of God", Linh đoán là "hành động của Chúa".
 
 ## 1. Three structures
@@ -85,3 +85,16 @@ Captions word by word in Baloo 2 ExtraBold, the spoken word in the speaker's col
 
 - **"Act of God" is said whole.** In Linh's and Ông Trời's lines the word "Act" had been cut off with the recording (the pause inside "Act" split the utterance). Both have a new English reading (American voice, then their own timbre).
 - **They run back and ask.** The owner: "phải chạy về hỏi thầy sao hủy chớ". After the photo on the phone the story went straight to the accusation. Now: Khoa "Chạy về hỏi thầy liền!", the run through the rain, the classroom door (RẦM!), Linh out of breath "Thầy ơi! Sao thầy hủy đơn của tụi em?", his straw stops; he turns round: "Hả? Hủy… đơn nào ta?" Then the second camera shows his thumb, and "Thì… có bão thiệt mà em."
+
+## Changes of 28 December 2026: the toad laughs
+
+The owner sent a reaction clip (a fat toad sits and stares, then rears up and roars with laughter) and asked for it in "tập cóc kiện trời". It is drawn new, in the look of the film, on the toad who has walked beside Linh since the first shot; nothing of the clip itself is used.
+
+- **What leads in:** her own line at the gate, "Cóc kiện Trời còn thắng, em sợ gì!". The toad she boasts with is standing there.
+- **`meme`:** a doorstep of old planks, the toad stares for 1.25 s in silence (one cricket), grins, stands up in our face, holds its head, slides out of the picture. The laugh is a recording (Venn Stone, CC0), its loudness opens the mouth (`ha.js`).
+- **`flat`:** Linh's fist is still in the air. The laugh goes on outside the picture.
+- **`allies`:** why he laughs. "Hồi ta kiện Trời, có cọp, có gấu, có ong! Còn ngươi, có ai?" (the helpers of the folk tale; the crab and the fox are left out).
+- **`brave`, `meme2`:** Khoa steps forward: "Dạ… có em nè!" The toad does not even wait this time. Cut dead by Ông Trời's first line: back in the case.
+- **`end`:** the duck hops in with its sign KIỆN ÔNG TRỜI, the toad reads it, and laughs for the third time.
+
+Drawings in `meme.js`, the laugh in `audio/cuoi.py`. The film is 14.5 s longer (157.5 s in all).

@@ -4,7 +4,7 @@ import json
 from band import *
 E = json.load(open(H/"events.json")); DUR = E["dur"]; N = int(DUR*SR); M = np.zeros((N, 2))
 SH = {e["id"]: e for e in E["ev"] if e["type"] == "shot"}; A = lambda k: SH[k]["t"]; Z = lambda k: SH[k]["t"]+SH[k]["d"]; V = {e["id"]: e["t"] for e in E["ev"] if e["type"] == "vo"}; D = json.load(open(H/"voice/dur.json")); X = lambda k, u=1.: V[k]+D[k]*u
-B = 144; b = 60/B
+B = 144; b = 60/B; T1W = [.28, .46, .6, .74]   # the same shares as in main.js
 drum = lambda v=1.: hit("gran_cassa", None, min(1, .95*v)); tom = lambda n="low_mallet", v=.9: hit("toms", n, v); rim = lambda v=.8: hit("snare", "off", v, .25); clash = lambda v=.8, d=.5: hit("clash", None, v, d)
 tr = lambda m, d=.8, v=.8: note("dan_tranh", m, d, v)
 THEME = [(0, 74, .75), (.75, 77, .25), (1, 79, .5), (1.5, 81, 1), (2.5, 84, .5), (3, 81, .5), (3.5, 79, .5), (4, 77, 1), (5, 79, .5), (5.5, 74, .5), (6, 72, .5), (6.5, 74, 1.5)]
@@ -47,6 +47,14 @@ for i, m in enumerate((62, 65, 67, 69, 72, 74, 77, 79)): c.p(note("dan_tranh_tre
 c.at(note("violins_trem", 74, 3.4, .9), 0, .3); c.out(M, -20.5, .02)
 c = Cue(N, top, Z("gate"), B, .16); n = c.n; c.at(hit("gong", None, 1), .28, .55); c.at(drum(1), .3, 1.3); c.at(clash(1, 1.2), .3, .55); c.at(braam(1.6, [26, 38, 45]), .3, .5); h = .3/b; lan(c, h, n, .62); eight(c, h, n, [(0, 38, 1.8, 0), (2.5, 38, .7, 0), (4, 34, 1.8, 0), (6.5, 36, .8, 2)], .75); groove(c, h, n, (0, 2.5), (2,), .25, ((3, 6, 1/6),), .7, .7, .22)
 tune(c, h, "dan_tranh", 0, .85); tune(c, h, "flute", 12, .34, 1, .25); tune(c, h+8, "dan_tranh", 0, .6); tune(c, h+8, "erhu", 0, .28, 1, .2); c.out(M, -19, .3)
+# 3b · the toad: the band is cut off by his stare; under the laugh a fat, crooked march; three names, three drums; Khoa's fanfare, which does not hold
+def hihi(c, n, g=1.):
+    lan(c, 0, n, .55*g, True); [c.p(note("bassoon_stac", m, .3, .9), q, .6*g) for q, m in enumerate(([38, 45, 39, 45, 38, 44, 37, 44]*4)[:max(0, int(n))])]; [c.p(note("violins_pizz", m, .2, .8), q+.5, .34*g, .3) for q, m in enumerate(([62, 63, 65, 63]*8)[:max(0, int(n-.5))])]
+bu = A("meme")+1.25; c = Cue(N, bu, Z("meme")-.35, B, .16); hihi(c, c.n); c.at(drum(1), .32, 1.1); c.out(M, -23, .06)
+a = A("allies"); w = [X("t1", u) for u in T1W]; c = Cue(N, a, w[3]-.1, B, .3, .6); d = c.t1-c.t0; c.at(note("cellos", 38, d, .5, .3), 0, .35); [(c.at(drum(1), x-a, 1), c.at(tom("low_mallet", .9), x-a+.02, .7), c.at(braam(.45, [26+i, 38+i, 45+i]), x-a, .4), c.at(clash(.6, .5), x-a, .25)) for i, x in enumerate(w[:3])]; c.at(note("violins_trem", 74, max(.3, w[3]-w[2]), .7), w[2]-a, .22, .3); c.out(M, -23.5, .02)
+c = Cue(N, w[3]-.05, Z("allies"), B, .3, .6); c.at(sub(1.2, 26), 0, .7); c.at(note("violins_pizz", 61, .4, .7), X("t1")-c.t0+.1, .5) if X("t1")+.1 < c.t1 else None; c.out(M, -28, .05)
+a = A("brave"); v = V["t2"]; e = X("t2"); c = Cue(N, a, Z("brave"), B, .25, .5); [c.at(note("flute", m+12, l, .8), v-.42+q, .4, .2) for q, m, l in ((0, 62, .16), (.16, 65, .16), (.32, 69, .55))]; [c.at(note("bassoon_stac", m, .4, .8), e-a+q, .6) for q, m in ((.08, 49), (.3, 44))]; c.out(M, -25, .04)
+c = Cue(N, A("meme2")+.5, Z("meme2"), B, .12); hihi(c, c.n, 1.); c.at(drum(1), .42, 1.1); c.out(M, -22.5, .01)
 # 4 · the hearing: one low drum, one long flute, air
 c = Cue(N, A("court"), X("c7", .2)-.02, B, .3, .6); n = c.n; k = 0
 while k < n: c.p(drum(.7), k, .8); c.p(drum(.4), k+.5, .45); c.p(sub(1.6, 26+(0 if int(k/8) % 2 == 0 else -2), 1), k, .45); c.p(rim(.3), k+6, .15, .3); k += 8 if k < 16 else 4
