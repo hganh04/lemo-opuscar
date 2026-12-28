@@ -13,4 +13,4 @@ Colours: bottle green `#0f4a3c`, milk tea `#e9b06c`, cream `#fff3dc`, coral `#ff
 
 How it came about (28 December 2026): the first logo and cover were "xấu quá" to the owner (too many small things, heavy black outlines on the letters, loud colours; commit 0307060). Of three new directions (commit ffed026: A Linh's face, B the ring of a cup on a contract, C a pearl out of its row) the owner chose A.
 
-No name of the school on the shirts here: a channel cover with it would look like the school's own channel. No duck: the owner wants the name of the channel to have nothing to do with it.
+The three students wear the shirt of the Faculty of Law, by the owner's wish ("Lấy áo khoa Luật đi"): nothing may cover its three lines, and a phone's crop must keep them. The version with the orange sleeves is commit ed94f9e. No duck: the owner wants the name of the channel to have nothing to do with it.

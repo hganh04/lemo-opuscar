@@ -26,7 +26,7 @@
 
 **Walk and run**: `...walkP(phase)`, `...runP(phase)`, one stride = 2π; spread them first, then your own arms. They look right from any side: seen from the front the feet lift, from the side they travel. Match the ground: a step is about 0.45 m walking (`phase = metres * 7`), 0.95 m running.
 
-**Milk tea**: `armR: CUP({ level })` in front of the chest, `SIP({ level })` with the straw between the lips. Go from one to the other inside `act()` and the arm travels. Never draw a cup in a hand by yourself.
+**Milk tea**: `armR: CUP({ level })` in front of the chest, `SIP({ level })` with the straw between the lips. Go from one to the other inside `act()` and the arm travels. Never draw a cup in a hand by yourself, except beside the body to keep the print on the shirt free: `strawOnly: [dx, dy, tea]` draws the straw from the lips to the lid, `behind` the cup (Linh in `kenh/nguoi.html`).
 
 **A full stomach**: `belly: 1` (0 … 1). The shirt itself swells, with its own shade and a hem gathered at the hips; from the side it swells forwards. Never lay a round shape over the shirt. Two hands on it: `armL: { h: [6, 84], pose: 'relax', front: true }`, `armR: { h: [-6, 84], … }`. Keep it on in every shot until the story has moved on.
 
