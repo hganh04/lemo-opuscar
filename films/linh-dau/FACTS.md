@@ -35,4 +35,6 @@ Checked against search results and general legal knowledge; the official texts c
 | Luật Việt Nam không đòi consideration | Điều 385 (hợp đồng là sự thỏa thuận) và Điều 117 BLDS 2015 (điều kiện có hiệu lực không nêu consideration) | |
 | Hợp đồng tặng cho động sản có hiệu lực từ khi bên được tặng cho nhận tài sản, trừ khi có thỏa thuận khác | Điều 458 khoản 1 BLDS 2015, câu trích qua kết quả tìm kiếm | Chưa mở được văn bản gốc từ máy này: cần người có chuyên môn đối chiếu |
 
+"Dự án ma" (28/12/2026): cách nói vui về một kế hoạch nói mãi không làm, mượn từ các dự án bất động sản không có thật (kết quả tìm kiếm: cuoi.tuoitre.vn, 8/10/2026; advertisingvietnam.com, tuần 1 đến 15/10/2026; chưa mở được bài gốc). Trong phim đây là lời ví von của Linh, không phải thuật ngữ luật; điều luật vẫn là Điều 458 trên màn chiếu ngay trước đó.
+
 Phim cố ý không nói tới: ý định ràng buộc pháp lý, past consideration, nghĩa vụ sẵn có (pre-existing duty). Lời đề nghị của Linh là "lau bảng cả tháng", tức việc mà sinh viên không có nghĩa vụ phải làm, nên không vướng quy tắc nghĩa vụ sẵn có.

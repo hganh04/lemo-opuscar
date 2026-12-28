@@ -98,3 +98,7 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 ## 27 và 28/12/2026: tập 8, Khoa kể lại
 
 Nhánh `claude/serene-gauss-9wv381` (gộp `claude/eloquent-galileo-swhcev`, khung nhân vật 4). Theo lời người dùng, Khoa diễn hai ảnh phản ứng quen thuộc (soi 14.000.605 tương lai, rồi giơ một ngón tay), tóc để bình thường, và đoạn này phải hợp logic. Trong kịch bản mới nó trả lời câu "sao phải làm Linh trễ?": bốn cảnh `ask`, `scan`, `one`, `real` sau `deal`, bốn câu mới m1 đến m4. Bảng TRỄ 1 PHÚT = CÒN SỐNG chuyển vào cảnh `one`; cảnh `saves` và câu f5 "Tao thử một nghìn lần…" được thay, câu f2 về lại trên nền một nghìn buổi sáng (`thousand`) để phim không quá 3 phút (YouTube Shorts). Hình vẽ ở `films/linh-liquidated/meme.js`.
+
+## 28/12/2026: tập 4, thử meme "dự án ma"
+
+Người dùng hỏi cách đưa meme vào phim, rồi chọn làm thử ở tập 4. Câu của Linh "Tức là trà sữa… vẫn chưa có." đổi thành "Tức là trà sữa của thầy… là dự án ma!" (thu lại, câu h5 và h6). Hai cảnh mới: `ma` (khu đất trống, biển DỰ ÁN MA, con ma trà sữa) và `caught` (về lớp, thầy đang hút thì cả lớp nhìn); con ma bay qua cửa sổ ở cảnh `window`. Hình ở `films/linh-dau/t4/ma.js`, nhạc ở mục 7 của `t4/score.py`. Phim dài 150 giây. Nhánh `claude/relaxed-babbage-kl4yo8`. Đây là bản thử: phim trên các trang chưa thay.

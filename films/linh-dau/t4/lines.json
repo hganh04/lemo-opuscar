@@ -165,8 +165,14 @@
  {
   "id": "h5",
   "who": "linh",
-  "say": "Tức là trà sữa... vẫn chưa có.",
-  "cap": "Tức là trà sữa… vẫn chưa có."
+  "say": "Tức là trà sữa của thầy... là dự án ma!",
+  "cap": "Tức là trà sữa của thầy…"
+ },
+ {
+  "id": "h6",
+  "who": "linh",
+  "say": "Là dự án ma!",
+  "cap": "là dự án ma!"
  },
  {
   "id": "i1",
