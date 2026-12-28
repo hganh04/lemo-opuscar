@@ -1,22 +1,15 @@
-<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css"><style>body{margin:0}canvas{display:block}</style><canvas id="c" width="1600" height="1600"></canvas><script>window.READY = false</script><script type="module">
-// the avatar: Linh, Khoa and Minh, as they look in the films. avatar.html?v=liec (Linh drinks, the other two eye her cup) | cuoi (all three smile at us) &nen=bacha | la | sua
-import { TAU } from '/core/lib.js'; import * as Tn from '../engine/toon.js'; import { person, milktea, straw } from '../engine/chars.js';
-const Q = new URLSearchParams(location.search), v = Q.get('v') || 'liec', NEN = { la: ['#0f4a3c', '#e9b06c'], bacha: ['#8fd3b6', '#fff3dc'], sua: ['#e9b06c', '#fff0d6'] }[Q.get('nen') || 'bacha'];
-const cv = document.getElementById('c'), g = Tn.init(cv); await document.fonts.load('800 40px "Baloo 2"');
-const Z = 2.38, M = 800 / Z; Tn.frame(.1, { amp: 1.1 * Z }); Tn.S.lwScale = Z; Tn.reset();
-Tn.flat(Tn.rect(-10, -10, 1620, 1620), NEN[0], { boil: 0 }); Tn.flat(Tn.ell(800, 850, 660, 660, 120), NEN[1], { boil: 0 });
-const b = { t: 1.3, ao: 'luat' }, rest = { armL: { h: [-12, 140], pose: 'relax' }, armR: { h: [12, 140], pose: 'relax' } };
-const cup = { h: [-30, 52], e: [-60, 70], exact: 1, pose: 'grip', behind: (x, y) => { straw(x + 2, y - 70, x + 14, y - 122, 13); milktea(x + 13, y - 16, 1.02, { a: .08, level: .78, noStraw: true }); } };
-const P = {
-  cuoi: [
-    [{ who: 'khoa', turn: .3, body: .2, headTilt: .05, look: [.55, .35], lid: .22, brow: -.15, browUp: .3, mouth: { sm: 1, w: .9 }, ...rest }, -184, -44],
-    [{ who: 'minh', turn: -.3, body: -.2, headTilt: -.05, look: [-.2, .1], brow: .2, browUp: .5, mouth: { o: .62, sm: 1 }, ...rest }, 180, -50],
-    [{ who: 'linh', turn: .05, body: .2, look: [.05, .05], brow: .25, browUp: .5, mouth: { o: .7, sm: 1, w: 1.05 }, armL: cup, armR: { h: [12, 140], pose: 'relax' } }, 0, 0]],
-  liec: [
-    [{ who: 'khoa', turn: .35, body: .2, headTilt: .04, look: [.7, .75], lid: .3, brow: -.2, mouth: { sm: .9, w: .8 }, ...rest }, -184, -44],
-    [{ who: 'minh', turn: -.35, body: -.2, headTilt: -.04, look: [-.75, .7], brow: .5, mouth: { o: .3, sm: .8 }, ...rest }, 180, -50],
-    [{ who: 'linh', turn: -.1, body: .25, happy: true, brow: .3, browUp: .4, strawOnly: [-58, 60, 1], armL: { h: [-26, 74], e: [-62, 66], exact: 1, pose: 'grip', behind: (x, y) => { straw(-54, -238, 4.2, -307.4, 13, 1); milktea(x + 13, y - 16, 1, { a: .06, level: .74, noStraw: true }); } }, armR: { h: [12, 140], pose: 'relax' } }, 0, 0]],
-}[v];
-for (const [p, x, y] of P) { Tn.reset(); Tn.scale(Z); person({ ...b, ...p, x: M + x, y: M + 386 + y, s: 1 }); }
-Tn.reset(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = NEN[0]; g.beginPath(); g.rect(0, 0, 1600, 1600); g.arc(800, 800, 776, 0, TAU, true); g.fill(); /* nothing of them outside the circle the sites cut */ window.READY = true;
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Barlow;src:url(../fonts/BarlowCondensed-800.ttf)}body{margin:0}svg{display:block}</style><div id="x"></div><script src="ban.js"></script><script>
+// the avatar: Linh drinks, Khoa and Minh look over her head at the cup. avatar.html?nen=<ground>
+window.READY = false; const NEN = { vang: '#ffc933', bacha: '#7fd6b4', cam: '#ff9f43', hong: '#ff8f7a' }[new URLSearchParams(location.search).get('nen') || 'vang'];
+const G = `
+ ${shirt(268, 424, .8)}${shirt(738, 426, .8)}${chu(803, 580, .64, 2)}
+ <g transform="translate(270,322) rotate(-7) scale(.95)">${khoa}</g>
+ <g transform="translate(734,322) rotate(7) scale(.95)">${minh}</g>
+ ${shirt(496, 720, 1)}${chu(589, 876, .62, -1)}
+ <g transform="translate(496,592) rotate(2) scale(1.02)">${linh}${mom}</g>
+ ${straw(484, 716, 410, 830, 32)}
+ <g transform="translate(402,812) rotate(-5) scale(.82)">${cup}</g>`;
+// the ring closes the circle that the sites cut
+x.innerHTML = `<svg width="${innerWidth}" height="${innerHeight}" viewBox="0 0 1000 1000">${DEFS()}<rect width="1000" height="1000" fill="${NEN}"/>${vien(G)}<path fill="${NEN}" fill-rule="evenodd" d="M0,0H1000V1000H0Z M500,22 A478,478 0 1 0 500,978 A478,478 0 1 0 500,22Z"/></svg>`;
+document.fonts.load('40px Barlow').then(() => window.READY = true);
 </script>
