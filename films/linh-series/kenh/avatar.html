@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css"><style>body{margin:0}canvas{display:block}</style><canvas id="c" width="1600" height="1600"></canvas><script>window.READY = false</script><script type="module">
+// the avatar: Linh with a face of her own (shining eyes, a bow, two fingers up). avatar.html?v=nhay (winks and laughs) | luoi (tongue out) | hut (drinks) &nen=bacha | dao | sua | la | reu
+import { clamp, lerp, ss, TAU } from '/core/lib.js'; import * as Tn from '../engine/toon.js'; import { person, milktea, straw, mouth, HEAD, HANDS, C } from '../engine/chars.js';
+const { INK, shape, flat, sp, st, stroke, ell, arc, rr, rect, quad, noodle, dot, group, push, pop, translate, rotate, scale, fillOnly } = Tn, PI = Math.PI, Q = new URLSearchParams(location.search), v = Q.get('v') || 'nhay', nen = Q.get('nen') || 'bacha';
+const cv = document.getElementById('c'), g = Tn.init(cv); await document.fonts.load('800 40px "Baloo 2"');
+// two fingers up
+HANDS.v = { solid: r => [sp([[-.98, -.42], [-.44, -.72], [.2, -.8], [.7, -.56], [.86, -.1], [.86, .4], [.6, .82], [0, .86], [-.44, .74], [-.98, .42]].map(([x, y]) => [x * r, y * r])), noodle([.1 * r, -.5 * r], [1.86 * r, -1.06 * r], -.04 * r, .5 * r, .42 * r), noodle([.2 * r, -.06 * r], [1.98 * r, .1 * r], .03 * r, .5 * r, .42 * r)], lines: [[[.42, .36], [.64, .34], [.86, .38]]], thumb: [[-.36, -.2], [.5, .34], .1, .52, .44] };
+const NO = nen === 'dao' ? ['#ffd23f', '#e9a91c'] : ['#ff7a5c', '#d9543c'], CORAL = NO[0], CORALS = NO[1];
+const bow = (x, y, s, a) => group(x, y, a, s, s, () => { for (const k of [-1, 1]) shape(sp([[k * 6, -6], [k * 34, -30], [k * 58, -24], [k * 60, 4], [k * 54, 26], [k * 32, 24], [k * 6, 8]], true, 6), { fill: CORAL, lw: 5.5, shade: () => { flat(sp([[k * 0, 10], [k * 34, 6], [k * 70, 12], [k * 60, 40], [0, 40]]), CORALS); st(quad([k * 14, -2], [k * 26, -10], [k * 38, -12], 6), CORALS, 4.5); } }); shape(rr(-12, -14, 24, 28, 9), { fill: CORAL, lw: 5.5, shade: () => flat(rect(-14, 4, 30, 20), CORALS) }); });
+function mat(cx, cy, rx, ry, { look = [0, 0], cuoi, side }) {   // an eye that shines; cuoi: shut with a smile
+  if (cuoi) { st(arc(cx, cy + ry * .42, rx * .86, ry * .74, PI * 1.06, PI * 1.94, 18), INK, 9); for (const [a, l] of [[0, 15], [.42, 13]]) { const b = side < 0 ? PI * 1.08 + a : PI * 1.92 - a, x = cx + Math.cos(b) * rx * .86, y = cy + ry * .42 + Math.sin(b) * ry * .74; st([[x, y], [x + side * l, y - l * (.1 + a)]], INK, 6); } return; }
+  shape(ell(cx, cy, rx, ry, 40), { fill: '#fff', lw: 5.5, shade: () => { flat(ell(cx, cy - ry * 1.12, rx * 1.3, ry * .5), '#e6e6f6'); const x = cx + look[0] * rx * .3, y = cy + look[1] * ry * .3, r = rx * .66; flat(ell(x, y, r, r * 1.08, 30), '#1b1422', { boil: 0 }); flat(ell(x, y + r * .52, r * .74, r * .46, 24), '#8a4f35', { boil: 0 }); flat(ell(x, y + r * .16, r * .46, r * .5, 24), '#1b1422', { boil: 0 }); flat(ell(x - r * .32, y - r * .42, r * .36, r * .4, 20), '#fff', { boil: 0 }); flat(ell(x + r * .4, y + r * .42, r * .17, r * .18, 14), '#fff', { boil: 0 }); } });
+  st(arc(cx, cy, rx + 1, ry + 1, PI * 1.12, PI * 1.88, 20), INK, 10); for (const [a, l] of [[.0, 19], [.3, 17]]) { const b = side < 0 ? PI * 1.14 + a : PI * 1.86 - a, x = cx + Math.cos(b) * rx, y = cy + Math.sin(b) * ry; st([[x, y], [x + side * l, y - l * (.42 + a)]], INK, 6.5); }
+}
+HEAD.linh = P => {
+  const fx = (P.turn ?? 0) * 22, hs = P.hairSwing ?? 0, L = P.look || [0, 0];
+  shape(sp([[-108 - hs * 14, 96], [-130 - hs * 8, 10], [-118, -78], [-58, -136], [22, -140], [92, -108], [124, -26], [122 - hs * 8, 60], [108 - hs * 14, 100], [44, 106], [-50, 108]]), { fill: C.hairL, shade: () => flat(sp([[-150, 40], [-94, 60], [-70, 124], [-150, 124]]), '#1f1930') });
+  shape(sp([[-82, -40], [-84, 26], [-52, 76], [4, 94], [58, 76], [86, 26], [84, -40], [4, -108]]), { fill: C.skinL, shade: () => flat(sp([[-100, -60], [-70, -40], [-76, 40], [-42, 100], [-110, 100]]), C.skinLs) });
+  for (const s of [-1, 1]) { const bx = fx + 4 + s * 62; flat(ell(bx, 40, 19, 12, 18), '#ff9d92'); for (const d of [-6, 5]) st([[bx + d - 2, 44], [bx + d + 3, 35]], '#f2695f', 3.6); }
+  for (const s of [-1, 1]) mat(fx + 4 + s * 34, -2, 31, 35, { look: L, side: s, cuoi: P.cuoi === s || P.cuoi === 2 });
+  st(quad([fx - 1, 30], [fx + 5, 34], [fx + 11, 30], 6), '#c9835c', 5);
+  const mx = fx + 4, my = 58;
+  if (P.sipping) { shape(ell(mx, my + 3, 9, 8, 16), { fill: C.mouthIn, lw: 5 }); }
+  else if (P.luoi) { st(quad([mx - 24, my - 4], [mx, my + 14], [mx + 24, my - 4], 14), INK, 6); shape(sp([[mx - 2, my + 6], [mx + 19, my + 1], [mx + 24, my + 17], [mx + 13, my + 28], [mx, my + 21]]), { fill: '#ff7f8c', lw: 5.5, shade: () => st([[mx + 9, my + 6], [mx + 12, my + 16]], '#d9505f', 3.6) }); }
+  else shape(sp([[mx - 28, my - 9], [mx - 14, my - 6], [mx, my - 5], [mx + 14, my - 6], [mx + 28, my - 9], [mx + 27, my + 8], [mx + 15, my + 25], [mx, my + 30], [mx - 15, my + 25], [mx - 27, my + 8]], true, 6), { fill: '#6d1730', lw: 5.5, shade: () => { flat(rect(mx - 40, my - 20, 80, 22), '#fff'); flat(ell(mx + 2, my + 27, 18, 13, 18), '#ff7f8c'); } });
+  shape(sp([[-104, 22], [-116, -60], [-70, -126], [10, -138], [84, -110], [116, -40], [108, 26], [96, 4], [92, -44], [68, -76], [44, -100], [8, -84], [-40, -76], [-82, -58], [-95, -6]]), { fill: C.hairL });
+  st(sp([[-78, -80], [-40, -106], [14, -114]], false), '#6a5b9c', 12); st(sp([[30, -112], [42, -108]], false), '#6a5b9c', 11);
+  for (const s of [-1, 1]) st(quad([fx + 4 + s * 18, -52 - (s === P.cuoi ? 0 : 5)], [fx + 4 + s * 32, -60 - (s === P.cuoi ? -1 : 6)], [fx + 4 + s * 47, -51 - (s === P.cuoi ? 0 : 5)], 8), '#1a1428', 7);
+  bow(62, -108, .9, .4);
+};
+const Z = 3.92, NEN = { la: ['#0f4a3c', '#e9b06c'], dao: ['#ff9a76', '#ffe3c4'], bacha: ['#8fd3b6', '#fff3dc'], reu: ['#0f4a3c', '#ffd9a0'], sua: ['#e9b06c', '#fff0d6'] }[nen];
+Tn.frame(.1, { amp: 1.1 * Z }); Tn.S.lwScale = Z; Tn.reset();
+flat(rect(-10, -10, 1620, 1620), NEN[0], { boil: 0 }); flat(ell(800, 860, 640, 640, 120), NEN[1], { boil: 0 });
+const cup = (x, y, a = -.1) => milktea(x, y, 1.04, { a, level: .78, noStraw: true });
+const base = { who: 'linh', t: 1.3, ao: 'luat', body: .25, x: 800 / Z - 6, y: 800 / Z + 321, s: 1 }, vHand = { h: [58, -62], pose: 'v', ang: -1.32 };
+const LOOK = {
+  nhay: { turn: .1, headTilt: .1, look: [-.1, 0], cuoi: 1, hairSwing: .3, armR: vHand, armL: { h: [-30, 50], e: [-60, 70], exact: 1, pose: 'grip', behind: (x, y) => { straw(x + 2, y - 70, x + 14, y - 122, 13); cup(x + 13, y - 16, .08); } } },
+  luoi: { turn: -.05, headTilt: -.1, look: [.35, -.1], cuoi: -1, luoi: 1, hairSwing: -.2, armR: vHand, armL: { h: [-30, 50], e: [-60, 70], exact: 1, pose: 'grip', behind: (x, y) => { straw(x + 2, y - 70, x + 14, y - 122, 13); cup(x + 13, y - 16, .08); } } },
+  hut: { turn: -.15, headTilt: 0, look: [.5, -.35], strawOnly: [-58, 60, 1], armR: vHand, armL: { h: [-26, 74], e: [-62, 66], exact: 1, pose: 'grip', behind: (x, y) => { straw(-54, -238, 5.5, -310, 13, 1); cup(x + 13, y - 16, .06); } } },
+};
+Tn.reset(); scale(Z); person({ ...base, ...LOOK[v] });
+const tim = (x, y, s, a, c = '#ff5f57') => { Tn.reset(); group(x, y, a, s, s, () => shape(sp([[0, 40], [-40, 4], [-44, -24], [-24, -40], [0, -22], [24, -40], [44, -24], [40, 4]], true, 7), { fill: c, lw: 6 })); }, sao = (x, y, r) => { Tn.reset(); shape([[x, y - r], [x + r * .24, y - r * .24], [x + r, y], [x + r * .24, y + r * .24], [x, y + r], [x - r * .24, y + r * .24], [x - r, y], [x - r * .24, y - r * .24]], { fill: '#fff', lw: 5 }); };
+tim(196, 560, 1.7, -.3); sao(1412, 520, 82); sao(214, 812, 46);
+Tn.reset(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = NEN[0]; g.beginPath(); g.rect(0, 0, 1600, 1600); g.arc(800, 800, 768, 0, TAU, true); g.fill(); /* nothing of her outside the circle the sites cut */ window.READY = true;
+</script>
