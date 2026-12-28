@@ -6,7 +6,7 @@ import { shirtOf } from './uniform.js';
 
 export const C = {
   skinL: '#ffd2ac', skinLs: '#eeae84', skinK: '#e9b183', skinKs: '#c98a5c', skinT: '#efc096', skinTs: '#cf9468',
-  hairL: '#2b2440', hairLs: '#4d4470', hairK: '#33272a', hairKs: '#59474a', hairM: '#4a3226', hairT: '#3d3a46', hairTg: '#9a97a3',
+  hairL: '#2b2440', hairLs: '#4d4470', hairLd: '#1f1930', hairK: '#33272a', hairKs: '#59474a', hairM: '#4a3226', hairT: '#3d3a46', hairTg: '#9a97a3',
   white: '#ffffff', polo: '#fdfcf7', poloS: '#d9dfea', orange: '#f47a20', orangeS: '#cf5d10', green: '#0e9f4f', blue: '#2b3f9b', blueS: '#1f2e78',
   pants: '#2f3550', pantsS: '#222740', shoe: '#f4f1ea', shoeS: '#c9c3b6',
   shirtT: '#f6edd8', shirtTs: '#dccfae', vestT: '#7d3757', vestTs: '#5c2540', tie: '#e3a72f', trouT: '#3c4466', trouTs: '#2b3150', slip: '#f2dc8c', slipS: '#d2b45c',
@@ -153,7 +153,7 @@ export const mouthOf = (P, x, y, w, o = {}) => { const m = P.mouth || {}; if (P.
 
 function headLinh(P) {
   const fx = T(P), f0 = F0(P), hs = P.hairSwing ?? 0;
-  shape(sp([[-104 - hs * 10, 92], [-128 - hs * 6, 10], [-118, -78], [-58, -136], [22, -140], [92, -108], [124, -26], [118 - hs * 6, 60], [100 - hs * 10, 96], [40, 104], [-50, 106]]), { fill: C.hairL, shade: () => flat(sp([[-140, 40], [-90, 60], [-70, 120], [-140, 120]]), '#1f1930') });
+  shape(sp([[-104 - hs * 10, 92], [-128 - hs * 6, 10], [-118, -78], [-58, -136], [22, -140], [92, -108], [124, -26], [118 - hs * 6, 60], [100 - hs * 10, 96], [40, 104], [-50, 106]]), { fill: C.hairL, shade: () => flat(sp([[-140, 40], [-90, 60], [-70, 120], [-140, 120]]), C.hairLd) });
   if (P.back) { st(sp([[-60, -96], [10, -112], [72, -84]], false), C.hairLs, 9); st(sp([[-40, 40], [-44, 80], [-38, 98]], false), C.hairLs, 5); st(sp([[40, 40], [44, 76], [36, 98]], false), C.hairLs, 5); return; }
   shape(sp([[-82 + f0 * .3, -40], [-86 + f0 * .4, 24], [-52 + f0 * .6, 76], [4 + f0 * .8, 94], [58 + f0 * .6, 74], [88 + f0 * .4, 22], [84 + f0 * .3, -40], [4, -108]]), { fill: C.skinL, shade: () => flat(sp([[-100, -60], [-66 + f0, -40], [-74 + f0, 40], [-40 + f0, 100], [-110, 100]]), C.skinLs) });
   { const tn = P.turn ?? .35; if (tn > -.85) flat(ell(Math.max(-70, fx - 58), 40, 15, 9, 14), C.blush); if (tn < .85) flat(ell(Math.min(78, fx + 62), 40, 14, 9, 14), C.blush); }

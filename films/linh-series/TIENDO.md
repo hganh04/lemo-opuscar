@@ -94,3 +94,11 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 - Tập 14, cảnh 00:00: tay thầy nắm đúng ghi đông.
 
 **Dựng lại cả loạt (27/12, đêm).** Cả 14 tập và 8 ngoại truyện đã dựng lại với khung nhân vật 4 và gửi người dùng. Mỗi phim đo độ dài hình và tiếng, âm lượng khoảng −14 LUFS, và soi ảnh rải đều cả phim. Các câu mới ở tập 5 và 10 được máy nghe lại trong bản trộn. Tiếng hét ở tập 8 là giọng máy kéo dài, cần tai người nghe. Trên trang quản lý vẫn là phim cũ: cách thay ở `trang/README.md`.
+
+## 28/12: tập 3 có cảnh múa sữa và cà phê
+
+Người dùng gửi quảng cáo Sữa Đặc Ngôi Sao Phương Nam và nhờ thêm vào đoạn "thời gian là tinh hoa": Linh thay cô gái sữa, Khoa thay chàng cà phê, nhạc của quảng cáo, rồi "dj tắt" và quay lại chủ đề. Bốn cảnh mới giữa `perfume` và `typo`: `sniff`, `dance`, `dj`, `awk` (`linh-dau/t3/caphe.js`); hai câu mới k1 (Khoa), k2 (Minh); bỏ cái hắt xì của Khoa vì giờ con vịt tắt nhạc đã đánh thức hai bạn. Lời hát lấy theo phụ đề của quảng cáo ("Dẫu anh là đắng, em ngà trắng…").
+
+- **Bản quyền**: bài hát là của quảng cáo, chưa có phép. Bản thu không đưa lên git (`linh-dau/t3/out/quangcao.wav`, thiếu thì `score.py` báo cách làm lại). Lời đăng tập 3 trong `trang/goc.html` đã ghi nguồn, chưa đưa lên trang.
+- Khung chung: `C.hairLd` (màu tối phía trong tóc Linh) để đổi màu tóc trong một cảnh; `addvoice.py` chạy được cho các tập trong `linh-dau`; `credits.py` thêm phần ghi trong `CREDITS.them`.
+- Trang quản lý vẫn giữ tập 3 cũ.

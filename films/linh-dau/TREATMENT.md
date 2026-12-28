@@ -38,6 +38,8 @@ The first three episodes were made with another tool (flat cards, one intern, a 
 
 **Structures considered**: (1) the finish line a day late; (2) a perfume commercial that will not end; (3) 24 hours in a print shop. **Chosen: 1**; the commercial of 2 is the wrong meaning, the shop of 3 is the reason.
 
+**Milk and coffee** (28 December 2026, the owner's idea; `t3/caphe.js`): after the perfume, Khoa smells milk coffee in it, the duck (DJ VỊT) puts a record on, and the two dance the famous condensed-milk commercial: Linh in milk, Khoa in coffee, eight seconds, cut on the beat of the song (130). The duck stops the record in the middle of a word; the same embrace, in an ordinary shop; Minh: "Quay lại chủ đề giùm!". Their faces keep their own colour: hair, arms and clothes are the liquid. No brand is shown. The song is an excerpt of the owner's recording of the commercial and is not in git: `t3/out/quangcao.wav`, made as `t3/score.py` says when it is missing.
+
 - Hook: slow motion, sunrise, three hundred shirts, the tape. "Tới rồi! Tụi em tới rồi nè!" The same second from the other side: an empty beach. "Hôm qua rồi."
 - Turn 1: "tinh hoa" → beautiful rather than punctual. Turn 2: FUN RUIN. Turn 3: she chooses one day more, for beauty. Turn 4: the contract is over.
 - Turn 5 (the quiet one): "Chạy bữa nào chẳng được hả chú?" – "They only had one morning." The runners were the children of a hospital ward. They ran in bin bags.

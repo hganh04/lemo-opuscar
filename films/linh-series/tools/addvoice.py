@@ -2,7 +2,7 @@
 The takes of the older lines are not in git, so voice.py cannot be run for a whole episode again: this runs it for the new ones only."""
 import json, os, subprocess, sys
 from pathlib import Path
-F = Path(__file__).resolve().parents[2]; H = F/sys.argv[1]; T = (F/"linh-ngan/tools") if sys.argv[1].startswith("linh-ngan/") else H/"tools"; V = H/"voice"; env = {**os.environ, "FILM": str(H)}
+F = Path(__file__).resolve().parents[2]; H = F/sys.argv[1]; T = H/"tools" if (H/"tools").exists() else H.parent/"tools"; V = H/"voice"; env = {**os.environ, "FILM": str(H)}
 J = lambda p: json.loads(p.read_text("utf-8")) if p.exists() else {}; L = [l["id"] for l in J(H/"lines.json")]; P = J(H/"picks.json"); old = {k: J(V/f"{k}.json") for k in ("dur", "lips", "words")}
 ids = sys.argv[2:] or [i for i in P if i in L and not (V/f"{i}.wav").exists() or i not in old["dur"] and i in L]; (H/"out").mkdir(exist_ok=True); (H/"out/new.json").write_text(json.dumps({i: P[i] for i in ids})); print(sys.argv[1], ids)
 subprocess.run([str(F.parent/".venv/bin/python"), str(T/"voice.py"), "out/new.json"], check=True, env=env)
