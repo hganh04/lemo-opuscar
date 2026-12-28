@@ -1,16 +1,12 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="chu.css"><style>
-@font-face{font-family:Barlow;src:url(../fonts/BarlowCondensed-800.ttf)}
 .b{width:2560px;height:1440px;background:#0f4a3c}.d{width:1010px;height:1010px;border-radius:50%;background:#e9b06c;left:1155px;top:400px}
 .t{font:186px/1 Phudu;color:#fff3dc;white-space:nowrap;left:536px;padding-top:.18em;margin-top:-.18em}.t i{font-style:normal;color:#f2b56b}
 .t u{text-decoration:none;background:linear-gradient(#fff3dc 0 58%,#f2b56b 58%);-webkit-background-clip:text;color:transparent} /* "Sữa" is a cup half full: it belongs to "Trà Sữa" and to "Sữa Đổi Bổ Sung" */
 .s{font:43px/1.2 Viet;color:#fff3dc;white-space:nowrap;left:540px;top:861px}.s b{color:#ff8a5c;font-weight:inherit}
 .q{left:0;top:940px;width:2560px;height:500px;background:#0a352b}.q i{position:absolute;left:0;right:0;top:0;height:16px;background:#e9b06c}.q p{margin:0;position:absolute;left:0;right:0;top:216px;text-align:center;font:62px/1.2 Viet;color:#e9b06c}
-</style><div id="x"></div><script src="ban.js"></script><script>
+</style><div id="x"></div><script>
 window.READY = false;
-const Y = 700, K = .66, nhom = `<svg style="left:0;top:0" width="2560" height="1440">${DEFS(8)}
- ${vien(`<g transform="translate(246,694) rotate(9) scale(.94)">${straw(24, -172, 6, 30, 38)}${cup}</g>`)}
- ${vien(nguoi.vy(2392, Y - 4, K * .97, 2) + nguoi.thay(2152, Y - 16, K * .96, -2))}${vien(nguoi.khoa(1342, Y - 8, K * .98, -4) + nguoi.minh(1884, Y - 4, K * .98, 5) + nguoi.linh(1612, Y, K, 2))}</svg>`;
-x.innerHTML = `<div class="k b"><div class="d"></div>${nhom}<div class="q"><i></i><p>Tiếng Anh pháp lý qua phim hoạt hình</p></div>
+x.innerHTML = `<div class="k b"><div class="d"></div><img src="nhom.png" style="left:0;top:0"><div class="q"><i></i><p>Tiếng Anh pháp lý qua phim hoạt hình</p></div>
 <div class="t" style="top:519px"><i>Trà</i> <u>Sữa</u></div><div class="t" style="top:715px">Đổi Bổ Sung</div><div class="s">Sai một ly, <b>Law</b> mười dặm</div></div>`;
-Promise.all([document.fonts.ready, document.fonts.load('40px Barlow')]).then(() => { for (const e of document.querySelectorAll('.t')) e.style.fontSize = 186 * 616 / e.getBoundingClientRect().width + 'px'; window.READY = true; });   // both lines as wide as each other
+document.fonts.ready.then(() => { for (const e of document.querySelectorAll('.t')) e.style.fontSize = 186 * 616 / e.getBoundingClientRect().width + 'px'; window.READY = true; });   // both lines as wide as each other
 </script>

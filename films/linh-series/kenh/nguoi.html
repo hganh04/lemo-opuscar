@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../fonts/fonts.css"><style>body{margin:0;background:transparent}canvas{display:block}</style><canvas id="c"></canvas><script>window.READY = false</script><script type="module">
+import * as Tn from '../engine/toon.js'; import { person, VY } from '../engine/chars.js'; import { ly } from './ly.js'; import { CUP, SIP } from '../engine/core.js';
+const Q = new URLSearchParams(location.search), cv = document.getElementById('c'), v = Q.get('v'); cv.width = innerWidth; cv.height = innerHeight; Tn.init(cv); await document.fonts.load('800 40px "Baloo 2"');
+const t = 1.3, base = { t, ao: 'luat' }, go = (k, amp = 1.1) => { Tn.frame(.1, { amp: amp * k }); Tn.S.lwScale = k; Tn.reset(); Tn.scale(k); };
+const linh = { who: 'linh', ...base }, khoa = { who: 'khoa', ...base }, minh = { who: 'minh', ...base };
+if (v === 'nhom') { go(1.3); 
+  // everybody on a sheet of their own: the films' warm edge of light from the left, a shadow to the right
+  const out = Tn.g, mk = () => { const c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; return c.getContext('2d'); }, lit = fn => { const a = mk(), back = Tn.target(a); fn(); Tn.target(back); const tint = col => { const m = mk(); m.drawImage(a.canvas, 0, 0); m.globalCompositeOperation = 'source-in'; m.fillStyle = col; m.fillRect(0, 0, cv.width, cv.height); return m.canvas; }, rim = tint('#fff4cf'), sh = tint('rgba(20,20,30,.42)');
+    out.setTransform(1, 0, 0, 1, 0, 0); out.globalAlpha = 1; out.save(); out.filter = 'blur(9px)'; out.drawImage(sh, 8, 10); out.restore(); for (const [dx, dy] of [[-5, -1], [-4, -4], [-2, -5], [1, -5], [3, -4]]) out.drawImage(rim, dx, dy); out.drawImage(a.canvas, 0, 0); };
+  const p = (P, x, y, s) => lit(() => { Tn.reset(); Tn.scale(1.3); person({ ...P, x: x / 1.3, y: y / 1.3, s: s / 1.3 }); }), rest = { armL: { h: [-12, 140], pose: 'relax' }, armR: { h: [12, 140], pose: 'relax' } };
+  lit(() => { Tn.reset(); Tn.scale(1.3); Tn.group(228 / 1.3, 838 / 1.3, 0, .8 / 1.3, .8 / 1.3, () => Tn.weight(.62, () => ly(.24, { pearls: 7, level: .8, back: () => Tn.shape([[-20, -470], [34, -470], [34, -190], [-20, -190]], { fill: '#e2452f', lw: 18, shade: () => Tn.flat([[12, -480], [60, -480], [60, -100], [12, -100]], '#b92f1e') }) }))); });
+  p({ who: 'vy', t, ...VY, turn: -.5, body: -.35, lid: .36, look: [-.8, .05], mouth: { sm: .45 }, armL: { h: [40, 92], pose: 'fist' }, armR: { h: [-36, 78], pose: 'fist' } }, 2444, 1196, 1.12);
+  p({ who: 'thay', t, turn: -.3, body: -.2, lid: .46, look: [-.8, .1], armL: SIP({ level: .5 }), armR: { h: [12, 140], pose: 'relax' } }, 2232, 1236, .98);
+  p({ ...khoa, turn: .45, body: .3, lid: .3, look: [.85, .05], brow: -.1, mouth: { sm: -.35, w: .8 }, ...rest }, 1334, 1130, 1.055);
+  p({ ...minh, turn: -.4, body: -.25, brow: 1, look: [-.7, .05], mouth: { o: 1, sm: -.3 }, ...rest }, 1892, 1106, 1.055);
+  p({ ...linh, turn: .1, body: .05, happy: true, brow: .4, mouth: { o: .62, sm: .9 }, armL: { h: [-52, -84], pose: 'point', ang: -1.6 }, armR: { h: [14, 140], pose: 'relax' } }, 1628, 1094, 1.125); }
+window.READY = true;
+</script>
