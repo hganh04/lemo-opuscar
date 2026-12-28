@@ -5,9 +5,9 @@ The owner's choice (28 December 2026, "hay hay hay"), after "Sai Một Ly". It p
 | File | What for |
 |---|---|
 | `tra-sua-doi-bo-sung-logo.png` | 1600 × 1600, the avatar on YouTube and TikTok: Khoa and Minh laugh, Linh drinks her milk tea, orange rays |
-| `tra-sua-doi-bo-sung-anh-bia.png` | 2560 × 1440, the YouTube cover: everybody laughs and waves, Thầy on the left with his cup, Vy on the right. Phones keep the middle 1546 × 423, computers 2560 × 423, a TV all of it |
+| `tra-sua-doi-bo-sung-anh-bia.png` | 2560 × 1440, the YouTube cover: everybody laughs and waves; the big cup on the left, Thầy and Vy on the right (the owner wants him there). Phones keep the middle 1546 × 423, computers 2560 × 423, a TV all of it |
 
-`bash ve.sh` draws them all again. `avatar.html`: the avatars (`?v=uong|cuoi|them|ngau|khoai&nen=cam|xanh|hong|duong|quan`); `nguoi.html`: the people on the cover; `kenh.html`: the cover; `chup.mjs` takes the pictures. Fonts: Phudu, Be Vietnam Pro (Google Fonts, SIL OFL 1.1).
+`bash ve.sh` draws them all again. `avatar.html`: the avatars (`?v=uong|cuoi|them|ngau|khoai&nen=cam|xanh|hong|duong|quan`); `nguoi.html`: the people on the cover; `ly.js`: the big cup; `kenh.html`: the cover; `chup.mjs` takes the pictures. Fonts: Phudu, Be Vietnam Pro (Google Fonts, SIL OFL 1.1).
 
 **The characters are the owner's: always the rig of the films, never a new drawing of them** (28 December 2026: "bạn đổi hết mợ nhân vật rồi"). What makes them look good is what the films do: a close shot, a warm edge of light from the left (`#fff4cf`), a soft shadow on whoever stands behind, rays or a soft place behind them. Learned from the avatars of some ninety channels: big faces, one of them in front, the others over her shoulders, a plain bright ground.
 
