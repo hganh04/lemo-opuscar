@@ -145,3 +145,7 @@ Nhánh `claude/bold-ritchie-tllnka`: gộp đủ các nhánh tập 1 (`charming-
 - **Sửa cùng ngày**: bản đầu Linh cưỡi rồng của Cầu Rồng. Người dùng: "cưỡi con khác đi vì cầu rồng ở đà nẵng là biểu tượng linh thiêng nên xây dựng tập này nó nghiêm chút thôi". Nay con vịt uống trà sữa rồi lớn lên chở Linh; rồng nằm yên trên cầu, phun lửa lúc giao thừa, Linh cúi đầu chào khi bay qua. Câu g2 thu lại: "Vịt ơi! Đi New York!".
 - **Mắt rồng** (cùng ngày): người dùng: "mắt rồng không có tim - fix xong tự cập nhật vào". Mắt Cầu Rồng thật có hình trái tim. Cầu Rồng nay là một bộ vẽ chung, `engine/caurong.js`: cả con mắt là một trái tim, thấy rõ cả khi nhìn xa. Tập 1 (cảnh `fly`, cửa sổ văn phòng, trại vịt) thay con rồng ngộ nghĩnh mắt tròn bằng bộ vẽ này, cầu liền từ bờ này sang bờ kia, bỏ hiệu ứng giật hình khi rồng phun lửa. Cả tập 1 lẫn Resolution dựng lại.
 - Trang quản lý có lời đăng, ảnh bìa và lịch của phim này (mã 2-1), chưa có file phim vì trang không đủ chỗ.
+
+## 28/12: thay 17 phim còn lại trên trang quản lý
+
+Người dùng nhờ "Cập nhật dùm tôi nhé". Dựng lại từ mã nguồn khung nhân vật 4 và thay trên trang: tập 2, 6, 7, 9, 10, 11, 12, 13, 14 và 8 ngoại truyện, kèm ảnh bìa, câu đố tập 13, "cô Ba" ở bình luận ghim tập 9, độ dài phim trong lịch. Mỗi phim soi 60 ảnh rải đều, đo độ dài hình và tiếng, âm lượng −14,0 tới −14,7 LUFS; file trên trang khớp từng byte với bản dựng. Chưa có người xem và nghe liền mạch. Tập 2 dựng thêm một lần vì cửa sổ văn phòng còn Cầu Rồng kiểu cũ (mắt tròn). Trên trang không còn phim cũ nào.
