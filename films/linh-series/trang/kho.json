@@ -21,6 +21,17 @@
   "s": 138.4,
   "ten": "linh-tap2-without-prejudice"
  },
+ "2-1": {
+  "v": "8bba7d997a187a371bbfdf41b9f755a0",
+  "p": [
+   "f3b62625c89cd7d46d896e13bfb2ece8",
+   "2b0d32fe7e57f7a24135c62662aacd0e"
+  ],
+  "mb": 37,
+  "cb": 36857608,
+  "s": 150,
+  "ten": "linh-ngoai-truyen-tet-duong-resolution"
+ },
  "3": {
   "v": "5a46287be9b810e1f0095ec5b8f4e595",
   "p": [
