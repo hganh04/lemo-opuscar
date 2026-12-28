@@ -38,3 +38,13 @@ Checked against search results and general legal knowledge; the official texts c
 "Dự án ma" (28/12/2026): cách nói vui về một kế hoạch nói mãi không làm, mượn từ các dự án bất động sản không có thật (kết quả tìm kiếm: cuoi.tuoitre.vn, 8/10/2026; advertisingvietnam.com, tuần 1 đến 15/10/2026; chưa mở được bài gốc). Trong phim đây là lời ví von của Linh, không phải thuật ngữ luật; điều luật vẫn là Điều 458 trên màn chiếu ngay trước đó.
 
 Phim cố ý không nói tới: ý định ràng buộc pháp lý, past consideration, nghĩa vụ sẵn có (pre-existing duty). Lời đề nghị của Linh là "lau bảng cả tháng", tức việc mà sinh viên không có nghĩa vụ phải làm, nên không vướng quy tắc nghĩa vụ sẵn có.
+
+## Ngoại truyện Tết dương · Resolution (`t21`)
+
+- *Resolution*: (a) a firm decision about oneself (*New Year's resolution*); (b) a formal decision that a body votes on and passes, in Vietnamese nghị quyết (Cornell LII, "corporate resolution": a written document of a board that records a binding decision made on behalf of the corporation: https://www.law.cornell.edu/wex/corporate_resolution); (c) the resolution of a picture or a screen, độ phân giải. The film says "một tập thể biểu quyết, rồi thông qua".
+- "Thông qua rồi là phải làm theo": true of the resolutions of a company's own bodies inside the company. Not of every resolution: most resolutions of the UN General Assembly are recommendations. The council of clocks in the film is invented for this reason, no real organisation is shown.
+- Luật Doanh nghiệp 2020 regulates nghị quyết of the members' council, the general meeting and the board; the film gives no article number. (Khoản 12 Điều 157, majority of the members present, was not checked against the text.)
+- Amending or repealing a passed resolution takes a new decision of the same body; before it is passed the draft can be changed. The film: "Muốn sửa thì lẹ lên".
+- **Midnights**: Đà Nẵng UTC+7, Dubai UTC+4 (03:00 in Việt Nam), Paris UTC+1 (06:00), London UTC+0 (07:00), New York UTC−5 (12:00 noon). Bangkok has the same hour as Việt Nam. 1 January 2027 is a Friday, 4 January a Monday.
+- The dragon bridge of Đà Nẵng does breathe fire, and its eye is drawn as a heart. Buildings are drawn freely; every sign on Times Square is invented.
+- *Auld Lang Syne*: words Robert Burns 1788, the melody printed in 1799: public domain. *Westminster Quarters*: 1793, public domain. Both are played here in our own arrangement.

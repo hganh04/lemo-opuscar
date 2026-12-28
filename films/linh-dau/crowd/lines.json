@@ -7,5 +7,15 @@
  {"id": "x6", "who": "khoa", "say": "Hoan hô! Hoan hô! Hoan hô!"},
  {"id": "x7", "who": "be", "say": "Hoan hô! Hoan hô! Hoan hô!"},
  {"id": "x8", "who": "minh", "say": "Hoan hô! Hoan hô!"},
- {"id": "x11", "who": "be", "say": "Yeah! Hoan hô! Chạy đi, chạy đi!"}
+ {"id": "x11", "who": "be", "say": "Yeah! Hoan hô! Chạy đi, chạy đi!"},
+ {"id": "y1", "who": "khoa", "say": "Ba! Hai! Một!"},
+ {"id": "y2", "who": "linh", "say": "Ba! Hai! Một!"},
+ {"id": "y3", "who": "minh", "say": "Ba! Hai! Một!"},
+ {"id": "y4", "who": "carter", "say": "Five! Four! Three! Two! One!"},
+ {"id": "y5", "who": "app", "say": "Five! Four! Three! Two! One!"},
+ {"id": "y6", "who": "khoa", "say": "Đồng ý! Đồng ý! Đồng ý!"},
+ {"id": "y7", "who": "minh", "say": "Đồng ý! Đồng ý! Đồng ý!"},
+ {"id": "y8", "who": "linh", "say": "Đồng ý! Đồng ý! Đồng ý!"},
+ {"id": "y9", "who": "app", "say": "Awww! Awww!"},
+ {"id": "y10", "who": "carter", "say": "Awww! Awww!"}
 ]

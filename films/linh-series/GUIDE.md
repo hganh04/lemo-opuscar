@@ -33,7 +33,7 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 14 | Cooling-off period | why Yên became a ghost: the bicycle, seven days in two halves of the picture, the flood, the red basin, the letter nobody could deliver | one melody at 124: ballad at half time (62), ice, melodic techno |
 | 15 | Skeleton argument (Linh: "cãi lộn với bộ xương ạ?") | to be made; Vy gives Linh a paper from her office | to be made |
 
-Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith, Non-disclosure agreement (23 tháng Chạp, ska 152).
+Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith, Non-disclosure agreement (23 tháng Chạp, ska 152), Resolution (New Year's Day, side film of episode 2, `linh-dau/t21`: festival pop 128 round "Auld Lang Syne"; midnight goes round the world and every clock has its hands up).
 
 **Episodes 1–3 were made again** on 2026-12-25 in `films/linh-dau` (`t1`, `t2`, `t3`, and since 2026-12-26 `t4`, which replaces `films/linh-consideration`; shared `engine/`, `audio/`, `tools/`, `cast/`, like the short episodes in `films/linh-ngan`). They plant what later episodes harvest: the guard with honeycomb slippers is Thầy (he turns round at the end of 3); the other side's lawyer in 2, never shown whole, is Vy; the duck with an intern's badge. The versions made with explainer-video are replaced.
 
@@ -54,6 +54,7 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
 | 14 | CÒN TRONG HẠN (swims: `swim`) | 23 tháng Chạp | KÍN MỎ |
+| | | Resolution (Tết dương) | MAI BẮT ĐẦU |
 
 Used in the middle of a film, not to be used again: DJ VỊT (3, at a record player; `deck` in `linh-dau/t3/caphe.js`).
 
@@ -77,6 +78,8 @@ The print must look printed on cloth, not stuck on (the owner's note on the firs
 
 **Memes** (the owner asks for them since 27 December 2026): play the format with our own people, drawing, words and music, never the clip, the picture or the tune of the original; the characters keep their own hair; a line or a cause leads into it and the story comes back afterwards; none on the quiet scene of a film. Used so far: 1 the stopped film, the sums in the air, the jumping lens, the dancing bearers, the drink in a room that goes under (`linh-dau/t1/open.js`, `meme.js`); 8 fourteen million futures. Frames without captions, for a trailer: `?nocap=1`.
 
+**A camera over flat artwork**: `Tn.BASE.m` in `toon.js` is the matrix every `reset()` starts from; set it (as `view(cx, cy, zoom, roll)` in `linh-dau/t21/nammoi.js` does) and the whole picture is drawn again at that size with lines of the same weight, instead of being enlarged. Back to `null` before the captions. Small figures get thinner lines (`thin` in `t21/main.js`), or an open mouth looks like a beard.
+
 **Covers**: `tools/covers.sh` draws all covers with a student's shirt again; `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.
 
 ## 2. The cast
@@ -91,6 +94,7 @@ The print must look printed on cloth, not stuck on (the owner's note on the firs
 - **1996** (`sets14.js`): the bicycle and who rides it (`ride`), the road and tonight's street from the side (`road96`, `street27`), the bicycle shop and its owner (`xeShop`, `CHU`), water over any 3D set (`floodOver`), the red basin and the letter (`basin`, `letter`, `envelope`), the wall of ice, one half of the picture (`halfOf`). Test sheet: `test14.html?v=0`.
 - **Cóc** (episode 5; `linh-act-of-god/coc.js`, `coc()`, test sheet `test-coc.html`): the toad of the folk tale, uncle of the Sky; round, big eyes, red bow tie; says one line, laughs at whoever wants to sue the Sky. Voice `coc` in the episode's `cast/`.
 - **A meme the owner sends**: take its acting (pose, motion, camera, length, rhythm of the sound), not its looks. The character is drawn to be handsome, in the look of the series; a face never loses its eyes. One line leads in, one reaction leads out. Show the design on a sheet before it goes into the film (28 December 2026).
+- **Bác Big Ben** (`linh-dau/t21/tp.js`, `bigBen()`): a dial with a face, the pivot is his nose, white moustache, hard of hearing; the hour hand cups his ear. Voice `ben` (lowered in `voice.py`). **The dragon of the bridge** (`t21/nammoi.js`: `rongHead`, `rongBody`, `bridge`; ridden with `fly()` in `main.js`): its eye is a heart, as on the real bridge; it likes milk tea. In the same files: six kinds of fireworks (`shell`, `programme`), clocks with arms (`clockMan`), the globe with its line of midnight (`globe`), the river Hàn by night and at noon, Dubai, Paris, London, Times Square.
 - **Thầy's house**, his notebook, the receipts, 1996 and young Thầy: `sets13.js` (episode 13).
 - **Sếp** (round, bald, braces), **anh khách** (moustache, trusts everybody), **anh Tám** (conical hat, ducks), **Mr Carter**, **bé Bin** (seven, yellow cap), **lá thư** (an envelope with a paper hat and a shield), **the duck** that turns like a real one (`vit`), the guard's uniform: `films/linh-dau/engine/cast1.js`.
 - Voices are in `cast/` (synthetic, designed from text). Keep them; design new ones for new people with `tools/design_cast.py`.

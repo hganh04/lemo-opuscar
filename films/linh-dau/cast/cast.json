@@ -62,5 +62,9 @@
  "app": {
   "ref_text": "Welcome back! Your order is on its way. Thank you for choosing us, and have a wonderful day.",
   "design": "A bright, overly cheerful young American woman, automated phone assistant voice, clean studio recording"
+ },
+ "ben": {
+  "ref_text": "Chào các con! Bác là cái tháp đồng hồ già nhất ở đây. Cứ đúng giờ là bác gõ chuông, to lắm, nên tai bác nghe không còn rõ nữa. Con nói lớn lên một chút nhé!",
+  "design": "A huge old man, extremely deep bass voice, very low pitch, slow, booming and resonant like a big church bell, warm, jolly, clean studio recording"
  }
 }

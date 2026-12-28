@@ -133,3 +133,13 @@ Nhánh `claude/awesome-rubin-opc65l` (nối tiếp `claude/serene-gauss-9wv381`)
 ## 28/12/2026: tập 4, thử meme "dự án ma"
 
 Người dùng hỏi cách đưa meme vào phim, rồi chọn làm thử ở tập 4. Câu của Linh "Tức là trà sữa… vẫn chưa có." đổi thành "Tức là trà sữa của thầy… là dự án ma!" (thu lại, câu h5 và h6). Hai cảnh mới: `ma` (khu đất trống, biển DỰ ÁN MA, con ma trà sữa) và `caught` (về lớp, thầy đang hút thì cả lớp nhìn); con ma bay qua cửa sổ ở cảnh `window`. Hình ở `films/linh-dau/t4/ma.js`, nhạc ở mục 7 của `t4/score.py`. Phim dài 150 giây. Nhánh `claude/relaxed-babbage-kl4yo8`. Người dùng xem bản thử rồi bảo thay: phim đã nằm trên trang "áo Khoa Luật mới" từ 28/12, 4 giờ 31 UTC.
+
+## 28/12/2026: ngoại truyện Tết dương của tập 2, Resolution (đăng 1/1/2027)
+
+Nhánh `claude/bold-ritchie-tllnka`: gộp đủ các nhánh tập 1 (`charming-cannon`), 3 (`dazzling-einstein`), 4 (`relaxed-babbage`), 5 (`awesome-rubin`) và kênh (`epic-meitner`), rồi thêm phim mới ở `linh-dau/t21`. Bốn tập đó chưa dựng lại sau khi gộp; phần gộp chỉ đụng khung chung `chars.js` (ly cầm cạnh người, dùng cho logo kênh).
+
+- Người dùng chọn từ Resolution nhưng thấy ý đầu (nghị quyết công ty) "hơi nặng nề ở cái làm việc"; muốn không khí năm mới, pháo hoa ở Big Ben, quảng trường ở Mỹ, cuối phim có ý nghĩa rồi dẫn qua tập 3, dưới 3 phút.
+- Chuyện: Linh viết "Năm mới, mình bỏ trà sữa"; lá thư hiểu "mình" là cả thế giới, đem đi biểu quyết. Đúng 0 giờ đồng hồ nào cũng giơ tay. Linh cưỡi rồng đuổi theo nửa đêm từ Đà Nẵng tới New York, quên mất Khoa đang chờ với hai ly trà sữa. Ý nghĩa: "Giao thừa lỡ ở đây thì còn chỗ khác. Còn người chờ mình, thì chỉ có một thôi."
+- Dẫn sang tập 3: Mr Carter nhắc giao 300 áo thứ Hai 8 giờ, "Time is of the essence".
+- Manh mối: hai ly của Khoa, vết trà sữa trên áo Khoa (do Linh phun), điện thoại có cuộc gọi nhỡ của Khoa và tin của MẸ (tập 10), Mr Carter ở quảng trường.
+- Trang quản lý chưa có phim này: trang chỉ còn trống khoảng 6 MB.

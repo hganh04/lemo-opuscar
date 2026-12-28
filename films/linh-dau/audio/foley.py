@@ -152,3 +152,4 @@ fx("slam", .95, lambda: pad2(rec(K("wood-heavy-002")), rec(K("plank-medium-000")
 
 def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(I.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
 fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film
+import foley21; foley21.install(globals())   # New Year (t21)
