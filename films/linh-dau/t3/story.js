@@ -7,7 +7,7 @@ export const PLAN = [
   ['wow', 'shop', { pre: .2, vo: ['b2'], post: .1 }],
   ['perfume', 'ad', { pre: 2.1, vo: ['b3'], post: 2.6 }],
   ['sniff', 'shop', { pre: .75, vo: ['k1'], post: .85 }],
-  ['dance', 'ad', { min: 7.75 }],   // 16 beats at 130 and one word more: caphe.js, SCR
+  ['dance', 'ad', { min: 7.75 }],   // 16 beats at 130 and a little more: caphe.js, SCR
   ['dj', 'shop', { min: 1.25 }],
   ['awk', 'shop', { pre: 1.15, vo: ['k2'], post: .3 }],
   ['typo', 'shop', { pre: .3, vo: ['c1'], post: .6 }],

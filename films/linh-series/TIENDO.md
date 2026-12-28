@@ -97,8 +97,9 @@ Nhánh `claude/eloquent-galileo-swhcev` (nối tiếp `claude/modest-cannon-stis
 
 ## 28/12: tập 3 có cảnh múa sữa và cà phê
 
-Người dùng gửi quảng cáo Sữa Đặc Ngôi Sao Phương Nam và nhờ thêm vào đoạn "thời gian là tinh hoa": Linh thay cô gái sữa, Khoa thay chàng cà phê, nhạc của quảng cáo, rồi "dj tắt" và quay lại chủ đề. Bốn cảnh mới giữa `perfume` và `typo`: `sniff`, `dance`, `dj`, `awk` (`linh-dau/t3/caphe.js`); hai câu mới k1 (Khoa), k2 (Minh); bỏ cái hắt xì của Khoa vì giờ con vịt tắt nhạc đã đánh thức hai bạn. Lời hát lấy theo phụ đề của quảng cáo ("Dẫu anh là đắng, em ngà trắng…").
+Người dùng gửi quảng cáo Sữa Đặc Ngôi Sao Phương Nam và nhờ thêm vào đoạn "thời gian là tinh hoa": Linh thay cô gái sữa, Khoa thay chàng cà phê, nhạc của quảng cáo, rồi "dj tắt" và quay lại chủ đề. Bốn cảnh mới giữa `perfume` và `typo`: `sniff`, `dance`, `dj`, `awk` (`linh-dau/t3/caphe.js`); hai câu mới k1 (Khoa), k2 (Minh); bỏ cái hắt xì của Khoa vì giờ con vịt tắt nhạc đã đánh thức hai bạn.
 
-- **Bản quyền**: bài hát là của quảng cáo, chưa có phép. Bản thu không đưa lên git (`linh-dau/t3/out/quangcao.wav`, thiếu thì `score.py` báo cách làm lại). Lời đăng tập 3 trong `trang/goc.html` đã ghi nguồn, chưa đưa lên trang.
+- **Sửa lần hai (28/12, người dùng xem xong góp ý "tạo hình của linh và khoa đoạn đó xấu", "linh và khoa nắm tay thôi", "nhạc không lời nhưng vẫn nhạc đó")**: hai bạn có dáng múa riêng ở `linh-dau/t3/dancers.js` (váy sữa, áo choàng cà phê, mắt có màu, tay thon; ảnh mẫu `t3/mau.html`); bỏ cảnh ôm, cả trong mơ lẫn ở xưởng chỉ nắm tay; bỏ lời hát và phụ đề lời; giọng hát tách ra bằng `linh-dau/tools/tachloi.py`, giai điệu do violin và sáo chơi.
+- **Bản quyền**: nhạc nền vẫn là của quảng cáo, chưa có phép. Bản thu không đưa lên git (`linh-dau/t3/out/nen.wav`, thiếu thì `score.py` báo cách làm lại). Lời đăng tập 3 trong `trang/goc.html` đã ghi nguồn, chưa đưa lên trang.
 - Khung chung: `C.hairLd` (màu tối phía trong tóc Linh) để đổi màu tóc trong một cảnh; `addvoice.py` chạy được cho các tập trong `linh-dau`; `credits.py` thêm phần ghi trong `CREDITS.them`.
 - Trang quản lý vẫn giữ tập 3 cũ.

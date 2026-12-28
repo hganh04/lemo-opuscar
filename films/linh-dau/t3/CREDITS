@@ -2,8 +2,9 @@ LINH ĐI THỰC TẬP · TẬP 3: TIME IS OF THE ESSENCE
 Phim hoạt hình dựng hoàn toàn bằng mã. Nhạc viết riêng cho tập này. / Animated entirely in code. Original score, written for this episode.
 
 Nhạc không phải của phim / Music that is not ours
-- Cảnh múa sữa và cà phê (8 giây): trích bài hát trong quảng cáo "Sữa Đặc Ngôi Sao Phương Nam - Cho vị cà phê sữa ngon đúng điệu" của Vinamilk, do chủ phim đưa vào. Bản thu và lời thuộc về chủ sở hữu của quảng cáo, chưa có giấy phép; hình vẽ mới hoàn toàn.
-  The dance of milk and coffee (8 seconds) plays an excerpt of the song in Vinamilk's commercial, supplied by the owner of this film. The recording and the words belong to their owners and are not licensed here; the pictures are newly drawn. The recording is not in this repository.
+- Cảnh múa sữa và cà phê (8 giây): nhạc nền của bài hát trong quảng cáo "Sữa Đặc Ngôi Sao Phương Nam - Cho vị cà phê sữa ngon đúng điệu" của Vinamilk, do chủ phim đưa vào, đã tách bỏ giọng hát; giai điệu do violin và sáo (mẫu CC0) chơi lại. Bản nhạc thuộc về chủ sở hữu của quảng cáo, chưa có giấy phép; hình vẽ mới hoàn toàn.
+  The dance of milk and coffee (8 seconds) plays the backing of the song in Vinamilk's commercial, supplied by the owner of this film, with the voice taken out; its tune is played again by a violin and a flute (CC0 samples). The music belongs to its owners and is not licensed here; the pictures are newly drawn. The recording is not in this repository.
+- Tách giọng / Voice removed with: HT Demucs (Meta), MIT License · https://github.com/facebookresearch/demucs
 
 Giọng nói / Voices
 - VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
@@ -17,11 +18,11 @@ Samples (CC0): Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Communi
 Hiệu ứng thu thật, trộn với tiếng tổng hợp / Recorded effects, layered with synthesis
 - Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 24 sounds: Impact Wood Heavy 000, Impact Plate Medium 002, Impact Punch Heavy 000, Impact Plate Heavy 004, Impact Wood Heavy 002, Footstep Concrete 003, Impact Wood Light 002, Impact Wood Light 003 …
 - Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 4 sounds: Click 002, Tick 004, Tick 002, Click 003
-- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 3 sounds: Book Flip2, Book Flip3, Door Open 2
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 3 sounds: Book Flip1, Book Flip2, Door Open 2
 - OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 4 sounds: Cloth 04, Stationery 11, Cloth 05, Camera 01
-- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 7, Swish 12, Swish 8, Swish 9, Swish 6
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 4 sounds: Swish 7, Swish 12, Swish 8, Swish 9
 - bart · CC0-1.0 · https://opengameart.org/content/squeak-toy-sounds · 1 sounds: squeak toy   squeak1
-- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 3 sounds: sfx100v2 stones 02, sfx100v2 footstep 02, sfx100v2 footstep wet 03
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 3 sounds: sfx100v2 stones 02, sfx100v2 footstep 01, sfx100v2 footstep wet 03
 - rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 5 sounds: bubble 02, splash 05, splash 03, splash 08, bubble 01
 
 Phông chữ / Fonts (SIL Open Font License 1.1, Google Fonts)
