@@ -156,3 +156,23 @@ Nhánh `claude/dazzling-planck-n0amjq` gộp ba nhánh mới nhất (`claude/bol
 
 - Mới: `BAN-GIAO.md`, `YEU-CAU.md`, `tools/moi.sh` (cài máy bằng một lệnh), `tools/kiem.sh` (so một khung hình và mức âm thanh của cả 23 phim với mẫu trong `kiem/`).
 - Đã thử trên máy trắng: dựng lại trọn phim Default, so với file đang trên trang: SSIM 0,994, tiếng trùng hoàn toàn. 22 phim còn lại: vẽ một khung mỗi phim, dựng lại tiếng (trừ tập 3, thiếu `nen.wav`), chưa dựng trọn phim.
+
+## 29/12: mùa điện ảnh, tập 15 đến 20 (`films/linh-phim`, nhánh `claude/vibrant-cori-26j03z`)
+
+Người dùng: "làm đến tập 20 luôn", "kịch bản phải có logic để hút người xem hơn nữa", "làm meme với các reference ở các movie nổi tiếng", vì các tập đã đăng "có 2K view tiktok, quá thảm hại". Cách làm mới ghi ở `GUIDE.md` (mục 1, "From episode 15 on") và `linh-phim/TREATMENT.md`.
+
+**Lỗi đã thấy và sửa trước khi giao**
+
+| Tập | Lỗi | Sửa |
+|---|---|---|
+| tất cả | phụ đề ở nhiều cảnh nằm dưới y 1600, TikTok viết tên và mô tả đè lên | `A.tikTok()` giữ phụ đề trên y 1600; người và vịt dời lên; đo bằng `tools/dung.mjs` |
+| tất cả | chữ đang nói phồng to đè chữ bên cạnh | `pop_`, `gap` trong `captions()` |
+| tất cả | ảnh bìa: lưới trang cá nhân TikTok cắt 3:4 mất dòng đầu | chữ dời vào khoảng y 240 đến 1680 |
+| 15 | cảnh 47 trang bắt đầu bằng nền trống | trang 47 có ngay từ đầu |
+| 16 | "Váy nào" đọc thành một từ không hay; "Ba ép" thành "Bà ép"; "Tới con" thành "Tới còn" | viết lại câu, thu lại |
+| 17 | câu mở đầu "Trong năm giây, đếm xem" không nghe ra | "Đố bạn, đếm được mấy con cá! Năm giây, bắt đầu!" |
+| 18 | "Ly thứ ba" không nghe ra | "Uống hết ly thứ ba." |
+| 19 | anh Bảo Mật có ba cánh tay lúc chụp cổ áo Linh | bỏ cánh tay vẽ rời, dùng tay của chính anh |
+| 20 | cảnh xông trận chậm, đứng yên hai giây | ba nhịp: lao về phía mình, robot lao tới, hai bên đâm vào nhau |
+
+**Kinh nghiệm thu giọng.** Tiếng Việt miền Nam của VoxCPM2 hay lệch dấu ở chữ đầu câu và câu dưới ba chữ. Cho máy nghe lại mọi câu (`hear.py`), câu nào sai nghĩa thì viết lại dài hơn một chút, đổi chữ đầu câu, rồi mới thu hạt giống khác. Đừng chạy việc nặng khác lúc đang thu: bốn luồng của mô hình phải chờ nhau, chậm đi mười lần.

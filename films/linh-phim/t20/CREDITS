@@ -1,0 +1,104 @@
+LINH ĐI THỰC TẬP · TẬP 20: CLASS ACTION
+Phim hoạt hình dựng hoàn toàn bằng mã. Nhạc viết riêng cho tập này. / Animated entirely in code. Original score, written for this episode.
+
+Phim nhại / Parody
+- Tập này nhại vui Avengers: Endgame (2019). Hình, thoại, nhạc, tiếng đều làm mới; không dùng clip, hình, giai điệu hay lô-gô của phim gốc; không liên quan tới hãng phim. / A parody of Avengers: Endgame (2019): every drawing, line, tune and sound is new; nothing is taken from the original, and its owners have no part in this film.
+- Thuật ngữ tiếng Anh: giọng tổng hợp đọc, đổi màu giọng bằng OpenVoice V2 (MIT) · https://github.com/myshell-ai/OpenVoice
+
+Giọng nói / Voices
+- VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
+  Mọi giọng đều là giọng nhân tạo, tạo từ mô tả bằng chữ (cast/cast.json), không nhái giọng người thật.
+  All voices are synthetic, designed from written descriptions; none imitates a real person.
+
+Nhạc cụ lấy mẫu / Sampled instruments
+Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  Đàn dây gảy và hộp nhạc (nếu có), trầm 808, chuông, tiếng quét: tổng hợp bằng numpy. / Physical-model plucks, 808, bells and sweeps synthesised with numpy.
+
+Hiệu ứng thu thật, trộn với tiếng tổng hợp / Recorded effects, layered with synthesis
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 12 sounds: Impact Wood Heavy 001, Impact Metal Heavy 001, Impact Punch Heavy 000, Impact Plate Heavy 004, Impact Wood Light 003, Impact Plate Heavy 000, Impact Wood Heavy 003, Impact Plate Light 001 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 1 sounds: Tick 004
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 5 sounds: Book Flip1, Door Close 3, Creak2, Book Flip2, Book Flip3
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 1 sounds: Camera 02
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 1 sounds: Swish 9
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 1 sounds: bubble 02
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 26 sounds: Footstep Concrete 004, Footstep Concrete 003, Footstep Concrete 001, Footstep Concrete 002, Impact Wood Heavy 002, Impact Plate Heavy 004, Impact Wood Heavy 000, Impact Plate Medium 002 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 6 sounds: Tick 002, Switch 003, Tick 004, Click 001, Select 003, Switch 006
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 6 sounds: Book Flip3, Book Flip1, Handle Coins, Book Flip2, Metal Latch, Creak2
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 2 sounds: Cloth 04, Plastic 05
+- Ylmir · CC0-1.0 · https://opengameart.org/content/rain-loopable · 1 sounds: 3
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 8, Swish 7, Swish 12, Swish 6, Swish 9
+- isaiah658 · CC0-1.0 · https://opengameart.org/content/ambient-bird-sounds · 1 sounds: birds isaiah658 0
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 7 sounds: sfx100v2 footstep 01, sfx100v2 stones 02, sfx100v2 footstep 02, sfx100v2 thunder 01, sfx100v2 footstep wet 03, sfx100v2 footstep wet 02, sfx100v2 footstep wet 01
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 4 sounds: bubble 02, loop water 02, loop water 03, loop water 01
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 31 sounds: Impact Wood Heavy 000, Impact Plate Medium 002, Impact Wood Light 003, Impact Glass Light 000, Impact Glass Light 001, Impact Glass Light 002, Impact Glass Light 003, Impact Plate Heavy 000 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 5 sounds: Glass 004, Minimize 005, Error 005, Tick 002, Tick 004
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 12 sounds: Book Flip1, Door Close 3, Creak3, Metal Pot2, Door Close 1, Handle Small Leather, Handle Coins, Handle Coins2 …
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 6 sounds: Plastic 08, Cloth 04, Plastic 09, Plastic 11, Plastic 07, Plastic 04
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 6, Swish 7, Swish 12, Swish 8, Swish 9
+- bart · CC0-1.0 · https://opengameart.org/content/squeak-toy-sounds · 2 sounds: squeak toy   squeak1, squeak toy   squeak3
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 11 sounds: sfx100v2 switch 01, sfx100v2 misc 02, sfx100v2 glass 02, sfx100v2 metal hit 01, sfx100v2 lock open 01, sfx100v2 metal hit 02, sfx100v2 hit 01, sfx100v2 metal 01 …
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 12 sounds: splash 01, loop bubbles 1, bubble 03, bubble 02, loop water 02, splash 05, splash 07, splash 11 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 23 sounds: Impact Wood Light 001, Impact Wood Heavy 002, Impact Wood Heavy 000, Impact Plate Medium 002, Impact Bell Heavy 003, Impact Wood Light 003, Impact Plate Heavy 004, Footstep Concrete 000 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 5 sounds: Tick 002, Click 001, Select 003, Switch 003, Tick 004
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 6 sounds: Creak1, Handle Coins, Book Flip3, Book Flip1, Book Flip2, Door Open 1
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 3 sounds: Camera 02, Stationery 07, Cloth 04
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 12, Swish 9, Swish 7, Swish 6, Swish 8
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 2 sounds: sfx100v2 footstep 02, sfx100v2 footstep 01
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 15 sounds: Footstep Concrete 004, Footstep Concrete 003, Footstep Concrete 001, Footstep Concrete 002, Impact Wood Heavy 002, Impact Plate Heavy 004, Impact Wood Heavy 000, Impact Plate Medium 002 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 5 sounds: Tick 002, Switch 003, Tick 004, Click 001, Select 003
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 4 sounds: Book Flip3, Book Flip1, Handle Coins, Book Flip2
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 4 sounds: sfx100v2 footstep 01, sfx100v2 stones 02, sfx100v2 footstep 02, sfx100v2 wood hit 01
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 49 sounds: Impact Wood Heavy 001, Impact Plank Medium 000, Impact Metal Heavy 001, Impact Plate Heavy 002, Impact Wood Heavy 000, Impact Plate Medium 002, Impact Punch Heavy 000, Impact Plate Heavy 004 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 16 sounds: Minimize 005, Error 005, Click 002, Tick 004, Switch 003, Confirmation 002, Tick 002, Click 003 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 16 sounds: Door Close 2, Door Open 1, Door Close 1, Book Flip1, Door Close 3, Creak2, Book Place1, Creak3 …
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 15 sounds: Plastic 05, Stationery 07, Stationery 11, Stationery 20, Key Lock Door 11, Key Lock Door 30, Key Lock Door 04, Cloth 07 …
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 7, Swish 12, Swish 8, Swish 9, Swish 6
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 18 sounds: sfx100v2 thunder 01, sfx100v2 stones 02, sfx100v2 wood hit 03, sfx100v2 switch 01, sfx100v2 wood 03, sfx100v2 wood hit 02, sfx100v2 glass 04, sfx100v2 glass 01 …
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 2 sounds: bubble 02, splash 11
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 22 sounds: Footstep Concrete 000, Impact Punch Heavy 000, Impact Plate Heavy 004, Impact Wood Heavy 002, Impact Wood Medium 001, Footstep Concrete 004, Impact Wood Light 002, Impact Wood Light 003 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 13 sounds: Switch 006, Click 001, Select 003, Error 005, Tick 002, Tick 004, Switch 002, Minimize 005 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 8 sounds: Book Flip1, Creak1, Belt Handle1, Door Close 1, Door Close 3, Book Place1, Book Flip2, Book Flip3
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 1 sounds: Stationery 07
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 7, Swish 8, Swish 12, Swish 9, Swish 6
+- bart · CC0-1.0 · https://opengameart.org/content/squeak-toy-sounds · 1 sounds: squeak toy   squeak1
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 3 sounds: sfx100v2 stones 01, sfx100v2 stones 03, sfx100v2 footstep wood 01
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 42 sounds: Impact Wood Heavy 001, Impact Plank Medium 000, Impact Metal Heavy 001, Impact Plate Heavy 002, Impact Wood Heavy 000, Impact Plate Medium 002, Impact Punch Heavy 000, Impact Plate Heavy 004 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 8 sounds: Minimize 005, Error 005, Click 002, Tick 004, Switch 003, Confirmation 002, Tick 002, Click 003
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 7 sounds: Door Close 2, Door Open 1, Door Close 1, Book Flip1, Door Close 3, Creak2, Book Place1
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 2 sounds: Plastic 05, Stationery 07
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 2 sounds: sfx100v2 thunder 01, sfx100v2 stones 02
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 20 sounds: Impact Punch Heavy 000, Impact Mining 003, Impact Plate Heavy 004, Impact Wood Heavy 002, Impact Soft Heavy 002, Footstep Concrete 001, Footstep Concrete 004, Footstep Concrete 000 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 17 sounds: Error 005, Click 001, Select 003, Tick 004, Tick 002, Switch 003, Click 003, Minimize 005 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 6 sounds: Book Flip1, Door Open 2, Door Close 1, Door Open 1, Book Flip2, Book Flip3
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 5 sounds: Cloth 04, Stationery 07, Camera 01, Camera 02, Plastic 05
+- Ylmir · CC0-1.0 · https://opengameart.org/content/rain-loopable · 2 sounds: 1, 3
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 9, Swish 8, Swish 7, Swish 12, Swish 6
+- bart · CC0-1.0 · https://opengameart.org/content/squeak-toy-sounds · 1 sounds: squeak toy   squeak2
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 8 sounds: sfx100v2 thunder 01, sfx100v2 stones 02, sfx100v2 footstep wet 03, sfx100v2 footstep wet 01, sfx100v2 footstep 01, sfx100v2 wood hit 01, sfx100v2 footstep 02, sfx100v2 footstep wet 02
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 2 sounds: bubble 02, splash 05
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 31 sounds: Impact Metal Light 000, Impact Metal Light 001, Impact Metal Light 002, Impact Metal Light 003, Impact Metal Light 004, Impact Metal Heavy 002, Impact Glass Light 001, Impact Wood Heavy 000 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 3 sounds: Switch 003, Tick 002, Tick 004
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 7 sounds: Metal Pot1, Metal Latch, Creak2, Creak1, Book Flip2, Book Flip3, Book Flip1
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 3 sounds: Cloth 04, Camera 02, Stationery 07
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 3 sounds: Swish 12, Swish 7, Swish 8
+- pauliuw · CC0-1.0 · https://opengameart.org/content/dog-sounds · 1 sounds: Dog Bark 2
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 6 sounds: sfx100v2 stones 02, sfx100v2 footstep wet 01, sfx100v2 footstep 01, sfx100v2 footstep wet 03, sfx100v2 footstep wet 02, sfx100v2 footstep 02
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 44 sounds: Impact Wood Heavy 001, Impact Plank Medium 000, Impact Metal Heavy 001, Impact Plate Heavy 002, Impact Wood Heavy 000, Impact Plate Medium 002, Impact Punch Heavy 000, Impact Plate Heavy 004 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 11 sounds: Minimize 005, Error 005, Click 002, Tick 004, Switch 003, Confirmation 002, Tick 002, Click 003 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 10 sounds: Door Close 2, Door Open 1, Door Close 1, Book Flip1, Door Close 3, Creak2, Book Place1, Creak1 …
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 3 sounds: Plastic 05, Stationery 07, Cloth 04
+- looneybits · CC0-1.0 · https://opengameart.org/content/cardoorsfx · 1 sounds: door closing
+- pauliuw · CC0-1.0 · https://opengameart.org/content/dog-sounds · 2 sounds: Dog Bark 2, Dog Bark 1
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 4 sounds: sfx100v2 thunder 01, sfx100v2 stones 02, sfx100v2 footstep 02, sfx100v2 footstep 01
+
+Phông chữ / Fonts (SIL Open Font License 1.1, Google Fonts)
+- Baloo 2 (Ek Type) · https://github.com/google/fonts/tree/main/ofl/baloo2
+- Bungee (David Jonathan Ross) · https://github.com/google/fonts/tree/main/ofl/bungee
+- VT323 (Peter Hull) · https://github.com/google/fonts/tree/main/ofl/vt323
+- Montserrat (Julieta Ulanovsky, chữ trên áo Khoa Luật / the lettering of the shirt) · https://github.com/google/fonts/tree/main/ofl/montserrat
+
+Bộ vẽ / Drawing engine
+- engine/toon.js chỉnh từ styles/scifi-toon của thư viện Lemo-Opuscar (xem LICENSE của thư viện) · MIT License, Copyright (c) 2026 SecondFirst Pty Ltd
+
+Nguồn nội dung pháp lý / Legal sources: FACTS.md

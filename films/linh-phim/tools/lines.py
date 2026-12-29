@@ -46,17 +46,17 @@ a4 linh Dạ, em hiểu rồi. | Em từ chối. || Dạ, em hiểu rồi ạ. E
 b1 trum Vậy thì chú Tư. Sáng nay… | chú nhận được quà của tôi chưa? || Vậy thì chú Tư. Sáng nay, chú nhận được quà của tôi chưa? || (slow, hoarse, sinister, quiet)
 b2 tu Trời ơi! Cái đầu | linh vật của quán tôi! || Trời ơi! Cái đầu linh vật của quán tôi! || (screaming in horror)
 b3 trum Quán đẹp quá ha. | Lỡ mà cháy… thì uổng lắm. || Quán đẹp quá ha. Lỡ mà cháy, thì uổng lắm. || (slow, hoarse, sinister, quiet)
-b4 tu Tôi ký! Tôi ký bán quán mà! || Tôi ký! Tôi ký bán quán mà! || (terrified, crying, trembling)
+b4 tu Để tôi ký! Tôi ký bán quán mà! || Dạ, để tôi ký! Để tôi ký bán quán mà! || (frightened, hurried)
 b5 linh Khoan! Ký vậy đâu có tính! || Khoan đã! Ký vậy đâu có tính! || (protesting loudly)
 b6 trum Chữ ký thật. Mực thật. | Ai làm chứng là tôi ép? || Chữ ký thật. Mực thật. Ai làm chứng là tôi ép? || (slow, hoarse, smug)
 c1 vy Linh! Tìm bằng chứng đi! | Chú ấy ký under duress! || Linh! Tìm bằng chứng đi! Chú ấy ký {en:under duress}
-c2 linh Under the dress? | Ở dưới cái VÁY?! || {en:Under the dress} hả? Ở dưới cái váy?
-c3 khoa Váy nào mà | giấu nổi bằng chứng? || Váy nào mà giấu nổi bằng chứng ta?
+c2 linh Under the dress? | Ở dưới cái VÁY hả chị?! || {en:Under the dress} hả? Ở dưới cái váy hả chị?
+c3 khoa Cái váy nào mà | giấu nổi bằng chứng? || Cái váy nào, mà giấu nổi bằng chứng vậy ta?
 d1 khoa Linh ơi… Tụi mình | đang làm cái gì vậy? || Linh ơi. Tụi mình đang làm cái gì vậy? || (whispering, worried)
 d2 linh Đang đi thực tập. || Thì đang đi thực tập. || (whispering, deadpan)
 e1 dau Hai bạn ơi… cứu mình với. || Hai bạn ơi, cứu mình với. || (whispering, desperate)
 e2 linh Chị giấu bằng chứng | ở dưới này hả? || Chị giấu bằng chứng ở dưới này hả? || (whispering, curious)
-e3 dau Không! Mình cũng bị ép. | Ba ép mình cưới | để sáp nhập công ty! || Không! Mình cũng bị ép. Ba ép mình cưới, để sáp nhập công ty! || (whispering, upset)
+e3 dau Không! Mình cũng bị ép. | Ba mình bắt cưới | để sáp nhập công ty! || Không! Mình cũng bị ép. Ba mình bắt cưới, để sáp nhập công ty! || (whispering, upset)
 e4 linh Vậy under duress… | đâu phải dưới cái váy… || Vậy {en:under duress} đâu phải là dưới cái váy.
 e5 linh Mà là người | ở TRONG cái váy! || Mà là người, ở trong cái váy! || (sudden realization, excited)
 e6 narrator Under duress: | bị đe dọa, bị ép buộc. || {en:Under duress} là bị đe dọa, bị ép buộc.
@@ -66,7 +66,7 @@ f3 trum Con gái tôi | hoàn toàn TỰ NGUYỆN! || Con gái tôi, hoàn toàn
 f4 dau Con không có! | Ba nghe lại đi ba! || Con không có! Ba nghe lại đi ba! || (angry, brave, loud)
 f5 ghiam “Quán đẹp quá ha. | Lỡ mà cháy… thì uổng lắm.” || =b3
 g1 linh Ký vì bị đe dọa, | được yêu cầu tòa | tuyên VÔ HIỆU! || Ký vì bị đe dọa, thì được yêu cầu tòa, tuyên vô hiệu! || (triumphant, loud, clear)
-g2 trum Tới con… cũng bỏ ta sao? || Tới con, mà cũng bỏ ta sao? || (heartbroken, hoarse whisper)
+g2 trum Cả con… cũng bỏ ta sao? || Cả con, mà cũng bỏ ta sao? || (heartbroken, hoarse whisper)
 g3 dau Bắt lấy nè! || Bắt lấy nè hai bạn! || (laughing, running, shouting)
 g4 linh Nhìn gì mà nhìn? Chạy! || Nhìn gì mà nhìn? Chạy đi! || (embarrassed, urgent)
 h1 trum Cứ để tụi nó vui. || Cứ để tụi nó vui đi. || (slow, hoarse, sinister, quiet)
@@ -77,11 +77,11 @@ k2 narrator Đúng hay sai? | Xem tập 17 nhé! || Đúng hay sai? Xem tập m�
 k3 narrator Mà có ai… cho tôi | xin miếng nước không? || Mà có ai, cho tôi xin miếng nước không? || (tired, muttering to himself, off the record)
 """
 T["t17"] = """
-a1 narrator Thử thách! Trong 5 giây, | đếm xem có MẤY CON CÁ! || Thử thách! Trong năm giây, đếm xem có mấy con cá! || (fast, excited game show host)
+a1 narrator Đố bạn đếm được MẤY CON CÁ! | 5 giây, bắt đầu! || Đố bạn, đếm được mấy con cá! Năm giây, bắt đầu! || (fast, excited game show host)
 a3 khoa Cá ở đâu ra vậy trời?! || Cá ở đâu ra mà nhiều vậy trời! || (panicking, shouting)
 a2 narrator Bảy con! | Bạn đếm đúng không? || Bảy con! Bạn đếm đúng không? || (excited game show host)
 b1 vy Khoan. Két sắt… trống trơn rồi. || Khoan đã. Két sắt, trống trơn rồi. || (cool, suspicious)
-b2 khoa Bằng chứng kiện Ông Trùm! | Mất hết rồi! || Bằng chứng kiện Ông Trùm! Mất hết rồi! || (panicking, loud)
+b2 khoa Bằng chứng để kiện Ông Trùm! | Mất hết rồi! || Bằng chứng, để kiện Ông Trùm! Mất hết rồi! || (panicking, loud)
 b3 linh Sự thật… chỉ có một! || Sự thật, chỉ có một! || (heroic detective, dramatic)
 b4 linh Red herring là cá trích đỏ. | Vậy thủ phạm… | chính là CON CÁ NÀY! || {en:Red herring} là cá trích đỏ. Vậy thủ phạm, chính là con cá này! 
 b5 minh Cá không có tay. | Mở két sao được? || Cá không có tay. Mở két sao được? || (flat, dry)
@@ -116,9 +116,9 @@ b2 linh Ủa? Sách rớt hoài vậy ta? || Ủa, sách ở đâu mà rớt ho�
 c1 linh Time bar! Quán bar tính giờ… | có thiệt nè! || {en:Time bar} Quán ba tính giờ, có thiệt nè!
 c2 trum Mời em. | Trà sữa miễn phí. || Mời em vô. Trà sữa miễn phí. || (slow, hoarse, sweet, sinister bartender)
 c3 linh Miễn phí hả? | Cho em ba ly! || Miễn phí hả? Vậy cho em ba ly! || (delighted, greedy)
-d1 narrator Ly thứ nhất. || Ly thứ nhất. || (calm, ominous)
-d2 narrator Ly thứ hai. || Ly thứ hai. || (calm, ominous)
-d3 narrator Ly thứ ba. || Ly thứ ba. || (calm, ominous)
+d1 narrator Ly thứ nhất. || Uống hết ly thứ nhất. || (calm, ominous)
+d2 narrator Ly thứ hai. || Uống hết ly thứ hai. || (calm, ominous)
+d3 narrator Ly thứ ba. || Uống hết ly thứ ba. || (calm, ominous)
 e1 khoa Linh ơi, hôm nay nộp đơn mà. | Linh đâu rồi? || Linh ơi, hôm nay nộp đơn mà. Linh đâu rồi? || (worried, young man)
 e2 khoa Khoa ra trường rồi nè. | Khoa vẫn chừa cho Linh một ly. || Khoa ra trường rồi nè. Khoa vẫn chừa cho Linh một ly. || (smiling, a little sad)
 e3 khoa Quán chú Tư… | đóng cửa rồi, Linh ơi. || Quán chú Tư, đóng cửa rồi, Linh ơi. || (sad, tired, older man, soft voice) || old
@@ -135,7 +135,7 @@ h3 linh Dạ, hết thời hiệu rồi chú! || Dạ, hết thời hiệu rồi
 i1 khoa Linh tới trễ | mười phút đó nha. || Linh tới trễ, mười phút đó nha. || (teasing, cheerful young man)
 i2 linh Cảm ơn Khoa… | đã chờ Linh ba năm. || Cảm ơn Khoa. Đã chờ Linh ba năm. || (tearful, tender)
 i3 khoa Ba năm nào? | Mới có mười phút à. || Ba năm nào? Mới có mười phút à. || (confused, shy)
-j1 vy Ông Trùm chấm dứt hợp đồng rồi! | Coi survival clause liền! || Ông Trùm chấm dứt hợp đồng rồi! Coi liền cái {en:survival clause}
+j1 vy Ông Trùm chấm dứt hợp đồng rồi! | Đọc ngay phần survival clause! || Ông Trùm chấm dứt hợp đồng rồi! Em đọc ngay phần {en:survival clause}
 j2 linh Survival clause? | Là trò chơi sinh tồn hả? || {en:Survival clause} hả? Là trò chơi sinh tồn hả chị?
 k2 narrator Đúng hay sai? | Xem tập 19 nhé! || Đúng hay sai? Xem tập mười chín nhé!
 k3 narrator Ba năm… | cũng không ai chừa tôi một ly. || Ba năm, cũng không ai chừa cho tôi một ly. || (sad, muttering to himself, off the record)

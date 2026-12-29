@@ -48,5 +48,5 @@ c, n = cue(A("face")+.2, X("g3")+.05, 58, .8, 2.2); seq(c, FE, MJ, .8, 0, 0, Non
 c, n = cue(A("give")+.1, A("pay"), 66, .8, 2.2); seq(c, FE, MJ, .6, 0, 0, None, n); pads(c, 0, n, CJ, 4, .35, ("cellos", "violas", "violins", "violins"), .55, .4); seq(c, U("violin", .7, .08), [(q-16, m, d) for q, m, d in MJ if q >= 16], .4, .1, max(0, (A("sip")-A("give"))/(60/66)), None, n); c.out(M, -23.5, .3)
 c, n = cue(A("pay"), A("bye"), 104, .3); [c.p(note("violins_pizz", m, .3, .7), q, .5) for q, m in zip(np.arange(0, n-.2, 1), (62, 66, 69, 66, 64, 67, 71, 67)*4)]; c.out(M, -27, .1)
 c, n = cue(A("bye"), A("post"), 128, .3, .9); vina(c, 0, n, .95, CJ, MJ, lambda m, d: note("accordion", m+12, min(d, .5), .85)); [stab(c, q, (66, 69, 74), .35, .2) for q in np.arange(0, n-.4, 4)]; c.out(M, -20, .25)
-c, n = cue(A("post")+.4, A("post")+2.05, 60, .8, 2.); c.at(I.pad(1.6, (38, 44), 1, 380, .5), 0, .6); c.at(I.trem(1.6, (74, 75), 1, 1., 2600, 12), 0, .2); c.out(M, -24, .01); hitall(A("post")+2.05, (50, 56, 62), .7)
+c, n = cue(A("post")+.4, A("post")+2.05, 60, .8, 2.); c.at(I.pad(1.6, (38, 44), 1, 380, .5), 0, .6); c.at(I.trem(1.6, (74, 75), 1, 1., 2600, 12), 0, .2); c.out(M, -24, .01); hitall(A("post")+2.05, (50, 56, 62), .45)
 done(M)

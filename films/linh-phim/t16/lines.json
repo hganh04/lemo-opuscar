@@ -51,9 +51,9 @@
 {
 "id": "b4",
 "who": "tu",
-"say": "Tôi ký! Tôi ký bán quán mà!",
-"cap": "Tôi ký! Tôi ký bán quán mà!",
-"style": "(terrified, crying, trembling)"
+"say": "Dạ, để tôi ký! Để tôi ký bán quán mà!",
+"cap": "Để tôi ký! Tôi ký bán quán mà!",
+"style": "(frightened, hurried)"
 },
 {
 "id": "b5",
@@ -83,15 +83,15 @@
 "who": "linh",
 "parts": [
 "en3:Under the dress",
-"vi:hả? Ở dưới cái váy?"
+"vi:hả? Ở dưới cái váy hả chị?"
 ],
-"cap": "Under the dress? | Ở dưới cái VÁY?!"
+"cap": "Under the dress? | Ở dưới cái VÁY hả chị?!"
 },
 {
 "id": "c3",
 "who": "khoa",
-"say": "Váy nào mà giấu nổi bằng chứng ta?",
-"cap": "Váy nào mà | giấu nổi bằng chứng?"
+"say": "Cái váy nào, mà giấu nổi bằng chứng vậy ta?",
+"cap": "Cái váy nào mà | giấu nổi bằng chứng?"
 },
 {
 "id": "d1",
@@ -124,8 +124,8 @@
 {
 "id": "e3",
 "who": "dau",
-"say": "Không! Mình cũng bị ép. Ba ép mình cưới, để sáp nhập công ty!",
-"cap": "Không! Mình cũng bị ép. | Ba ép mình cưới | để sáp nhập công ty!",
+"say": "Không! Mình cũng bị ép. Ba mình bắt cưới, để sáp nhập công ty!",
+"cap": "Không! Mình cũng bị ép. | Ba mình bắt cưới | để sáp nhập công ty!",
 "style": "(whispering, upset)"
 },
 {
@@ -200,8 +200,8 @@
 {
 "id": "g2",
 "who": "trum",
-"say": "Tới con, mà cũng bỏ ta sao?",
-"cap": "Tới con… cũng bỏ ta sao?",
+"say": "Cả con, mà cũng bỏ ta sao?",
+"cap": "Cả con… cũng bỏ ta sao?",
 "style": "(heartbroken, hoarse whisper)"
 },
 {

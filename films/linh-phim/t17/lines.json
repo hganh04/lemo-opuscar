@@ -2,8 +2,8 @@
 {
 "id": "a1",
 "who": "narrator",
-"say": "Thử thách! Trong năm giây, đếm xem có mấy con cá!",
-"cap": "Thử thách! Trong 5 giây, | đếm xem có MẤY CON CÁ!",
+"say": "Đố bạn, đếm được mấy con cá! Năm giây, bắt đầu!",
+"cap": "Đố bạn đếm được MẤY CON CÁ! | 5 giây, bắt đầu!",
 "style": "(fast, excited game show host)"
 },
 {
@@ -30,8 +30,8 @@
 {
 "id": "b2",
 "who": "khoa",
-"say": "Bằng chứng kiện Ông Trùm! Mất hết rồi!",
-"cap": "Bằng chứng kiện Ông Trùm! | Mất hết rồi!",
+"say": "Bằng chứng, để kiện Ông Trùm! Mất hết rồi!",
+"cap": "Bằng chứng để kiện Ông Trùm! | Mất hết rồi!",
 "style": "(panicking, loud)"
 },
 {

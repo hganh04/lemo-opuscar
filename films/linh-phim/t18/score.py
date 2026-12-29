@@ -26,10 +26,10 @@ c, n = cue(A("three"), A("sip1"), 88, .5, 1.2); neon(c, 0, n); c.out(M, -25, .05
 for k, id_ in enumerate(("sip1", "sip2", "sip3")):
     g_ = X("d%d" % (k+1))+.02; c, n = cue(A(id_), g_, 88+k*14, .5, 1.2); neon(c, 0, n, .7); c.out(M, -27, .05); c, n = cue(g_-.05, Z(id_), 132+k*30, .4, 1.); orgarp(c, 0, n, .4, .25, 12+k*2, .8); four(c, 0, n, .8, 0, .4); rise(c, 0, n, .4); c.out(M, -21.5+k*.7, .04)
 c, n = cue(A("msg1")+.1, A("wave"), 72, .8, 2.2); orgpad(c, 0, n, .35, 4, v=.55); seq(c, U("piano", .55), [(q, m, d) for q, m, d in MEL], .55, .1, 0, 32, n); c.out(M, -24, .1)
-c, n = cue(A("wave"), Z("wave"), B, .7, 1.8); [c.p(note("organ", m, n*c.b, .95, .3), 0, .4) for m in (33, 45, 57, 60, 64, 69, 76)]; [c.p(I.timp(33), q, .8) for q in np.arange(0, n, 1)]; rise(c, 0, n, .4); c.out(M, -18, .02)
+c, n = cue(A("wave"), Z("wave"), B, .7, 1.8); [c.p(note("organ", m, n*c.b, .95, .3), 0, .4) for m in (33, 45, 57, 60, 64, 69, 76)]; [c.p(I.timp(33), q, .8) for q in np.arange(0, n, 1)]; rise(c, 0, n, .4); c.out(M, -21.5, .02)
 c, n = cue(A("clerk")+.05, inX("f1", .35), 60, .4); [c.at(wood(84), t, .5) for t in np.arange(0, 3, .5) if t < (inX("f1", .35)-A("clerk")-.1)]; c.out(M, -28, .02); drone(inX("f1", .4), A("mean"), 33, -28)
 c, n = cue(A("mean"), Z("mean"), B, .5, 1.2); orgarp(c, 0, n, .3, .5, 0, .6); orgpad(c, 0, n, .25); c.out(M, -25.5, .1); tick(A("mean"), Z("mean"), .5, .5, -28)
-c, n = cue(A("fall"), vv("g1")-.05, B, .9, 2.4); orgpad(c, 0, n, .5, 2, v=.9); orgarp(c, 0, n, .22, .25, 24, .7); c.out(M, -20, .1)
+c, n = cue(A("fall"), vv("g1")-.05, B, .9, 2.4); orgpad(c, 0, n, .5, 2, v=.9); orgarp(c, 0, n, .22, .25, 24, .7); c.out(M, -23, .1)
 c, n = cue(vv("g1"), A("duck"), B, .8, 2.); orgpad(c, 0, n, .4, 2, v=.8); orgarp(c, 0, n, .3, .25, 12, .8); [c.p(I.timp(33), q, .5) for q in np.arange(0, n, 2)]; c.out(M, -22.5, .1)
 c, n = cue(A("duck")+.1, X("g3")+.08, B, .7, 1.6); orgarp(c, 0, n, .3, .25, 24, .6); four(c, 0, n, .5, 0, .3); rise(c, 0, n, .3); c.out(M, -23.5, .02)
 def hope(c, a, e, g=1.): four(c, a, e, .8*g, .45, .35); orgarp(c, a, e, .25*g, .25, 12, .7); pads(c, a, e, [(45, 60, 64, 69), (41, 57, 65, 72), (48, 60, 67, 76), (43, 59, 67, 74)], 4, .35*g); bassl(c, a, e, [33, 29, 36, 31], (0, .5, 1, 1.5, 2, 2.5, 3, 3.5), lambda m, d: sub(.2, m, 1, 0, 2.6, .2), 4, .5*g, (0, 12))

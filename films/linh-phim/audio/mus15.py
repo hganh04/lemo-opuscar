@@ -50,5 +50,6 @@ def drone(a, b, m=38, lv=-30, up=(0, 7), cut=420):
 def shiverS(a, b, ms, lv=-24, rise_=0):   # strings that know something
     if b-a < .15: return
     c = Cue(N, a, b, 60, .5, 1.); c.at(I.trem(b-a, ms, 1, rise_, 3000, 12), 0, .7); [c.at(note("violins_trem", m, b-a, .6, .3), 0, .4, -.3+.3*i) for i, m in enumerate(ms)]; c.out(M, lv, .15)
+wood = I.wood
 vv = lambda k: V[k]
 inX = lambda k, u: V[k]+D[k]*u

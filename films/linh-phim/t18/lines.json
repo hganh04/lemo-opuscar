@@ -56,21 +56,21 @@
 {
 "id": "d1",
 "who": "narrator",
-"say": "Ly thứ nhất.",
+"say": "Uống hết ly thứ nhất.",
 "cap": "Ly thứ nhất.",
 "style": "(calm, ominous)"
 },
 {
 "id": "d2",
 "who": "narrator",
-"say": "Ly thứ hai.",
+"say": "Uống hết ly thứ hai.",
 "cap": "Ly thứ hai.",
 "style": "(calm, ominous)"
 },
 {
 "id": "d3",
 "who": "narrator",
-"say": "Ly thứ ba.",
+"say": "Uống hết ly thứ ba.",
 "cap": "Ly thứ ba.",
 "style": "(calm, ominous)"
 },
@@ -193,10 +193,10 @@
 "id": "j1",
 "who": "vy",
 "parts": [
-"vi:Ông Trùm chấm dứt hợp đồng rồi! Coi liền cái",
+"vi:Ông Trùm chấm dứt hợp đồng rồi! Em đọc ngay phần",
 "en3:survival clause"
 ],
-"cap": "Ông Trùm chấm dứt hợp đồng rồi! | Coi survival clause liền!"
+"cap": "Ông Trùm chấm dứt hợp đồng rồi! | Đọc ngay phần survival clause!"
 },
 {
 "id": "j2",
