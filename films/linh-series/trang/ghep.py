@@ -56,7 +56,7 @@ rep("""<button class="copy" data-for="bl">Chép</button></div><pre id="bl"></pre
   </div></div></div>
 </div></section>""")
 rep('<section class="band"><div class="in">\n  <h2>Thư xin phép trường</h2>', '<section class="band" id="thu-xin-phep"><div class="in">\n  <h2>Thư xin phép trường</h2>')
-rep('<section class="band" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n', '<section class="band" id="khi-dang" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n    <li><strong>Chỉ đăng phim tải từ trang này.</strong> Đây là bản mới nhất, áo Khoa Luật may lại. Các bản ở hai trang trước và trong những đoạn chat trước thì bỏ. Riêng ngoại truyện Resolution (Tết dương) lấy file trong đoạn chat làm phim đó, vì trang chưa đủ chỗ.</li>\n')
+rep('<section class="band" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n', '<section class="band" id="khi-dang" style="padding-top:0"><div class="in">\n  <h2>Khi bấm đăng</h2>\n  <ul>\n    <li><strong>Chỉ đăng phim tải từ trang này.</strong> Đây là bản mới nhất, áo Khoa Luật may lại. Các bản ở hai trang trước và trong những đoạn chat trước thì bỏ. Riêng ngoại truyện Resolution (Tết dương) trên trang đã nén thêm cho vừa chỗ, vẫn đăng được.</li>\n')
 s = re.sub(r"    <li><strong>Tập 1, 2 và 3 dùng bản dựng lại</strong>.*?</li>\n", "", s); s = re.sub(r"    <li><strong>Tập 8 dùng bản mới nhất</strong>.*?</li>\n", "", s)
 rep("Người theo dõi", "Người theo dõi"); rep("tải phim cùng ảnh bìa về máy, nhờ", "tải phim cùng ảnh bìa từ trang này về máy, nhờ")
 # notes of the timetable that pointed at one version or another
@@ -103,3 +103,5 @@ rep("route();\n}\n</script>", """route();
 }
 </script>""")
 (H/"index.html").write_text(s, "utf-8"); print(len(s), "bytes", len(K), "films")
+# the channel "Trà Sữa Đổi Bổ Sung": a title for YouTube, a post and a button for Facebook, its name filled in
+import subprocess, sys; subprocess.run([sys.executable, str(H.parent/"kenh/trang/sua-trang-phim.py"), "--ap", str(H/"index.html")], check=True)

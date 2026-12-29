@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="chu.css"><style>
+.g{background:#0f4a3c}.d{border-radius:50%;background:#e9b06c}.t{font:186px/1 Phudu;color:#fff3dc;white-space:nowrap;padding-top:.18em;margin-top:-.18em}.t i{font-style:normal;color:#f2b56b}
+.t u{text-decoration:none;background:linear-gradient(#fff3dc 0 58%,#f2b56b 58%);-webkit-background-clip:text;color:transparent}.s{font-family:Viet;color:#fff3dc;white-space:nowrap}.s b{color:#ff8a5c;font-weight:inherit}
+.o{left:0;right:0;bottom:0;background:#0a352b}.o:before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:#e9b06c}.o p{margin:0;font-family:Viet;text-align:center;color:#fff3dc}.o .m{font:92px/1.1 Phudu;color:#f2b56b}
+</style><div id="x"></div><script>
+// hinh.html?v=fb (Facebook's cover, 2460 × 1080: phones keep the middle 1920, computers cut 72 px above and below, the profile picture sits on the lower left) | dung (posters, 1080 wide)
+window.READY = false; const v = new URLSearchParams(location.search).get('v'), W = innerWidth, H = innerHeight;
+const ten = (x, y, w, giua) => `<div class="t" data-w="${w}" data-x="${x}" style="left:${x}px;top:${y}px"><i>Trà</i> <u>Sữa</u></div><div class="t" data-w="${w}" data-x="${x}" data-under="1" style="left:${x}px">Đổi Bổ Sung</div>`;
+const khau = (x, y, z) => `<div class="s" style="left:${x}px;top:${y}px;font-size:${z}px">Sai một ly, <b>Law</b> mười dặm</div>`;
+if (v === 'dau') x.innerHTML = `<div class="k g" style="width:${W}px;height:${H}px"><div class="d" style="width:1360px;height:1360px;left:70px;top:26px"></div><img src="nguoi-dau.png" style="left:0;top:0"></div>`;   // the kit page's own first picture
+else x.innerHTML = v === 'fb' ? `<div class="k g" style="width:${W}px;height:${H}px"><div class="d" style="width:1360px;height:1360px;left:1010px;top:190px"></div><img src="nguoi-fb.png" style="left:0;top:0">${ten(336, 206, 660)}${khau(342, 604, 48)}<div class="o" style="height:92px"></div></div>`
+ : `<div class="k g" style="width:${W}px;height:${H}px"><div class="d" style="width:1180px;height:1180px;left:-50px;top:${H > 1500 ? H - 990 : 536}px"></div><img src="nguoi-dung-${H}.png" style="left:0;top:0">${H > 1500 ? ten(W / 2 - 410, 230, 820) : ten(W / 2 - 345, 66, 690)}<div class="s" style="left:0;width:${W}px;text-align:center;top:${H > 1500 ? 712 : 452}px;font-size:${H > 1500 ? 60 : 50}px">Sai một ly, <b>Law</b> mười dặm</div>
+ <div class="o" style="height:${H > 1500 ? 470 : 268}px"><p class="m" style="margin-top:${H > 1500 ? 62 : 46}px">Kênh mới, sắp lên sóng!</p><p style="font-size:39px;margin-top:14px">Tiếng Anh pháp lý qua phim hoạt hình</p><p style="font-size:34px;margin-top:8px;color:#e9b06c">YouTube, TikTok và Facebook</p></div></div>`;
+document.fonts.ready.then(async () => { await Promise.all([...document.images].map(i => i.decode())); let y; for (const e of document.querySelectorAll('.t')) { e.style.fontSize = 186 * e.dataset.w / e.getBoundingClientRect().width + 'px'; const z = parseFloat(e.style.fontSize); if (e.dataset.under) e.style.top = y + 'px'; y = parseFloat(e.style.top) + z * 1.06; } window.READY = true; });
+</script>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Linh đi thực tập: áo Khoa Luật mới</title>
-<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 14 tập và 8 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube hay TikTok, rồi chép mô tả, chú thích và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">
+<meta name="claude:search" content="Kho phim và lời đăng của loạt hoạt hình Linh đi thực tập: 14 tập và 8 ngoại truyện. Bấm ảnh bìa để xem thử, tải phim gốc và ảnh bìa, đánh dấu đã đăng YouTube, TikTok hay Facebook, rồi chép tiêu đề, mô tả, chú thích, bài Facebook và bình luận ghim. Có lịch đăng tháng 1 và 2/2027 cùng thư xin phép trường. Nền xanh dương, nút cam.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0c1730);--ink:light-dark(#14213d,#eaf0ff);--soft:light-dark(#4a5876,#b3c0de);--panel:light-dark(#eef3fc,#152447);--top:light-dark(#1f4fa3,#173a7a);--hot:#c8410b;--ok:#0a7a3c;--warn:light-dark(#fff0d6,#3d2a0c);--line:light-dark(#c4d2ec,#2c3f6b)}
@@ -67,7 +67,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 .nut{display:grid;gap:10px}
 .tai{background:var(--hot);color:#fff;font-variant-numeric:tabular-nums}
 .phu{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
-.dang{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dang{display:grid;gap:10px}
 .dang button[aria-pressed=true]{background:var(--ok);color:#fff;border-color:transparent}
 .loi{display:grid;gap:20px}
 .phim .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
@@ -81,7 +81,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 <header class="band top"><div class="in">
   <h1>Linh đi thực tập</h1>
   <p>Đủ 14 tập và 9 ngoại truyện, bản áo Khoa Luật may lại ngày 27/12. Bấm một tập để xem, tải phim và chép lời đăng.</p>
-  <nav class="nav"><a href="#lich">Lịch đăng</a><a href="#thu-xin-phep">Thư xin phép trường</a><a href="#khi-dang">Khi bấm đăng</a></nav>
+  <nav class="nav"><a href="#lich">Lịch đăng</a><a href="https://claude.ai/artifact/GaKmgXmUdTZWRbe5bwvgzj">Bộ mở kênh và thư xin phép</a><a href="#khi-dang">Khi bấm đăng</a></nav>
   <div class="eps" id="eps" role="group" aria-label="Chọn tập"></div>
 </div></header>
 
@@ -93,18 +93,20 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
   <div class="phim"><div class="xem">
     <video id="v" controls playsinline preload="none"></video>
     <div class="nut"><button class="tai" id="taiphim"></button><button class="phu" id="taibia">Tải ảnh bìa</button>
-    <div class="dang"><button class="phu" id="dayt" aria-pressed="false">Đã đăng YouTube</button><button class="phu" id="datt" aria-pressed="false">Đã đăng TikTok</button></div></div>
+    <div class="dang"><button class="phu" id="dayt" aria-pressed="false">Đã đăng YouTube</button><button class="phu" id="datt" aria-pressed="false">Đã đăng TikTok</button><button class="phu" id="dafb" aria-pressed="false">Đã đăng Facebook</button></div></div>
     <p class="muted" id="bao" role="status"></p>
   </div><div class="loi">
   <div class="fields">
-    <label for="kenh">Tên kênh (bỏ trống cũng được)<input type="text" id="kenh" autocomplete="off"></label>
+    <label for="kenh">Tên kênh<input type="text" id="kenh" autocomplete="off"></label>
     <label for="lienhe">Email hoặc Facebook để người ta liên hệ<input type="text" id="lienhe" autocomplete="off"></label>
   </div>
   <label class="check" for="dongy"><input type="checkbox" id="dongy"> Trường đã trả lời đồng ý (chỉ bật khi có thật)</label>
   <div class="grid">
-    <article class="box"><div class="head"><h3>Mô tả YouTube</h3><small id="n-yt"></small><button class="copy" data-for="yt">Chép</button></div><pre id="yt"></pre></article>
+    <div class="stack"><article class="box"><div class="head"><h3>Tiêu đề YouTube</h3><small id="n-td"></small><button class="copy" data-for="td">Chép</button></div><pre id="td"></pre></article>
+    <article class="box"><div class="head"><h3>Mô tả YouTube</h3><small id="n-yt"></small><button class="copy" data-for="yt">Chép</button></div><pre id="yt"></pre></article></div>
     <div class="stack">
       <article class="box"><div class="head"><h3>Chú thích TikTok</h3><small id="n-tt"></small><button class="copy" data-for="tt">Chép</button></div><pre id="tt"></pre></article>
+      <article class="box"><div class="head"><h3>Bài đăng Facebook</h3><small id="n-fb"></small><button class="copy" data-for="fb">Chép</button></div><pre id="fb"></pre></article>
       <article class="box"><div class="head"><h3>Bình luận ghim</h3><small id="n-bl"></small><button class="copy" data-for="bl">Chép</button></div><pre id="bl"></pre></article>
     </div>
   </div></div></div>
@@ -112,11 +114,11 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 
 <section class="band lich" id="lich"><div class="in">
   <h2>Lịch đăng</h2>
-  <p>Đăng lúc <strong>19:30</strong>, YouTube và TikTok cùng giờ. Tập 1 và 2 đăng sớm, thứ Tư 30/12 và thứ Năm 31/12, để kịp trước ngoại truyện Tết dương lúc <strong>12:00 trưa</strong> thứ Sáu 1/1. Từ 12/1, tập chính vào thứ Ba và thứ Sáu, từ 17/1 có thêm ngoại truyện vào thứ Năm và Chủ nhật, riêng ngoại truyện Ông Táo vào đúng 23 tháng Chạp (thứ Bảy 30/1). Tuần Tết theo đúng ngày trong phim. Bấm tên tập để lấy lời đăng.</p>
+  <p>Đăng lúc <strong>19:30</strong>, YouTube, TikTok và Facebook cùng giờ. Tập 1 và 2 đăng sớm, thứ Tư 30/12 và thứ Năm 31/12, để kịp trước ngoại truyện Tết dương lúc <strong>12:00 trưa</strong> thứ Sáu 1/1. Từ 12/1, tập chính vào thứ Ba và thứ Sáu, từ 17/1 có thêm ngoại truyện vào thứ Năm và Chủ nhật, riêng ngoại truyện Ông Táo vào đúng 23 tháng Chạp (thứ Bảy 30/1). Tuần Tết theo đúng ngày trong phim. Bấm tên tập để lấy lời đăng.</p>
   <ol id="lichds"></ol>
   <h3>Việc cần làm</h3>
   <div class="moc">
-    <p><strong>Thứ Hai 28/12:</strong> gửi thư xin phép trường và Khoa Luật, kèm video tập 1 và tập 3. Tập nào cũng có áo Khoa Luật, mà tập 1 đăng ngay thứ Tư 30/12, nên gửi càng sớm càng tốt.</p>
+    <p><strong>Thứ Hai 28/12:</strong> gửi <a href="https://claude.ai/artifact/GaKmgXmUdTZWRbe5bwvgzj">thư xin phép</a> trường và Khoa Luật, kèm avatar, ảnh bìa, tập 1 và tập 3. Tập nào cũng có áo Khoa Luật, mà tập 1 đăng ngay thứ Tư 30/12, nên gửi càng sớm càng tốt.</p>
     <p><strong>Thứ Ba 29/12:</strong> xem và nghe xong tập 1, 2 và ngoại truyện Resolution, tải phim cùng ảnh bìa về máy.</p>
     <p><strong>Chủ nhật 3/1:</strong> xem và nghe xong tập 3 và 4, tải phim cùng ảnh bìa từ trang này về máy, nhờ giảng viên soát các điều luật.</p>
     <p><strong>Trước mỗi tập 2 ngày:</strong> tải lên YouTube ở chế độ riêng tư, xem mục bản quyền có báo gì không, rồi hẹn giờ.</p>
@@ -128,16 +130,16 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 
 <section class="band" id="thu-xin-phep"><div class="in">
   <h2>Thư xin phép trường</h2>
-  <p class="muted">Điền chỗ chấm rồi gửi kèm video tập 1 và tập 3.</p>
-  <article class="box"><div class="head"><h3>Gửi email hoặc fanpage của trường và của Khoa Luật</h3><button class="copy" data-for="thu">Chép</button></div><pre id="thu"></pre></article>
+  <p>Bản mới nhất, có tên kênh và ô điền họ tên, nằm ở <a href="https://claude.ai/artifact/GaKmgXmUdTZWRbe5bwvgzj">trang mở kênh</a>. Gửi bản đó nha.</p>
 </div></section>
 
 <section class="band" id="khi-dang" style="padding-top:0"><div class="in">
   <h2>Khi bấm đăng</h2>
   <ul>
-    <li><strong>Chỉ đăng phim tải từ trang này.</strong> Đây là bản mới nhất, áo Khoa Luật may lại. Các bản ở hai trang trước và trong những đoạn chat trước thì bỏ. Riêng ngoại truyện Resolution (Tết dương) lấy file trong đoạn chat làm phim đó, vì trang chưa đủ chỗ.</li>
+    <li><strong>Chỉ đăng phim tải từ trang này.</strong> Đây là bản mới nhất, áo Khoa Luật may lại. Các bản ở hai trang trước và trong những đoạn chat trước thì bỏ. Riêng ngoại truyện Resolution (Tết dương) trên trang đã nén thêm cho vừa chỗ, vẫn đăng được.</li>
     <li><strong>Tập 7, 8 và 9 bắt buộc giữ phần nguồn nhạc</strong> trong mô tả. Tác giả cho dùng miễn phí với điều kiện ghi tên.</li>
     <li><strong>TikTok:</strong> bật nhãn nội dung do AI tạo, vì giọng nói là giọng AI.</li>
+    <li><strong>Facebook:</strong> bật nhãn nội dung AI. Phim hoạt hình được miễn, nhưng giọng nói giống thật tạo bằng AI thì phải khai.</li>
     <li><strong>YouTube:</strong> phim hoạt hình không giống thật thì không bắt buộc khai báo nội dung tổng hợp. Mô tả vẫn ghi rõ giọng AI.</li>
     <li><strong>Tập 10 nên đăng trước giao thừa</strong> (tối thứ Sáu 5/2/2027), vì cả phim xoay quanh chuyện năm nay không có ngày 30 Tết.</li>
   </ul>
@@ -265,7 +267,8 @@ const E=[
 // Số lẻ (4.1, 5.1…) chỉ để xếp thứ tự; trên trang và trong lời đăng luôn ghi Ngoại truyện
 const goi=n=>n%1?'Ngoại truyện':'Tập '+n;
 const DUE='Trường Đại học Kinh tế - Đại học Đà Nẵng (DUE)';
-const tags='#linhdithuctap #tienganhphaply #hocluat #tienganh';
+const tags='#trasuadoibosung #linhdithuctap #tienganhphaply #hocluat #tienganh';
+const TD={1:"Execute là… xử tử khách hàng?!",2:"Xóa đúng hai chữ, mất toi 5 tỷ?",2.1:"Linh bỏ trà sữa, cả thế giới phải bỏ theo!",3:"Trễ đúng một ngày, mất 300 áo!",4:"Thầy hứa bao trà sữa rồi đổi ý, kiện được không?",4.1:"Uống 12 ly vì tưởng quán mời",5:"Linh kiện Ông Trời!",5.1:"Hợp đồng này đang… bực bội?",6:"Ba người ký, một mình Linh trả 120 triệu?",6.1:"Tới hạn trả nợ là Khoa… đứng hình",7:"Linh về nhà, gặp một Linh khác!",7.1:"Bữa tiệc thứ ba trong hợp đồng?",8:"Trễ một phút, đền một ly trà sữa",8.1:"Lấy hợp đồng ra… chữa bệnh?",8.2:"Bắt Ông Táo ký cam kết giữ bí mật!",9:"Phòng trọ này ồn một cái là NÓ về",9.1:"Mặc áo cho tới rách mới đúng hợp đồng?",10:"Năm nay làm gì có 30 Tết!",10.1:"Khấn thật quá, bạn thân nghe hết",11:"Bị đuổi việc mà mừng hết lớn?!",12:"Tiền lì xì mẹ giữ 21 năm giờ ở đâu?",13:"31 em im lặng trong sổ của thầy",14:"Vì sao Yên thành ma?"};   // tiêu đề YouTube, tối đa 100 ký tự kể cả đuôi
 let cur=1;
 
 // Lịch đăng: [năm, tháng, ngày], tập, tên dự phòng khi tập chưa có trong E, ghi chú
@@ -298,6 +301,7 @@ const ma=n=>String(n).replace('.','-'); // 4.1 thành tap-4-1
 // Kho phim: v xem thử, p các phần của phim gốc (ghép lại khi tải), cb số byte, mb cỡ phim, s số giây
 const KHO={"1":{"v":"d2012e3d1e914677b04f9a96982fd44f","p":["86619d7677491810588816917db115a0","5f0353b02f9770970b1119c2a243320f"],"mb":54,"cb":54213213,"s":175.8,"ten":"linh-tap1-execute"},
 "2":{"v":"c76166ad608d168e7c4ed768fdff0abc","p":["d3591822f731b4c06b97b55dab2cdf98","489455dff74a2bc3bc05b67afb733e2b"],"mb":36,"cb":35749761,"s":138.4,"ten":"linh-tap2-without-prejudice"},
+"2-1":{"v":"8bba7d997a187a371bbfdf41b9f755a0","p":["f3b62625c89cd7d46d896e13bfb2ece8","2b0d32fe7e57f7a24135c62662aacd0e"],"mb":37,"cb":36857608,"s":150,"ten":"linh-ngoai-truyen-tet-duong-resolution"},
 "3":{"v":"5a46287be9b810e1f0095ec5b8f4e595","p":["ecd5710e23ed491f2527475315807b13","3016dd671edc333d9ac195f369b7abf7"],"mb":49,"cb":49289305,"s":156.6,"ten":"linh-tap3-time-is-of-the-essence"},
 "4":{"v":"65f5164e5e589e29134bf898c4b2d495","p":["5cca244badb7c99ee5dfa5851126a300","33b4817c3b800d953da810de9885224d"],"mb":52,"cb":51562074,"s":150.5,"ten":"linh-tap4-consideration"},
 "4-1":{"v":"ff51449c475c9eb0bf84f4ae697d6d4c","p":["36b44421444cedc9170ccded250a717f"],"mb":17,"cb":16609027,"s":37.5,"ten":"linh-ngoai-truyen-invitation-to-treat"},
@@ -366,7 +370,20 @@ ${sh}©️ ${k||'Video tự làm'}. Muốn đăng lại thì nhắn mình trư�
 🎵 ${e.music}
 
 ${tags}${e.tg||''}`;
-  return{yt,tt,bl:e.bl};
+  const fb=`${e.hook}
+
+Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
+
+${e.sum}
+
+💬 ${e.bl.replace(/^Phim hư cấu[^!.]*[!.] ?/,'').replace(/ ?Nguồn nhạc ở phần mô tả ạ\.?/,'')}
+
+📌 Phim hư cấu, để học và tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.${e.fic?' '+e.fic:''}
+
+${sh}🎵 ${e.music}
+
+${tags}${e.tg||''}`;
+  return{td:`${TD[e.n]||e.term} | ${e.term} | Linh đi thực tập${e.n%1?'':', tập '+e.n}`,yt,tt,fb,bl:e.bl};
 }
 const letter=(k,lh)=>`Kính gửi ${DUE} và Khoa Luật,
 
@@ -394,17 +411,17 @@ function draw(){
   veDang();
   const lich=LICH.find(l=>l[1]===e.n);$('khi').textContent=lich?`Ngày đăng: ${ghi(lich[0])}, ${lich[4]||'19:30'}`:'';
   $('canhbao').hidden=!e.school||$('dongy').checked;$('themlogo').hidden=e.school!=='logo';
-  for(const i of['yt','tt','bl']){$(i).textContent=o[i];$('n-'+i).textContent=[...o[i]].length.toLocaleString('vi')+' ký tự'}
-  $('thu').textContent=letter(k,lh);
+  for(const i of['td','yt','tt','fb','bl']){$(i).textContent=o[i];$('n-'+i).textContent=[...o[i]].length.toLocaleString('vi')+' ký tự'}
+  if($('thu'))$('thu').textContent=letter(k,lh);
   for(const b of $('eps').children)b.setAttribute('aria-pressed',+b.dataset.n===cur);
 }
 // đã đăng ở đâu: lưu theo trang, mở máy nào cũng thấy
 function veDang(){
-  const d=DADANG[ma(cur)]||{};for(const [i,k] of[['dayt','yt'],['datt','tt']]){$(i).setAttribute('aria-pressed',!!d[k]);$(i).disabled=!DB}
-  for(const b of $('eps').children){const x=DADANG[ma(b.dataset.n)]||{};b.querySelector('i').innerHTML=(x.yt?'<b>YT</b>':'')+(x.tt?'<b>TT</b>':'')}
+  const d=DADANG[ma(cur)]||{};for(const [i,k] of[['dayt','yt'],['datt','tt'],['dafb','fb']]){$(i).setAttribute('aria-pressed',!!d[k]);$(i).disabled=!DB}
+  for(const b of $('eps').children){const x=DADANG[ma(b.dataset.n)]||{};b.querySelector('i').innerHTML=(x.yt?'<b>YT</b>':'')+(x.tt?'<b>TT</b>':'')+(x.fb?'<b>FB</b>':'')}
 }
 async function doiDang(k){
-  if(!DB)return;const id=ma(cur),d={tap:id,yt:!!DADANG[id]?.yt,tt:!!DADANG[id]?.tt};d[k]=!d[k];
+  if(!DB)return;const id=ma(cur),d={tap:id,yt:!!DADANG[id]?.yt,tt:!!DADANG[id]?.tt,fb:!!DADANG[id]?.fb};d[k]=!d[k];
   try{await DB.doc('dadang/tap-'+id).set(d);DADANG[id]=d;veDang()}catch{$('bao').textContent='Chưa lưu được dấu “đã đăng”. Bạn bấm lại giúp mình nha.'}
 }
 const saoKhongTai={declined:'Bạn đã bấm không lưu. Muốn tải thì bấm lại.',host_unavailable:'Ứng dụng này không lưu được file. Bạn mở trang bằng trình duyệt hoặc máy tính nha.',rate_limited:'Đang có một lần lưu khác. Chờ chút rồi bấm lại.'};
@@ -421,11 +438,11 @@ async function bamTai(phim){
   dangtai=false;draw();
 }
 const save=()=>{try{localStorage.setItem('linh-mota',JSON.stringify({k:$('kenh').value,l:$('lienhe').value,d:$('dongy').checked}))}catch{}};
-try{const s=JSON.parse(localStorage.getItem('linh-mota')||'{}');$('kenh').value=s.k||'';$('lienhe').value=s.l||'';$('dongy').checked=!!s.d}catch{}
+try{const s=JSON.parse(localStorage.getItem('linh-mota')||'{}');$('kenh').value=s.k||'Trà Sữa Đổi Bổ Sung';$('lienhe').value=s.l||'';$('dongy').checked=!!s.d}catch{}
 $('eps').innerHTML=E.map(e=>{return`<button data-n="${e.n}"><img src="nho/${ma(e.n)}.jpg" alt="" loading="lazy"><i></i><span><small>${goi(e.n)}</small>${e.term}</span></button>`}).join('');
 $('eps').addEventListener('click',()=>setTimeout(()=>{const y=$('ten').getBoundingClientRect().top;if(y<0||y>innerHeight*.6)$('ten').scrollIntoView({block:'start'})},60));
 $('taiphim').addEventListener('click',()=>bamTai(true));$('taibia').addEventListener('click',()=>bamTai(false));
-$('dayt').addEventListener('click',()=>doiDang('yt'));$('datt').addEventListener('click',()=>doiDang('tt'));
+$('dayt').addEventListener('click',()=>doiDang('yt'));$('datt').addEventListener('click',()=>doiDang('tt'));$('dafb').addEventListener('click',()=>doiDang('fb'));
 $('eps').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)location.hash='tap-'+ma(b.dataset.n)});
 const route=()=>{const m=/^#tap-(\d+(?:-\d+)?)$/.exec(location.hash),n=m&&+m[1].replace('-','.');if(E.some(e=>e.n===n))cur=n;draw()};
 addEventListener('hashchange',route);
