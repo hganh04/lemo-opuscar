@@ -21,3 +21,9 @@ linh-ngan/t81 15
 linh-ngan/t91 15
 linh-ngan/t101 15
 linh-ngan/t231 20
+linh-phim/t15 40
+linh-phim/t16 59
+linh-phim/t17 3.9
+linh-phim/t18 37
+linh-phim/t19 36.5
+linh-phim/t20 49

@@ -1,5 +1,5 @@
 #!/bin/bash
-# kiem.sh [film …]: does this machine make the same films? One frame of every film against kiem/<film>.jpg, and the levels of its sound (voice, music, effects) against kiem/tieng.txt. All 23: about 3 minutes; films whose name is given: only those.
+# kiem.sh [film …]: does this machine make the same films? One frame of every film against kiem/<film>.jpg, and the levels of its sound (voice, music, effects) against kiem/tieng.txt. All 29: about 4 minutes; films whose name is given: only those.
 # kiem.sh --mau: writes the samples again, after a change that is meant (a new engine, a new cut) has been looked at.
 . "$(dirname "$0")/env.sh"; cd $LIB; K=$LIB/films/linh-series/kiem; D=$WORK/kiem; rm -rf $D; mkdir -p $D; [ "$1" = --mau ] && { MAU=1; shift; }; export K D T
 while read f t; do [ $# = 0 ] || [[ " $* " = *" $f "* ]] && echo "$f $t"; done < $K/phim.txt > $D/list

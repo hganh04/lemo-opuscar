@@ -176,3 +176,7 @@ Người dùng: "làm đến tập 20 luôn", "kịch bản phải có logic đ�
 | 20 | cảnh xông trận chậm, đứng yên hai giây | ba nhịp: lao về phía mình, robot lao tới, hai bên đâm vào nhau |
 
 **Kinh nghiệm thu giọng.** Tiếng Việt miền Nam của VoxCPM2 hay lệch dấu ở chữ đầu câu và câu dưới ba chữ. Cho máy nghe lại mọi câu (`hear.py`), câu nào sai nghĩa thì viết lại dài hơn một chút, đổi chữ đầu câu, rồi mới thu hạt giống khác. Đừng chạy việc nặng khác lúc đang thu: bốn luồng của mô hình phải chờ nhau, chậm đi mười lần.
+
+**Kiểm và giao (29/12).** Sáu phim: tập 15 (106 giây), 16 (110), 17 (87), 18 (95), 19 (79), 20 (100). Mỗi phim soi một ảnh mỗi nửa giây ở lượt dựng đầu, sửa, dựng lại rồi soi lại các cảnh đã sửa; độ dài hình và tiếng khớp, khoảng −14 LUFS, không có đoạn hình đứng quá 2,2 giây; máy nghe lại trọn sáu bản trộn và nhận ra gần hết lời. Đồ cầm trên tay đã dời khỏi chữ Khoa Luật. Chưa có người xem liền mạch từ đầu tới cuối, và chưa có tai người nghe nhạc. Phim, ảnh bìa, phụ đề, lời đăng đã gửi trong đoạn chat; chưa đưa lên trang quản lý (trang gần đầy, cần người dùng cho xóa file cũ).
+
+**Cần người biết luật xem lại**: Điều 127, 132, 150, 427 Bộ luật Dân sự 2015 và Điều 188 Bộ luật Tố tụng dân sự 2015 (đọc qua kết quả tìm kiếm, chưa so văn bản gốc).

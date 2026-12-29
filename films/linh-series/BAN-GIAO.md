@@ -4,7 +4,7 @@ Bản này viết cho Claude ở một phiên mới, không có bộ nhớ và k
 
 ## 1. Bắt đầu
 
-1. **Có đủ mã chưa?** Phải có `films/linh-series/GUIDE.md` và 23 phim trong `kiem/phim.txt`. Nếu phiên mở ở nhánh khác: `git fetch origin claude/dazzling-planck-n0amjq && git merge FETCH_HEAD`. Nhánh này gộp đủ mọi nhánh trước 29/12/2026; các nhánh `claude/…` cũ hơn chỉ để xem lại.
+1. **Có đủ mã chưa?** Phải có `films/linh-series/GUIDE.md` và 29 phim trong `kiem/phim.txt`. Nếu phiên mở ở nhánh khác: `git fetch origin claude/dazzling-planck-n0amjq && git merge FETCH_HEAD`. Nhánh này gộp đủ mọi nhánh trước 29/12/2026; các nhánh `claude/…` cũ hơn chỉ để xem lại.
 2. **Cài máy** (chạy nền): `bash films/linh-series/tools/moi.sh`. Lần thử 29/12/2026 trên máy trắng mất khoảng 5 phút, dùng 16 GB. Ngoài GitHub, PyPI và npm, môi trường phải cho phép `huggingface.co` và `us.aws.cdn.hf.co`. Xong thì in `MACHINE-READY`.
 3. **Tự kiểm**: `bash films/linh-series/tools/kiem.sh`, khoảng 2 phút. Vẽ một khung của từng phim, dựng lại tiếng của từng phim rồi so với mẫu. Phải ra `ALL-SAME`. Chưa ra thì tìm lý do trước, đừng làm phim mới.
 4. **Đọc** theo thứ tự: [`YEU-CAU.md`](YEU-CAU.md) (người dùng muốn gì, đã chê gì) → [`GUIDE.md`](GUIDE.md) (một tập được làm thế nào) → [`engine/RIG.md`](engine/RIG.md) (nhân vật) → [`TIENDO.md`](TIENDO.md) (lỗi đã gặp ở từng tập) → `styles/scifi-toon/STYLE.md` và `DIRECTOR.md`. Làm tập mới thì đọc thêm `films/linh-phim/TREATMENT.md` (cách làm từ tập 15).
