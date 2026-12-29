@@ -11,6 +11,7 @@ E = {
 }
 for k, e in E.items():
     t = f"Tập {e['n']}: {e['term']}"; hs = f"#linhdithuctap #tienganhphaply #hocluat #trasua {e['tag']} #hoathinh #phimhai"
+    piano = "\n🎹 Piano: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0" if "Salamander" in ((B/k/"nguon.txt").read_text("utf-8") if (B/k/"nguon.txt").exists() else "") else ""
     nhai = f"Tập này nhại vui phim {e['film']}. Mọi hình vẽ, lời thoại và nhạc đều tự làm, không dùng hình, tiếng hay nhạc của phim gốc; mình không liên quan tới hãng phim."
     (B/k/"loi-dang.md").write_text(f"""# Lời đăng · {t}
 
@@ -50,14 +51,14 @@ Linh đi thực tập, tập {e['n']}: {e['term']}
 
 📌 Phim hư cấu, nhại vui phim {e['film']}; hình, tiếng, nhạc đều tự làm. Để học và tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.
 🏫 Mình là sinh viên DUE. Áo Khoa Luật được vẽ lại và thuộc về Nhà trường. Sản phẩm cá nhân, không phải video của Trường.
-©️ Trà Sữa Đổi Bổ Sung. Muốn đăng lại thì nhắn mình trước nha.
+©️ Trà Sữa Đổi Bổ Sung. Muốn đăng lại thì nhắn mình trước nha.{piano}
 
 {hs}
 
 ## Facebook
 
 {e['s']} 🧋
-Linh đi thực tập, tập {e['n']}: {e['term']}. Phim hư cấu, giọng AI, không phải tư vấn pháp lý.
+Linh đi thực tập, tập {e['n']}: {e['term']}. Phim hư cấu, giọng AI, không phải tư vấn pháp lý.{piano}
 {hs}
 
 ## Bình luận ghim

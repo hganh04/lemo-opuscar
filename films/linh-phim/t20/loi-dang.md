@@ -25,7 +25,9 @@ Video do Trà Sữa Đổi Bổ Sung thực hiện, có dùng công cụ AI đ�
 
 🎵 Âm thanh
 Nhạc viết riêng: dàn nhạc kiểu phim bom tấn, rồi vinahouse 140.
-Hiệu ứng âm thanh: xem file CREDITS.
+Hiệu ứng âm thanh: nguồn miễn phí CC0 (Kenney; OpenGameArt: OwlishMedia, rubberduck, artisticdude, bart, pauliuw và vài tác giả khác).
+Nhạc cụ lấy mẫu: FreePats, Versilian Studios và các bộ mẫu CC0 khác.
+Piano: “Salamander Grand Piano V3” của Alexander Holm, giấy phép CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
 
 #linhdithuctap #tienganhphaply #hocluat #trasua #classaction #avengers #endgame #hoathinh #phimhai
 
@@ -37,6 +39,7 @@ Linh đi thực tập, tập 20: Class action
 📌 Phim hư cấu, nhại vui phim Avengers: Endgame; hình, tiếng, nhạc đều tự làm. Để học và tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.
 🏫 Mình là sinh viên DUE. Áo Khoa Luật được vẽ lại và thuộc về Nhà trường. Sản phẩm cá nhân, không phải video của Trường.
 ©️ Trà Sữa Đổi Bổ Sung. Muốn đăng lại thì nhắn mình trước nha.
+🎹 Piano: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0
 
 #linhdithuctap #tienganhphaply #hocluat #trasua #classaction #avengers #endgame #hoathinh #phimhai
 
@@ -44,6 +47,7 @@ Linh đi thực tập, tập 20: Class action
 
 Mỗi ly ăn gian năm nghìn, bốn mươi ngàn người. “Ai mà đi kiện vì năm nghìn?” Tập cuối mùa, và Ông Trùm là ai? 🧋
 Linh đi thực tập, tập 20: Class action. Phim hư cấu, giọng AI, không phải tư vấn pháp lý.
+🎹 Piano: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0
 #linhdithuctap #tienganhphaply #hocluat #trasua #classaction #avengers #endgame #hoathinh #phimhai
 
 ## Bình luận ghim

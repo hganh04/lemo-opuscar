@@ -25,7 +25,8 @@ Video do Trà Sữa Đổi Bổ Sung thực hiện, có dùng công cụ AI đ�
 
 🎵 Âm thanh
 Nhạc viết riêng: điệu valse mandolin kiểu Sicily, rồi drill 140.
-Hiệu ứng âm thanh: xem file CREDITS.
+Hiệu ứng âm thanh: nguồn miễn phí CC0 (Kenney; OpenGameArt: OwlishMedia, rubberduck, artisticdude, bart, pauliuw và vài tác giả khác).
+Nhạc cụ lấy mẫu: FreePats, Versilian Studios và các bộ mẫu CC0 khác.
 
 #linhdithuctap #tienganhphaply #hocluat #trasua #underduress #thegodfather #bogia #hoathinh #phimhai
 
