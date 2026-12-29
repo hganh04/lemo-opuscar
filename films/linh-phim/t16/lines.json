@@ -1,0 +1,266 @@
+[
+{
+"id": "a1",
+"who": "trum",
+"say": "Tôi sẽ cho em một lời đề nghị, mà em không thể từ chối.",
+"cap": "Tôi sẽ cho em một lời đề nghị… | mà em không thể từ chối.",
+"style": "(slow, hoarse, whispering, powerful old crime boss)"
+},
+{
+"id": "a2",
+"who": "linh",
+"say": "Dạ thôi, em từ chối ạ.",
+"cap": "Dạ, em từ chối ạ.",
+"style": "(polite, cheerful, innocent)"
+},
+{
+"id": "a3",
+"who": "trum",
+"say": "Không phải. Ý tôi là, không thể từ chối.",
+"cap": "Không. Ý tôi là… | KHÔNG THỂ từ chối.",
+"style": "(slow, hoarse, slightly irritated crime boss)"
+},
+{
+"id": "a4",
+"who": "linh",
+"say": "Dạ, em hiểu rồi ạ. Em từ chối.",
+"cap": "Dạ, em hiểu rồi. | Em từ chối.",
+"style": "(polite, sweet, firm)"
+},
+{
+"id": "b1",
+"who": "trum",
+"say": "Vậy thì chú Tư. Sáng nay, chú nhận được quà của tôi chưa?",
+"cap": "Vậy thì chú Tư. Sáng nay… | chú nhận được quà của tôi chưa?",
+"style": "(slow, hoarse, sinister, quiet)"
+},
+{
+"id": "b2",
+"who": "tu",
+"say": "Trời ơi! Cái đầu linh vật của quán tôi!",
+"cap": "Trời ơi! Cái đầu | linh vật của quán tôi!",
+"style": "(screaming in horror)"
+},
+{
+"id": "b3",
+"who": "trum",
+"say": "Quán đẹp quá ha. Lỡ mà cháy, thì uổng lắm.",
+"cap": "Quán đẹp quá ha. | Lỡ mà cháy… thì uổng lắm.",
+"style": "(slow, hoarse, sinister, quiet)"
+},
+{
+"id": "b4",
+"who": "tu",
+"say": "Tôi ký! Tôi ký bán quán mà!",
+"cap": "Tôi ký! Tôi ký bán quán mà!",
+"style": "(terrified, crying, trembling)"
+},
+{
+"id": "b5",
+"who": "linh",
+"say": "Khoan đã! Ký vậy đâu có tính!",
+"cap": "Khoan! Ký vậy đâu có tính!",
+"style": "(protesting loudly)"
+},
+{
+"id": "b6",
+"who": "trum",
+"say": "Chữ ký thật. Mực thật. Ai làm chứng là tôi ép?",
+"cap": "Chữ ký thật. Mực thật. | Ai làm chứng là tôi ép?",
+"style": "(slow, hoarse, smug)"
+},
+{
+"id": "c1",
+"who": "vy",
+"parts": [
+"vi:Linh! Tìm bằng chứng đi! Chú ấy ký",
+"en3:under duress"
+],
+"cap": "Linh! Tìm bằng chứng đi! | Chú ấy ký under duress!"
+},
+{
+"id": "c2",
+"who": "linh",
+"parts": [
+"en3:Under the dress",
+"vi:hả? Ở dưới cái váy?"
+],
+"cap": "Under the dress? | Ở dưới cái VÁY?!"
+},
+{
+"id": "c3",
+"who": "khoa",
+"say": "Váy nào mà giấu nổi bằng chứng ta?",
+"cap": "Váy nào mà | giấu nổi bằng chứng?"
+},
+{
+"id": "d1",
+"who": "khoa",
+"say": "Linh ơi. Tụi mình đang làm cái gì vậy?",
+"cap": "Linh ơi… Tụi mình | đang làm cái gì vậy?",
+"style": "(whispering, worried)"
+},
+{
+"id": "d2",
+"who": "linh",
+"say": "Thì đang đi thực tập.",
+"cap": "Đang đi thực tập.",
+"style": "(whispering, deadpan)"
+},
+{
+"id": "e1",
+"who": "dau",
+"say": "Hai bạn ơi, cứu mình với.",
+"cap": "Hai bạn ơi… cứu mình với.",
+"style": "(whispering, desperate)"
+},
+{
+"id": "e2",
+"who": "linh",
+"say": "Chị giấu bằng chứng ở dưới này hả?",
+"cap": "Chị giấu bằng chứng | ở dưới này hả?",
+"style": "(whispering, curious)"
+},
+{
+"id": "e3",
+"who": "dau",
+"say": "Không! Mình cũng bị ép. Ba ép mình cưới, để sáp nhập công ty!",
+"cap": "Không! Mình cũng bị ép. | Ba ép mình cưới | để sáp nhập công ty!",
+"style": "(whispering, upset)"
+},
+{
+"id": "e4",
+"who": "linh",
+"parts": [
+"vi:Vậy",
+"en3:under duress",
+"vi:đâu phải là dưới cái váy."
+],
+"cap": "Vậy under duress… | đâu phải dưới cái váy…"
+},
+{
+"id": "e5",
+"who": "linh",
+"say": "Mà là người, ở trong cái váy!",
+"cap": "Mà là người | ở TRONG cái váy!",
+"style": "(sudden realization, excited)"
+},
+{
+"id": "e6",
+"who": "narrator",
+"parts": [
+"en3:Under duress",
+"vi:là bị đe dọa, bị ép buộc."
+],
+"cap": "Under duress: | bị đe dọa, bị ép buộc."
+},
+{
+"id": "f1",
+"who": "thay",
+"say": "Có ai phản đối đám cưới này không?",
+"cap": "Có ai phản đối | đám cưới này không?",
+"style": "(solemn, slow, wedding speech)"
+},
+{
+"id": "f2",
+"who": "linh",
+"say": "Em phản đối! Em phản đối!",
+"cap": "EM PHẢN ĐỐI!",
+"style": "(shouting at the top of her voice)"
+},
+{
+"id": "f3",
+"who": "trum",
+"say": "Con gái tôi, hoàn toàn tự nguyện!",
+"cap": "Con gái tôi | hoàn toàn TỰ NGUYỆN!",
+"style": "(furious, hoarse, loud)"
+},
+{
+"id": "f4",
+"who": "dau",
+"say": "Con không có! Ba nghe lại đi ba!",
+"cap": "Con không có! | Ba nghe lại đi ba!",
+"style": "(angry, brave, loud)"
+},
+{
+"id": "f5",
+"who": "ghiam",
+"copy": "b3",
+"say": "",
+"cap": "“Quán đẹp quá ha. | Lỡ mà cháy… thì uổng lắm.”",
+"fx": "phone"
+},
+{
+"id": "g1",
+"who": "linh",
+"say": "Ký vì bị đe dọa, thì được yêu cầu tòa, tuyên vô hiệu!",
+"cap": "Ký vì bị đe dọa, | được yêu cầu tòa | tuyên VÔ HIỆU!",
+"style": "(triumphant, loud, clear)"
+},
+{
+"id": "g2",
+"who": "trum",
+"say": "Tới con, mà cũng bỏ ta sao?",
+"cap": "Tới con… cũng bỏ ta sao?",
+"style": "(heartbroken, hoarse whisper)"
+},
+{
+"id": "g3",
+"who": "dau",
+"say": "Bắt lấy nè hai bạn!",
+"cap": "Bắt lấy nè!",
+"style": "(laughing, running, shouting)"
+},
+{
+"id": "g4",
+"who": "linh",
+"say": "Nhìn gì mà nhìn? Chạy đi!",
+"cap": "Nhìn gì mà nhìn? Chạy!",
+"style": "(embarrassed, urgent)"
+},
+{
+"id": "h1",
+"who": "trum",
+"say": "Cứ để tụi nó vui đi.",
+"cap": "Cứ để tụi nó vui.",
+"style": "(slow, hoarse, sinister, quiet)"
+},
+{
+"id": "h2",
+"who": "trum",
+"say": "Qua hai năm mà chưa nộp đơn, thì quán đó, vẫn là của ta.",
+"cap": "Qua hai năm mà chưa nộp đơn… | thì quán đó vẫn là của ta.",
+"style": "(slow, hoarse, sinister, quiet)"
+},
+{
+"id": "i1",
+"who": "vy",
+"parts": [
+"vi:Giữ bằng chứng cho kỹ. Coi chừng",
+"en3:red herring"
+],
+"cap": "Coi chừng red herring đó."
+},
+{
+"id": "i2",
+"who": "linh",
+"parts": [
+"en3:Red herring",
+"vi:hả? Là con cá trích đỏ hả chị?"
+],
+"cap": "Red herring? | Là con cá trích đỏ hả chị?"
+},
+{
+"id": "k2",
+"who": "narrator",
+"say": "Đúng hay sai? Xem tập mười bảy nhé!",
+"cap": "Đúng hay sai? | Xem tập 17 nhé!"
+},
+{
+"id": "k3",
+"who": "narrator",
+"say": "Mà có ai, cho tôi xin miếng nước không?",
+"cap": "Mà có ai… cho tôi | xin miếng nước không?",
+"style": "(tired, muttering to himself, off the record)"
+}
+]

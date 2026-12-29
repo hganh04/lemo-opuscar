@@ -1,0 +1,209 @@
+[
+{
+"id": "a1",
+"who": "trum",
+"say": "Mỗi ly, ta ăn gian năm nghìn. Ai mà đi kiện, vì năm nghìn?",
+"cap": "Mỗi ly, ta ăn gian 5 nghìn. | Ai mà đi kiện… vì 5 nghìn?",
+"style": "(slow, deep, calm supervillain)"
+},
+{
+"id": "a2",
+"who": "linh",
+"say": "Bốn mươi ngàn người, sẽ cùng kiện!",
+"cap": "40.000 người | sẽ cùng kiện!",
+"style": "(brave, shouting)"
+},
+{
+"id": "a3",
+"who": "trum",
+"say": "Vậy sao? Để coi.",
+"cap": "Vậy sao?",
+"style": "(slow, deep, amused supervillain)"
+},
+{
+"id": "b1",
+"who": "khach",
+"say": "Thôi bỏ đi. Có năm nghìn à.",
+"cap": "Thôi bỏ đi. Có 5 nghìn à.",
+"style": "(shrugging, lazy)"
+},
+{
+"id": "b2",
+"who": "minh",
+"say": "Thôi, kiện mất công lắm.",
+"cap": "Thôi… mất công lắm.",
+"style": "(tired, giving up)"
+},
+{
+"id": "b3",
+"who": "khoa",
+"say": "Linh ơi. Khoa thấy, hông ổn lắm.",
+"cap": "Linh ơi… | Khoa thấy hông ổn lắm.",
+"style": "(weak, scared, fading away, crying)"
+},
+{
+"id": "b4",
+"who": "linh",
+"say": "Khoa ơi! Đừng bỏ cuộc mà!",
+"cap": "Khoa! Đừng bỏ cuộc mà!",
+"style": "(screaming, crying)"
+},
+{
+"id": "c1",
+"who": "linh",
+"say": "Năm nghìn, cũng là tiền của mình.",
+"cap": "5 nghìn… | cũng là tiền của mình.",
+"style": "(exhausted, quiet, determined)"
+},
+{
+"id": "c2",
+"who": "khoa",
+"say": "Linh ơi, nghe rõ không? Nhìn bên trái nè.",
+"cap": "Linh… nghe rõ không? | Nhìn bên trái nè.",
+"style": "(calm, over a radio)",
+"fx": "radio"
+},
+{
+"id": "c3",
+"who": "khoa",
+"say": "Khoa nghĩ lại rồi. Năm nghìn cũng là tiền!",
+"cap": "Khoa nghĩ lại rồi. | 5 nghìn cũng là tiền!",
+"style": "(confident, warm)"
+},
+{
+"id": "c4",
+"who": "thay",
+"say": "Thầy uống, một ngày ba ly lận.",
+"cap": "Thầy uống một ngày ba ly.",
+"style": "(deadpan, dry)"
+},
+{
+"id": "c5",
+"who": "me",
+"say": "Mẹ giữ đủ hết hóa đơn nè con!",
+"cap": "Mẹ giữ đủ hóa đơn nè con!",
+"style": "(proud, warm mother)"
+},
+{
+"id": "c6",
+"who": "xuong",
+"say": "Nói ngắn gọn thôi. Kiện!",
+"cap": "Nói ngắn gọn thôi: KIỆN!",
+"style": "(gleeful, theatrical old man)"
+},
+{
+"id": "c7",
+"who": "ship",
+"say": "Nộp đơn hả? Để em giao cho!",
+"cap": "Nộp đơn hả? Để em giao!",
+"style": "(cheerful, shouting)"
+},
+{
+"id": "d1",
+"who": "vy",
+"say": "Hôm nay, đông đủ cả nhỉ?",
+"cap": "Hôm nay… đông đủ cả nhỉ?",
+"style": "(cool, amused, elegant)"
+},
+{
+"id": "d2",
+"who": "linh",
+"say": "Cả lớp ơi.",
+"cap": "Cả lớp…",
+"style": "(low, intense, building up)"
+},
+{
+"id": "d3",
+"who": "linh",
+"parts": [
+"en3:Class action!"
+],
+"cap": "CLASS ACTION!!!"
+},
+{
+"id": "e1",
+"who": "thay",
+"parts": [
+"en3:Class action",
+"vi:là nhiều người bị thiệt giống nhau, cùng kiện chung một vụ."
+],
+"cap": "Class action: nhiều người | bị thiệt giống nhau, | cùng kiện chung một vụ."
+},
+{
+"id": "f1",
+"who": "trum",
+"say": "Ta là, điều tất yếu!",
+"cap": "Ta là… điều tất yếu!",
+"style": "(slow, deep, triumphant supervillain)"
+},
+{
+"id": "f2",
+"who": "linh",
+"say": "Còn em, là thực tập sinh.",
+"cap": "Còn em… là thực tập sinh.",
+"style": "(calm, heroic, quiet)"
+},
+{
+"id": "g1",
+"who": "linh",
+"say": "Là chú, người dẫn chuyện?",
+"cap": "Người… dẫn chuyện?!",
+"style": "(shocked, whispering)"
+},
+{
+"id": "g2",
+"who": "narrator",
+"say": "Hai mươi tập. Tôi kể chuyện cho mọi người, suốt hai mươi tập.",
+"cap": "20 tập. Tôi kể chuyện | cho mọi người suốt 20 tập.",
+"style": "(hurt, quiet, honest)"
+},
+{
+"id": "g3",
+"who": "narrator",
+"say": "Có ai mời tôi, một ly trà sữa chưa?",
+"cap": "Có ai mời tôi… | một ly trà sữa chưa?",
+"style": "(hurt, voice breaking, very quiet)"
+},
+{
+"id": "h1",
+"who": "linh",
+"say": "Của chú nè. Trân châu thật đó.",
+"cap": "Của chú nè. | Trân châu thật đó.",
+"style": "(gentle, kind, soft)"
+},
+{
+"id": "h2",
+"who": "narrator",
+"say": "Ngon quá. Cảm ơn con nha.",
+"cap": "Ngon quá… Cảm ơn con.",
+"style": "(crying with happiness, moved)"
+},
+{
+"id": "h3",
+"who": "linh",
+"say": "Nhưng mà, chú vẫn phải đền nha.",
+"cap": "Nhưng mà chú | vẫn phải đền nha.",
+"style": "(sweet, firm, teasing)"
+},
+{
+"id": "h4",
+"who": "linh",
+"say": "Đúng hay sai nè?",
+"cap": "Đúng hay sai?",
+"style": "(teasing, bright)"
+},
+{
+"id": "h5",
+"who": "narrator",
+"say": "Dạ, đúng.",
+"cap": "Đúng…",
+"style": "(small voice, ashamed, smiling)"
+},
+{
+"id": "i1",
+"who": "narrator",
+"say": "Hẹn bạn, ở mùa sau nhé!",
+"cap": "Hẹn bạn… ở mùa sau!",
+"style": "(warm, happy, relieved)"
+}
+]

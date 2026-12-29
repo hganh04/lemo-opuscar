@@ -1,0 +1,220 @@
+[
+{
+"id": "a1",
+"who": "narrator",
+"say": "Thử thách! Trong năm giây, đếm xem có mấy con cá!",
+"cap": "Thử thách! Trong 5 giây, | đếm xem có MẤY CON CÁ!",
+"style": "(fast, excited game show host)"
+},
+{
+"id": "a3",
+"who": "khoa",
+"say": "Cá ở đâu ra mà nhiều vậy trời!",
+"cap": "Cá ở đâu ra vậy trời?!",
+"style": "(panicking, shouting)"
+},
+{
+"id": "a2",
+"who": "narrator",
+"say": "Bảy con! Bạn đếm đúng không?",
+"cap": "Bảy con! | Bạn đếm đúng không?",
+"style": "(excited game show host)"
+},
+{
+"id": "b1",
+"who": "vy",
+"say": "Khoan đã. Két sắt, trống trơn rồi.",
+"cap": "Khoan. Két sắt… trống trơn rồi.",
+"style": "(cool, suspicious)"
+},
+{
+"id": "b2",
+"who": "khoa",
+"say": "Bằng chứng kiện Ông Trùm! Mất hết rồi!",
+"cap": "Bằng chứng kiện Ông Trùm! | Mất hết rồi!",
+"style": "(panicking, loud)"
+},
+{
+"id": "b3",
+"who": "linh",
+"say": "Sự thật, chỉ có một!",
+"cap": "Sự thật… chỉ có một!",
+"style": "(heroic detective, dramatic)"
+},
+{
+"id": "b4",
+"who": "linh",
+"parts": [
+"en3:Red herring",
+"vi:là cá trích đỏ. Vậy thủ phạm, chính là con cá này!"
+],
+"cap": "Red herring là cá trích đỏ. | Vậy thủ phạm… | chính là CON CÁ NÀY!"
+},
+{
+"id": "b5",
+"who": "minh",
+"say": "Cá không có tay. Mở két sao được?",
+"cap": "Cá không có tay. | Mở két sao được?",
+"style": "(flat, dry)"
+},
+{
+"id": "c1",
+"who": "thay",
+"say": "Có vụ gì mà ồn quá vậy?",
+"cap": "Vụ gì mà ồn quá vậy?"
+},
+{
+"id": "c2",
+"who": "linh",
+"say": "Có thầy ngủ, là vụ nào cũng xong!",
+"cap": "Có thầy ngủ là | vụ nào cũng xong!",
+"style": "(whispering, cunning, giggling)"
+},
+{
+"id": "c3",
+"who": "thay",
+"parts": [
+"en3:Red herring",
+"vi:không phải là con cá. Là dấu vết giả, để mọi người nhìn sai chỗ."
+],
+"cap": "Red herring không phải con cá. | Là dấu vết giả, để mọi người | nhìn SAI CHỖ."
+},
+{
+"id": "c4",
+"who": "linh",
+"say": "Ủa, em đã nói gì đâu ta?",
+"cap": "Ủa? Em đã nói gì đâu?",
+"style": "(shocked, whispering)"
+},
+{
+"id": "c5",
+"who": "thay",
+"say": "Thầy tự nói đó. Thầy có ngủ đâu.",
+"cap": "Thầy tự nói. | Thầy có ngủ đâu.",
+"style": "(deadpan)"
+},
+{
+"id": "d1",
+"who": "linh",
+"say": "Lúc mọi người nhìn cá, thì ai không nhìn cá?",
+"cap": "Lúc mọi người nhìn cá… | thì ai KHÔNG nhìn cá?",
+"style": "(thinking aloud, sudden suspicion)"
+},
+{
+"id": "d2",
+"who": "linh",
+"say": "Tua lại năm giây đầu coi!",
+"cap": "Tua lại 5 giây đầu coi!",
+"style": "(commanding, excited)"
+},
+{
+"id": "d3",
+"who": "khoa",
+"say": "Trời đất ơi! Là anh shipper hả?",
+"cap": "Trời đất ơi! | ANH SHIPPER?!",
+"style": "(shocked, loud)"
+},
+{
+"id": "d4",
+"who": "narrator",
+"say": "Nãy giờ, bạn có thấy không?",
+"cap": "Nãy giờ… | bạn có thấy không?",
+"style": "(teasing, smiling)"
+},
+{
+"id": "e1",
+"who": "ship",
+"say": "Dạ alo! Đơn lấy hộ két sắt hả? Em giao xong rồi á!",
+"cap": "Dạ alo! Đơn lấy hộ két sắt hả? | Em giao xong rồi á!",
+"style": "(cheerful, on the phone)"
+},
+{
+"id": "e2",
+"who": "linh",
+"say": "Trời ơi, anh giao cho ai vậy?",
+"cap": "Anh giao cho ai vậy?!",
+"style": "(panicking, loud)"
+},
+{
+"id": "e3",
+"who": "ship",
+"say": "Dạ, người nhận ghi là, Ông Trùm!",
+"cap": "Dạ, người nhận ghi là… | Ông Trùm!",
+"style": "(cheerful, reading a label)"
+},
+{
+"id": "f1",
+"who": "trum",
+"say": "Hết bằng chứng. Hết vụ kiện!",
+"cap": "Hết bằng chứng. | Hết vụ kiện!",
+"style": "(hoarse, slow, triumphant, evil laugh)"
+},
+{
+"id": "f2",
+"who": "trum",
+"say": "Con cá nào nữa đây!",
+"cap": "CON CÁ NÀO NỮA ĐÂY?!",
+"style": "(furious, shouting)"
+},
+{
+"id": "g1",
+"who": "vy",
+"say": "Đồ thật, ai lại để trong két.",
+"cap": "Đồ thật… ai lại để trong két.",
+"style": "(cool, amused, smug)"
+},
+{
+"id": "g2",
+"who": "linh",
+"say": "Vậy, cái ở trong két là?",
+"cap": "Vậy cái trong két là…",
+"style": "(amazed)"
+},
+{
+"id": "g3",
+"who": "vy",
+"parts": [
+"en3:Red herring",
+"vi:của tôi đó."
+],
+"cap": "Red herring… của tôi."
+},
+{
+"id": "g4",
+"who": "narrator",
+"say": "Coi lại đầu phim đi. Chị Vy, đang nhìn bạn đó.",
+"cap": "Coi lại đầu phim đi. | Chị Vy đang nhìn bạn đó.",
+"style": "(teasing, whispering)"
+},
+{
+"id": "h1",
+"who": "vy",
+"parts": [
+"vi:Đem nộp đơn liền đi. Để trễ, là",
+"en3:time-barred"
+],
+"cap": "Nộp đơn liền đi. | Để trễ là time-barred."
+},
+{
+"id": "h2",
+"who": "linh",
+"parts": [
+"en3:Time-barred",
+"vi:hả? Là quán ba tính tiền theo giờ hả chị?"
+],
+"cap": "Time-barred? | Là quán bar tính giờ hả?"
+},
+{
+"id": "k2",
+"who": "narrator",
+"say": "Đúng hay sai? Xem tập mười tám nhé!",
+"cap": "Đúng hay sai? | Xem tập 18 nhé!"
+},
+{
+"id": "k3",
+"who": "narrator",
+"say": "Ủa, trà sữa, không có phần của tôi hả?",
+"cap": "Ủa… trà sữa | không có phần tôi hả?",
+"style": "(sad, muttering to himself, off the record)"
+}
+]

@@ -1,0 +1,163 @@
+[
+{
+"id": "a1",
+"who": "bup",
+"say": "Hợp đồng, chấm dứt!",
+"cap": "Hợp đồng… chấm dứt!",
+"style": "(sing-song little girl, eerie, slow)"
+},
+{
+"id": "a2",
+"who": "linh",
+"say": "Tôi chỉ đi thực tập thôi mà.",
+"cap": "Tôi chỉ đi thực tập thôi mà…",
+"style": "(whispering through clenched teeth, terrified)"
+},
+{
+"id": "a3",
+"who": "trum",
+"say": "Hợp đồng đã chết! Điều khoản nào nhúc nhích, cũng phải chết theo!",
+"cap": "Hợp đồng đã chết! | Điều khoản nào nhúc nhích… | cũng phải chết theo!",
+"style": "(cold announcer, hoarse, through a loudspeaker)",
+"fx": "horn"
+},
+{
+"id": "b1",
+"who": "trum",
+"say": "Hết hợp đồng, là hết bảo mật. Công thức của chú Tư, giờ là của ta!",
+"cap": "Hết hợp đồng, hết bảo mật. | Công thức của chú Tư… | giờ là của ta!",
+"style": "(triumphant, hoarse, greedy)",
+"fx": "horn"
+},
+{
+"id": "b2",
+"who": "linh",
+"say": "Không được! Trả lại cho chú Tư!",
+"cap": "Không được! | Trả lại cho chú Tư!",
+"style": "(whispering angrily through clenched teeth)"
+},
+{
+"id": "c1",
+"who": "bup",
+"say": "Hợp đồng, chấm dứt!",
+"cap": "Hợp đồng… chấm dứt!",
+"style": "(sing-song little girl, eerie, faster)"
+},
+{
+"id": "c2",
+"who": "linh",
+"say": "Thôi xong rồi! Thôi xong rồi!",
+"cap": "Thôi xong rồi! Thôi xong rồi!",
+"style": "(panicking, falling)"
+},
+{
+"id": "c3",
+"who": "linh",
+"say": "Cảm ơn anh. Anh số mấy vậy?",
+"cap": "Cảm ơn anh… | Anh số mấy vậy?",
+"style": "(whispering, relieved)"
+},
+{
+"id": "c4",
+"who": "mat",
+"say": "Chuyện đó. Là bí mật.",
+"cap": "Suỵt. Bí mật.",
+"style": "(deep husky whisper, cool)"
+},
+{
+"id": "d1",
+"who": "linh",
+"say": "Ủa? Sao anh chưa bị loại?",
+"cap": "Ủa?! Sao anh | chưa bị loại?!",
+"style": "(astonished, loud)"
+},
+{
+"id": "d2",
+"who": "mat",
+"say": "Hợp đồng chết. Còn tôi, thì không.",
+"cap": "Hợp đồng chết. | Còn tôi… thì không.",
+"style": "(deep, cool, heroic)"
+},
+{
+"id": "d3",
+"who": "narrator",
+"parts": [
+"en3:Survival clause",
+"vi:là điều khoản vẫn sống, sau khi hợp đồng chấm dứt."
+],
+"cap": "Survival clause: điều khoản | VẪN SỐNG, sau khi | hợp đồng chấm dứt."
+},
+{
+"id": "e1",
+"who": "trum",
+"say": "Không thể nào! Hợp đồng chết rồi mà!",
+"cap": "Không thể nào! | Hợp đồng chết rồi mà!",
+"style": "(panicking, hoarse)"
+},
+{
+"id": "e2",
+"who": "linh",
+"say": "Điều mười lăm. Bảo mật năm năm, kể cả khi hết hợp đồng. Chú ký rồi đó!",
+"cap": "Điều 15: bảo mật 5 năm, | kể cả khi hết hợp đồng. | Chú ký rồi đó!",
+"style": "(confident, bright)"
+},
+{
+"id": "e3",
+"who": "linh",
+"say": "Ký mà không đọc hả chú?",
+"cap": "Ký mà không đọc hả chú?",
+"style": "(sweet, teasing)"
+},
+{
+"id": "f1",
+"who": "linh",
+"say": "Một, trà. Hai, sữa. Ba, trân châu thật?",
+"cap": "Một, trà. Hai, sữa. | Ba, trân châu… THẬT?",
+"style": "(reading aloud, then suspicious)"
+},
+{
+"id": "f2",
+"who": "linh",
+"say": "Khoan. Vậy trân châu của chú, làm bằng gì?",
+"cap": "Khoan. Vậy trân châu của chú… | làm bằng gì?",
+"style": "(suspicious, slow)"
+},
+{
+"id": "f3",
+"who": "trum",
+"say": "Ờ, hết giờ rồi! Giải tán, giải tán!",
+"cap": "Ờ… hết giờ rồi! Giải tán!",
+"style": "(nervous, hoarse, panicking)"
+},
+{
+"id": "g1",
+"who": "vy",
+"parts": [
+"vi:Trân châu nhựa! Bán cho bốn mươi ngàn người! Vụ này, phải",
+"en3:class action"
+],
+"cap": "Trân châu NHỰA! | Bán cho 40.000 người! | Phải class action!"
+},
+{
+"id": "g2",
+"who": "linh",
+"parts": [
+"en3:Class action",
+"vi:hả? Là cả lớp đóng phim hành động hả?"
+],
+"cap": "Class action? | Cả lớp đóng phim hành động hả?"
+},
+{
+"id": "k2",
+"who": "narrator",
+"say": "Đúng hay sai? Hẹn bạn ở.",
+"cap": "Đúng hay sai? | Hẹn bạn ở…"
+},
+{
+"id": "k3",
+"who": "linh",
+"say": "Khoan. Cái giọng này, nghe quen quá.",
+"cap": "Khoan. Cái giọng này… | nghe quen quá.",
+"style": "(slow, suspicious, chilling whisper)"
+}
+]

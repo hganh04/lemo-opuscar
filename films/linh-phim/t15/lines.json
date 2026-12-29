@@ -1,0 +1,234 @@
+[
+{
+"id": "a1",
+"who": "xuong",
+"say": "Xương tới rồi đây!",
+"cap": "XƯƠNG TỚI RỒI ĐÂY!",
+"style": "(gleeful, mischievous shouting, playful villain)"
+},
+{
+"id": "a2",
+"who": "linh",
+"say": "Ủa, có chuông cửa mà?",
+"cap": "Ủa? Có chuông cửa mà?",
+"style": "(deadpan, puzzled, calm)"
+},
+{
+"id": "b1",
+"who": "vy",
+"parts": [
+"vi:Quán trà sữa kiện Đế Chế Trân Châu. Viết cho tôi bản",
+"en3:Skeleton argument",
+"vi:Tám giờ sáng mai nộp!"
+],
+"cap": "Quán trà sữa kiện Đế Chế Trân Châu. | Viết skeleton argument. | 8 giờ sáng mai nộp!"
+},
+{
+"id": "b2",
+"who": "vy",
+"say": "Viết sai, là khỏi thực tập nữa.",
+"cap": "Sai là khỏi thực tập nữa.",
+"style": "(cold, sharp, threatening)"
+},
+{
+"id": "b3",
+"who": "linh",
+"say": "Bộ xương, cộng cãi lộn. Là phải cãi lộn với bộ xương hả?",
+"cap": "Bộ xương… cộng cãi lộn… | Là phải cãi lộn với bộ xương hả?!"
+},
+{
+"id": "b4",
+"who": "linh",
+"say": "Khoa ơi! Kiếm cho Linh một bộ xương. Gấp!",
+"cap": "Khoa ơi! Kiếm cho Linh | một bộ xương. Gấp!",
+"style": "(urgent, on the phone, bright)"
+},
+{
+"id": "b5",
+"who": "khoa",
+"say": "Hả? Ờ, để Khoa lo cho!",
+"cap": "Hả?! Ờ… để Khoa lo!",
+"style": "(sleepy, confused, then brave)"
+},
+{
+"id": "c2",
+"who": "linh",
+"say": "Đang chạy đét lai! Không chơi đâu!",
+"cap": "Đang chạy deadline! | Không chơi!",
+"style": "(annoyed, busy, loud)"
+},
+{
+"id": "d1",
+"who": "linh",
+"say": "Khoa kiếm đồ xịn ghê! Có gắn pin luôn!",
+"cap": "Khoa kiếm đồ xịn ghê! | Có gắn pin luôn!",
+"style": "(impressed, cheerful)"
+},
+{
+"id": "d2",
+"who": "linh",
+"say": "Cãi nè! Trang một, trên bốn mươi bảy trang!",
+"cap": "Cãi nè! Trang 1… trên 47!",
+"style": "(determined, energetic)"
+},
+{
+"id": "d3",
+"who": "linh",
+"say": "Kính thưa quý tòa! Từ thuở khai thiên lập địa!",
+"cap": "Kính thưa quý tòa! | Từ thuở khai thiên lập địa…",
+"style": "(pompous, reading a long speech)"
+},
+{
+"id": "d4",
+"who": "linh",
+"say": "Ủa, hết pin rồi hả ta?",
+"cap": "Ủa? Hết pin rồi hả?",
+"style": "(puzzled)"
+},
+{
+"id": "e1",
+"who": "xuong",
+"say": "Cô bé ơi. Hồi còn thịt, tôi cũng là luật sư.",
+"cap": "Cô bé… Hồi còn thịt, | tôi cũng là luật sư.",
+"style": "(weary, amused old man)"
+},
+{
+"id": "e2",
+"who": "xuong",
+"say": "Tôi cãi dài quá. Tòa ngủ. Tôi vẫn cãi tiếp.",
+"cap": "Tôi cãi dài quá. Tòa ngủ. | Tôi vẫn cãi tiếp."
+},
+{
+"id": "e3",
+"who": "xuong",
+"say": "Cãi tới khi, còn có nhiêu đây nè.",
+"cap": "Cãi tới khi… còn nhiêu đây nè.",
+"style": "(dry, deadpan, self-mocking)"
+},
+{
+"id": "f1",
+"who": "xuong",
+"say": "Trang hai, kính thưa quý tòa. Trang ba, kính thưa quý tòa. Trang bốn mươi bảy, cũng vậy luôn!",
+"cap": "Trang 2: “Kính thưa quý tòa.” | Trang 3: “Kính thưa quý tòa.” | Trang 47… CŨNG VẬY?!"
+},
+{
+"id": "f2",
+"who": "linh",
+"say": "Dạ, viết vậy cho nó dày ạ.",
+"cap": "Dạ… viết vậy cho nó dày.",
+"style": "(embarrassed, small voice)"
+},
+{
+"id": "g1",
+"who": "xuong",
+"say": "Mỡ nè! Thịt nè! Nước mắt nè! Bỏ hết!",
+"cap": "Mỡ! Thịt! Nước mắt! | Bỏ hết!",
+"style": "(shouting with joy, chopping with an axe)"
+},
+{
+"id": "g2",
+"who": "xuong",
+"say": "Chỉ chừa lại ba khúc xương thôi.",
+"cap": "Chừa lại ba khúc xương thôi."
+},
+{
+"id": "g3",
+"who": "linh",
+"say": "Một, có hợp đồng. Hai, họ giao trễ. Ba, họ phải đền!",
+"cap": "Một, có hợp đồng. | Hai, họ giao trễ. | Ba, họ phải đền!",
+"style": "(discovering, getting excited)"
+},
+{
+"id": "g4",
+"who": "linh",
+"say": "Có ba câu, mà đứng nổi hả ông?",
+"cap": "Có ba câu… mà đứng nổi hả ông?"
+},
+{
+"id": "g5",
+"who": "xuong",
+"say": "Tôi đứng hơn trăm năm nay rồi đó con.",
+"cap": "Tôi đứng hơn trăm năm rồi, con.",
+"style": "(proud, warm, dry humour)"
+},
+{
+"id": "h1",
+"who": "narrator",
+"parts": [
+"en3:Skeleton argument",
+"vi:là bản tóm tắt lập luận, nộp cho tòa đọc trước."
+],
+"cap": "Skeleton argument: | bản tóm tắt lập luận, | nộp cho tòa đọc trước."
+},
+{
+"id": "i1",
+"who": "vy",
+"say": "Đúng một trang. Tòa thích lắm đó.",
+"cap": "Đúng một trang. | Tòa thích lắm đó."
+},
+{
+"id": "i2",
+"who": "vy",
+"say": "Mà, ai dạy cho em vậy?",
+"cap": "Mà… ai dạy em vậy?"
+},
+{
+"id": "i3",
+"who": "linh",
+"say": "Dạ, bộ xương mà Khoa gửi tới á chị!",
+"cap": "Dạ, bộ xương Khoa gửi tới á chị!",
+"style": "(proud, cheerful)"
+},
+{
+"id": "i4",
+"who": "khoa",
+"say": "Linh ơi, xin lỗi nha! Hôm qua Khoa ngủ quên. Khoa chưa có gửi gì hết á!",
+"cap": "Linh ơi, xin lỗi nha! | Hôm qua Khoa ngủ quên. | Khoa… chưa gửi gì hết á!",
+"style": "(sleepy, apologetic, on the phone)"
+},
+{
+"id": "j1",
+"who": "linh",
+"say": "Vậy, cái ông hồi hôm, là ai vậy?",
+"cap": "Vậy… cái ông hồi hôm… là ai?",
+"style": "(whispering, terrified, trembling)"
+},
+{
+"id": "j2",
+"who": "vy",
+"say": "À. Ông cố của tôi đó. Mất ngay giữa phiên tòa.",
+"cap": "À. Ông cố của tôi đó. | Mất ngay giữa phiên tòa.",
+"style": "(casual, deadpan, sipping tea)"
+},
+{
+"id": "k0",
+"who": "vy",
+"parts": [
+"vi:Vụ kế tiếp nè. Chú Tư ký bán quán,",
+"en3:under duress"
+],
+"cap": "Vụ kế tiếp: chú Tư bán quán… | under duress."
+},
+{
+"id": "k1",
+"who": "linh",
+"parts": [
+"en3:Under the dress",
+"vi:hả? Ở dưới cái váy hả chị?"
+],
+"cap": "Under the dress? | Ở dưới cái váy hả chị?!"
+},
+{
+"id": "k2",
+"who": "narrator",
+"say": "Đúng hay sai? Xem tập mười sáu nhé!",
+"cap": "Đúng hay sai? | Xem tập 16 nhé!"
+},
+{
+"id": "k3",
+"who": "narrator",
+"say": "Nói nãy giờ, khát nước ghê.",
+"cap": "Nói nãy giờ… khát nước ghê.",
+"style": "(tired, muttering to himself, off the record)"
+}
+]

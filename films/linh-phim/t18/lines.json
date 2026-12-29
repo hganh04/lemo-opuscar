@@ -1,0 +1,223 @@
+[
+{
+"id": "a1",
+"who": "khoa",
+"say": "Linh ơi. Ba năm rồi. Linh đang ở đâu vậy?",
+"cap": "Linh ơi. Ba năm rồi. | Linh đang ở đâu vậy?",
+"style": "(sad, tired, older man, soft voice)",
+"fx": "old"
+},
+{
+"id": "a2",
+"who": "linh",
+"say": "Linh mới uống, có ba ly thôi mà!",
+"cap": "Linh mới uống | có ba ly thôi mà!",
+"style": "(sobbing, crying hard)"
+},
+{
+"id": "b1",
+"who": "vy",
+"parts": [
+"vi:Nộp đơn trong hôm nay nha! Hết thời hiệu, là",
+"en3:time-barred"
+],
+"cap": "Nộp đơn trong hôm nay! | Hết thời hiệu là time-barred!"
+},
+{
+"id": "b2",
+"who": "linh",
+"say": "Ủa, sách ở đâu mà rớt hoài vậy ta?",
+"cap": "Ủa? Sách rớt hoài vậy ta?",
+"style": "(puzzled, half asleep)"
+},
+{
+"id": "c1",
+"who": "linh",
+"parts": [
+"en3:Time bar",
+"vi:Quán ba tính giờ, có thiệt nè!"
+],
+"cap": "Time bar! Quán bar tính giờ… | có thiệt nè!"
+},
+{
+"id": "c2",
+"who": "trum",
+"say": "Mời em vô. Trà sữa miễn phí.",
+"cap": "Mời em. | Trà sữa miễn phí.",
+"style": "(slow, hoarse, sweet, sinister bartender)"
+},
+{
+"id": "c3",
+"who": "linh",
+"say": "Miễn phí hả? Vậy cho em ba ly!",
+"cap": "Miễn phí hả? | Cho em ba ly!",
+"style": "(delighted, greedy)"
+},
+{
+"id": "d1",
+"who": "narrator",
+"say": "Ly thứ nhất.",
+"cap": "Ly thứ nhất.",
+"style": "(calm, ominous)"
+},
+{
+"id": "d2",
+"who": "narrator",
+"say": "Ly thứ hai.",
+"cap": "Ly thứ hai.",
+"style": "(calm, ominous)"
+},
+{
+"id": "d3",
+"who": "narrator",
+"say": "Ly thứ ba.",
+"cap": "Ly thứ ba.",
+"style": "(calm, ominous)"
+},
+{
+"id": "e1",
+"who": "khoa",
+"say": "Linh ơi, hôm nay nộp đơn mà. Linh đâu rồi?",
+"cap": "Linh ơi, hôm nay nộp đơn mà. | Linh đâu rồi?",
+"style": "(worried, young man)"
+},
+{
+"id": "e2",
+"who": "khoa",
+"say": "Khoa ra trường rồi nè. Khoa vẫn chừa cho Linh một ly.",
+"cap": "Khoa ra trường rồi nè. | Khoa vẫn chừa cho Linh một ly.",
+"style": "(smiling, a little sad)"
+},
+{
+"id": "e3",
+"who": "khoa",
+"say": "Quán chú Tư, đóng cửa rồi, Linh ơi.",
+"cap": "Quán chú Tư… | đóng cửa rồi, Linh ơi.",
+"style": "(sad, tired, older man, soft voice)",
+"fx": "old"
+},
+{
+"id": "f1",
+"who": "minh",
+"say": "Đơn này, hết thời hiệu rồi bạn.",
+"cap": "Đơn này… | hết thời hiệu rồi bạn.",
+"style": "(flat, tired clerk)"
+},
+{
+"id": "f2",
+"who": "linh",
+"say": "Minh ơi! Linh mới đi, có mười phút à!",
+"cap": "Minh ơi! Linh mới đi | có mười phút à!",
+"style": "(pleading, crying)"
+},
+{
+"id": "f3",
+"who": "minh",
+"say": "Luật cho hai năm. Linh đi tới ba năm lận.",
+"cap": "Luật cho hai năm. | Linh đi tới ba năm lận.",
+"style": "(flat, sad)"
+},
+{
+"id": "f4",
+"who": "narrator",
+"parts": [
+"en3:Time-barred",
+"vi:là hết thời hiệu, mất quyền khởi kiện."
+],
+"cap": "Time-barred: | hết thời hiệu, | mất quyền khởi kiện."
+},
+{
+"id": "g1",
+"who": "linh",
+"say": "Linh ơi! Đừng uống ly đó!",
+"cap": "Linh ơi! ĐỪNG UỐNG LY ĐÓ!",
+"style": "(screaming, desperate, crying)"
+},
+{
+"id": "g2",
+"who": "linh",
+"say": "Trời ơi! Sao hồi đó, mình lì quá vậy!",
+"cap": "Trời ơi! Sao hồi đó | mình LÌ quá vậy?!",
+"style": "(furious at herself, crying)"
+},
+{
+"id": "g3",
+"who": "linh",
+"say": "Vịt ơi! Giúp chị với!",
+"cap": "Vịt ơi! Giúp chị với!",
+"style": "(urgent, hopeful)"
+},
+{
+"id": "h1",
+"who": "linh",
+"say": "Nộp đơn đi? Ờ ha. Nộp trước, uống sau!",
+"cap": "“Nộp đơn đi”? | Ờ ha. Nộp trước, uống sau!",
+"style": "(reading a sign, then cheerful)"
+},
+{
+"id": "h2",
+"who": "trum",
+"say": "Em ơi? Miễn phí mà em ơi?",
+"cap": "Em ơi? Miễn phí mà em?",
+"style": "(hoarse, pleading bartender)"
+},
+{
+"id": "h3",
+"who": "linh",
+"say": "Dạ, hết thời hiệu rồi chú ơi!",
+"cap": "Dạ, hết thời hiệu rồi chú!",
+"style": "(cheeky, running, bright)"
+},
+{
+"id": "i1",
+"who": "khoa",
+"say": "Linh tới trễ, mười phút đó nha.",
+"cap": "Linh tới trễ | mười phút đó nha.",
+"style": "(teasing, cheerful young man)"
+},
+{
+"id": "i2",
+"who": "linh",
+"say": "Cảm ơn Khoa. Đã chờ Linh ba năm.",
+"cap": "Cảm ơn Khoa… | đã chờ Linh ba năm.",
+"style": "(tearful, tender)"
+},
+{
+"id": "i3",
+"who": "khoa",
+"say": "Ba năm nào? Mới có mười phút à.",
+"cap": "Ba năm nào? | Mới có mười phút à.",
+"style": "(confused, shy)"
+},
+{
+"id": "j1",
+"who": "vy",
+"parts": [
+"vi:Ông Trùm chấm dứt hợp đồng rồi! Coi liền cái",
+"en3:survival clause"
+],
+"cap": "Ông Trùm chấm dứt hợp đồng rồi! | Coi survival clause liền!"
+},
+{
+"id": "j2",
+"who": "linh",
+"parts": [
+"en3:Survival clause",
+"vi:hả? Là trò chơi sinh tồn hả chị?"
+],
+"cap": "Survival clause? | Là trò chơi sinh tồn hả?"
+},
+{
+"id": "k2",
+"who": "narrator",
+"say": "Đúng hay sai? Xem tập mười chín nhé!",
+"cap": "Đúng hay sai? | Xem tập 19 nhé!"
+},
+{
+"id": "k3",
+"who": "narrator",
+"say": "Ba năm, cũng không ai chừa cho tôi một ly.",
+"cap": "Ba năm… | cũng không ai chừa tôi một ly.",
+"style": "(sad, muttering to himself, off the record)"
+}
+]
