@@ -153,3 +153,26 @@ fx("slam", .95, lambda: pad2(rec(K("wood-heavy-002")), rec(K("plank-medium-000")
 def quackS(f=300, d=.21): t = T(d); return np.sin(np.pi*np.minimum(1, t/d))**.4*bp(I.saw(np.cumsum(f*(1.18-.4*t/d))/SR)+.35*rng.standard_normal(len(t)), 500, 2600)
 fx("vitQuac", .55, lambda: norm(np.concatenate([quackS(330), np.zeros(int(.05*SR)), quackS(290, .16)*.7])))   # the duck at the end of every film
 import foley21; foley21.install(globals())   # New Year (t21)
+# ———— episodes 15 to 20: what the earlier films recorded or built, by name (their own folders keep the recordings), then the new ones ————
+import importlib.util as _iu
+_MORE = []
+for _f in ("linh-cooling", "linh-liquidated", "linh-blindtrust", "linh-silent", "linh-quiet", "linh-jointly", "linh-attorney", "linh-act-of-god", "linh-parachute", "linh-tet", "linh-ngan"):
+    _p = H.parent/_f/"audio/foley.py"
+    if _p.exists():
+        _s = _iu.spec_from_file_location("foley_"+_f.replace("-", "_"), _p); _m = _iu.module_from_spec(_s); _s.loader.exec_module(_m); _MORE.append(_m)
+        for _k, _v in _m.FX.items(): FX.setdefault(_k, _v)
+        for _k, _v in _m.LONG.items(): LONG.setdefault(_k, _v)
+_cr = credits
+def credits():
+    r = list(_cr())
+    for m in _MORE: r += [x for x in m.credits() if x not in r]
+    return r
+bonk = lambda m=72, d=.12: np.sin(2*np.pi*float(mf(m))*T(d))*xp(d, .02)+.5*np.sin(2*np.pi*float(mf(m))*2.7*T(d))*xp(d, .008)
+fx("knock1", .8, lambda: pad2(rec(RB("wood-hit-01"), .9), thump(150, .03)*.5), True); fx("bonesFall", .9, lambda: pad2(*[dl(bonk(70+int(rng.integers(0, 16)))*(.5+.5*rng.random()), x) for x in np.cumsum(rng.random(26)*.055)], dl(thump(80, .1), .5)*.7), True); fx("bonesUp", .8, lambda: pad2(*[dl(bonk(66+i)*(.4+.5*i/22), i*.024) for i in range(22)], dl(bonk(94, .2), .56)), True)
+lg("filmOld", .22, lambda d: fd(norm(bp(nz(d), 300, 4000)*.35+hp((rng.random(int(round(d*SR))) > .9994)*rng.random(int(round(d*SR))), 800)*3+.5*np.sign(np.sin(2*np.pi*18*T(d)))*bp(nz(d), 900, 2600)*.4), .05, .1)); lg("purrQ", .3, lambda d: fd(norm(lp(I.saw(26*T(d)), 300)*(.5+.5*np.sin(2*np.pi*.5*T(d)))+.3*bp(nz(d), 200, 700)*(np.sin(2*np.pi*26*T(d)) > 0)), .2, .3))
+fx("batLua", .6, lambda: pad2(rec(UI("switch-002"), .8), dl(hp(nz(.12), 2500)*xp(.12, .03), .05), dl(nswp(400, 1600, .5)*hann(.5)*.5, .1))); lg("dress", .3, lambda d: fd(norm(bp(nz(d), 900, 5200)*(.3+.7*np.abs(np.sin(2*np.pi*1.6*T(d)))**2)), .1, .2)); lg("cricketsQ", .16, lambda d: fd(norm(np.sin(2*np.pi*4300*T(d))*(np.sin(2*np.pi*31*T(d)) > .1)*(np.sin(2*np.pi*2.1*T(d)) > .1)), .05, .1))
+fx("fishSlap", 1., lambda: pad2(rec(K("soft-heavy-000")), rec(RB("footstep-wet-02"), .9), hp(nz(.05), 1200)*xp(.05, .01), thump(90, .07))); fx("flop", .45, lambda: pad2(rec(RB("footstep-wet-01"), .8, rate=1.2), thump(130, .04)*.6)); fx("slapSoft", .45, lambda: pad2(rec(RB("footstep-wet-03"), .8, rate=1.1), thump(110, .05)*.6)); lg("flopS", .4, lambda d: pad2(np.zeros(int(d*SR)), *[dl(rec(RB(f"footstep-wet-0{1+i % 3}"), .7, rate=1.1+.1*(i % 3)), i*.17) for i in range(int(d/.17))]))
+fx("blowDart", .8, lambda: pad2(nswp(2600, 700, .12)*hann(.12), dl(nswp(1200, 5000, .16)*hann(.16)*.6, .05), popq()*.8)); lg("sneak", .22, lambda d: pad2(np.zeros(int(d*SR)), *[dl(rec(RB(f"footstep-0{1+i % 2}"), .8, hi=1800), i*.34) for i in range(int(d/.34))])); lg("hourS", .3, lambda d: fd(norm(hp(nz(d), 4200)*(.7+.3*rng.random(int(round(d*SR))))), .1, .2))
+fx("robotTurn", .8, lambda: pad2(fd(norm(I.saw(np.cumsum(np.linspace(70, 190, int(.34*SR)))/SR)+.5*np.sign(np.sin(2*np.pi*np.cumsum(np.linspace(140, 380, int(.34*SR)))/SR))), .02, .03)*.6, dl(rec(K("metal-heavy-001"), .8, rate=1.2), .3)), True); fx("sniffS", .5, lambda: fd(norm(bp(nz(.34), 1500, 6000)*np.linspace(.1, 1, int(.34*SR))**1.4), .02, .03)); fx("phao", .9, lambda: pad2(swp(240, 46, .3, .5)*xp(.3, .08), lp(nz(.25), 1500)*xp(.25, .04), dl(nswp(900, 300, .3)*hann(.3)*.4, .03)), True)
+fx("nhua", .7, lambda: pad2(bonk(91, .09), rec(OW("plastic-plastic-08"), .5, rate=1.4), hp(nz(.02), 3000)*xp(.02, .004)), True); lg("ringT", .16, lambda d: fd(np.sin(2*np.pi*3150*T(d))*.6+np.sin(2*np.pi*3162*T(d))*.4, .4, .5)); fx("burp", .8, lambda: fd(norm(bp(I.saw(np.cumsum(np.linspace(118, 64, int(.62*SR))*(1+.12*np.sign(np.sin(2*np.pi*34*T(.62)))))/SR), 180, 1500)+.4*bp(nz(.62), 300, 1200)), .03, .16)); lg("dustP2", .4, lambda d: fd(norm(hp(nz(d), 2200)*.6+uniform_filter1d((rng.random(int(round(d*SR))) > .997)*rng.random(int(round(d*SR))), 10)*9), .08, .35))
+fx("slowS", .8, lambda: pad2(swp(420, 46, .8, .6)*xp(.8, .3), nswp(3000, 160, .8)*xp(.8, .2)*.6)); lg("crunchQ", .5, lambda d: pad2(np.zeros(int(d*SR)), *[dl(pad2(bp(nz(.05), 900, 5000)*xp(.05, .012), bonk(84, .05)*.4), i*.085) for i in range(int(d/.085))])); fx("vitQuac", .55, FX["vitQuac"][0])

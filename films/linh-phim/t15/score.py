@@ -1,0 +1,40 @@
+"""Episode 15, Skeleton argument -> out/score.wav. A comic ghost story in D minor at 104: harpsichord and pizzicato, a bassoon that tiptoes, a theremin for the skeleton's own tune; brushed swing underneath.
+1921 is the same tune as a waltz on a tired piano. When the axe finds its use the band plays it big; when the photograph grins there is only the waltz, far away."""
+import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"audio")); from mus15 import *
+CH = [(50, 57, 62, 65), (46, 53, 58, 62), (43, 55, 58, 62), (45, 52, 57, 61)]          # Dm Bb Gm A
+TU = [(0, 74, .5), (.5, 73, .5), (1, 74, .5), (1.5, 69, 1), (2.5, 70, .5), (3, 69, 1), (4, 65, .5), (4.5, 64, .5), (5, 65, .5), (5.5, 62, 1.5), (8, 67, .5), (8.5, 66, .5), (9, 67, .5), (9.5, 70, 1), (10.5, 69, .5), (11, 67, 1), (12, 69, .5), (12.5, 68, .5), (13, 69, .5), (13.5, 73, .5), (14, 76, 1.5)]
+WZ = [(0, 74, 2), (2, 73, 1), (3, 74, 2), (5, 69, 1), (6, 70, 2), (8, 69, 1), (9, 65, 3), (12, 67, 2), (14, 66, 1), (15, 67, 2), (17, 70, 1), (18, 69, 2), (20, 73, 1), (21, 74, 3)]
+def ooh(c, a, e, g=.4, tp=0, sp=1., notes=TU): t0, x = I.theremin([((q*sp)*c.b, d*sp*c.b*.95, m+tp) for q, m, d in notes if a+q*sp < e-.3], 1., .05, .32); c.p(x, a+notes[0][0]*sp, g, .15)
+def tip(c, a, e, g=.5): bassl(c, a, e, [38, 34, 31, 33], (0, 1, 2, 3), U("contrabass_pizz", .9), 4, g, (0, 7, 12, 7)); arps(c, a, e, CH, U("harpsichord", .6), .5, 4, .22*g*2, (1, 3, 2, 3), 12, .2)
+def bsn(c, a, e, g=.5, tp=-12): seq(c, U("bassoon_stac", .85), [(q, m+tp, d*.8) for q, m, d in TU], g, -.15, a, 16, e, .12)
+B = 104
+c, n = cue(0, Z("hook"), B, .4, .8); [c.at(I.timp(38), t, .9) for t in (0, .36, .72)]; c.at(note("cellos_spic", 38, .4, .9), 0, .6); c.at(I.brass(.7, (50, 56, 62, 68), 1, 4200), .94, .9); c.at(I.trem(Z("hook")-1., (62, 68, 74), 1, 1.5, 3200, 13), 1.0, .5); c.out(M, -19, .05)
+c, n = cue(A("ring")+.1, A("brief")-.05, B, .3); [c.p(note("violins_pizz", m, .3, .8), q, .5) for q, m in ((0, 62), (.5, 65), (1, 68))]; c.out(M, -25, .1)
+c, n = cue(A("brief")+.1, inX("b1", .44), B); tip(c, 0, n, .5); c.out(M, -25, .05)
+hitall(inX("b1", .46), (50, 53, 57, 62), .7)
+drone(inX("b1", .55), Z("threat"), 38, -30)
+c, n = cue(A("guess")+.05, inX("b3", .46), B); tip(c, 0, n, .5); bsn(c, 0, n, .5); c.out(M, -24, .05); hitall(inX("b3", .47), (50, 56, 62), .5)
+c, n = cue(A("call"), A("twins"), B); tip(c, 0, n, .55); bsn(c, 0, n, .5); swing(c, 0, n, .5); c.out(M, -23.5, .08)
+c, n = cue(A("twins")+.05, A("nope"), 72, .7, 1.4); [c.p(mbox(m+(.35 if i % 3 == 2 else 0), 1.4, .8), i*.5, .5, .2) for i, m in enumerate((86, 81, 85, 77, 82, 80))]; c.at(I.pad(Z("twins")-A("twins"), (38, 44), 1, 380, .5), 0, .5); c.out(M, -24, .02)
+c, n = cue(A("meet")+.1, Z("stack"), B); tip(c, 0, n, .6); ooh(c, 0, n, .34); swing(c, 0, n, .7); c.out(M, -23, .06)
+c, n = cue(A("read"), X("d3"), 138); tip(c, 0, n, .6); bsn(c, 0, n, .6); swing(c, 0, n, .9); c.out(M, -23, .05)
+c, n = cue(X("d3")+.05, A("read")+SH["read"]["d"]-.45, 170); tip(c, 0, n, .6); swing(c, 0, n, 1.); [c.p(U("clarinet_stac", .8)(m, .2), q, .4) for q, m in zip(np.arange(0, n, .5), (74, 77, 80, 81, 83, 84, 86, 87, 88, 89))]; c.out(M, -22, .02)
+c, n = cue(A("wake")+.2, A("court"), 60, .6, 1.2); t0, x = I.theremin([(0, .7, 50), (.7, .5, 57), (1.2, 1.6, 62)], .8, .25, .4); c.at(x, 0, .5); c.at(I.pad(max(.6, A("court")-A("wake")-.2), (38, 45), 1, 420, .4), 0, .4); c.out(M, -25, .1)
+c, n = cue(A("court"), inX("e3", .3), 164, .5, 1.); [c.p(lp(note("honky_tonk", m, .5, .8), 3000), q, .55) for i in range(int(n//3)+1) for q, m in ((i*3, (38, 34, 31, 33)[(i//2) % 4]+12), (i*3+1, 57), (i*3+1, 62), (i*3+2, 57), (i*3+2, 62)) if q < n-.1]; seq(c, lambda m, d: lp(note("honky_tonk", m, d, .85), 3400), WZ, .6, .1, 0, 24, n); c.out(M, -22.5, .02)
+hitall(inX("e3", .3), (50, 56, 62, 65), .6)
+c, n = cue(A("same"), Z("same"), B); tip(c, 0, n, .5); c.out(M, -25, .05); [hitall(t, (50, 57, 62), .35) for t in (inX("f1", .36),)]; shiverS(inX("f1", .7), Z("same"), (74, 75, 80), -23)
+c, n = cue(A("sorry")+.1, Z("sorry"), B); [c.p(note("bassoon", m, .4, .7), q, .5) for q, m in ((0, 50), (.75, 49), (1.5, 48), (2.25, 43))]; c.out(M, -27, .1)
+c, n = cue(inX("g1", .1), A("three"), 118, .25); four(c, 0, n-1, .9, .6, .3); bassl(c, 0, n, [38, 38, 34, 33], (0, .5, 1, 1.5, 2, 2.5, 3, 3.5), lambda m, d: sub(.22, m, 1, 0, 3, .16), 4, .7, (0, 0, 12, 0)); ooh(c, 0, n, .42, 0); [stab(c, q, (62, 65, 69, 74), .5, .2) for q in (0, 1.5, 4, 5.5, 8, 9.5) if q < n-.3]; c.out(M, -20.5, .1)
+for i, t in enumerate((vv("g3")+.14, inX("g3", .34)+.12, inX("g3", .68)+.12)): hitall(t, [(50, 57, 62), (53, 60, 65), (57, 64, 69)][i], .55)
+c, n = cue(A("stand"), vv("g5")-.15, B); tip(c, 0, n, .4); c.out(M, -26, .1)
+c, n = cue(vv("g5")-.1, A("mean"), 76, .6, 1.4); pads(c, 0, n, [(50, 57, 65, 74), (48, 55, 64, 72), (46, 53, 62, 70), (50, 57, 66, 74)], 2, .4, ("cellos", "horn", "violas", "violins"), .7, .2); c.p(I.timp(38), 0, .6); c.out(M, -21, .3)
+c, n = cue(A("mean"), Z("mean"), B); tip(c, 0, n, .5); swing(c, 0, n, .6); c.out(M, -24.5, .2)
+c, n = cue(A("morn")+.05, X("i3"), 116, .25); arps(c, 0, n, [(62, 66, 69, 74), (59, 62, 66, 71), (55, 62, 67, 71), (57, 61, 64, 69)], U("ukulele", .8), .5, 4, .4); seq(c, U("clarinet", .7, .02), [(0, 78, 1), (1, 76, .5), (1.5, 78, 1.5), (4, 74, 1), (5, 76, 1), (6, 71, 1.5), (8, 74, 1), (9, 73, .5), (9.5, 74, 1.5), (12, 76, 2)], .4, .1); bassl(c, 0, n, [38, 35, 31, 33], (0, 2), U("contrabass_pizz", .8), 4, .5, (0, 7)); c.out(M, -24, .1)
+shiverS(inX("i4", .55), A("chill")+.3, (62, 63), -27); shiverS(A("chill")+.3, X("j1")+.2, (74, 75, 81), -21, 1.)
+drone(A("chill"), X("j1")+.3, 33, -26)
+c, n = cue(A("photo")+.1, Z("photo")-.82, 150, .9, 1.8); [c.p(lp(note("honky_tonk", m, .5, .6), 1700), q, .4) for i in range(int(n//3)+1) for q, m in ((i*3, 50), (i*3+1, 57), (i*3+2, 62)) if q < n-.1]; seq(c, lambda m, d: lp(note("honky_tonk", m, d, .7), 1900), WZ, .5, .1, 0, 24, n); c.out(M, -25, .02)
+hitall(Z("photo")-.8, (50, 56, 62, 68), 1.); shiverS(Z("photo")-.78, Z("photo"), (74, 80, 86), -18)
+c, n = cue(A("next"), Z("next"), B); tip(c, 0, n, .5); swing(c, 0, n, .6); c.out(M, -24.5, .1)
+c, n = cue(A("end"), DUR-.24, B); tip(c, 0, n, .6); ooh(c, 0, n, .34); swing(c, 0, n, .9); c.out(M, -23, .03)
+c, n = cue(DUR-.2, DUR, B, .4); c.at(I.timp(38), 0, .9); c.out(M, -19, .02)
+done(M)

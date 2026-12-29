@@ -1,0 +1,35 @@
+{
+"music": 1.0,
+"duck": 0.52,
+"sfx": 0.62,
+"drive": 1.15,
+"voice": {
+"xuong": 1.05,
+"trum": 1.08,
+"mat": 1.1,
+"bup": 1.0,
+"tu": 1.0,
+"dau": 1.0,
+"narrator": 1.02,
+"ghiam": 0.95
+},
+"line": {},
+"pan": {
+"linh": -0.04,
+"khoa": 0.07,
+"narrator": 0,
+"trum": 0.04,
+"xuong": 0.05,
+"vy": 0.05,
+"minh": 0.06,
+"thay": 0.03
+},
+"wet": {
+"field": 0.14,
+"box": 0.12,
+"card": 0.05,
+"stairs": 0.12,
+"end": 0.08
+},
+"air": {}
+}
