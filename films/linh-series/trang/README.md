@@ -2,7 +2,7 @@
 
 `index.html` is a private claude.ai page with the films, covers, texts and posting plan. `goc.html` holds the texts, `kho.json` the uploaded files, `ghep.py` puts them together.
 
-There are **three pages**:
+There are **three pages**, and a fourth for episodes 15 to 20: `../trang2/README.md`:
 
 - "Linh đi thực tập: áo Khoa Luật mới" (slug `6eee15a2-b105-42ce-9e50-b24f0f1671d8`): the films with the faculty's shirt in its second cut (27 December 2026). The files in this folder belong to it.
 - "Linh đi thực tập: áo Khoa Luật" (slug `53aca654-bd7a-4ddc-b2b0-c01d7c6e834e`): the first cut, which the owner found ugly. Its files: commit 9cf3705. Kept until the owner says it may go.
@@ -10,7 +10,7 @@ There are **three pages**:
 
 New or repaired films: `tools/sound.sh <film>` when the words changed, then `WEB=<folder> tools/queue.sh <film> …` (picture and files; it skips a film whose `out/video.mp4` exists). Files over 31 MiB are cut into parts, which the page joins again when the owner presses "Tải phim gốc". The upload tool takes files from the project folder only (`films/linh-series/web/`, ignored by git), 64 MiB a call. Then `tools/thay.py <key> <name> <light id> <part id …>` writes `kho.json`, builds `index.html` and prints the ids nothing uses any more: publish `index.html` first, delete those after. Covers: `tools/covers.sh`, then publish `bia/` and `nho/`. New texts go into the arrays `E` and `LICH` in `goc.html`. `kho.py` rebuilds `kho.json` from a list of assets.
 
-A page may hold 1 GiB of assets; one page holds the 21 films once (1.055 GB of 1.074), so a film is replaced one at a time, and episode 15 needs room made first.
+A page may hold 1 GiB of assets; one page holds the 21 films once (1.055 GB of 1.074), so a film is replaced one at a time. Episodes 15 and later are on the page of `../trang2`.
 
 **Episode 8 is done (28 December 2026).** The owner asked for it: the page has the film of branch `claude/serene-gauss-9wv381` (rig 4, second script, and Khoa's fourteen million futures; 179.7 s), its new cover and its new hook. Do not put an older film 8 over it. It was squeezed to fit (`CRF=25.3 PRE=slower tools/publish.sh …`); about 2 MB are free.
 
@@ -30,4 +30,4 @@ A page may hold 1 GiB of assets; one page holds the 21 films once (1.055 GB of 1
 
 **The other 17 are done (28 December 2026).** The owner asked for it: episodes 2, 6, 7, 9, 10, 11, 12, 13, 14 and all eight short films on the page are now the repaired ones (rig 4; the scripts of 27 December), rendered again from this branch with `PRE=slow tools/queue.sh`, CRF 23 and preview CRF 28 as usual. Covers of all of them, the riddle of episode 13, "cô Ba" in the pinned comment of episode 9 and the lengths in the timetable went with them. Episode 2 was rendered once more with the bridge of `engine/caurong.js` in the office window. **No older film is left on the page**, and `goc.html`, `ghep.py`, `kho.json` and `index.html` in this folder are the live page (version 1798466683-e1d4). About 43 MB are free.
 
-The source of every film on the page, and this folder, is on `claude/dazzling-planck-n0amjq` since 29 December 2026: it has every older branch in it, and `index.html` here is the live page (version 1798467418-dcac), byte for byte. These pages belong to one claude.ai account; how to build the page on another one: `../BAN-GIAO.md`, section 4.
+The source of every film on the page, and this folder, is on `claude/dazzling-planck-n0amjq` since 29 December 2026: it has every older branch in it, and `index.html` here is the live page (version 1798560927-ab07 since 29 December 2026, 16:15 UTC: only a link to the second page was added), byte for byte. These pages belong to one claude.ai account; how to build the page on another one: `../BAN-GIAO.md`, section 4.

@@ -1,0 +1,64 @@
+{
+ "15": {
+  "v": "ae5f85983c53e7892c3c9efce742f4c0",
+  "p": [
+   "7db19bfd6a41acb000064b8799a74dc9",
+   "4e825a88c8d852f89d1f5de3c04a3a7c"
+  ],
+  "mb": 36,
+  "cb": 35653857,
+  "s": 110.1,
+  "ten": "linh-tap15-skeleton-argument"
+ },
+ "16": {
+  "v": "d04e640f44dd12d4f665e3aa67214dc3",
+  "p": [
+   "c4c51c407fd697792031d91bed4d62f5"
+  ],
+  "mb": 31,
+  "cb": 31472870,
+  "s": 115.4,
+  "ten": "linh-tap16-under-duress"
+ },
+ "17": {
+  "v": "2f371e269472241fc92cf4a5866a9a34",
+  "p": [
+   "6a0cda7490a6ab54562784a823683cf8"
+  ],
+  "mb": 30,
+  "cb": 30074310,
+  "s": 90.8,
+  "ten": "linh-tap17-red-herring"
+ },
+ "18": {
+  "v": "4e13c22ce8db3e80a31db2e3ebcb17c3",
+  "p": [
+   "5b9eafa94cb8cd01de217f7729a11986"
+  ],
+  "mb": 30,
+  "cb": 29731007,
+  "s": 99.1,
+  "ten": "linh-tap18-time-barred"
+ },
+ "19": {
+  "v": "e9f1fd6f427d3862242b9e57fe931a4a",
+  "p": [
+   "b82d441138c1c831e55f15e6375cc97f"
+  ],
+  "mb": 22,
+  "cb": 21898419,
+  "s": 82.4,
+  "ten": "linh-tap19-survival-clause"
+ },
+ "20": {
+  "v": "9912bfb72b93e36d25962b2d8c4b08ca",
+  "p": [
+   "82cbd9518ec9bdaf7b8e94493d751ea4",
+   "495a278b74270d39d248db6e9614d5b5"
+  ],
+  "mb": 44,
+  "cb": 43567013,
+  "s": 104.8,
+  "ten": "linh-tap20-class-action"
+ }
+}

@@ -182,3 +182,5 @@ Người dùng: "làm đến tập 20 luôn", "kịch bản phải có logic đ�
 **Cần người biết luật xem lại**: Điều 127, 132, 150, 427 Bộ luật Dân sự 2015 và Điều 188 Bộ luật Tố tụng dân sự 2015 (đọc qua kết quả tìm kiếm, chưa so văn bản gốc).
 
 **Bản 2 của tập 15 đến 20 (29/12, theo lời người dùng).** Mỗi tập thêm cảnh `title` 3 đến 5 giây sau cảnh mở đầu: logo "LINH ĐI THỰC TẬP", số tập, thuật ngữ, giọng người dẫn đọc (tập 20: không ai đọc nên Linh tự đọc, Ông Trùm đứng sau huýt sáo). Tập 16: đoạn bò dưới tà váy vẽ lại bằng `engine/truon.js`, thêm bảng "CÒN 40 MÉT NỮA…". Các cảnh khác giữ nguyên hình cũ (`tools/chen.mjs`). Độ dài mới: 110, 115, 91, 99, 82, 105 giây.
+
+**Đưa lên trang (29/12, 16 giờ UTC).** Người dùng nói "Đưa lên hết cho tôi". Trang cũ chỉ còn trống khoảng 0,9 MB nên sáu tập nằm ở trang riêng tư mới "Linh đi thực tập: tập 15 đến 20" (mã ở `trang2/`), không xóa gì ở trang cũ. Đã so từng byte: ghép các phần lại ra đúng sáu phim đã giao; đã bấm thử các nút xem, tải phim, đánh dấu trên bản chạy ở máy với đúng các file đó. Chưa bấm thử trên claude.ai bằng tài khoản người dùng.

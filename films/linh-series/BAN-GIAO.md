@@ -46,4 +46,6 @@ Xong 20 tập và 9 ngoại truyện (Resolution và 8 phim trong `linh-ngan`), 
 | Mô hình giọng, bộ nghe lại, bộ đổi giọng | `tools/moi.sh` tải lại |
 | Trang quản lý phim, trang mở kênh | của tài khoản cũ, tài khoản khác không mở được. Mã nguồn ở `trang/` và `kenh/trang/` |
 
+**Tập 15 đến 20 nằm ở trang riêng tư thứ hai** (từ 29/12/2026, vì trang cũ đã đầy): mã ở `trang2/`, cách làm ở `trang2/README.md`. Hai trang có đường dẫn sang nhau. Tập 21 trở đi cũng để ở trang này.
+
 **Dựng lại trang quản lý ở tài khoản mới**: tạo trang mới (đừng dùng slug cũ trong `trang/README.md`), đưa phim lên từng phần dưới 32 MB như `tools/publish.sh` cắt, lấy danh sách file đã lên, chạy `trang/kho.py <danh sách>` để ghi `kho.json` mới, rồi `trang/ghep.py`. Mã file trong `kho.json` hiện tại chỉ đúng với trang cũ. Địa chỉ trang mở kênh trong `kenh/trang/sua-trang-phim.py` cũng phải đổi.

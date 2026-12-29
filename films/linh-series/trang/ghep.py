@@ -105,3 +105,6 @@ rep("route();\n}\n</script>", """route();
 (H/"index.html").write_text(s, "utf-8"); print(len(s), "bytes", len(K), "films")
 # the channel "Trà Sữa Đổi Bổ Sung": a title for YouTube, a post and a button for Facebook, its name filled in
 import subprocess, sys; subprocess.run([sys.executable, str(H.parent/"kenh/trang/sua-trang-phim.py"), "--ap", str(H/"index.html")], check=True)
+# the way to the second page (../trang2): last, since the script above looks for the plain row of links
+s = (H/"index.html").read_text("utf-8"); a = '<nav class="nav"><a href="#lich">'; assert s.count(a) == 1
+(H/"index.html").write_text(s.replace(a, '<nav class="nav"><a href="https://claude.ai/artifact/TvJSjeSY22HLHXpWfjbAdw">Tập 15 đến 20</a><a href="#lich">'), "utf-8")
