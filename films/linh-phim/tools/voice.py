@@ -24,7 +24,7 @@ def clip(name):
         x = np.concatenate(y)
     else: x = fade(x[max(0, u[0][0]-SR//50):u[-1][1]+SR//25])
     v = np.abs(x) > .05*np.abs(x).max(); return x*(.1/np.sqrt(np.mean(x[v]**2)+1e-12))
-TEMPO = {"linh": 1.12, "khoa": 1.1, "minh": 1.1, "thay": 1.08, "narrator": 1.08, "ship": 1.1, "vy": 1.1, "sep": 1.12, "khach": 1.1, "tam": 1.1, "bv": 1.08, "doi": 1.08, "thu": 1.06, "ben": 1.04, "carter": 1.06, "be": 1.05, "app": 1.1}
+TEMPO = {"linh": 1.12, "khoa": 1.1, "minh": 1.1, "thay": 1.08, "narrator": 1.08, "ship": 1.1, "vy": 1.1, "sep": 1.12, "khach": 1.1, "tam": 1.1, "bv": 1.08, "doi": 1.08, "thu": 1.06, "ben": 1.04, "carter": 1.06, "be": 1.05, "app": 1.1, "trum": 1.0, "xuong": 1.1, "tu": 1.08, "dau": 1.1, "bup": 1.0, "mat": 1.05, "me": 1.08, "ghiam": 1.0}
 LT = {**{}, **(json.loads((H/"tempo.json").read_text()) if (H/"tempo.json").exists() else {})}   # per line, when one take drags
 def tempo(x, k): p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={k}", "-f", "f64le", "-"], input=x.astype("<f8").tobytes(), capture_output=True, check=True); return np.frombuffer(p.stdout, "<f8").copy()
 def giant(y, k=.84, low=.28):   # a chest the size of a hill: three semitones down with its formants, a doubled octave below, a little stone around it
@@ -33,10 +33,28 @@ def giant(y, k=.84, low=.28):   # a chest the size of a hill: three semitones do
 def cold(y):   # the same girl a shade lower, with a second voice just behind her
     P = lambda x, k: np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"asetrate={int(SR*k)},aresample={SR},atempo={1/k:.5f}", "-f", "f64le", "-"], input=x.astype("<f8").tobytes(), capture_output=True, check=True).stdout, "<f8")
     a = P(y, .93); b = P(y, .8); d = int(.022*SR); n = min(len(a), len(b)); a, b = a[:n].copy(), b[:n]; a[d:] += .22*bp(b, 120, 2600)[:n-d]; return a
+shift = lambda x, k, f="": np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"rubberband=pitch={k}{f}", "-f", "f64le", "-"], input=np.asarray(x).astype("<f8").tobytes(), capture_output=True, check=True).stdout, "<f8").copy()
+def mask(y):   # the narrator behind the mask of the Boss: lower, darker, an octave of breath under it, close walls. Tune it so that a sharp ear can still know him
+    a = shift(y, .86); b = shift(y, .5); n = min(len(a), len(b)); a, b = a[:n], b[:n]; a = a*.72+.42*bp(a, 90, 900)+.2*bp(b, 40, 420); z = np.concatenate([a, np.zeros(SR//8)]); w = z.copy()
+    for ms, g in ((7, .16), (13, .1), (23, .07)): d = int(ms*SR/1000); w[d:] += g*bp(z, 150, 2400)[:-d]
+    return w
+def fx(y, k):
+    if k == "old": return shift(y, .93, ":formant=preserved")*.8+.2*bp(shift(y, .93), 90, 700)[:len(y)] if len(shift(y, .93)) == len(y) else shift(y, .93, ":formant=preserved")   # three years older: a semitone and more down, the same mouth
+    if k == "phone": z = bp(np.tanh(2.2*bp(y, 330, 3100)/(np.abs(y).max()+1e-9)), 330, 3100); return z
+    if k == "radio": z = bp(np.tanh(2.6*bp(y, 420, 2900)/(np.abs(y).max()+1e-9)), 420, 2900); return z+.012*np.random.default_rng(4).standard_normal(len(z))*np.abs(z).max()
+    if k == "horn":   # a loudspeaker on a pole over an empty field: narrow, a little broken, its echo comes back twice
+        z = bp(np.tanh(2.0*bp(y, 300, 3600)/(np.abs(y).max()+1e-9)), 260, 3600); z = np.concatenate([z, np.zeros(int(.42*SR))]); w = z.copy()
+        for ms, g in ((165, .2), (330, .09)): d = int(ms*SR/1000); w[d:] += g*bp(z, 400, 2200)[:-d]
+        return w
+    return y
 lines = {l["id"]: l for l in json.loads((H/"lines.json").read_text("utf-8"))}; only = set(filter(None, (sys.argv[2] if len(sys.argv) > 2 else "").split(","))); keep = lambda f: json.loads((H/"voice"/f).read_text("utf-8")) if only else {}; dur, lips = keep("dur.json"), keep("lips.json")
-for lid, picks in json.loads((H/(sys.argv[1] if len(sys.argv) > 1 else "picks.json")).read_text("utf-8")).items():
+PK = json.loads((H/(sys.argv[1] if len(sys.argv) > 1 else "picks.json")).read_text("utf-8"))
+for lid, picks in PK.items():
     if only and lid not in only: continue
-    y = np.concatenate([np.zeros(int(p*SR)) if not isinstance(p, str) else clip(p) for p in picks]); w = lines[lid]["who"]; y = tempo(hp(y, 75), LT.get(lid, TEMPO.get(w, 1.05)))
+    y = np.concatenate([np.zeros(int(p*SR)) if not isinstance(p, str) else clip(p) for p in picks]); w = lines[lid]["who"]; src = lines[lid].get("copy"); w0 = lines[src]["who"] if src else w; y = tempo(hp(y, 75), LT.get(lid, TEMPO.get(w0, 1.05)))
+    if w0 == "trum": y = mask(y)
+    if w == "bup": y = shift(y, .94)
+    y = fx(y, lines[lid].get("fx"))
     if w == "troi": y = giant(y)
     if w == "ben": y = giant(y, .93, .12)   # a tower, but every word must be heard
     if w == "yen": d = int(.031*SR); z = hp(y, 700); y = y.copy(); y[d:] += .2*z[:-d]; y[2*d:] += .1*z[:-2*d]   # a voice with a little room left in it

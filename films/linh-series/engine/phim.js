@@ -26,7 +26,8 @@ export const nghia = (t, t0, term, mean, art, { y = 250, t1 = 1e9, col = '#2b3f9
 export const keTiep = (t, t0, n, y = 330) => { card(t, t0, `TẬP ${n}\nXEM LIỀN!`, 540, y, { size: 118, fill: '#ffd23f', id: 'cta' }); };
 export const bangChuyen = (t, s, term, y = 250) => card(t, s, term, 540, y, { size: term.length > 14 ? 78 : 92, fill: '#ffd23f', id: 'nx' });
 // caption settings for all six films
-export const CAP = { y: 1500, size: 74, max: 930 };
+export const MAXY = 1600, tikTok = c => ({ ...c, y: Math.min(c.y, MAXY) });   // below this TikTok writes the name, the text and the music of the post over the picture
+export const CAP = { y: 1500, size: 74, max: 930, pop_: .07, gap: 1.3 };
 export const cover = (l1, l2, n, { c1 = '#fff6dd', c2 = '#ffd23f', plate = '#2b3f9b', y = 190, z = 136 } = {}) => () => { if (!POSTER) return; reset(); const g = Tn.g, ln = (s, yy, zz, fill) => { let k = zz; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(k); while (g.measureText(s).width > 960) g.font = BG(--k); text(s, 540, yy + 10, { font: BG(k), fill: INK, outlineW: 34 }); text(s, 540, yy, { font: BG(k), fill, outlineW: 28 }); }; ln(l1, y, z, c1); ln(l2, y + z * 1.12, z, c2); push(); translate(540, 1740); rotate(-.02); shape(rr(-360, -62, 720, 124, 30), { fill: plate, lw: 11 }); text(`LINH ĐI THỰC TẬP · TẬP ${n}`, 0, 5, { font: BG(42), fill: '#fff6dd' }); pop(); };
 // every caption ends with its shot (more: {line: time})
 export const cat = (more = {}) => K.layCaptions({ ...Object.fromEntries(Object.entries(X.VO).map(([id, t]) => [id, K.shotAt(t).t1])), ...more });

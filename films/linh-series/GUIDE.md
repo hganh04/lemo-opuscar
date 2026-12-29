@@ -13,6 +13,13 @@ A vertical cartoon series about legal English for Vietnamese law students. 1080�
 7. **New music and new sound effects, in a style that is current**, never one used before (table below).
 8. **The end**: the next English term, Linh's confident wrong guess, narrator: "Đúng hay sai? Hẹn bạn ở tập sau!", a card "XEM Ở TẬP n NHÉ!", and a last image worth a comment.
 
+**From episode 15 on (the film season, `films/linh-phim`, 29 December 2026).** The owner's first posts got about 2,000 views on TikTok; the script had to hold people who have never seen the series. What changed against the list above, and stays changed unless the numbers say otherwise:
+
+- 85 to 115 seconds, a cut about every three seconds, no quiz that stands still. The right meaning of the term is the key that solves the story, shown for the four seconds in which it solves it.
+- The first frame is a shot everybody knows from a famous film, with Linh in the wrong place in it, and one line under three seconds. Before second ten: what she needs, by when, what she loses.
+- Every film stands alone; the thread (one lawsuit, each verdict causing the next trouble) is a reward for those who follow. Planted: the narrator is thirsty at the end of 15 to 18, the Boss's stick is a microphone, his voice is the narrator's, lowered; 19 cuts the narrator off; 20 has none until the mask falls.
+- A parody takes a film's situation, camera move and light, never its picture, tune, costume or logo. Plan, rules and plants: `linh-phim/TREATMENT.md`. New people: `engine/cast15.js`; what the season's films import: `engine/phim.js`; the lines of all six: `linh-phim/tools/lines.py`.
+
 Vietnamese lines in Vietnamese voices, English terms in English pronunciation. No library credit or watermark in the films. Never repeat a term:
 
 | Tập | Term | World | Music |
@@ -31,7 +38,12 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 12 | Blind trust | Mùng Hai Tết mẹ: the heist of a biscuit tin | drum and bass, toy piano |
 | 13 | Silent partner | Mùng Ba Tết thầy: the whole film seen through Yên's eyes; 31 "em" | nu-disco Tết 118, đàn tranh, upright, đàn bầu |
 | 14 | Cooling-off period | why Yên became a ghost: the bicycle, seven days in two halves of the picture, the flood, the red basin, the letter nobody could deliver | one melody at 124: ballad at half time (62), ice, melodic techno |
-| 15 | Skeleton argument (Linh: "cãi lộn với bộ xương ạ?") | to be made; Vy gives Linh a paper from her office | to be made |
+| 15 | Skeleton argument | The Shining: a skeleton with an axe at Vy's door; he argued 47 pages in 1921 | spooky swing 92, harpsichord, theremin |
+| 16 | Under duress | The Godfather: under forty metres of bridal skirt | mandolin waltz, drill 140 |
+| 17 | Red herring | Detective Conan: count the fish in five seconds, the thief walks behind them | jazz fusion 126, slap bass, wah |
+| 18 | Time-barred | Interstellar: a bar where a cup costs a year; the bookshelf | church organ, ticking, hardwave 120 |
+| 19 | Survival clause | Squid Game: the clauses are the players, Confidentiality cannot be shot | recorder out of tune, hard techno 150, music box |
+| 20 | Class action | Avengers: Endgame: a snap makes people give up five thousand đồng; the gates; who the narrator is | trailer orchestra 92, vinahouse 140, felt piano |
 
 Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith, Non-disclosure agreement (23 tháng Chạp, ska 152), Resolution (New Year's Day, side film of episode 2, `linh-dau/t21`: festival pop 128 round "Auld Lang Syne"; midnight goes round the world and every clock has its hands up).
 
@@ -54,7 +66,10 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
 | 14 | CÒN TRONG HẠN (swims: `swim`) | 23 tháng Chạp | KÍN MỎ |
-| | | Resolution (Tết dương) | MAI BẮT ĐẦU |
+| 15 | CÒN 3 KHÚC XƯƠNG | Resolution (Tết dương) | MAI BẮT ĐẦU |
+| 16 | HẾT LÀM MÈO | 17 | CON THỨ TÁM |
+| 18 | HẾT HẠN LÀ HẾT | 19 | SỐ 000 |
+| 20 | VÔ CỰC QUẠC | | |
 
 Used in the middle of a film, not to be used again: DJ VỊT (3, at a record player; `deck` in `linh-dau/t3/caphe.js`).
 
@@ -76,7 +91,7 @@ The print must look printed on cloth, not stuck on (the owner's note on the firs
 
 **The subtitle stays below the print** as well: `node films/linh-series/tools/seen.mjs <film>` measures every shot and says by how much to lower it (`cap` in `main.js`). The intern's badge hangs low by both corners, the name badge LINH sits under the print (`badgeAt` in `sets7.js`).
 
-**Memes** (the owner asks for them since 27 December 2026): play the format with our own people, drawing, words and music, never the clip, the picture or the tune of the original; the characters keep their own hair; a line or a cause leads into it and the story comes back afterwards; none on the quiet scene of a film. Used so far: 1 the stopped film, the sums in the air, the jumping lens, the dancing bearers, the drink in a room that goes under (`linh-dau/t1/open.js`, `meme.js`); 8 fourteen million futures. Frames without captions, for a trailer: `?nocap=1`.
+**Memes** (the owner asks for them since 27 December 2026): play the format with our own people, drawing, words and music, never the clip, the picture or the tune of the original; the characters keep their own hair; a line or a cause leads into it and the story comes back afterwards; none on the quiet scene of a film. Used so far: 1 the stopped film, the sums in the air, the jumping lens, the dancing bearers, the drink in a room that goes under (`linh-dau/t1/open.js`, `meme.js`); 8 fourteen million futures; 15 to 20 a film each (see above). Frames without captions, for a trailer: `?nocap=1`.
 
 **A camera over flat artwork**: `Tn.BASE.m` in `toon.js` is the matrix every `reset()` starts from; set it (as `view(cx, cy, zoom, roll)` in `linh-dau/t21/nammoi.js` does) and the whole picture is drawn again at that size with lines of the same weight, instead of being enlarged. Back to `null` before the captions. Small figures get thinner lines (`thin` in `t21/main.js`), or an open mouth looks like a beard.
 

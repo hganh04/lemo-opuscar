@@ -48,9 +48,9 @@ Mọi hình, thoại, nhạc đều tự làm; không dùng clip, hình, giai đ
 
 | Tập | Thẻ vịt | Nhạc |
 |---|---|---|
-| 15 | CÒN BA KHÚC | nhạc kinh dị hài: theremin, đàn harpsichord, trống swing 92 |
+| 15 | CÒN 3 KHÚC XƯƠNG | nhạc kinh dị hài: theremin, đàn harpsichord, trống swing 92 |
 | 16 | HẾT LÀM MÈO | valse Sicily mandolin, rồi drill 140 |
 | 17 | CON THỨ TÁM | jazz fusion 126: kèn, bass vỗ, guitar wah |
-| 18 | ĐI NỘP ĐƠN ĐI | đàn ống nhà thờ, tiếng tích tắc, hardwave 120 |
+| 18 | HẾT HẠN LÀ HẾT | đàn ống nhà thờ, tiếng tích tắc, hardwave 120 |
 | 19 | SỐ 000 | sáo trẻ con lệch tông, hard techno 150 |
 | 20 | VÔ CỰC QUẠC | dàn nhạc phim bom tấn 100, rồi vinahouse 140 |

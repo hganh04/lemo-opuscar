@@ -7,28 +7,28 @@ Bản này viết cho Claude ở một phiên mới, không có bộ nhớ và k
 1. **Có đủ mã chưa?** Phải có `films/linh-series/GUIDE.md` và 23 phim trong `kiem/phim.txt`. Nếu phiên mở ở nhánh khác: `git fetch origin claude/dazzling-planck-n0amjq && git merge FETCH_HEAD`. Nhánh này gộp đủ mọi nhánh trước 29/12/2026; các nhánh `claude/…` cũ hơn chỉ để xem lại.
 2. **Cài máy** (chạy nền): `bash films/linh-series/tools/moi.sh`. Lần thử 29/12/2026 trên máy trắng mất khoảng 5 phút, dùng 16 GB. Ngoài GitHub, PyPI và npm, môi trường phải cho phép `huggingface.co` và `us.aws.cdn.hf.co`. Xong thì in `MACHINE-READY`.
 3. **Tự kiểm**: `bash films/linh-series/tools/kiem.sh`, khoảng 2 phút. Vẽ một khung của từng phim, dựng lại tiếng của từng phim rồi so với mẫu. Phải ra `ALL-SAME`. Chưa ra thì tìm lý do trước, đừng làm phim mới.
-4. **Đọc** theo thứ tự: [`YEU-CAU.md`](YEU-CAU.md) (người dùng muốn gì, đã chê gì) → [`GUIDE.md`](GUIDE.md) (một tập được làm thế nào) → [`engine/RIG.md`](engine/RIG.md) (nhân vật) → [`TIENDO.md`](TIENDO.md) (lỗi đã gặp ở từng tập) → `styles/scifi-toon/STYLE.md` và `DIRECTOR.md`. Làm tập 15 thì đọc thêm `films/linh-cooling/TREATMENT.md`.
+4. **Đọc** theo thứ tự: [`YEU-CAU.md`](YEU-CAU.md) (người dùng muốn gì, đã chê gì) → [`GUIDE.md`](GUIDE.md) (một tập được làm thế nào) → [`engine/RIG.md`](engine/RIG.md) (nhân vật) → [`TIENDO.md`](TIENDO.md) (lỗi đã gặp ở từng tập) → `styles/scifi-toon/STYLE.md` và `DIRECTOR.md`. Làm tập mới thì đọc thêm `films/linh-phim/TREATMENT.md` (cách làm từ tập 15).
 
 Bằng chứng dựng lại được: ngày 29/12/2026, từ một máy trắng, phim Default (`linh-ngan/t61`) dựng lại từ mã nguồn trùng với bản đang đăng (SSIM 0,994, khung thấp nhất 0,983; tiếng trùng hoàn toàn), và giọng Linh thu câu mới được máy nghe lại đúng.
 
 ## 2. Làm một tập mới
 
-Theo `GUIDE.md` mục 1 đến 6. Thứ tự: chọn từ (câu Linh đoán sai ở cuối tập trước) → `FACTS.md` → `TREATMENT.md` với ba cấu trúc → chép `films/linh-silent` rồi `tools/sync.sh` → `lines.json`, thu giọng, nghe lại → `story.js`, `main.js` → soi từng cảnh (`look.sh`, `strip.sh`) → nhạc, tiếng, trộn → dựng → soi bản cuối mỗi nửa giây → giao phim, phụ đề, ảnh bìa, lời đăng → ghi `TIENDO.md`, bảng nhạc và bảng thẻ vịt trong `GUIDE.md` → thêm phim vào `kiem/phim.txt`, chạy `tools/kiem.sh --mau <phim>`.
+Theo `GUIDE.md` mục 1 đến 6. Thứ tự: chọn từ (câu Linh đoán sai ở cuối tập trước) → `FACTS.md` → `TREATMENT.md` với ba cấu trúc → chép `films/linh-phim/t17` (hoặc cả mùa) rồi `tools/sync.sh` → `lines.json`, thu giọng, nghe lại → `story.js`, `main.js` → soi từng cảnh (`look.sh`, `strip.sh`) → nhạc, tiếng, trộn → dựng → soi bản cuối mỗi nửa giây → giao phim, phụ đề, ảnh bìa, lời đăng → ghi `TIENDO.md`, bảng nhạc và bảng thẻ vịt trong `GUIDE.md` → thêm phim vào `kiem/phim.txt`, chạy `tools/kiem.sh --mau <phim>`.
 
 - **Không bao giờ** vẽ nhân vật kiểu khác hay thiết kế giọng khác cho người đã có: hình ở `engine/`, giọng mẫu ở `cast/` của các tập.
 - `films/` bị git bỏ qua: `git add -f`, không thêm `out/` và file mp4. Commit và push sau mỗi phần xong, vì máy ảo bị xóa khi phiên kết thúc.
 
 ## 3. Loạt phim đang ở đâu
 
-Xong 14 tập và 9 ngoại truyện (Resolution và 8 phim trong `linh-ngan`), đều dùng khung nhân vật 4. Nhạc, thế giới và thẻ vịt của từng phim: bảng trong `GUIDE.md`.
+Xong 20 tập và 9 ngoại truyện (Resolution và 8 phim trong `linh-ngan`), đều dùng khung nhân vật 4. Tập 15 đến 20 (mùa điện ảnh, 29/12/2026) nằm ở `films/linh-phim/t15` … `t20`, nhánh `claude/vibrant-cori-26j03z`. Nhạc, thế giới và thẻ vịt của từng phim: bảng trong `GUIDE.md`.
 
 | Việc kế tiếp | Ghi chú |
 |---|---|
-| Tập 15, Skeleton argument | Linh đoán "cãi lộn với bộ xương ạ?"; cô Vy đưa Linh một tờ giấy của văn phòng (cuối tập 14). Ý đã đề xuất, chưa làm: meme "Dạ gỗ xà cừ ạ" |
+| Tập 21 trở đi (mùa mới) | tập 20 khép mùa: người dẫn chuyện đã lộ mặt và được mời ly đầu tiên. Mùa sau nên chờ số liệu TikTok của tập 15 đến 20 (biểu đồ giữ chân người xem) rồi mới chọn cách mở |
 | Ngoại truyện Third party | người dùng muốn thử nhạc trend với meme |
 | Ý khác | bộ clip phản ứng nền xanh |
 
-**Lịch đăng** (mảng `LICH` trong `trang/goc.html`), 19:30 nếu không ghi khác: tập 1 ngày 30/12/2026, tập 2 ngày 31/12, Resolution 12:00 trưa 1/1/2027, tập 3 ngày 12/1, tập 4 ngày 15/1, rồi hai tập một tuần xen ngoại truyện, tập 11, 12, 13 đúng Mùng 1, 2, 3 Tết (6, 7, 8/2), tập 14 ngày 14/2.
+**Lịch đăng** (mảng `LICH` trong `trang/goc.html`), 19:30 nếu không ghi khác: tập 1 ngày 30/12/2026, tập 2 ngày 31/12, Resolution 12:00 trưa 1/1/2027, tập 3 ngày 12/1, tập 4 ngày 15/1, rồi hai tập một tuần xen ngoại truyện, tập 11, 12, 13 đúng Mùng 1, 2, 3 Tết (6, 7, 8/2), tập 14 ngày 14/2. Tập 15 đến 20 chưa xếp ngày; vì mỗi tập đứng riêng được nên có thể đăng trước, theo đúng thứ tự 15 → 20.
 
 **Câu hỏi còn chờ người dùng**
 - Dời tập 3 lên 5/1 và tập 4 lên 8/1 cho kín chỗ trống sau 1/1?
