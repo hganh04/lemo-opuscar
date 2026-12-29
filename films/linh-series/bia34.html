@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas><script type="module">
+// the TikTok cover: 1080 × 1920 with every word inside the 3:4 crop of the profile grid (y 240 to 1680). tools/bia34.mjs calls draw(cover) for each line of trang/bia-tiktok.json
+import * as Tn from './engine/toon.js';
+const { INK, push, pop, translate, rotate, reset, shape, rr, text } = Tn, BG = z => `400 ${z}px Bungee`, c = document.getElementById('c'); Tn.init(c); const x = c.getContext('2d'); await document.fonts.load('400 60px Bungee', 'Ắếợ');
+const fit = (s, z, w) => { x.setTransform(1, 0, 0, 1, 0, 0); x.font = BG(z); while (x.measureText(s).width > w) x.font = BG(--z); return z; };
+// z zoom, cx the column of the frame that stands in the middle, top the row of the frame that comes right under the two lines, py the middle of the plate inside the 3:4 picture
+window.draw = async ({ img, l1, l2, c1 = '#fff6dd', c2 = '#ffd23f', ep, term, plate = '#2b3f9b', z = 1, cx = 540, top = 500, py = 1262 }) => {
+  const im = new Image(); im.src = img; await im.decode(); Tn.frame(1); x.setTransform(1, 0, 0, 1, 0, 0); const hw = 540 / z, X = Math.max(hw, Math.min(1080 - hw, cx)), oy = 240 + 306 - top * z, ox = 540 - X * z, h = 1920 * z;
+  x.fillStyle = '#100a28'; x.fillRect(0, 0, 1080, 1920); x.drawImage(im, ox, oy, 1080 * z, h);
+  // where the frame ends above or below, its last rows go on, outside the 3:4 picture
+  const sx = X - hw; if (oy > 0) x.drawImage(im, sx, 1, 2 * hw, 3, 0, 0, 1080, oy + 2); if (oy + h < 1920) x.drawImage(im, sx, 1915, 2 * hw, 3, 0, oy + h - 5 * z, 1080, 1920 - oy - h + 5 * z);
+  const sh = x.createLinearGradient(0, 240, 0, 640); sh.addColorStop(0, 'rgba(16,10,40,.42)'); sh.addColorStop(1, 'rgba(16,10,40,0)'); x.fillStyle = 'rgba(16,10,40,.42)'; x.fillRect(0, 0, 1080, 240); x.fillStyle = sh; x.fillRect(0, 240, 1080, 400);
+  const ln = (s, y, zz, f) => { reset(); text(s, 540, y + 10, { font: BG(zz), fill: INK, outlineW: 34 }); text(s, 540, y, { font: BG(zz), fill: f, outlineW: 28 }); };
+  if (l2) { const a = fit(l1, 122, 985), b = fit(l2, 122, 985); ln(l1, 240 + 104, a, c1); ln(l2, 240 + 104 + 78 + b * .56, b, c2); } else ln(l1, 240 + 112, fit(l1, 140, 985), c1);
+  const k = fit(term, 66, 760); reset(); push(); translate(540, 240 + py); rotate(-.02); shape(rr(-425, -80, 850, 160, 32), { fill: plate, lw: 11 }); text(`LINH ĐI THỰC TẬP, ${ep}:`, 0, -38, { font: BG(fit(`LINH ĐI THỰC TẬP, ${ep}:`, 41, 770)), fill: '#fff6dd' }); text(term, 0, 28, { font: BG(k), fill: '#ffd23f' }); pop();
+}; window.READY = true;
+</script></body></html>

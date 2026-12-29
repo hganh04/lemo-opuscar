@@ -9,3 +9,5 @@
 - The days in the timetable (16 February to 5 March 2027, Tuesdays and Fridays) are a proposal of ours; the owner has not chosen them.
 
 A new film for an episode: upload its files, change its line in `kho.json`, run `ghep.py`, publish `index.html`, and delete the old files last. A new episode: also its texts in `loi.py`, and `FILM` and `NGAY` in `ghep.py`.
+
+The TikTok covers `tiktok/` and `tiktok-9x16/` come from `../tools/bia34.mjs`; see the end of `../trang/README.md`.
