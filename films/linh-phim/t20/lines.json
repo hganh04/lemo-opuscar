@@ -14,6 +14,16 @@
 "style": "(brave, shouting)"
 },
 {
+"id": "n0",
+"who": "linh",
+"parts": [
+"vi:Ủa, hôm nay không có ai đọc tên tập hả? Để em đọc! Tập hai mươi!",
+"en3:Class action"
+],
+"cap": "Ủa, hôm nay không ai | đọc tên tập hả? | Để em đọc! Tập 20: | CLASS ACTION!",
+"style": "(puzzled, looking around, then proud announcer)"
+},
+{
 "id": "a3",
 "who": "trum",
 "say": "Vậy sao? Để coi.",

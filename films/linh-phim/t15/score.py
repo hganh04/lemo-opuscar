@@ -9,7 +9,8 @@ def tip(c, a, e, g=.5): bassl(c, a, e, [38, 34, 31, 33], (0, 1, 2, 3), U("contra
 def bsn(c, a, e, g=.5, tp=-12): seq(c, U("bassoon_stac", .85), [(q, m+tp, d*.8) for q, m, d in TU], g, -.15, a, 16, e, .12)
 B = 104
 c, n = cue(0, Z("hook"), B, .4, .8); [c.at(I.timp(38), t, .9) for t in (0, .36, .72)]; c.at(note("cellos_spic", 38, .4, .9), 0, .6); c.at(I.brass(.7, (50, 56, 62, 68), 1, 4200), .94, .9); c.at(I.trem(Z("hook")-1., (62, 68, 74), 1, 1.5, 3200, 13), 1.0, .5); c.out(M, -19, .05)
-c, n = cue(A("ring")+.1, A("brief")-.05, B, .3); [c.p(note("violins_pizz", m, .3, .8), q, .5) for q, m in ((0, 62), (.5, 65), (1, 68))]; c.out(M, -25, .1)
+c, n = cue(A("ring")+.1, A("title"), B, .3); [c.p(note("violins_pizz", m, .3, .8), q, .5) for q, m in ((0, 62), (.5, 65), (1, 68))]; c.out(M, -25, .1)
+c, n = cue(A("title")+.14, A("brief")-.04, B, .35, 1.); tip(c, 0, n, .7); bsn(c, 0, n, .5); swing(c, 0, n, .9); ooh(c, 0, n, .4); c.out(M, -21, .05); hitall(A("title")+.14, (50, 57, 62, 65), .7)
 c, n = cue(A("brief")+.1, inX("b1", .44), B); tip(c, 0, n, .5); c.out(M, -25, .05)
 hitall(inX("b1", .46), (50, 53, 57, 62), .7)
 drone(inX("b1", .55), Z("threat"), 38, -30)

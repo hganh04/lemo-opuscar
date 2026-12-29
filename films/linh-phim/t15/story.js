@@ -3,6 +3,7 @@ export const PLAN = [
   ['hook', 'door', { pre: 1.02, vo: ['a1'], post: .12 }],
   ['bell', 'vp', { pre: .42, vo: ['a2'], post: .5 }],
   ['ring', 'door', { min: 1.55 }],
+  ['title', 'hall', { pre: 0.42, vo: ['n0'], post: 0.4 }],
   ['brief', 'vp', { pre: .5, vo: ['b1'], post: .1 }],
   ['threat', 'vp', { pre: .15, vo: ['b2'], post: .55 }],
   ['guess', 'vp', { pre: .15, vo: ['b3'], post: .3 }],

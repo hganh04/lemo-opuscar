@@ -2,6 +2,7 @@
 export const PLAN = [
   ['turn', 'field', { pre: .15, vo: ['a1'], post: .45 }],
   ['freeze', 'field', { pre: .3, vo: ['a2'], post: .2 }],
+  ['title', 'card', { pre: 0.42, vo: ['n0'], post: 0.4 }],
   ['rule', 'field', { pre: .15, vo: ['a3'], post: .15 }],
   ['sneeze', 'field', { min: 2.35 }],
   ['recipe', 'box', { pre: .2, vo: ['b1'], post: .2 }],

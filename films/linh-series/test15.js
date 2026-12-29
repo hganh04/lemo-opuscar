@@ -1,5 +1,5 @@
 // test sheets of episodes 15 to 20: node films/linh-series/tools/snap.mjs "test15.html?v=0" out.png 1900 1500
-import * as Q from './engine/kit.js'; import * as Z from './engine/cast15.js'; import { vit } from './engine/cast1.js';
+import * as Q from './engine/kit.js'; import * as Z from './engine/cast15.js'; import { vit } from './engine/cast1.js'; import { truon } from './engine/truon.js';
 const { Tn, person, fig } = Q, cv = document.getElementById('c'); cv.width = innerWidth; cv.height = innerHeight; const g = Tn.init(cv); for (const f of ['800 40px "Baloo 2"', '400 40px Bungee', '400 40px VT323']) await document.fonts.load(f, 'Ắế');
 const v = +(new URLSearchParams(location.search).get('v') ?? 0), t = 1.3; Tn.frame(t); g.fillStyle = v === 1 ? '#d9cfe0' : '#a9c4cf'; g.fillRect(0, 0, cv.width, cv.height);
 const at = (x, y, s, f) => { Tn.reset(); Tn.push(); Tn.translate(x, y); Tn.scale(s); f(); Tn.pop(); }, P = (who, o, dress, x, y, s) => { Tn.reset(); person({ ...fig(who, t, { mute: true, noGest: true, ...o }), ...dress, x, y, s }); };
@@ -17,3 +17,5 @@ if (v === 2) {
 }
 if (v === 3) { [0, .3, .5, .62, 1].forEach((a, i) => at(210 + i * 375, 1300, .74, () => Z.bup(0, 0, 1, { a, red: a === 1 ? 1 : 0, o: a === 1 ? .6 : 0 }))); }
 window.READY = true;
+
+if (v === 5 || v === 6) for (let i = 0; i < 9; i++) { Tn.reset(); truon({ ...fig(v === 5 ? 'linh' : 'khoa', t, { mute: true, noGest: true, turn: .85, look: [.5, 0] }) }, 260 + (i % 3) * 860, 560 + Math.floor(i / 3) * 660, 1.6, i / 9); Tn.reset(); Tn.text(String(i), 60 + (i % 3) * 860, 70 + Math.floor(i / 3) * 680, { font: '800 50px "Baloo 2"', fill: '#fff' }); }

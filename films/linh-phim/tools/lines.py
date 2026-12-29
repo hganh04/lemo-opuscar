@@ -6,6 +6,7 @@ T = {}
 T["t15"] = """
 a1 xuong XƯƠNG TỚI RỒI ĐÂY! || Xương tới rồi đây! || (gleeful, mischievous shouting, playful villain)
 a2 linh Ủa? Có chuông cửa mà? || Ủa, có chuông cửa mà? || (deadpan, puzzled, calm)
+n0 narrator Linh đi thực tập, tập 15: Skeleton argument! || Linh đi thực tập! Tập mười lăm! {en:Skeleton argument} || (bright, playful show announcer)
 b1 vy Quán trà sữa kiện Đế Chế Trân Châu. | Viết skeleton argument. | 8 giờ sáng mai nộp! || Quán trà sữa kiện Đế Chế Trân Châu. Viết cho tôi bản {en:Skeleton argument} Tám giờ sáng mai nộp!
 b2 vy Sai là khỏi thực tập nữa. || Viết sai, là khỏi thực tập nữa. || (cold, sharp, threatening)
 b3 linh Bộ xương… cộng cãi lộn… | Là phải cãi lộn với bộ xương hả?! || Bộ xương, cộng cãi lộn. Là phải cãi lộn với bộ xương hả?
@@ -43,6 +44,7 @@ a1 trum Tôi sẽ cho em một lời đề nghị… | mà em không thể từ 
 a2 linh Dạ, em từ chối ạ. || Dạ thôi, em từ chối ạ. || (polite, cheerful, innocent)
 a3 trum Không. Ý tôi là… | KHÔNG THỂ từ chối. || Không phải. Ý tôi là, không thể từ chối. || (slow, hoarse, slightly irritated crime boss)
 a4 linh Dạ, em hiểu rồi. | Em từ chối. || Dạ, em hiểu rồi ạ. Em từ chối. || (polite, sweet, firm)
+n0 narrator Linh đi thực tập, tập 16: Under duress! || Linh đi thực tập! Tập mười sáu! {en:Under duress} || (bright, playful show announcer)
 b1 trum Vậy thì chú Tư. Sáng nay… | chú nhận được quà của tôi chưa? || Vậy thì chú Tư. Sáng nay, chú nhận được quà của tôi chưa? || (slow, hoarse, sinister, quiet)
 b2 tu Trời ơi! Cái đầu | linh vật của quán tôi! || Trời ơi! Cái đầu linh vật của quán tôi! || (screaming in horror)
 b3 trum Quán đẹp quá ha. | Lỡ mà cháy… thì uổng lắm. || Quán đẹp quá ha. Lỡ mà cháy, thì uổng lắm. || (slow, hoarse, sinister, quiet)
@@ -82,6 +84,7 @@ a3 khoa Cá ở đâu ra vậy trời?! || Cá ở đâu ra mà nhiều vậy tr
 a2 narrator Bảy con! | Bạn đếm đúng không? || Bảy con! Bạn đếm đúng không? || (excited game show host)
 b1 vy Khoan. Két sắt… trống trơn rồi. || Khoan đã. Két sắt, trống trơn rồi. || (cool, suspicious)
 b2 khoa Bằng chứng để kiện Ông Trùm! | Mất hết rồi! || Bằng chứng, để kiện Ông Trùm! Mất hết rồi! || (panicking, loud)
+n0 narrator Linh đi thực tập, tập 17: Red herring! || Linh đi thực tập! Tập mười bảy! {en:Red herring} || (bright, playful show announcer)
 b3 linh Sự thật… chỉ có một! || Sự thật, chỉ có một! || (heroic detective, dramatic)
 b4 linh Red herring là cá trích đỏ. | Vậy thủ phạm… | chính là CON CÁ NÀY! || {en:Red herring} là cá trích đỏ. Vậy thủ phạm, chính là con cá này! 
 b5 minh Cá không có tay. | Mở két sao được? || Cá không có tay. Mở két sao được? || (flat, dry)
@@ -111,6 +114,7 @@ k3 narrator Ủa… trà sữa | không có phần tôi hả? || Ủa, trà sữ
 T["t18"] = """
 a1 khoa Linh ơi. Ba năm rồi. | Linh đang ở đâu vậy? || Linh ơi. Ba năm rồi. Linh đang ở đâu vậy? || (sad, tired, older man, soft voice) || old
 a2 linh Linh mới uống | có ba ly thôi mà! || Linh mới uống, có ba ly thôi mà! || (sobbing, crying hard)
+n0 narrator Linh đi thực tập, tập 18: Time-barred! || Linh đi thực tập! Tập mười tám! {en:Time-barred} || (bright, playful show announcer)
 b1 vy Nộp đơn trong hôm nay! | Hết thời hiệu là time-barred! || Nộp đơn trong hôm nay nha! Hết thời hiệu, là {en:time-barred}
 b2 linh Ủa? Sách rớt hoài vậy ta? || Ủa, sách ở đâu mà rớt hoài vậy ta? || (puzzled, half asleep)
 c1 linh Time bar! Quán bar tính giờ… | có thiệt nè! || {en:Time bar} Quán ba tính giờ, có thiệt nè!
@@ -143,6 +147,7 @@ k3 narrator Ba năm… | cũng không ai chừa tôi một ly. || Ba năm, cũng
 T["t19"] = """
 a1 bup Hợp đồng… chấm dứt! || Hợp đồng, chấm dứt! || (sing-song little girl, eerie, slow)
 a2 linh Tôi chỉ đi thực tập thôi mà… || Tôi chỉ đi thực tập thôi mà. || (whispering through clenched teeth, terrified)
+n0 narrator Linh đi thực tập, tập 19: Survival clause! || Linh đi thực tập! Tập mười chín! {en:Survival clause} || (bright, playful show announcer)
 a3 trum Hợp đồng đã chết! | Điều khoản nào nhúc nhích… | cũng phải chết theo! || Hợp đồng đã chết! Điều khoản nào nhúc nhích, cũng phải chết theo! || (cold announcer, hoarse, through a loudspeaker) || horn
 b1 trum Hết hợp đồng, hết bảo mật. | Công thức của chú Tư… | giờ là của ta! || Hết hợp đồng, là hết bảo mật. Công thức của chú Tư, giờ là của ta! || (triumphant, hoarse, greedy) || horn
 b2 linh Không được! | Trả lại cho chú Tư! || Không được! Trả lại cho chú Tư! || (whispering angrily through clenched teeth)
@@ -167,6 +172,7 @@ k3 linh Khoan. Cái giọng này… | nghe quen quá. || Khoan. Cái giọng nà
 T["t20"] = """
 a1 trum Mỗi ly, ta ăn gian 5 nghìn. | Ai mà đi kiện… vì 5 nghìn? || Mỗi ly, ta ăn gian năm nghìn. Ai mà đi kiện, vì năm nghìn? || (slow, deep, calm supervillain)
 a2 linh 40.000 người | sẽ cùng kiện! || Bốn mươi ngàn người, sẽ cùng kiện! || (brave, shouting)
+n0 linh Ủa, hôm nay không ai | đọc tên tập hả? | Để em đọc! Tập 20: | CLASS ACTION! || Ủa, hôm nay không có ai đọc tên tập hả? Để em đọc! Tập hai mươi! {en:Class action} || (puzzled, looking around, then proud announcer)
 a3 trum Vậy sao? || Vậy sao? Để coi. || (slow, deep, amused supervillain)
 b1 khach Thôi bỏ đi. Có 5 nghìn à. || Thôi bỏ đi. Có năm nghìn à. || (shrugging, lazy)
 b2 minh Thôi… mất công lắm. || Thôi, kiện mất công lắm. || (tired, giving up)

@@ -35,6 +35,16 @@
 "style": "(panicking, loud)"
 },
 {
+"id": "n0",
+"who": "narrator",
+"parts": [
+"vi:Linh đi thực tập! Tập mười bảy!",
+"en3:Red herring"
+],
+"cap": "Linh đi thực tập, tập 17: Red herring!",
+"style": "(bright, playful show announcer)"
+},
+{
 "id": "b3",
 "who": "linh",
 "say": "Sự thật, chỉ có một!",

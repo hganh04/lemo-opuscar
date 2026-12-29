@@ -2,6 +2,7 @@
 export const PLAN = [
   ['cry', 'screen', { pre: .25, vo: ['a1'], post: .1 }],
   ['sob', 'screen', { pre: .1, vo: ['a2'], post: .3 }],
+  ['title', 'wave', { pre: 0.42, vo: ['n0'], post: 0.4 }],
   ['room', 'room', { pre: .5, vo: ['b1'], post: .15 }],
   ['books', 'room', { min: 2.1 }],
   ['wind', 'room', { pre: .05, vo: ['b2'], post: .25 }],

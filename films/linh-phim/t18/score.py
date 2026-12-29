@@ -11,7 +11,8 @@ def tick(a, e, per=1., g=.5, lv=-27):
     c = Cue(N, a, e, 60, .4, .8); [c.at(wood(88 if i % 2 else 84), i*per, g) for i in range(int((e-a)/per)+1) if i*per < e-a-.02]; c.out(M, lv, .05)
 MEL = [(0, 76, 3), (3, 74, 1), (4, 72, 4), (8, 74, 3), (11, 76, 1), (12, 71, 4), (16, 76, 3), (19, 79, 1), (20, 81, 4), (24, 79, 3), (27, 74, 1), (28, 76, 4)]
 def synth(m, d): n = int((d+.12)*SR); t = np.arange(n)/SR; f = float(mf(m)); return lp(I.saw(f*t)+I.saw(f*1.007*t)+.5*np.sign(np.sin(np.pi*f*t)), 1900)*np.exp(-t/.5)*np.clip(t/.004, 0, 1)*np.clip((d+.12-t)/.1, 0, 1)*.4
-c, n = cue(.1, A("room")-.02, B, .8, 2.); orgpad(c, 0, n, .4, 4); orgarp(c, 4, n, .16, .5, 12, .5); c.out(M, -23.5, .02)
+c, n = cue(.1, A("title"), B, .8, 2.); orgpad(c, 0, n, .4, 4); orgarp(c, 4, n, .16, .5, 12, .5); c.out(M, -23.5, .02)
+c, n = cue(A("title")+.12, A("room")-.02, B, .9, 2.4); orgpad(c, 0, n, .55, 2, v=.95); orgarp(c, 0, n, .35, .25, 12, .9); [c.p(I.timp(33), q, .7) for q in np.arange(0, n, 2)]; c.out(M, -20.5, .1); hitall(A("title")+.14, (57, 64, 69, 72), .5)
 c, n = cue(A("room")+.3, A("bar"), B, .4, 1.); arps(c, 0, n, CH, U("piano", .5), .5, 4, .4, (0, 1, 2, 3, 2, 1), 12); c.out(M, -27, .1); tick(A("room")+.3, A("bar"), 1.)
 for i, t in enumerate((.54, 1.1, 1.66)): cc = Cue(N, A("books")+t, A("books")+t+1., 60, .8, 1.6); cc.at(note("piano", (33, 32, 28)[i], 1.2, .9), 0, .7); cc.at(note("organ_soft", (69, 68, 64)[i], 1., .5, .1), 0, .3); cc.out(M, -21, .3)
 c, n = cue(A("bar"), A("free"), B, .3); four(c, 0, n, .5, 0, .3); arps(c, 0, n, CH, synth, .5, 4, .5, (0, 2, 3, 1), 0); c.out(M, -24.5, .1)

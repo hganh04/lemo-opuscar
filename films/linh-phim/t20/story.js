@@ -2,6 +2,7 @@
 export const PLAN = [
   ['boss', 'war', { pre: .2, vo: ['a1'], post: .15 }],
   ['forty', 'war', { pre: .1, vo: ['a2'], post: .2 }],
+  ['title', 'war', { pre: 0.35, vo: ['n0'], post: 0.6 }],
   ['snap', 'war', { pre: .1, vo: ['a3'], post: .85 }],
   ['dust1', 'war', { pre: .25, vo: ['b1'], post: .55 }],
   ['dust2', 'war', { pre: .1, vo: ['b2'], post: .55 }],

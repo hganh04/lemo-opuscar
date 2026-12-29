@@ -17,6 +17,7 @@ def funk(c, a, e, g=1., gtr=1, bass=1):
 def tune(c, a, e, ins="trumpet_mute", g=.5, tp=0, pan=.1, off=0): seq(c, U(ins, .85, .01), [(q-off, m+tp, d) for q, m, d in RI if q >= off], g, pan, a, 16, e)
 c, n = cue(0, 5.9, 120, .2); four(c, 0, n, .7, .4, .3); [c.p(note("vibraphone_hard", (72, 79, 75, 82)[i % 4]+(12 if i % 8 > 5 else 0), .3, .85), i*.5, .5, .2) for i in range(int(n*2))]; [c.p(note("marimba", 48+(i//8 % 2)*2, .3, .9), i, .5) for i in range(int(n))]; rise(c, 6, n, .3); c.out(M, -22.5, .05); hitall(5.8, (60, 67, 72, 76), .6)
 c, n = cue(A("count"), A("safe"), 120, .2); four(c, 0, n, .7, .5, .3); [c.p(I.brass(.3, ms, 1, 4000), q, .4) for q, ms in ((0, (67, 72, 76)), (1.5, (67, 72, 76)), (2, (69, 74, 77)), (3, (71, 74, 79)))]; c.out(M, -22.5, .1)
+c, n = cue(A("title")+.14, A("conan"), 126, .2); funk(c, 0, n, .9); tune(c, 0, n, g=.55); c.out(M, -20.5, .05); hitall(A("title")+.14, (60, 63, 67, 70), .6)
 drone(A("safe")+.2, vv("b2")-.1, 36, -27); hitall(vv("b2")-.02, (48, 54, 60, 63), .6)
 c, n = cue(A("conan"), Z("conan"), B, .3); funk(c, 1, n, .9); [c.p(I.brass(.5, ms, 1, 4600), q, .6) for q, ms in ((0, (60, 67, 72, 75)), (.75, (62, 69, 74, 77)))]; tune(c, 1, n, "alto_sax", .6); c.out(M, -20.5, .03)
 c, n = cue(A("guilty"), X("b4")+.02, B); funk(c, 0, n, .6); tune(c, 0, n, "trumpet_mute", .45); c.out(M, -24.5, .02)

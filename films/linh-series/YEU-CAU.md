@@ -57,3 +57,5 @@ Gom từ những gì người dùng đã nói khi xem từng tập (24 đến 28
 - Hình cho kênh luôn dùng đúng nhân vật trong phim, không vẽ lại theo nét khác ("bạn đổi hết mợ nhân vật rồi"). Avatar thì mặt lớn. Tránh nhiều thứ nhỏ, viền đen dày, màu chói. Không dùng con vịt trong tên và logo. Avatar và ảnh bìa chính thức: `kenh/`.
 - Việc hình ảnh chưa có mẫu thì xem hình thật cùng loại trên mạng trước.
 - Lời đăng mỗi tập có: ghi bản quyền, nói rõ là chuyện giả tưởng, lời về trường, "giọng nói là giọng AI", "không phải tư vấn pháp lý", nguồn nhạc và âm thanh trong `CREDITS` của tập.
+
+**29/12/2026, sau khi xem tập 15 đến 20.** "Ủa răng mấy tập không có giới thiệu tập của mình vậy, toàn ra video chứ không có nói tập mình tập mấy luôn": tập nào cũng phải có bảng tên và giọng đọc số tập. Đoạn Linh và Khoa bò ở tập 16 phải bò trườn đúng động tác như clip mẫu, nhưng "ko nói gì liên quan đến quân sự cả", và vẽ theo tỉ lệ người lớn thì "dị hợm": giữ dáng nhân vật mình.

@@ -35,3 +35,7 @@ export const cat = (more = {}) => { const L = Object.entries(X.VO).sort((a, b) =
 export const Ev = () => { const E = [], ev = (type, t, o = {}) => E.push({ type, t: +t.toFixed(3), ...o }), lg = (type, t, d, o = {}) => ev(type, t, { d: +Math.max(.05, d).toFixed(3), ...o }); return { E, ev, lg }; };
 // a sunburst for a card that must be read
 export const tiaNen = (t, a, b, cx = 540, cy = 1100, n = 14, v = .14) => { bg(a); for (let i = 0; i < n; i++) { const c = i / n * TAU + t * v; fillOnly([[cx, cy], [cx + Math.cos(c) * 2100, cy + Math.sin(c) * 2100], [cx + Math.cos(c + PI / n) * 2100, cy + Math.sin(c + PI / n) * 2100]], b, no); } };
+export { truon, tien, BUOC, dauTruon } from './truon.js';
+// the title of the series, the number and the term: every episode has it, right after its opening scene; the narrator reads it, so there is no subtitle over it
+export const tenTap = (t, s, n, term, { t0 = s.t0 + .12, y = 470, k = 1 } = {}) => K.seriesTitle(t, t0, `TẬP ${n}: ${term}`, k * (1 + .02 * Math.sin((t - t0) * 5) * (t > t0 + .5 ? 1 : 0)) * (1 - ei(seg(t, s.t1 - .14, s.t1))), y);
+export const khongPhuDe = t => POSTER || K.shotAt(t).id === 'title';

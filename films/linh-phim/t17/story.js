@@ -3,6 +3,7 @@ export const PLAN = [
   ['test', 'room', { pre: .08, vo: ['a1', 'a3'], at: { a3: .05 }, min: 6.0 }],
   ['count', 'card', { pre: .1, vo: ['a2'], post: .25 }],
   ['safe', 'room', { pre: .35, vo: ['b1', 'b2'], at: { b2: .1 }, post: .15 }],
+  ['title', 'spot', { pre: 0.42, vo: ['n0'], post: 0.4 }],
   ['conan', 'spot', { pre: .55, vo: ['b3'], post: .2 }],
   ['guilty', 'room', { pre: .15, vo: ['b4'], post: .5 }],
   ['minh', 'room', { pre: .25, vo: ['b5'], post: .4 }],

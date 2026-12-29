@@ -12,7 +12,8 @@ def epic(c, a, e, ch=CM, g=1., mel=TU, ins=("horn", "trumpet"), up=0, drums=1, o
     for j, i_ in enumerate(ins): seq(c, U(i_, .9, .03), [(q-off, m+12*(j > 0)+up, d) for q, m, d in mel if q >= off], .55*g, .1-.2*j, a, None, e)
     if drums: [c.p(I.timp(38), q, .6*g) for q in np.arange(a, e-.1, 2)]; [c.p(hit("gran_cassa", None, .9), q, .5*g) for q in np.arange(a, e-.1, 4)]; [c.p(snr(.6), q+u, .22*g) for q in np.arange(a, e-.6, 2) for u in (1, 1.25, 1.5)]
 c, n = cue(0, A("forty"), B, .5, 1.2); ost(c, 0, n, g=.6); [c.p(braam(1.6, (38, 45, 50)), q, .7) for q in np.arange(0, n-.5, 4)]; [c.p(I.timp(38), q, .7) for q in np.arange(0, n, 1)]; c.out(M, -20.5, .03)
-c, n = cue(A("forty"), A("snap"), B, .5, 1.2); epic(c, 0, n, CJ, .9, MJ, ("trumpet",)); c.out(M, -21.5, .03)
+c, n = cue(inX("n0", .62)-.02, A("snap")-.04, B, .5, 1.4); epic(c, 0, n, CJ, 1., MJ, ("horn", "trumpet"), 0, 1, 16); c.out(M, -20, .03); hitall(inX("n0", .62)-.02, (50, 57, 62, 66, 69), .8)
+c, n = cue(A("forty"), A("title"), B, .5, 1.2); epic(c, 0, n, CJ, .9, MJ, ("trumpet",)); c.out(M, -21.5, .03)
 shiverS(A("snap"), X("a3")+.32, (62, 68, 74), -21, 2.)
 def solo(a, e, ins, notes, lv, bpm=60, wet=.9): c, n = cue(a, e, bpm, wet, 2.4); seq(c, U(ins, .65, .06), notes, .6, 0, 0, None, n); c.out(M, lv, .25); return c
 solo(A("dust1")+.1, A("dust3"), "piano", [(0, 74, 1), (1, 72, 1), (2, 69, 1.5), (3.5, 65, 1), (4.5, 64, 2)], -28)
