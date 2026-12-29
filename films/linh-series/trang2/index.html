@@ -187,6 +187,8 @@ const E=[
 ];
 // Số lẻ (4.1, 5.1…) chỉ để xếp thứ tự; trên trang và trong lời đăng luôn ghi Ngoại truyện
 const goi=n=>n%1?'Ngoại truyện':'Tập '+n;
+// dòng tên trong mọi lời đăng, người dùng chốt ngày 29/12: LINH ĐI THỰC TẬP, TẬP 2: WITHOUT PREJUDICE
+const HOA=x=>x.toLocaleUpperCase('vi'),TEN=e=>HOA(`Linh đi thực tập, ${goi(e.n)}: ${e.term}`),GACH='-----------------------------------------------';
 const DUE='Trường Đại học Kinh tế - Đại học Đà Nẵng (DUE)';
 const tags='#trasuadoibosung #linhdithuctap #tienganhphaply #hocluat #tienganh';
 const TD={"15": "Sếp bắt nộp BỘ XƯƠNG trước 8 giờ sáng?!", "16": "Linh chui xuống VÁY CÔ DÂU tìm bằng chứng?!", "17": "THỬ THÁCH: đếm xem có mấy con cá trong 5 giây!", "18": "Uống 3 ly trà sữa, mất 3 NĂM cuộc đời?!", "19": "Hợp đồng CHẾT rồi, điều khoản này vẫn SỐNG?!", "20": "Có 5 NGHÌN thôi mà kéo cả thành phố đi kiện!"};
@@ -230,9 +232,9 @@ ${base} Đây là sản phẩm cá nhân, không phải video chính thức và 
 ${ask} Nếu có chỗ nào chưa phù hợp, xin nhắn mình ${via}, mình sẽ sửa hoặc gỡ ngay ạ.
 
 `:'';
-  const yt=`${e.hook}
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
-
+  const yt=`${TEN(e)}
+${e.hook}
+${GACH}
 ${e.sum}
 
 📌 Phim hư cấu
@@ -249,7 +251,7 @@ ${tags}${e.tg||''}`;
 
 `:'';
   const tt=`${e.tthook||e.hook}
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
+${TEN(e)}${k?' | '+HOA(k):''}
 
 📌 Phim hư cấu, nhân vật và tình huống đều là tưởng tượng.${e.fic?' '+e.fic:''} Nội dung để tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.
 
@@ -257,20 +259,8 @@ ${sh}©️ ${k||'Video tự làm'}. Muốn đăng lại thì nhắn mình trư�
 🎵 ${e.music}
 
 ${tags}${e.tg||''}`;
-  const fb=`${e.hook}
-
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
-
-${e.sum}
-
-💬 ${e.bl.replace(/^Phim hư cấu[^!.]*[!.] ?/,'').replace(/ ?Nguồn nhạc ở phần mô tả ạ\.?/,'')}
-
-📌 Phim hư cấu, để học và tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.${e.fic?' '+e.fic:''}
-
-${sh}🎵 ${e.music}
-
-${tags}${e.tg||''}`;
-  return{td:`${TD[e.n]||e.term} | ${e.term} | Linh đi thực tập${e.n%1?'':', tập '+e.n}`,yt,tt,fb,bl:e.bl};
+  const fb=HOA(`[${goi(e.n)} - Linh đi thực tập] ${e.term}`)+yt.slice(yt.indexOf('\n'));   // Facebook: lời của YouTube, chỉ khác dòng đầu
+  return{td:`${TD[e.n]||e.term} | ${TEN(e)}`,yt,tt,fb,bl:e.bl};
 }
 const letter=(k,lh)=>`Kính gửi ${DUE} và Khoa Luật,
 
