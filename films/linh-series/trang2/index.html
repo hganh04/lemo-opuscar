@@ -67,6 +67,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
 .nut{display:grid;gap:10px}
 .tai{background:var(--hot);color:#fff;font-variant-numeric:tabular-nums}
 .phu{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.btt{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px}.btt img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block;background:var(--panel)}.btt div{display:grid;gap:8px}
 .dang{display:grid;gap:10px}
 .dang button[aria-pressed=true]{background:var(--ok);color:#fff;border-color:transparent}
 .loi{display:grid;gap:20px}
@@ -92,7 +93,8 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
   <p class="warn" id="canhbao" hidden><strong>Nên hỏi trường và Khoa trước khi đăng.</strong> Tập nào cũng có áo đồng phục Khoa Luật với tên trường, có cảnh thấy cả huy hiệu của Khoa<span id="themlogo">. Tập này còn có logo DUE vẽ lại</span>. Là sinh viên thì có lý do để dùng, nhưng tên và huy hiệu vẫn là của Nhà trường, và Nhà trường có thể yêu cầu gỡ.</p>
   <div class="phim"><div class="xem">
     <video id="v" controls playsinline preload="none"></video>
-    <div class="nut"><button class="tai" id="taiphim"></button><button class="phu" id="taibia">Tải ảnh bìa</button>
+    <div class="nut"><button class="tai" id="taiphim"></button><button class="phu" id="taibia">Tải bìa YouTube, Facebook</button>
+    <div class="btt"><img id="bt" alt="Bìa TikTok khổ 3:4"><div><button class="phu" id="taitt">Tải bìa TikTok 3:4</button><button class="phu" id="taitt9">Bìa TikTok cao 9:16</button></div></div>
     <div class="dang"><button class="phu" id="dayt" aria-pressed="false">Đã đăng YouTube</button><button class="phu" id="datt" aria-pressed="false">Đã đăng TikTok</button><button class="phu" id="dafb" aria-pressed="false">Đã đăng Facebook</button></div></div>
     <p class="muted" id="bao" role="status"></p>
   </div><div class="loi">
@@ -137,6 +139,7 @@ video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#0b1026;display
     <li><strong>Tập 18 và 20 bắt buộc giữ dòng nguồn đàn piano</strong> trong lời đăng. Tác giả cho dùng miễn phí với điều kiện ghi tên.</li>
     <li><strong>Đăng đúng thứ tự.</strong> Tập 19 kết bằng câu “giọng này nghe quen quá”, tập 20 mới cho biết là ai.</li>
     <li><strong>TikTok:</strong> bật nhãn nội dung do AI tạo, vì giọng nói là giọng AI.</li>
+    <li><strong>Bìa TikTok:</strong> lưới trang cá nhân cắt bìa về khổ 3:4, nên dùng bìa TikTok, chữ đã nằm gọn trong khổ đó. Nếu ứng dụng đòi ảnh cao bằng phim thì lấy bản 9:16, chữ vẫn ở đúng chỗ.</li>
     <li><strong>Facebook:</strong> bật nhãn nội dung AI. Phim hoạt hình được miễn, nhưng giọng nói giống thật tạo bằng AI thì phải khai.</li>
     <li><strong>YouTube:</strong> phim hoạt hình không giống thật thì không bắt buộc khai báo nội dung tổng hợp. Mô tả vẫn ghi rõ giọng AI.</li>
   </ul>
@@ -288,7 +291,7 @@ Liên hệ: ${lh||'……………………'}`;
 
 function draw(){
   const e=E.find(x=>x.n===cur),k=$('kenh').value.trim(),lh=$('lienhe').value.trim(),o=make(e,k,lh,$('dongy').checked);
-  $('ten').textContent=`${goi(e.n)}: ${e.term}`;
+  $('ten').textContent=`${goi(e.n)}: ${e.term}`;$('bt').src=`tiktok/${ma(e.n)}.jpg`;
   const f=KHO[ma(e.n)],v=$('v');if(f&&v.dataset.n!==String(e.n)){v.dataset.n=e.n;v.pause();v.poster=`bia/${ma(e.n)}.jpg`;v.src=O(f.v);v.load();if(!dangtai)$('bao').textContent=''}
   if(!dangtai)$('taiphim').textContent=f?`Tải phim gốc (${phut(f.s)}, ${f.mb} MB)`:`Phim nằm trong đoạn chat của ${goi(e.n).toLowerCase()} này`;$('taiphim').disabled=!f;
   if(!f&&v.dataset.n!==String(e.n)){v.dataset.n=e.n;v.pause();v.removeAttribute('src');v.load();v.poster=`bia/${ma(e.n)}.jpg`;if(!dangtai)$('bao').textContent=''}
@@ -313,11 +316,11 @@ async function tai(ids,ten,tong,khiChay){
   const L=[];let co=0;for(const u of ids){const r=await fetch(u);if(!r.ok)throw new Error('mang');const d=r.body.getReader();for(;;){const{done,value}=await d.read();if(done)break;L.push(value);co+=value.length;khiChay?.(tong?Math.min(99,Math.round(co/tong*100)):0)}}
   await TAI.save({filename:ten,data:new Blob(L)});
 }
-async function bamTai(phim){
+async function bamTai(phim,bia='bia'){
   const f=KHO[ma(cur)],nut=$('taiphim');if(phim&&!f||dangtai)return;
   if(!TAI){$('bao').textContent='Chỗ này không tải file được. Bạn mở trang trên claude.ai bằng trình duyệt nha.';return}
   dangtai=true;$('bao').textContent=phim?'Đang lấy phim, đừng đóng trang.':'';
-  try{await tai(phim?f.p.map(O):[`bia/${ma(cur)}.jpg`],(f?.ten||'linh-bia-'+ma(cur))+(phim?'.mp4':'.jpg'),phim?f.cb:0,p=>{if(phim)nut.textContent=`Đang lấy phim: ${p}%`});$('bao').textContent=phim?'Đã lưu phim về máy.':'Đã lưu ảnh bìa về máy.'}
+  try{await tai(phim?f.p.map(O):[`${bia}/${ma(cur)}.jpg`],(f?.ten||'linh-bia-'+ma(cur))+(phim?'.mp4':bia==='bia'?'.jpg':`-${bia}.jpg`),phim?f.cb:0,p=>{if(phim)nut.textContent=`Đang lấy phim: ${p}%`});$('bao').textContent=phim?'Đã lưu phim về máy.':'Đã lưu ảnh bìa về máy.'}
   catch(e){$('bao').textContent=saoKhongTai[e?.code]||'Tải chưa được. Bạn kiểm tra mạng rồi bấm lại nha.'}
   dangtai=false;draw();
 }
@@ -325,7 +328,7 @@ const save=()=>{try{localStorage.setItem('linh-mota',JSON.stringify({k:$('kenh')
 try{const s=JSON.parse(localStorage.getItem('linh-mota')||'{}');$('kenh').value=s.k||'Trà Sữa Đổi Bổ Sung';$('lienhe').value=s.l||'';$('dongy').checked=!!s.d}catch{}
 $('eps').innerHTML=E.map(e=>{return`<button data-n="${e.n}"><img src="nho/${ma(e.n)}.jpg" alt="" loading="lazy"><i></i><span><small>${goi(e.n)}</small>${e.term}</span></button>`}).join('');
 $('eps').addEventListener('click',()=>setTimeout(()=>{const y=$('ten').getBoundingClientRect().top;if(y<0||y>innerHeight*.6)$('ten').scrollIntoView({block:'start'})},60));
-$('taiphim').addEventListener('click',()=>bamTai(true));$('taibia').addEventListener('click',()=>bamTai(false));
+$('taiphim').addEventListener('click',()=>bamTai(true));$('taibia').addEventListener('click',()=>bamTai(false));$('taitt').addEventListener('click',()=>bamTai(false,'tiktok'));$('taitt9').addEventListener('click',()=>bamTai(false,'tiktok-9x16'));
 $('dayt').addEventListener('click',()=>doiDang('yt'));$('datt').addEventListener('click',()=>doiDang('tt'));$('dafb').addEventListener('click',()=>doiDang('fb'));
 $('eps').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)location.hash='tap-'+ma(b.dataset.n)});
 const route=()=>{const m=/^#tap-(\d+(?:-\d+)?)$/.exec(location.hash),n=m&&+m[1].replace('-','.');if(E.some(e=>e.n===n))cur=n;draw()};

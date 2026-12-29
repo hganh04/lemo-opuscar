@@ -108,3 +108,13 @@ import subprocess, sys; subprocess.run([sys.executable, str(H.parent/"kenh/trang
 # the way to the second page (../trang2): last, since the script above looks for the plain row of links
 s = (H/"index.html").read_text("utf-8"); a = '<nav class="nav"><a href="#lich">'; assert s.count(a) == 1
 (H/"index.html").write_text(s.replace(a, '<nav class="nav"><a href="https://claude.ai/artifact/TvJSjeSY22HLHXpWfjbAdw">Tập 15 đến 20</a><a href="#lich">'), "utf-8")
+# the TikTok covers (bia-tiktok.json, tools/bia34.mjs): tiktok/ is what the 3:4 grid of a profile shows, tiktok-9x16/ the same words in the same place on a picture as tall as the film
+s = (H/"index.html").read_text("utf-8")
+for a, b in [("\n.dang{display:grid;gap:10px}", "\n.btt{display:grid;grid-template-columns:104px minmax(0,1fr);gap:10px}.btt img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block;background:var(--panel)}.btt div{display:grid;gap:8px}\n.dang{display:grid;gap:10px}"),
+             ('<button class="phu" id="taibia">Tải ảnh bìa</button>', '<button class="phu" id="taibia">Tải bìa YouTube, Facebook</button>\n    <div class="btt"><img id="bt" alt="Bìa TikTok khổ 3:4"><div><button class="phu" id="taitt">Tải bìa TikTok 3:4</button><button class="phu" id="taitt9">Bìa TikTok cao 9:16</button></div></div>'),
+             ("  $('ten').textContent=`${goi(e.n)}: ${e.term}`;", "  $('ten').textContent=`${goi(e.n)}: ${e.term}`;$('bt').src=`tiktok/${ma(e.n)}.jpg`;"),
+             ("async function bamTai(phim){", "async function bamTai(phim,bia='bia'){"), ("[`bia/${ma(cur)}.jpg`],(f?.ten||'linh-bia-'+ma(cur))+(phim?'.mp4':'.jpg')", "[`${bia}/${ma(cur)}.jpg`],(f?.ten||'linh-bia-'+ma(cur))+(phim?'.mp4':bia==='bia'?'.jpg':`-${bia}.jpg`)"),
+             ("$('taibia').addEventListener('click',()=>bamTai(false));", "$('taibia').addEventListener('click',()=>bamTai(false));$('taitt').addEventListener('click',()=>bamTai(false,'tiktok'));$('taitt9').addEventListener('click',()=>bamTai(false,'tiktok-9x16'));"),
+             ("    <li><strong>TikTok:</strong> bật nhãn nội dung do AI tạo, vì giọng nói là giọng AI.</li>\n", "    <li><strong>TikTok:</strong> bật nhãn nội dung do AI tạo, vì giọng nói là giọng AI.</li>\n    <li><strong>Bìa TikTok:</strong> lưới trang cá nhân cắt bìa về khổ 3:4, nên dùng bìa TikTok, chữ đã nằm gọn trong khổ đó. Nếu ứng dụng đòi ảnh cao bằng phim thì lấy bản 9:16, chữ vẫn ở đúng chỗ.</li>\n")]:
+    assert s.count(a) == 1, (s.count(a), a[:80]); s = s.replace(a, b)
+(H/"index.html").write_text(s, "utf-8")
