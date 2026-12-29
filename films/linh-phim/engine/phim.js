@@ -1,7 +1,7 @@
 // phim.js — what episodes 15 to 20 share: one import, people placed by the head, the words over the picture (hook, time, meaning, next film), light, dust, a phone call in two halves
 export * from './kit.js'; export * from './cast15.js';
 import { Tn, F, R, K, X, clamp, lerp, seg, ss, eo, ei, eio, back, hash, TAU, W, H, INK, push, pop, translate, rotate, scale, reset, shape, fillOnly, stroke, ell, arc, rr, rect, quad, text, st, flat, sp, group, alpha, person, milktea, BG, BA, VT, no, PI, popS, card, SH, fig, vEnd, vo, shoot, q } from './kit.js';
-import { DIM, holdSheet, prone, holdBig } from './chars.js'; import { xuong } from './cast15.js'; export { DIM, holdSheet, prone, holdBig };
+import { DIM, holdSheet, prone, holdBig } from './chars.js'; import { coverOf } from './kit.js'; import { xuong } from './cast15.js'; export { DIM, holdSheet, prone, holdBig };
 export const POSTER = new URLSearchParams(location.search).has('poster');
 export const at = (P, x, y, s) => { reset(); person({ ...P, x, y, s }); };
 export const headUp = who => { const D = DIM[who]; return D.leg + D.tor + D.neck * D.head - 16; };
@@ -28,8 +28,12 @@ export const bangChuyen = (t, s, term, y = 250) => card(t, s, term, 540, y, { si
 // caption settings for all six films
 export const MAXY = 1600, tikTok = c => ({ ...c, y: Math.min(c.y, MAXY) });   // below this TikTok writes the name, the text and the music of the post over the picture
 export const CAP = { y: 1500, size: 74, max: 930, pop_: .07, gap: 1.3 };
-// the picture moves down so that the 3:4 grid of a TikTok profile (y 240 to 1680) keeps both lines and the number
-export const cover = (l1, l2, n, { c1 = '#fff6dd', c2 = '#ffd23f', plate = '#2b3f9b', y = 345, z = 136, dy = 150 } = {}) => () => { if (!POSTER) return; reset(); const g = Tn.g; F.reframe({ y: dy }); g.save(); g.setTransform(g.canvas.width / W, 0, 0, g.canvas.width / W, 0, 0); const q_ = g.canvas.width / W; g.drawImage(g.canvas, 0, (dy + 3) * q_, W * q_, 3 * q_, 0, 0, W, dy + 4); g.restore(); const ln = (s, yy, zz, fill) => { let k = zz; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(k); while (g.measureText(s).width > 960) g.font = BG(--k); text(s, 540, yy + 10, { font: BG(k), fill: INK, outlineW: 34 }); text(s, 540, yy, { font: BG(k), fill, outlineW: 28 }); }; ln(l1, y, z, c1); ln(l2, y + z * 1.12, z, c2); push(); translate(540, 1618); rotate(-.02); shape(rr(-360, -62, 720, 124, 30), { fill: plate, lw: 11 }); text(`LINH ĐI THỰC TẬP · TẬP ${n}`, 0, 5, { font: BG(42), fill: '#fff6dd' }); pop(); };
+// the cover, line for line that of episodes 1 to 14 (tools/cover.sh, cover.html): two lines at the top, and the blue plate with the number and the English term below. Never another plate, another colour or a cover without the term: the owner saw it at once
+export const cover = (l1, l2, n, term, { z1 = 112, z2 = 112, zoom = 1, cx = 540, cy = 960, dy = 0 } = {}) => { const over = coverOf([], 'TẬP ' + n, term); return () => {
+  if (!POSTER) return; reset(); const g = Tn.g, q_ = g.canvas.width / W; if (zoom !== 1 || dy) { const c = document.createElement('canvas'); c.width = g.canvas.width; c.height = g.canvas.height; c.getContext('2d').drawImage(g.canvas, 0, 0); g.save(); g.setTransform(q_, 0, 0, q_, 0, 0); g.drawImage(c, cx - cx * zoom, cy - cy * zoom + dy, W * zoom, H * zoom); g.restore(); }
+  g.save(); g.setTransform(q_, 0, 0, q_, 0, 0); const sh = g.createLinearGradient(0, 0, 0, 520); sh.addColorStop(0, 'rgba(16,10,40,.5)'); sh.addColorStop(1, 'rgba(16,10,40,0)'); g.fillStyle = sh; g.fillRect(0, 0, W, 520); g.restore();
+  for (const [s, y, z, fill] of [[l1, 190, z1, '#fff6dd'], [l2, 325, z2, '#ffd23f']]) { let k = z; g.setTransform(1, 0, 0, 1, 0, 0); g.font = BG(k); while (g.measureText(s).width > 960) g.font = BG(k -= 2); reset(); for (const [d, f] of [[9, INK], [0, fill]]) text(s, 540, y + d, { font: BG(k), fill: f, outlineW: 26 }); }
+  over(); }; };
 // every caption ends with its shot (more: {line: time})
 export const cat = (more = {}) => { const L = Object.entries(X.VO).sort((a, b) => a[1] - b[1]); K.layCaptions({ ...Object.fromEntries(L.map(([id, t], i) => [id, Math.min(K.shotAt(t).t1, L[i + 1] ? L[i + 1][1] - .1 : 1e9)])), ...more }); };   // and leaves two pictures before the next line, where a shot cuts to the other face
 export const Ev = () => { const E = [], ev = (type, t, o = {}) => E.push({ type, t: +t.toFixed(3), ...o }), lg = (type, t, d, o = {}) => ev(type, t, { d: +Math.max(.05, d).toFixed(3), ...o }); return { E, ev, lg }; };
