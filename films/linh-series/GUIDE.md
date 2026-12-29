@@ -1,6 +1,6 @@
 # Linh đi thực tập: how an episode is made
 
-A vertical cartoon series about legal English for Vietnamese law students. 1080×1920, 24 fps, about two minutes, everything drawn in code in the style `styles/scifi-toon/STYLE.md`. This guide is for whoever makes the next episode. It replaces nothing in `AGENTS.md` / `DIRECTOR.md`; it adds what the series has settled.
+A vertical cartoon series about legal English for Vietnamese law students. 1080×1920, 24 fps, about two minutes, everything drawn in code in the style `styles/scifi-toon/STYLE.md`. This guide is for whoever makes the next episode. It replaces nothing in `AGENTS.md` / `DIRECTOR.md`; it adds what the series has settled. A new account, machine or session starts with [`BAN-GIAO.md`](BAN-GIAO.md); what the owner wants and has complained of is in [`YEU-CAU.md`](YEU-CAU.md).
 
 ## 1. What every episode must have
 
@@ -109,8 +109,8 @@ Files of a film: `story.js` (one timeline: shots, lines, pauses), `lines.json`, 
 
 | Step | Command |
 |---|---|
-| Once per machine | `sh plugin/skills/lemo-opuscar/scripts/setup.sh deps music`, `npm i` if needed, then `films/linh-series/tools/setup.sh` in the background (10–20 min, 16 GB) |
-| Sound library | clone `hganh04/stickman-video-director` (attach it with read access) and set `SFXLIB=<clone>/skills/directing-stickman-videos/assets/b-audio-library`. Without it, use the `sfx/` folders of episodes 5–7 and synthesis. Keep to CC0 sounds |
+| Once per machine | `films/linh-series/tools/moi.sh` in the background: library, voice model, recogniser, voice converter, sound library (3–10 min, 16 GB). Then `films/linh-series/tools/kiem.sh`: one frame and the sound of every film against the samples in `kiem/`; it must say `ALL-SAME` |
+| Sound library | comes with `moi.sh` (`$SFXLIB`, set by `env.sh`; index: `INDEX.md` in it). Keep to CC0 sounds. A sound another film has used: `tools/sfxfrom.py <film>` |
 | Record | `. films/linh-series/tools/env.sh; cd films/X/tools; $TTSPY takes.py --seeds 1` (about 20 s a line; one process only, two run out of memory) |
 | Hear | `$TTSPY $T/hear.py $WORK/tts/wm out/takes/*.wav`: retake what comes back wrong with other seeds, or reword it. Lines under three syllables come out garbled: add words. English terms: a part `"en3:Term"` says it three times; pick with `"id-1#1"` |
 | Voice | `$T/prov.py <film dir>` → `out/prov.json` → `picks.json`; `tools/voice.py`; delete `voice/words.json`, then `$TTSPY tools/words.py $WORK/tts/wm`. A few new lines in a finished episode (its older takes are not in git): record them, add them to `picks.json`, then `$TTSPY $T/addvoice.py X id …` |

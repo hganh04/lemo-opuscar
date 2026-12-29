@@ -149,3 +149,10 @@ Nhánh `claude/bold-ritchie-tllnka`: gộp đủ các nhánh tập 1 (`charming-
 ## 28/12: thay 17 phim còn lại trên trang quản lý
 
 Người dùng nhờ "Cập nhật dùm tôi nhé". Dựng lại từ mã nguồn khung nhân vật 4 và thay trên trang: tập 2, 6, 7, 9, 10, 11, 12, 13, 14 và 8 ngoại truyện, kèm ảnh bìa, câu đố tập 13, "cô Ba" ở bình luận ghim tập 9, độ dài phim trong lịch. Mỗi phim soi 60 ảnh rải đều, đo độ dài hình và tiếng, âm lượng −14,0 tới −14,7 LUFS; file trên trang khớp từng byte với bản dựng. Chưa có người xem và nghe liền mạch. Tập 2 dựng thêm một lần vì cửa sổ văn phòng còn Cầu Rồng kiểu cũ (mắt tròn). Trên trang không còn phim cũ nào.
+
+## 29/12/2026: gom về một nhánh để chuyển sang tài khoản mới
+
+Nhánh `claude/dazzling-planck-n0amjq` gộp ba nhánh mới nhất (`claude/bold-ritchie-tllnka`, `claude/wonderful-knuth-d6oocn`, `claude/epic-meitner-uqct6v`), trong đó có đủ mọi nhánh trước. Khung chung đã chép lại vào mọi tập (chỉ có phần thêm, hình không đổi).
+
+- Mới: `BAN-GIAO.md`, `YEU-CAU.md`, `tools/moi.sh` (cài máy bằng một lệnh), `tools/kiem.sh` (so một khung hình và mức âm thanh của cả 23 phim với mẫu trong `kiem/`).
+- Đã thử trên máy trắng: dựng lại trọn phim Default, so với file đang trên trang: SSIM 0,994, tiếng trùng hoàn toàn. 22 phim còn lại: vẽ một khung mỗi phim, dựng lại tiếng (trừ tập 3, thiếu `nen.wav`), chưa dựng trọn phim.

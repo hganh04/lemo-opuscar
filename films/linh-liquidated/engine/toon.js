@@ -14,7 +14,8 @@ let GA = 1;
 let M = [1, 0, 0, 1, 0, 0]; const ST = [];
 export const push = () => ST.push(M.slice());
 export const pop = () => { M = ST.pop(); };
-export const reset = () => { M = [1, 0, 0, 1, 0, 0]; ST.length = 0; };
+export const BASE = { m: null };   // a camera over flat artwork: every reset() starts from here. Lines keep their width. Set it to null before the captions
+export const reset = () => { M = BASE.m ? BASE.m.slice() : [1, 0, 0, 1, 0, 0]; ST.length = 0; };
 export function translate(x, y) { M = [M[0], M[1], M[2], M[3], M[0] * x + M[2] * y + M[4], M[1] * x + M[3] * y + M[5]]; }
 export function rotate(a) { const c = Math.cos(a), s = Math.sin(a); M = [M[0] * c + M[2] * s, M[1] * c + M[3] * s, -M[0] * s + M[2] * c, -M[1] * s + M[3] * c, M[4], M[5]]; }
 export function scale(sx, sy = sx) { M = [M[0] * sx, M[1] * sx, M[2] * sy, M[3] * sy, M[4], M[5]]; }

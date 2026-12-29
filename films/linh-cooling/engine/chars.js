@@ -496,7 +496,7 @@ export function person(P) {
   const sipping = P.strawOnly || [armF, armB].some(a => a.cup && (a.cup.k ?? 0) > .93); HEAD[who](sipping ? { ...P, sipping } : P); if (P.hat) P.hat(P);
   if (P.sweat != null) { const u = P.sweat % 1; sweat(-104, -40 + u * 46, 1.1); sweat(110, -60 + ((u + .5) % 1) * 46, .9); }
   pop();
-  if (P.strawOnly) straw(mouthAt[0] + 34, mouthAt[1] + 66, mouthAt[0], mouthAt[1]);
+  if (P.strawOnly) { const [dx, dy, tea] = P.strawOnly.length ? P.strawOnly : [34, 66]; straw(mouthAt[0] + dx, mouthAt[1] + dy, mouthAt[0], mouthAt[1], 13, tea); }   // [dx, dy, tea]: where it comes from, for a cup held away from the chest
   if (P.mid) P.mid(P, D);
   if (!P.back && !P.noArms) for (const sx of aorder) if (front(sx) && !high(sx)) both(sx);
   if (P.over) P.over(P, D);
