@@ -21,20 +21,8 @@ E = [
  ('<p class="muted">Điền chỗ chấm rồi gửi kèm video tập 1 và tập 3.</p>', f'<p>Bản mới nhất, có tên kênh và ô điền họ tên, nằm ở <a href="{KIT}">trang mở kênh</a>. Gửi bản đó nha.</p>'),
  ('<li><strong>YouTube:</strong> phim hoạt hình', '<li><strong>Facebook:</strong> bật nhãn nội dung AI. Phim hoạt hình được miễn, nhưng giọng nói giống thật tạo bằng AI thì phải khai.</li>\n    <li><strong>YouTube:</strong> phim hoạt hình'),
  ("const tags='#linhdithuctap #tienganhphaply #hocluat #tienganh';", "const tags='#trasuadoibosung #linhdithuctap #tienganhphaply #hocluat #tienganh';\nconst TD={" + td + "};   // tiêu đề YouTube, tối đa 100 ký tự kể cả đuôi"),
- ('  return{yt,tt,bl:e.bl};', '''  const fb=`${e.hook}
-
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
-
-${e.sum}
-
-💬 ${e.bl.replace(/^Phim hư cấu[^!.]*[!.] ?/,'').replace(/ ?Nguồn nhạc ở phần mô tả ạ\\.?/,'')}
-
-📌 Phim hư cấu, để học và tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.${e.fic?' '+e.fic:''}
-
-${sh}🎵 ${e.music}
-
-${tags}${e.tg||''}`;
-  return{td:`${TD[e.n]||e.term} | ${e.term} | Linh đi thực tập${e.n%1?'':', tập '+e.n}`,yt,tt,fb,bl:e.bl};'''),
+ ('  return{yt,tt,bl:e.bl};', '''  const fb=HOA(`[${goi(e.n)} - Linh đi thực tập] ${e.term}`)+yt.slice(yt.indexOf('\\n'));   // Facebook: lời của YouTube, chỉ khác dòng đầu
+  return{td:`${TD[e.n]||e.term} | ${TEN(e)}`,yt,tt,fb,bl:e.bl};'''),
  ("for(const i of['yt','tt','bl']){$(i).textContent", "for(const i of['td','yt','tt','fb','bl']){$(i).textContent"),
  ("$('thu').textContent=letter(k,lh);", "if($('thu'))$('thu').textContent=letter(k,lh);"),
  ("[['dayt','yt'],['datt','tt']]", "[['dayt','yt'],['datt','tt'],['dafb','fb']]"),

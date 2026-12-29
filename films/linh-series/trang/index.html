@@ -269,6 +269,8 @@ const E=[
 ];
 // Số lẻ (4.1, 5.1…) chỉ để xếp thứ tự; trên trang và trong lời đăng luôn ghi Ngoại truyện
 const goi=n=>n%1?'Ngoại truyện':'Tập '+n;
+// dòng tên trong mọi lời đăng, người dùng chốt ngày 29/12: LINH ĐI THỰC TẬP, TẬP 2: WITHOUT PREJUDICE
+const HOA=x=>x.toLocaleUpperCase('vi'),TEN=e=>HOA(`Linh đi thực tập, ${goi(e.n)}: ${e.term}`),GACH='-----------------------------------------------';
 const DUE='Trường Đại học Kinh tế - Đại học Đà Nẵng (DUE)';
 const tags='#trasuadoibosung #linhdithuctap #tienganhphaply #hocluat #tienganh';
 const TD={1:"Execute là… xử tử khách hàng?!",2:"Xóa đúng hai chữ, mất toi 5 tỷ?",2.1:"Linh bỏ trà sữa, cả thế giới phải bỏ theo!",3:"Trễ đúng một ngày, mất 300 áo!",4:"Thầy hứa bao trà sữa rồi đổi ý, kiện được không?",4.1:"Uống 12 ly vì tưởng quán mời",5:"Linh kiện Ông Trời!",5.1:"Hợp đồng này đang… bực bội?",6:"Ba người ký, một mình Linh trả 120 triệu?",6.1:"Tới hạn trả nợ là Khoa… đứng hình",7:"Linh về nhà, gặp một Linh khác!",7.1:"Bữa tiệc thứ ba trong hợp đồng?",8:"Trễ một phút, đền một ly trà sữa",8.1:"Lấy hợp đồng ra… chữa bệnh?",8.2:"Bắt Ông Táo ký cam kết giữ bí mật!",9:"Phòng trọ này ồn một cái là NÓ về",9.1:"Mặc áo cho tới rách mới đúng hợp đồng?",10:"Năm nay làm gì có 30 Tết!",10.1:"Khấn thật quá, bạn thân nghe hết",11:"Bị đuổi việc mà mừng hết lớn?!",12:"Tiền lì xì mẹ giữ 21 năm giờ ở đâu?",13:"31 em im lặng trong sổ của thầy",14:"Vì sao Yên thành ma?"};   // tiêu đề YouTube, tối đa 100 ký tự kể cả đuôi
@@ -346,9 +348,9 @@ ${base} Đây là sản phẩm cá nhân, không phải video chính thức và 
 ${ask} Nếu có chỗ nào chưa phù hợp, xin nhắn mình ${via}, mình sẽ sửa hoặc gỡ ngay ạ.
 
 `:'';
-  const yt=`${e.hook}
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
-
+  const yt=`${TEN(e)}
+${e.hook}
+${GACH}
 ${e.sum}
 
 📌 Phim hư cấu
@@ -365,7 +367,7 @@ ${tags}${e.tg||''}`;
 
 `:'';
   const tt=`${e.hook}
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
+${TEN(e)}${k?' | '+HOA(k):''}
 
 📌 Phim hư cấu, nhân vật và tình huống đều là tưởng tượng.${e.fic?' '+e.fic:''} Nội dung để tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.
 
@@ -373,20 +375,8 @@ ${sh}©️ ${k||'Video tự làm'}. Muốn đăng lại thì nhắn mình trư�
 🎵 ${e.music}
 
 ${tags}${e.tg||''}`;
-  const fb=`${e.hook}
-
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
-
-${e.sum}
-
-💬 ${e.bl.replace(/^Phim hư cấu[^!.]*[!.] ?/,'').replace(/ ?Nguồn nhạc ở phần mô tả ạ\.?/,'')}
-
-📌 Phim hư cấu, để học và tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.${e.fic?' '+e.fic:''}
-
-${sh}🎵 ${e.music}
-
-${tags}${e.tg||''}`;
-  return{td:`${TD[e.n]||e.term} | ${e.term} | Linh đi thực tập${e.n%1?'':', tập '+e.n}`,yt,tt,fb,bl:e.bl};
+  const fb=HOA(`[${goi(e.n)} - Linh đi thực tập] ${e.term}`)+yt.slice(yt.indexOf('\n'));   // Facebook: lời của YouTube, chỉ khác dòng đầu
+  return{td:`${TD[e.n]||e.term} | ${TEN(e)}`,yt,tt,fb,bl:e.bl};
 }
 const letter=(k,lh)=>`Kính gửi ${DUE} và Khoa Luật,
 

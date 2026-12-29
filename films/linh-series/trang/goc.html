@@ -237,6 +237,8 @@ const E=[
 ];
 // Số lẻ (4.1, 5.1…) chỉ để xếp thứ tự; trên trang và trong lời đăng luôn ghi Ngoại truyện
 const goi=n=>n%1?'Ngoại truyện':'Tập '+n;
+// dòng tên trong mọi lời đăng, người dùng chốt ngày 29/12: LINH ĐI THỰC TẬP, TẬP 2: WITHOUT PREJUDICE
+const HOA=x=>x.toLocaleUpperCase('vi'),TEN=e=>HOA(`Linh đi thực tập, ${goi(e.n)}: ${e.term}`),GACH='-----------------------------------------------';
 const DUE='Trường Đại học Kinh tế - Đại học Đà Nẵng (DUE)';
 const tags='#linhdithuctap #tienganhphaply #hocluat #tienganh';
 let cur=1;
@@ -287,9 +289,9 @@ ${base} Đây là sản phẩm cá nhân, không phải video chính thức và 
 ${ask} Nếu có chỗ nào chưa phù hợp, xin nhắn mình ${via}, mình sẽ sửa hoặc gỡ ngay ạ.
 
 `:'';
-  const yt=`${e.hook}
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
-
+  const yt=`${TEN(e)}
+${e.hook}
+${GACH}
 ${e.sum}
 
 📌 Phim hư cấu
@@ -306,7 +308,7 @@ ${tags}${e.tg||''}`;
 
 `:'';
   const tt=`${e.hook}
-Linh đi thực tập, ${goi(e.n).toLowerCase()}: ${e.term}
+${TEN(e)}${k?' | '+HOA(k):''}
 
 📌 Phim hư cấu, nhân vật và tình huống đều là tưởng tượng.${e.fic?' '+e.fic:''} Nội dung để tham khảo, không phải tư vấn pháp lý. Giọng nói là giọng AI.
 
