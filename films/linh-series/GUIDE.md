@@ -102,6 +102,8 @@ The print must look printed on cloth, not stuck on (the owner's note on the firs
 
 **A shot added to a film that is already drawn**: `tools/chen.mjs <film> <old times> <new shot> …` draws only the new shots and joins them into the old picture (two minutes instead of a whole render); the old times come from `tools/times.mjs` before the change.
 
+**One look for every cover** (the owner, 29 December 2026: "sao 5 tập này cái ảnh bìa không giống như 15 tập đầu vậy", about a season whose covers had their own plate colours and no English term). In the season's films: `A.cover(line 1, line 2, number, TERM, { zoom, cx, cy })` in `engine/phim.js`, which is `cover.html` line for line: two lines at the top (y 190 and 325), the blue plate `#2b3f9b` at y 1690 with the number and the term in yellow. Only the four Tết episodes (10 to 13) have another plate. `linh-phim/tools/bia.sh` draws them; put a new set next to the old ones (`montage`) before it is delivered.
+
 **The TikTok cover** (3:4, `trang/bia-tiktok.json` and `tools/bia34.mjs`, see `trang/README.md`): every new film needs its line there. Its plate reads "LINH ĐI THỰC TẬP, TẬP n: TERM", the owner's wish of 29 December 2026.
 
 **Covers**: `tools/covers.sh` draws all covers with a student's shirt again; `tools/cover.sh` draws every cover in one look over a frame of the film. **The page** the owner posts from is `trang/` (see `trang/README.md`): films, covers and texts in one place.

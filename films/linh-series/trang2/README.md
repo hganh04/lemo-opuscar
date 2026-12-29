@@ -11,3 +11,5 @@
 A new film for an episode: upload its files, change its line in `kho.json`, run `ghep.py`, publish `index.html`, and delete the old files last. A new episode: also its texts in `loi.py`, and `FILM` and `NGAY` in `ghep.py`.
 
 The TikTok covers `tiktok/` and `tiktok-9x16/` come from `../tools/bia34.mjs`; see the end of `../trang/README.md`.
+
+The covers were drawn again on 29 December 2026 (17:52 UTC, live version 1798566727-e19b) in the look of episodes 1 to 14, `bia/`, `nho/` and both TikTok sizes: blue plate on all six, the term on `bia/`, episode 17 from second 4.1. Do not put older covers back; they are in commit 8704c69.
