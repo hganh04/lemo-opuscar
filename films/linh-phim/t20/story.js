@@ -18,7 +18,7 @@ export const PLAN = [
   ['gates', 'war', { min: 3.0 }],
   ['all', 'war', { pre: .25, vo: ['d1'], post: .35 }],
   ['class', 'war', { pre: .4, vo: ['d2', 'd3'], at: { d3: .55 }, post: .3 }],
-  ['charge', 'war', { min: 2.4 }],
+  ['charge', 'war', { min: 3.0 }],
   ['mean', 'war', { pre: .55, vo: ['e1'], post: .5 }],
   ['stack', 'war', { min: 2.0 }],
   ['inev', 'war', { pre: .2, vo: ['f1'], post: 2.2 }],
