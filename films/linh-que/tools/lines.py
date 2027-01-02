@@ -118,7 +118,7 @@ d2 nam Khúc này nhiều thịt. | Cô Vy ăn đi. || Khúc này nhiều thịt
 d3 nam Còn tui… | tui thích ăn đầu cá. || Còn tui, tui thích ăn đầu cá. || (casual, smiling, lying)
 d4 linh Khoan. Câu này… | mình nghe ở đâu rồi ta? || Khoan. Câu này, mình nghe ở đâu rồi ta? || (slow, suspicious)
 d5 me Mẹ thích ăn đầu cá mà con! || Mẹ thích ăn đầu cá mà con! || (warm, cheerful) || phone
-d6 dn Mẹ thích ăn đầu cá! || Ờ, mẹ thích ăn đầu cá mà! || (warm, casual, gentle) || phone
+d6 mem Mẹ thích ăn đầu cá! || Ờ, mẹ thích ăn đầu cá mà! || (warm, casual, gentle) || phone
 d7 bn Bà thích ăn đầu cá! || Bà thích ăn đầu cá lắm con! || (old, warm, laughing)
 d8 linh Mẹ nào cũng nói dối | y chang nhau hết! || Mẹ nào cũng nói dối, y chang nhau hết! || (stunned, realising)
 d9 linh Cái đầu cá… | mới là Red herring! || Cái đầu cá, mới là {en:Red herring}

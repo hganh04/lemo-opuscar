@@ -1,42 +1,41 @@
-"""Episode 18, Time-barred -> out/score.wav. An organ and a clock in A minor at 120: a pattern of our own that never stops climbing, one tick a second outside, four in the bar. The bar plays slow neon synths; each cup speeds them up.
-Behind the shelf the organ opens its whole throat; when she files in time the drums come in; the street at dusk is the same pattern on a piano."""
-import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"audio")); from mus15 import *
-B = 120; CH = [(57, 60, 64, 71), (53, 60, 64, 69), (55, 59, 62, 69), (52, 59, 64, 67)]            # Am(9) F G Em
-ORG = lambda v=.7: U("organ", v, .01)
-def orgarp(c, a, e, g=.35, step=.25, up=12, v=.7, L=4, pat=(0, 2, 1, 3, 2, 3)): arps(c, a, e, CH, ORG(v), step, L, g, pat, up)
-def orgpad(c, a, e, g=.35, L=4, ins=("organ_soft", "organ_soft", "organ_soft", "organ_soft"), v=.7):
-    for i, x in enumerate(np.arange(a, e-.05, L)):
-        for m in (CH[i % 4][0]-12,)+CH[i % 4]: c.p(note(ins[0], m, min(L, e-x)*c.b*1.05, v, .08), x, g)
-def tick(a, e, per=1., g=.5, lv=-27):
-    c = Cue(N, a, e, 60, .4, .8); [c.at(wood(88 if i % 2 else 84), i*per, g) for i in range(int((e-a)/per)+1) if i*per < e-a-.02]; c.out(M, lv, .05)
-MEL = [(0, 76, 3), (3, 74, 1), (4, 72, 4), (8, 74, 3), (11, 76, 1), (12, 71, 4), (16, 76, 3), (19, 79, 1), (20, 81, 4), (24, 79, 3), (27, 74, 1), (28, 76, 4)]
-def synth(m, d): n = int((d+.12)*SR); t = np.arange(n)/SR; f = float(mf(m)); return lp(I.saw(f*t)+I.saw(f*1.007*t)+.5*np.sign(np.sin(np.pi*f*t)), 1900)*np.exp(-t/.5)*np.clip(t/.004, 0, 1)*np.clip((d+.12-t)/.1, 0, 1)*.4
-c, n = cue(.1, A("title"), B, .8, 2.); orgpad(c, 0, n, .4, 4); orgarp(c, 4, n, .16, .5, 12, .5); c.out(M, -23.5, .02)
-c, n = cue(A("title")+.12, A("room")-.02, B, .9, 2.4); orgpad(c, 0, n, .55, 2, v=.95); orgarp(c, 0, n, .35, .25, 12, .9); [c.p(I.timp(33), q, .7) for q in np.arange(0, n, 2)]; c.out(M, -20.5, .1); hitall(A("title")+.14, (57, 64, 69, 72), .5)
-c, n = cue(A("room")+.3, A("bar"), B, .4, 1.); arps(c, 0, n, CH, U("piano", .5), .5, 4, .4, (0, 1, 2, 3, 2, 1), 12); c.out(M, -27, .1); tick(A("room")+.3, A("bar"), 1.)
-for i, t in enumerate((.54, 1.1, 1.66)): cc = Cue(N, A("books")+t, A("books")+t+1., 60, .8, 1.6); cc.at(note("piano", (33, 32, 28)[i], 1.2, .9), 0, .7); cc.at(note("organ_soft", (69, 68, 64)[i], 1., .5, .1), 0, .3); cc.out(M, -21, .3)
-c, n = cue(A("bar"), A("free"), B, .3); four(c, 0, n, .5, 0, .3); arps(c, 0, n, CH, synth, .5, 4, .5, (0, 2, 3, 1), 0); c.out(M, -24.5, .1)
-NC = [(45, 57, 60, 64), (41, 57, 60, 65), (43, 59, 62, 67), (40, 55, 59, 64)]
-def neon(c, a, e, g=1., sp=1.):
-    for i, x in enumerate(np.arange(a, e-.05, 2*sp)): h = NC[(i//2) % 4]; [c.p(synth(m+12, .9*c.b*sp), x+(j*.02), .35*g, -.2+.2*j) for j, m in enumerate(h[1:])]; c.p(sub(.8*c.b*sp, h[0]-12, 1, 0, 2.2, .5), x, .7*g)
-    for q in np.arange(a, e-.01, sp): c.p(kck(.8), q, .5*g) if int(round((q-a)/sp)) % 2 == 0 else c.p(snr(.6), q, .35*g)
-    for q in np.arange(a, e-.01, .5*sp): c.p(hat(1), q, .12*g, .3)
-c, n = cue(A("free"), A("small")+.25, 88, .5, 1.2); neon(c, 0, n); c.out(M, -25, .05)
-c, n = cue(A("small")+.25, A("small")+1.05, 88, .6, 1.2); c.at(I.trem(.8, (69, 70), 1, 1., 2600, 13), 0, .4); c.out(M, -25, .02); hitall(A("small")+1.05, (57, 63, 69), .5)
-c, n = cue(A("three"), A("sip1"), 88, .5, 1.2); neon(c, 0, n); c.out(M, -25, .05)
-for k, id_ in enumerate(("sip1", "sip2", "sip3")):
-    g_ = X("d%d" % (k+1))+.02; c, n = cue(A(id_), g_, 88+k*14, .5, 1.2); neon(c, 0, n, .7); c.out(M, -27, .05); c, n = cue(g_-.05, Z(id_), 132+k*30, .4, 1.); orgarp(c, 0, n, .4, .25, 12+k*2, .8); four(c, 0, n, .8, 0, .4); rise(c, 0, n, .4); c.out(M, -21.5+k*.7, .04)
-c, n = cue(A("msg1")+.1, A("wave"), 72, .8, 2.2); orgpad(c, 0, n, .35, 4, v=.55); seq(c, U("piano", .55), [(q, m, d) for q, m, d in MEL], .55, .1, 0, 32, n); c.out(M, -24, .1)
-c, n = cue(A("wave"), Z("wave"), B, .7, 1.8); [c.p(note("organ", m, n*c.b, .95, .3), 0, .4) for m in (33, 45, 57, 60, 64, 69, 76)]; [c.p(I.timp(33), q, .8) for q in np.arange(0, n, 1)]; rise(c, 0, n, .4); c.out(M, -21.5, .02)
-c, n = cue(A("clerk")+.05, inX("f1", .35), 60, .4); [c.at(wood(84), t, .5) for t in np.arange(0, 3, .5) if t < (inX("f1", .35)-A("clerk")-.1)]; c.out(M, -28, .02); drone(inX("f1", .4), A("mean"), 33, -28)
-c, n = cue(A("mean"), Z("mean"), B, .5, 1.2); orgarp(c, 0, n, .3, .5, 0, .6); orgpad(c, 0, n, .25); c.out(M, -25.5, .1); tick(A("mean"), Z("mean"), .5, .5, -28)
-c, n = cue(A("fall"), vv("g1")-.05, B, .9, 2.4); orgpad(c, 0, n, .5, 2, v=.9); orgarp(c, 0, n, .22, .25, 24, .7); c.out(M, -23, .1)
-c, n = cue(vv("g1"), A("duck"), B, .8, 2.); orgpad(c, 0, n, .4, 2, v=.8); orgarp(c, 0, n, .3, .25, 12, .8); [c.p(I.timp(33), q, .5) for q in np.arange(0, n, 2)]; c.out(M, -22.5, .1)
-c, n = cue(A("duck")+.1, X("g3")+.08, B, .7, 1.6); orgarp(c, 0, n, .3, .25, 24, .6); four(c, 0, n, .5, 0, .3); rise(c, 0, n, .3); c.out(M, -23.5, .02)
-def hope(c, a, e, g=1.): four(c, a, e, .8*g, .45, .35); orgarp(c, a, e, .25*g, .25, 12, .7); pads(c, a, e, [(45, 60, 64, 69), (41, 57, 65, 72), (48, 60, 67, 76), (43, 59, 67, 74)], 4, .35*g); bassl(c, a, e, [33, 29, 36, 31], (0, .5, 1, 1.5, 2, 2.5, 3, 3.5), lambda m, d: sub(.2, m, 1, 0, 2.6, .2), 4, .5*g, (0, 12))
-c, n = cue(A("tag")+.32, inX("h1", .5), B, .4); [c.p(note("piano", m, 1.2, .7), q, .5) for q, m in ((0, 69), (1, 72), (2, 76), (3, 81))]; c.out(M, -25, .1)
-c, n = cue(inX("h1", .5), A("back"), B, .35, 1.); hope(c, 0, n); seq(c, U("trumpet", .8, .02), [(q/2, m, d/2) for q, m, d in MEL], .35, .1, 0, 16, n); c.out(M, -21, .15)
-c, n = cue(A("back")+.1, A("next"), 76, .7, 1.8); arps(c, 0, n, [(57, 64, 72, 76), (53, 60, 69, 72), (48, 60, 67, 76), (55, 62, 71, 74)], U("piano", .5), .5, 4, .45, (0, 1, 2, 3, 2, 1), 0); pads(c, 0, n, [(45, 60, 64, 69), (41, 57, 65, 72), (48, 60, 67, 76), (43, 59, 67, 74)], 4, .25); seq(c, U("violin", .7, .1), MEL, .4, .1, 4, None, n); c.out(M, -23, .3)
-c, n = cue(A("next"), Z("next"), B, .4); orgarp(c, 0, n, .3, .5, 12, .6); four(c, 0, n, .5, 0, .3); c.out(M, -25.5, .1)
-c, n = cue(A("end"), DUR-.12, B, .35, 1.); hope(c, 0, n, 1.); c.out(M, -22.5, .03)
+"""Episode 18, Time-barred -> out/score.wav. A waltz for an upright piano, 84, and a watch that ticks on its beats: one-two-three, like a bell rope. It limps when she is late. When the class stands up the waltz
+gets a side drum, horns and strings, and turns into a school song nobody has ever heard and everybody seems to know."""
+import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"audio")); from que import *
+B = 84
+W3 = [(38, 57, 62, 66), (47, 59, 62, 66), (43, 59, 62, 67), (45, 57, 61, 64), (42, 57, 61, 66), (47, 59, 62, 66), (40, 59, 62, 67), (45, 57, 61, 64)]   # D Bm G A F#m Bm Em A
+Q3 = [(0, 74, 2), (2, 78, 1), (3, 81, 2), (5, 83, 1), (6, 81, 1), (7, 78, 1), (8, 76, 1), (9, 76, 3), (12, 74, 2), (14, 76, 1), (15, 78, 2), (17, 81, 1), (18, 78, 1), (19, 76, 1), (20, 78, 1), (21, 74, 3)]      # the melody of the season, in three
+tk = lambda v=.4: I.wood(96, v)
+def val(c, a, e, g=1., mel=PI_, tick=1, st=0, up=0, h0=0, gm=.5, drum=0, oct_=0):
+    for i, x in enumerate(np.arange(a, e-.05, 3)):
+        k = W3[(i+h0) % 8]; c.p(PI_(k[0]+up, 2), x, .5*g, -.15)
+        for q in (1, 2): x+q < e-.05 and [c.p(PI_(m+up, .5), x+q, .2*g, -.1) for m in k[1:]]
+        if tick: [x+q < e and c.p(tk(), x+q, (.3 if q else .5)*tick*g, .3) for q in (0, 1, 2)]
+        if drum:
+            c.p(kck(.8), x, .6*drum); [x+q < e and c.p(snr(.4), x+q, .28*drum) for q in (1, 2, 2.5)]; i % 4 == 3 and [x+2+j/4 < e and c.p(snr(.3+.1*j), x+2+j/4, .3*drum) for j in range(4)]
+    st and [c.p(note(("cellos", "violas", "violins")[min(j, 2)], m+up, min(3, e-x)*c.b*1.05, .55, .2), x, st, -.3+.3*j) for i, x in enumerate(np.arange(a, e-.1, 3)) for j, m in enumerate(W3[(i+h0) % 8][1:])]
+    mel and seq(c, mel, [(q, m+up+oct_, d) for q, m, d in Q3], gm*g, .12, a, 24, e)
+def sec(a, b, lv=-24, bpm=B, wet=.35, **k): c, n = cue(a, b, bpm, wet, .8); n > .4 and val(c, 0, n, **k); c.out(M, lv, .1)
+sec(A("hook")+.1, Z("none")+.1, -25, 76, .45, mel=MB, gm=.4, tick=.7)
+c, n = cue(A("title")+.12, A("bar")-.06, B, .35, .9); val(c, 0, n, 1.1, PI_, 1, .3); [c.p(I.brass(.9, k, 1, 2800), q, .22) for q, k in ((0, (62, 66, 69)), (3, (59, 62, 66)))]; c.out(M, -21, .08)
+c, n = cue(A("bar")+.2, Z("bar"), 112, .3); [(c.p(note("contrabass_pizz", (38, 45)[int(q) % 2], .4, .8), q, .5), c.p(snr(.4) if int(q) % 2 else kck(.7), q, .35)) for q in np.arange(0, n-.1, 1)]; seq(c, ACC, [(0, 74, .5), (.5, 78, .5), (1, 81, 1), (2, 79, .5), (2.5, 78, .5), (3, 76, 1)], .28, .1, 0, 4, n); c.out(M, -25.5, .05)
+sec(A("mean")+.1, Z("mean"), -26, mel=None, tick=1); c, n = cue(A("pale")+.35, Z("owe")-.1, 60, .5, 1.2); gay(c, 0, n, CM, PI_, .34, 1.); day_(c, 0, n, CM, .12); c.out(M, -27, .3)
+c, n = cue(A("watch")+.1, A("watch")+1.5, B, .5); val(c, 0, n, .9, MB, 0, gm=.5); c.out(M, -25, .05); bed(A("watch")+2, Z("watch")+.3, (38, 44), -32)
+sec(A("who")+.1, Z("blame"), -27, 76, mel=None, tick=0, h0=1); sec(A("took")+.1, Z("took")+.1, -25.5, 72, .5, mel=MB, gm=.35, st=.18, tick=0)
+c, n = cue(A("mine")+.1, Z("moved")+.1, 58, .55, 1.3); gay(c, 0, n, CM, PI_, .36, 1.); day_(c, 0, n, CM, .25); khuc(c, max(0, (A("moved")-A("mine"))/c.b-.2), n, CE, .35, -12, 1., 8, 16); c.out(M, -25, .25)
+c, n = cue(A("quiz")+.05, X("q1")+.12, B, .25); val(c, 0, n, .9, None); c.out(M, -26, .05); c, n = cue(X("q1")+.15, Z("quiz"), 120, .2); [c.p(note("violins_pizz", 62+(i % 4)*3, .2, .7), q, .35) for i, q in enumerate(np.arange(0, n, .5))]; c.out(M, -26, .05)
+sec(A("rule")+.1, Z("rule"), -26, gm=.4); sec(A("gate")+.3, Z("gate")+.1, -25.5, 70, .45, mel=NY, gm=.4, tick=0, st=.12)
+c, n = cue(A("meet")+.3, Z("late"), 54, .6, 1.4); gay(c, 0, n, CM, PI_, .32, 1.); c.p(CE(50, 3), max(0, (X("d4")-A("meet")-.2)/c.b), .5); day_(c, max(0, (A("late")-A("meet"))/c.b), n, CM, .2); c.out(M, -26.5, .3)
+c, n = cue(A("law")+.1, V["d7"]-.1, 60, .5, 1.); gay(c, 0, n, CM, NY, .3, 1.); c.out(M, -29, .2); c, n = cue(V["d7"]-.1, Z("law")+.1, 66, .5, 1.2); gay(c, 0, n, CD, PI_, .36); day_(c, 0, n, CD, .3); c.p(HO(62, 2), max(0, (X("d7")-V["d7"])/c.b), .4); c.out(M, -24.5, .25)
+sec(A("call")+.05, Z("seek"), -22.5, 168, .3, mel=PI_, st=.22, drum=.6, tick=.5); sec(A("an")+.1, Z("an"), -25.5, 152, .25, mel=ACC, gm=.28, drum=.5, tick=0)
+sec(A("dawn")+.15, Z("dawn")+.1, -25.5, 76, .5, mel=MB, gm=.4, tick=0, st=.15)
+c, n = cue(A("y1")+.05, Z("y1")+.4, 84, .5, 1.2); [c.p(HO(m, 2.2), 0, .3) for m in (50, 57, 62)]; c.p(bigdrum(0), 0, .8); day_(c, 0, n, CD, .25, 3); c.out(M, -22, .3)
+c, n = cue(A("r2")+.3, V["f4"]-.1, 84, .5); day_(c, 0, n, CD, .2, 3); c.out(M, -28, .2); c, n = cue(V["f4"]-.05, Z("r2")+.3, 84, .5, 1.2); [c.p(HO(m, 2.2), 0, .32) for m in (55, 59, 62, 67)]; c.p(bigdrum(0), 0, .9); day_(c, 0, n, CD[1:], .3, 3); c.out(M, -21.5, .3)
+c, n = cue(V["f6"]-.05, A("all")+.05, 84, .5, 1.); [c.p(HO(m, 2.2), 0, .34) for m in (57, 61, 64, 69)]; c.p(bigdrum(0), 0, 1.); day_(c, 0, n, CD[3:], .32, 3); rise(c, max(0, n-2), n, .3); c.out(M, -21, .1)
+c, n = cue(A("all")+.02, Z("all")+.35, 100, .45, 1.6); val(c, 0, n, 1.1, VI, 0, .42, 0, 0, .55, .9); seq(c, HO, [(q, m-12, d) for q, m, d in Q3], .5, -.2, 0, 24, n); [c.p(bigdrum(i % 2), x, .6) for i, x in enumerate(np.arange(0, n-.5, 3))]; c.out(M, -18.5, .4)
+c, n = cue(V["f7"]+.2, A("give")+.2, 50, .6, 1.4); c.p(PI_(62, 3), 0, .5); c.p(PI_(69, 3), 1.2, .4); day_(c, max(0, (A("y32")-V["f7"])/c.b), n, CM, .22); c.out(M, -27, .3)
+home(A("give")+.3, V["f10"]-.3, 54, PI_, -25.5, 0, PI_, .22, .3, 0, 0, 1., None, .55, CM, .28)
+home(V["f10"]-.25, Z("knew")+.05, 56, VI, -23.5, 0, PI_, .3, .4, 0, 0, 1., CE, .55)
+sec(A("sit")+.1, Z("sit")+.2, -20, 84, .5, mel=VI, st=.4, drum=.5, tick=0, h0=0)
+home(A("write")+.1, Z("write")+.1, 64, PI_, -25, 0, PI_, .2, .35, 0, .3)
+sec(A("next")+.05, Z("next"), -24, 112, mel=PI_, drum=.4); sec(A("end"), DUR-.05, -22.5, B, .4, mel=MB, gm=.45, st=.15, tick=1)
 done(M)

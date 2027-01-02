@@ -1,42 +1,45 @@
-"""Episode 17, Red herring -> out/score.wav. Detective funk in C minor at 122: a muted trumpet with the tune, slapped bass, a scratching guitar, bongos; the saxophone comes in when somebody puts on glasses.
-The counting test is a game show's vibraphone clock. The big reveal is the same band played backwards, then on tiptoe. Ông Trùm keeps his waltz from episode 16."""
-import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"audio")); from mus15 import *
-B = 122; CH = [(48, 63, 67, 70), (44, 60, 63, 67), (46, 62, 65, 70), (43, 59, 62, 65)]                      # Cm7 Abmaj7 Bb G7
-RI = [(0, 72, .5), (.75, 75, .25), (1, 77, .5), (1.5, 78, .25), (1.75, 79, 1), (3, 75, .5), (3.5, 72, .5), (4, 70, .5), (4.75, 72, 1), (6, 67, .5), (6.5, 70, .5), (7, 72, .75), (8, 72, .5), (8.75, 75, .25), (9, 77, .5), (9.5, 78, .25), (9.75, 79, .75), (10.75, 82, .25), (11, 84, 1), (12, 82, .5), (12.75, 79, .5), (13.5, 77, .25), (13.75, 75, .25), (14, 74, 1.5)]
-BS = ((0, 0, .4), (.75, 0, .2), (1.5, 12, .2), (1.75, 10, .2), (2.5, 7, .3), (3, 0, .2), (3.5, 3, .2))
-def slapb(m, d): x = note("electric_bass", m, d, .95); return np.tanh(1.6*x)+.18*hp(np.pad(I.nz(400), (0, max(0, len(x)-400)))[:len(x)], 1800)
-def wah(m, d): x = note("electric_guitar", m, .16, .8); n = len(x); t = np.arange(n)/SR; return bp(x, 500, 2600)*1.3
-def funk(c, a, e, g=1., gtr=1, bass=1):
-    for k, x in enumerate(np.arange(a, e-.01, 4)):
-        r = (36, 32, 34, 31)[k % 4]
-        for q in (0, 1.5, 2.75): x+q < e and c.p(kck(.9), x+q, .7*g)
-        for q in (1, 3): x+q < e and (c.p(snr(.8), x+q, .5*g), c.p(I.clap(1), x+q, .2*g))
-        for i in range(16): x+i*.25 < e and c.p(hat(1, i % 8 == 6), x+i*.25, (.16 if i % 4 == 2 else .09)*g, .25)
-        if bass: [c.p(slapb(r+u, d*c.b), x+q, .7*g) for q, u, d in BS if x+q < e-.05]
-        if gtr: [c.p(wah(m, .1), x+q, .34*g, -.3) for q in (.5, 1.25, 2.25, 2.5, 3.25, 3.75) for m in CH[k % 4][2:] if x+q < e-.05]
-def tune(c, a, e, ins="trumpet_mute", g=.5, tp=0, pan=.1, off=0): seq(c, U(ins, .85, .01), [(q-off, m+tp, d) for q, m, d in RI if q >= off], g, pan, a, 16, e)
-c, n = cue(0, 5.9, 120, .2); four(c, 0, n, .7, .4, .3); [c.p(note("vibraphone_hard", (72, 79, 75, 82)[i % 4]+(12 if i % 8 > 5 else 0), .3, .85), i*.5, .5, .2) for i in range(int(n*2))]; [c.p(note("marimba", 48+(i//8 % 2)*2, .3, .9), i, .5) for i in range(int(n))]; rise(c, 6, n, .3); c.out(M, -22.5, .05); hitall(5.8, (60, 67, 72, 76), .6)
-c, n = cue(A("count"), A("safe"), 120, .2); four(c, 0, n, .7, .5, .3); [c.p(I.brass(.3, ms, 1, 4000), q, .4) for q, ms in ((0, (67, 72, 76)), (1.5, (67, 72, 76)), (2, (69, 74, 77)), (3, (71, 74, 79)))]; c.out(M, -22.5, .1)
-c, n = cue(A("title")+.14, A("conan"), 126, .2); funk(c, 0, n, .9); tune(c, 0, n, g=.55); c.out(M, -20.5, .05); hitall(A("title")+.14, (60, 63, 67, 70), .6)
-drone(A("safe")+.2, vv("b2")-.1, 36, -27); hitall(vv("b2")-.02, (48, 54, 60, 63), .6)
-c, n = cue(A("conan"), Z("conan"), B, .3); funk(c, 1, n, .9); [c.p(I.brass(.5, ms, 1, 4600), q, .6) for q, ms in ((0, (60, 67, 72, 75)), (.75, (62, 69, 74, 77)))]; tune(c, 1, n, "alto_sax", .6); c.out(M, -20.5, .03)
-c, n = cue(A("guilty"), X("b4")+.02, B); funk(c, 0, n, .6); tune(c, 0, n, "trumpet_mute", .45); c.out(M, -24.5, .02)
-c, n = cue(A("enter"), X("c1")+.1, B); [c.p(note("contrabass_pizz", m, .4, .9), q, .6) for q, m in zip(np.arange(0, n, 1), (36, 39, 41, 42, 43, 42, 41, 39))]; [c.p(I.hat(1), q+.5, .12) for q in np.arange(0, n-.5, 1)]; c.out(M, -26, .02)
-c, n = cue(A("bow"), vv("c4")-.1, B, .25); [c.p(note("contrabass_pizz", m, .4, .9), q, .6) for q, m in zip(np.arange(0, n, 1), (36, 39, 41, 42, 43, 42, 41, 39)*6)]; tune(c, 0, n, "clarinet_stac", .35, 0); [c.p(I.brush(1, .18), q, .25) for q in np.arange(1, n, 2)]; c.out(M, -26, .02)
-c, n = cue(vv("c5")-.12, Z("hm"), B); [c.p(note("bassoon_stac", m, .3, .8), q, .5) for q, m in ((0, 48), (.5, 47), (1, 46), (1.5, 43))]; c.out(M, -26, .1)
-c, n = cue(A("think"), vv("d2")-.1, B, .4); c.at(I.trem(Z("think")-A("think"), (60, 66), 1, 1., 2600, 12), 0, .4); c.out(M, -26, .05); hitall(inX("d1", .5), (60, 63, 66, 72), .7)
-c, n = cue(vv("d2")-.05, A("back"), B); funk(c, 0, n, .8); rise(c, 0, n, .3); c.out(M, -23, .02)
-c, n = cue(A("back")+.65, A("found"), 92, .5, 1.); [c.p(note("contrabass_pizz", m, .5, .95), q, .8) for q, m in zip(np.arange(0, n-.1, .5), (36, 36, 39, 36, 41, 42, 41, 39)*3)]; [c.p(note("vibraphone", m, 1., .6), q, .3, .2) for q, m in ((0, 75), (1.5, 78), (3, 84), (4, 83))]; c.out(M, -23, .02)
-hitall(vv("d3")-.05, (48, 54, 60, 66), 1.); shiverS(vv("d3")+.2, vv("d4")-.1, (72, 73, 78), -24)
-c, n = cue(vv("d4")-.05, A("ship"), B); funk(c, 0, n, .8); tune(c, 0, n, "alto_sax", .5); c.out(M, -23, .04)
-c, n = cue(A("ship"), A("boss"), 132, .2); funk(c, 0, n, .9); seq(c, U("trumpet", .8, .01), [(0, 79, .5), (.5, 82, .5), (1, 84, 1), (2.5, 82, .5), (3, 79, 1), (4, 77, .5), (4.5, 79, .5), (5, 75, 1.5)], .4, .1, 0, 8, n); c.out(M, -23.5, .04)
-WZ = [(0, 71, 2), (2, 76, 1), (3, 79, 2), (5, 78, 1), (6, 76, 2), (8, 74, 1), (9, 71, 3)]
-c, n = cue(A("boss"), X("f1")+.9, 108, .5, 1.); seq(c, trem("nylon_guitar", .8, 12.), WZ, .65, .1); [c.p(note("contrabass_pizz", 40, .8, .85), q, .5) for q in np.arange(0, n, 3)]; c.out(M, -24, .02)
-c, n = cue(A("slap")+.05, Z("slap"), B); funk(c, 0, n, .9); c.out(M, -23, .04)
-c, n = cue(A("vy"), vv("g3")-.05, B); [c.p(note("contrabass_pizz", m, .4, .9), q, .6) for q, m in zip(np.arange(0, n, 1), (36, 43, 41, 42)*6)]; tune(c, 0, n, "trumpet_mute", .4); [c.p(I.hat(1), q+.5, .14) for q in np.arange(0, n-.5, 1)]; c.out(M, -25, .02)
-TR = X("g3")+.17
-c, n = cue(TR, Z("deal"), 76, .3); [c.p(kck(1), q, .9) for q in (0, .75, 2, 2.5)]; [c.p(snr(1), q, .7) for q in (1, 3)]; [c.p(hat(1), q, .2) for q in np.arange(0, n, .25)]; [c.p(sub(.7, m, 1, 0, 2.8, .5), q, .8) for q, m in ((0, 36), (.75, 36), (2, 32), (2.5, 34))]; [c.p(I.brass(.3, ms, 1, 4200), q, .5) for q, ms in ((0, (60, 63, 67)), (.75, (60, 63, 67)), (1.5, (62, 65, 70)))]; c.out(M, -19.5, .03)
-c, n = cue(A("again")+.2, Z("again"), 92, .5, 1.); [c.p(note("contrabass_pizz", m, .5, .9), q, .7) for q, m in zip(np.arange(0, n-.1, .5), (36, 36, 39, 36, 41, 42, 41, 39)*3)]; [c.p(note("vibraphone", m, 1., .6), q, .3, .2) for q, m in ((0, 75), (1.5, 78), (3, 84))]; c.out(M, -24.5, .05)
-c, n = cue(A("next"), Z("next"), B); funk(c, 0, n, .7); c.out(M, -25, .05)
-c, n = cue(A("end"), DUR, B); funk(c, 0, n, 1.); tune(c, 0, n, "alto_sax", .55); c.out(M, -22, .05)
+"""Episode 17, Red herring -> out/score.wav. A detective who grew up on bolero: brushed kit that leans, walking bass, pizzicato on tiptoe, an accordion that thinks it is in a film, 100. It points at the wrong
+people for ninety seconds. Then it rains, and the melody of the season comes in on a monochord (dan bau), the instrument nearest to a mother's voice, with guitar and strings."""
+import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"audio")); from que import *
+B = 100
+CH = [(38, 57, 60, 65), (43, 58, 62, 65), (45, 55, 61, 64), (38, 57, 60, 65), (34, 58, 62, 65), (43, 58, 62, 65), (40, 58, 62, 67), (45, 55, 61, 64)]   # Dm Gm A7 Dm Bb Gm Em7b5 A7
+WALK = [(38, 41, 45, 44), (43, 46, 50, 46), (45, 49, 52, 49), (38, 45, 43, 40), (34, 38, 41, 38), (43, 41, 40, 38), (40, 43, 46, 43), (45, 43, 41, 40)]
+TIP = [(0, 74, .5), (.66, 77, .3), (1, 81, .5), (1.66, 80, .3), (2, 81, 1), (3.66, 82, .3), (4, 81, .5), (4.66, 77, .3), (5, 74, .5), (5.66, 73, .3), (6, 74, 1.5), (8, 76, .5), (8.66, 79, .3), (9, 82, .5), (9.66, 81, .3), (10, 79, .5), (10.66, 76, .3), (11, 73, 1), (12, 74, .5), (12.66, 77, .3), (13, 81, .5), (13.66, 86, .3), (14, 86, 1.5)]
+pz = lambda m, d: note("violins_pizz", m, .22, .8)
+def det(c, a, e, g=1., tip=1, acc=1, kit=1, tp=0):   # the detective
+    for i, x in enumerate(np.arange(a, e-.05, 4)):
+        k, w = CH[i % 8], WALK[i % 8]
+        for j, m in enumerate(w): x+j < e-.05 and c.p(note("contrabass_pizz", m+tp, .45, .85), x+j, .55*g)
+        for q in (1, 3) if kit else (1.66, 3.66): x+q < e-.05 and [c.p(NY(m+tp, .2), x+q+.01*j, .2*g, -.2) for j, m in enumerate(k[1:])]
+        if acc and x+2 < e: [c.p(ACC(m+tp, min(1.4, (e-x-2)*c.b)), x+2, .1*g, .25) for m in k[2:]]
+    kit and swing(c, a, e, .9*g); tip and seq(c, pz, TIP, .36*g, .1, a, 16, e, .05)
+def sec(a, b, lv=-23, g=1., tip=1, acc=1, kit=1, tp=0, wet=.25): c, n = cue(a, b, B, wet, .6); n > .4 and det(c, 0, n, g, tip, acc, kit, tp); c.out(M, lv, .06)
+def que_(a, b, ld, lv=-22, tp=0, q0=0., bpm=56, st=.35, **k): home(a, b, bpm, ld, lv, q0, NY, st, .4, tp, 0, 1., k.pop("sec", None), .55, k.pop("ch", CD), .32)
+for i, q in enumerate(("a1", "a2", "a3")): c, n = cue(V[q], V[q]+1.1, B, .3, .6); [c.p(pz(m+i, .2), 0, .6) for m in (62, 65, 69)]; c.p(I.timp(38+i), 0, .7); c.out(M, -20, .05)
+c, n = cue(A("who0")+.1, Z("who0")+.2, B, .4, 1.); [c.p(ACC(m, 1.6), 0, .22) for m in (62, 65, 68, 71)]; [c.p(pz(m, .2), 2+i*.5, .4) for i, m in enumerate((74, 73, 71))]; c.out(M, -23, .1)
+c, n = cue(A("title")+.12, A("post")-.06, B, .3, .9); det(c, 0, n, 1.1, 1, 1); [c.p(I.brass(.3, k, 1, 3200), q, .3) for q, k in ((0, (62, 65, 69)), (1.66, (61, 64, 67)), (4, (58, 62, 65)))]; c.out(M, -21, .06)
+c, n = cue(A("post")+.15, Z("post")-.05, 66, .4, .8); gay(c, 0, n, CM, NY, .4); day_(c, 0, n, CM, .18); c.out(M, -26, .15)
+sec(A("case")+.02, A("fish")-.1, -23, 1.1, 1, 1)
+c, n = cue(A("fish")+.2, Z("ten")+.1, 88, .35, .8); gay(c, 0, n, CD, NY, .38); c.p(BAU(74, 1.2), max(0, (X("b3")-A("fish")-.1)/c.b), .35); c.out(M, -26, .15)
+sec(A("w1")+.05, A("w2")-.02, -24, 1., 1, 1); sec(A("w2"), A("w3")-.02, -24, 1., 1, 1, 1, 2); sec(A("w3"), inX("c6", .5), -24, 1., 1, 1, 1, 4)
+c, n = cue(inX("c6", .5)+.3, A("empty")+.2, B, .4, 1.); [c.p(ACC(m, .9), q, .25) for q, m in ((0, 69), (.66, 68), (1.33, 67))]; c.out(M, -25, .2)
+c, n = cue(A("empty")+.6, Z("empty")-.1, 54, .6, 1.4); [c.p(PI_(m, 2), q, .5) for q, m in ((0, 69), (1, 66), (2, 64), (3, 62))]; c.p(PI_(43, 3), 0, .35); c.out(M, -26, .3)
+c, n = cue(A("quiz")+.05, X("q1")+.12, B, .25); det(c, 0, n, .9, 0); c.out(M, -26, .05); c, n = cue(X("q1")+.15, Z("quiz"), 120, .2); [c.p(pz(62+(i % 4)*3, .2), q, .35) for i, q in enumerate(np.arange(0, n, .5))]; c.out(M, -26, .05)
+sec(A("trap")+.1, inX("q2", .6), -25, 1., 1, 0); hitall(inX("q2", .62), (50, 56, 62, 68), .8)
+shiverS(A("again")+.1, Z("again")-.65, (69, 74, 77), -28, 1.6); c, n = cue(Z("again")-.62, A("rain")+.4, 56, .6, 1.4); c.p(BAU(81, 1.4), 0, .5); c.p(NY(50, 2), 0, .4); c.out(M, -24, .3)
+home(A("rain")+.3, Z("head")+.05, 62, NY, -26, 0, NY, .12, .3, -12, 0, 1., None, .45, CD, .3)
+c, n = cue(A("stop")+.35, A("moms")-.05, B, .25); [c.p(pz(m, .2), q, .45) for q, m in ((0, 74), (.66, 77), (1, 80), (1.66, 81))]; c.out(M, -24, .1)
+c, n = cue(A("moms")+.02, Z("lie"), 132, .25); det(c, 0, n, 1.1, 1, 1); c.out(M, -23.5, .05); hitall(inX("d9", .5), (50, 57, 62, 65), .95); c, n = cue(A("herring")+.05, inX("d9", .48), B, .3); rise(c, 0, n, .4); c.out(M, -26, .05)
+bed(inX("d9", .5)+1, A("who")+.4, (38, 45), -32)
+c, n = cue(A("who")+.35, X("e2")-.1, 52, .6, 1.2); gay(c, 0, n, CM, NY, .34, 1.); day_(c, 0, n, CM, .16); c.out(M, -28, .25)
+que_(A("wall")+.15, Z("wall")+.2, BAU, -20.5, 0, 0., 60, .45, sec=CE)
+bed(A("swept"), Z("swept"), (35, 42), -27); c, n = cue(A("swept")+.3, Z("swept")+.3, 50, .6, 1.4); day_(c, 0, n, [(47, 59, 62, 66), (43, 58, 62, 67)], .4, 4, .6, .5); c.p(BAU(78, 2), .5, .4); c.p(BAU(74, 2.4), 3, .4); c.out(M, -24, .25)
+que_(A("found")+.2, Z("found")+.1, SAO, -24, 0, 8., 60, .25)
+que_(A("smell")+.3, A("eat")+.1, BAU, -25.5, 0, 4., 50, .2, ch=CM)
+c, n = cue(A("eat")+.3, V["e6"]-.1, 54, .6, 1.); gay(c, 0, n, CD, NY, .36, 1.); c.out(M, -27, .3)
+que_(V["e6"]-.1, Z("teeth"), VI, -23, 0, 0., 58, .45, sec=CE); que_(A("hug")+.05, Z("hug")+.1, BAU, -19.5, 0, 16., 58, .5, sec=VI)
+que_(A("a90")+.05, Z("a90"), NY, -26.5, -12, 0., 56, .18); que_(A("a91")+.1, Z("a91")+.2, BAU, -23, 0, 0., 54, .45, sec=CE)
+c, n = cue(A("dawn")+.1, Z("dawn")+.05, B, .35, .9); det(c, 0, n, 1., 0, 0); [c.p(f(m, d*c.b), q*.5, g, p) for f, g, p in ((ACC, .3, .2), (VI, .2, -.2)) for q, m, d in [(x*1., y, z*.5) for x, y, z in QUE] if q*.5 < n-.3]; c.out(M, -21.5, .15)
+home(A("write")+.1, Z("write")+.1, 64, NY, -25, 0, NY, .2, .35, 0, .4)
+sec(A("next")+.05, Z("next"), -23.5, 1., 1); sec(A("end"), DUR-.05, -22.5, 1., 1, 1, 1, 0, .35)
 done(M)

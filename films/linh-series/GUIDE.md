@@ -13,7 +13,18 @@ A vertical cartoon series about legal English for Vietnamese law students. 1080�
 7. **New music and new sound effects, in a style that is current**, never one used before (table below).
 8. **The end**: the next English term, Linh's confident wrong guess, narrator: "Đúng hay sai? Hẹn bạn ở tập sau!", a card "XEM Ở TẬP n NHÉ!", and a last image worth a comment.
 
-**From episode 15 on (the film season, `films/linh-phim`, 29 December 2026).** The owner's first posts got about 2,000 views on TikTok; the script had to hold people who have never seen the series. What changed against the list above, and stays changed unless the numbers say otherwise:
+**From episode 15 on (the season "Đồng bào", `films/linh-que`, 2 January 2027).** The owner refused the first version of 15 to 20, a parody of a famous film each (`films/linh-phim`, kept in git, not to be posted or copied): "không thích hợp khi sử dụng các ref các phim", "loãng nội dung", "không thể níu kéo được người xem và rời xa khỏi nội dung của 15 tập đầu", "mất luôn cả đoạn giới thiệu tập mấy". What holds now:
+
+- **No plot borrowed from a film.** Jokes and pictures come from how Vietnamese people live: a father who only asks "ăn cơm chưa", a mother who "likes" the fish's head, the boy who stayed in second grade for three years, "mười điểm, không có nhưng". At the centre one love: father (15), friends (16), mother (17), teacher (18), the alley (19), the country (20).
+- **The way of telling of episodes 1 to 14**: a picture that needs an answer → the title plate with number and term, read aloud (`Q.tenTap`, line `n0`) → "… trước" → the wrong guess → the quiz with five seconds → the right meaning with its article → the turn → a question to the viewer → the next wrong guess → the duck. Two and a half to three minutes, under 180 seconds.
+- **The wrong guess has to do something in the story.** In 16 it saves Minh's life, in 17 the fish is the clue, in 20 it is right for the first time.
+- **The term is the key of the turn**, not a lesson put in between: "bỏ hết, còn đúng một ý" (15), "đâu có ai cấm em trả" (18), "hợp đồng hết rồi, mà điều này vẫn còn sống" (19).
+- Flag, hundred eggs, Giỗ Tổ: drawn plainly, nobody jokes on them, nothing lies over them. No map. Nothing military.
+- Nothing that must be read below y 1600 (TikTok writes there); a telephone that fills the picture ends above the subtitle (`Q.dienThoai(540, 905, .9, …)`).
+- Tools, in order (`linh-que/tools`): `lines.py` → `takes.py` (recording) → `hear.py` → `english15.py`, `put15.py` (English terms) → `prov.py`, `chon.py` (which take) → `voice.py` → `words.py` → `am.sh tNN` (events, score, mix, subtitles, credits) → `soi.sh tNN out.jpg .2,.5,.8` (contact sheet, prints every page error) → `linh-series/tools/queue.sh linh-que/tNN` → `bia.sh`, `loi.py`. What the films import: `engine/que.js`; the people of the season: `engine/cast20.js` (test sheet `test20.html`); the music: `linh-que/audio/que.py`, one melody ("khúc quê") that every episode comes home to on its own instrument.
+- **Recording alone on its cores.** Any other job with threads makes the voice model ten to thirty times slower. `OMP_NUM_THREADS=3 OMP_WAIT_POLICY=PASSIVE taskset -c 0-2` for the recording and `taskset -c 3` for everything else lets both run.
+
+**The first version of 15 to 20 (the film season, `films/linh-phim`, 29 December 2026): replaced, no longer the model. Its notes on movement, subtitles and sound still hold.** The owner's first posts got about 2,000 views on TikTok; the script had to hold people who have never seen the series. What changed against the list above, and stays changed unless the numbers say otherwise:
 
 - 85 to 115 seconds, a cut about every three seconds, no quiz that stands still. The right meaning of the term is the key that solves the story, shown for the four seconds in which it solves it.
 - The first frame is a shot everybody knows from a famous film, with Linh in the wrong place in it, and one line under three seconds. Before second ten: what she needs, by when, what she loses.
@@ -43,12 +54,12 @@ Vietnamese lines in Vietnamese voices, English terms in English pronunciation. N
 | 12 | Blind trust | Mùng Hai Tết mẹ: the heist of a biscuit tin | drum and bass, toy piano |
 | 13 | Silent partner | Mùng Ba Tết thầy: the whole film seen through Yên's eyes; 31 "em" | nu-disco Tết 118, đàn tranh, upright, đàn bầu |
 | 14 | Cooling-off period | why Yên became a ghost: the bicycle, seven days in two halves of the picture, the flood, the red basin, the letter nobody could deliver | one melody at 124: ballad at half time (62), ice, melodic techno |
-| 15 | Skeleton argument | The Shining: a skeleton with an axe at Vy's door; he argued 47 pages in 1921 | spooky swing 92, harpsichord, theremin |
-| 16 | Under duress | The Godfather: under forty metres of bridal skirt | mandolin waltz, drill 140 |
-| 17 | Red herring | Detective Conan: count the fish in five seconds, the thief walks behind them | jazz fusion 126, slap bass, wah |
-| 18 | Time-barred | Interstellar: a bar where a cup costs a year; the bookshelf | church organ, ticking, hardwave 120 |
-| 19 | Survival clause | Squid Game: the clauses are the players, Confidentiality cannot be shot | recorder out of tune, hard techno 150, music box |
-| 20 | Class action | Avengers: Endgame: a snap makes people give up five thousand đồng; the gates; who the narrator is | trailer orchestra 92, vinahouse 140, felt piano |
+| 15 | Skeleton argument | the father's X-ray between the banana leaves; a skeleton who pleads for him | bossa 96, nylon guitar, xylophone as bones, harmonica |
+| 16 | Under duress | Minh in room 9 before a video call; a paper wall that falls | trip-hop 84, electric piano, telephone; chase 168 |
+| 17 | Red herring | three women who say "I am her mother"; the house of dì Năm, the fish's head | detective bolero 100, accordion, pizzicato; then đàn bầu and strings |
+| 18 | Time-barred | an old schoolyard; a teacher calls the roll to an empty class | piano waltz 84 with a ticking watch; horns, side drum |
+| 19 | Survival clause | an alley, seven doors, a paper with thirty thumbprints | lo-fi 82, bamboo flute; bamboo drums 120 |
+| 20 | Class action | a fishing village that lost its name; a hundred windows; the table of Giỗ Tổ | big drum, đàn tranh, strings 96; vinahouse 130 |
 
 Short episodes have also used: Invitation to treat, Frustration, Default, Third party, Remedy, Fair wear and tear, Good faith, Non-disclosure agreement (23 tháng Chạp, ska 152), Resolution (New Year's Day, side film of episode 2, `linh-dau/t21`: festival pop 128 round "Auld Lang Syne"; midnight goes round the world and every clock has its hands up).
 
@@ -71,10 +82,12 @@ Short episodes have also used: Invitation to treat, Frustration, Default, Third 
 | 9 | CẤM QUẠC | Fair wear and tear | MÒN TỰ NHIÊN |
 | 10 | XIN THÊM 1 NGÀY | Good faith | VỊT THẬT LÒNG |
 | 14 | CÒN TRONG HẠN (swims: `swim`) | 23 tháng Chạp | KÍN MỎ |
-| 15 | CÒN 3 KHÚC XƯƠNG | Resolution (Tết dương) | MAI BẮT ĐẦU |
-| 16 | HẾT LÀM MÈO | 17 | CON THỨ TÁM |
-| 18 | HẾT HẠN LÀ HẾT | 19 | SỐ 000 |
-| 20 | VÔ CỰC QUẠC | | |
+| 15 | CÒN ĐÚNG 1 Ý | Resolution (Tết dương) | MAI BẮT ĐẦU |
+| 16 | MẬT KHẨU: QUẠC | 17 | CŨNG THÍCH ĐẦU CÁ |
+| 18 | TRỄ 14 NĂM | 19 | THỨ TÁM LÀ VỊT |
+| 20 | CÓ MẶT | | |
+
+Used in the first version of 15 to 20 (`linh-phim`), not to be used again: CÒN 3 KHÚC XƯƠNG, HẾT LÀM MÈO, CON THỨ TÁM, HẾT HẠN LÀ HẾT, SỐ 000, VÔ CỰC QUẠC.
 
 Used in the middle of a film, not to be used again: DJ VỊT (3, at a record player; `deck` in `linh-dau/t3/caphe.js`).
 
@@ -102,7 +115,7 @@ The print must look printed on cloth, not stuck on (the owner's note on the firs
 
 **A shot added to a film that is already drawn**: `tools/chen.mjs <film> <old times> <new shot> …` draws only the new shots and joins them into the old picture (two minutes instead of a whole render); the old times come from `tools/times.mjs` before the change.
 
-**One look for every cover** (the owner, 29 December 2026: "sao 5 tập này cái ảnh bìa không giống như 15 tập đầu vậy", about a season whose covers had their own plate colours and no English term). In the season's films: `A.cover(line 1, line 2, number, TERM, { zoom, cx, cy })` in `engine/phim.js`, which is `cover.html` line for line: two lines at the top (y 190 and 325), the blue plate `#2b3f9b` at y 1690 with the number and the term in yellow. Only the four Tết episodes (10 to 13) have another plate. `linh-phim/tools/bia.sh` draws them; put a new set next to the old ones (`montage`) before it is delivered.
+**One look for every cover** (the owner, 29 December 2026: "sao 5 tập này cái ảnh bìa không giống như 15 tập đầu vậy", about a season whose covers had their own plate colours and no English term). In the season's films: `A.cover(line 1, line 2, number, TERM, { zoom, cx, cy })` in `engine/phim.js`, which is `cover.html` line for line: two lines at the top (y 190 and 325), the blue plate `#2b3f9b` at y 1690 with the number and the term in yellow. Only the four Tết episodes (10 to 13) have another plate. `linh-que/tools/bia.sh` draws them; put a new set next to the old ones (`montage`) before it is delivered.
 
 **The TikTok cover** (3:4, `trang/bia-tiktok.json` and `tools/bia34.mjs`, see `trang/README.md`): every new film needs its line there. Its plate reads "LINH ĐI THỰC TẬP, TẬP n: TERM", the owner's wish of 29 December 2026.
 

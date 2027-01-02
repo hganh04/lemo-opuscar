@@ -16,7 +16,7 @@ def rec(f, l, j, seed):
     global m
     name, tx, lang, sty = j; o = B/f/f"out/takes/{name}-{seed}.wav"
     if o.exists(): return
-    o.parent.mkdir(parents=True, exist_ok=True); m = m or load(); w = {"trum": "narrator", "khach": "client", "xba": "ba", "me2": "me", "ti": "young", "bong": "dau", "kieu": "client", "kid": "na", "phu": "minh", "dn2": "dn", "dn3": "dn"}.get(l["who"], l["who"]); print(f, end=" ")
+    o.parent.mkdir(parents=True, exist_ok=True); m = m or load(); w = {"trum": "narrator", "khach": "client", "xba": "ba", "me2": "me", "ti": "young", "bong": "dau", "kieu": "client", "kid": "na", "phu": "minh", "dn2": "dn", "dn3": "dn", "mem": "dn"}.get(l["who"], l["who"]); print(f, end=" ")
     say(m, o, sty+tx, seed, B/f"cast/{w}.flac", None if lang == "en" or sty else cast[w]["ref_text"])   # English words take only the timbre; so does a styled line
 def lines(f): return json.loads((B/f/"lines.json").read_text("utf-8"))   # read when its turn comes: a line may have been reworded meanwhile
 def retakes():

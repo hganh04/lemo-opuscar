@@ -55,7 +55,7 @@ lines = {l["id"]: l for l in json.loads((H/"lines.json").read_text("utf-8"))}; o
 PK = json.loads((H/(sys.argv[1] if len(sys.argv) > 1 else "picks.json")).read_text("utf-8"))
 for lid, picks in PK.items():
     if only and lid not in only: continue
-    y = np.concatenate([np.zeros(int(p*SR)) if not isinstance(p, str) else clip(p) for p in picks]); w = lines[lid]["who"]; src = lines[lid].get("copy"); w0 = lines[src]["who"] if src else w; y = tempo(hp(y, 75), LT.get(lid, TEMPO.get(w0, 1.05)))
+    y = np.concatenate([np.zeros(int(p*SR)) if not isinstance(p, str) else clip(p) for p in picks]); w = lines[lid]["who"]; src = lines[lid].get("copy"); w0 = lines.get(src, lines[lid])["who"]; y = tempo(hp(y, 75), LT.get(lid, TEMPO.get(w0, 1.05)))
     if w == "dn2": y = shift(y, 1.1, ":formant=preserved")   # three women, one reading voice: the second higher, the third higher and thinner
     if w == "dn3": y = shift(y, 1.17)
     if w == "me2": y = shift(y, .94, ":formant=preserved")

@@ -10,13 +10,13 @@ for e in E["ev"]:
     if ty == "tick": sfx.add(norm(pad2(rec(UI("tick-002" if e["n"] % 2 else "tick-004"))*.6, wood(79 if e["n"] % 2 == 0 else 74), .5*thump(200, .02, .12))), t, .5+.08*e["n"])
     elif ty in FX: f, g, wet = FX[ty]; (room if wet else sfx).add(norm(f()), t, g*v, pan)
     elif ty in LONG: f, g = LONG[ty]; sfx.add(f(e["d"]), t, g*v, pan if e["d"] < 2.5 else 0)
-    elif ty not in ("vo", "sub", "shot", "gasp", "laugh", "cheer", "scream"): miss.add(ty)
+    elif ty not in ("vo", "sub", "shot", "gasp", "laugh", "cheer", "scream", "daco", "dacoBig"): miss.add(ty)
 def take(n): x, _ = sf.read(B/"crowd"/f"{n}.flac"); r = np.flatnonzero(np.abs(x) > .03*np.abs(x).max()); return norm(x[r[0]:r[-1]])
 def crowd(names, n, spread, st=(-3.5, 3.5)):
     out = Bus(int(6*SR)); src = [take(k) for k in names]
     for i in range(n): x = src[i % len(src)]; k = 2**(rng.uniform(*st)/12); y = soxr.resample(x, SR*k, SR); out.add(hp(lp(y, 6500), 160), abs(rng.normal(0, spread)), .5+.5*rng.random(), rng.uniform(-.85, .85))
     return out.b/np.abs(out.b).max()
-CR = {"laugh": (["x1", "x2", "x3"], 16, .35, .5), "gasp": (["x4", "x5"], 14, .05, .5), "cheer": (["x6", "x7", "x8"], 18, .22, .5), "scream": (["x9", "x10"], 5, .25, .45)}
+CR = {"laugh": (["x1", "x2", "x3"], 16, .35, .5), "gasp": (["x4", "x5"], 14, .05, .5), "cheer": (["x6", "x7", "x8"], 18, .22, .5), "scream": (["x9", "x10"], 5, .25, .45), "daco": ([f"dc{i}" for i in range(1, 9)], 14, .13, .6), "dacoBig": ([f"dc{i}" for i in range(1, 9)], 46, .17, .8)}
 for e in E["ev"]:
     if e["type"] in CR:
         ns, n, sp, g = CR[e["type"]]; ns = [f"{k}-1" for k in ns if (B/"crowd"/f"{k}-1.flac").exists()]
