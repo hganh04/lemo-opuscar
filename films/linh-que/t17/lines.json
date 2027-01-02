@@ -2,8 +2,8 @@
 {
 "id": "a1",
 "who": "dn",
-"say": "Tôi là mẹ của cô Vy!",
-"cap": "Tôi là mẹ của cô Vy!",
+"say": "Tôi là mẹ của luật sư Vy!",
+"cap": "Tôi là mẹ của luật sư Vy!",
 "style": "(loud, pushy, shouting)"
 },
 {
@@ -56,15 +56,15 @@
 {
 "id": "b3",
 "who": "nam",
-"say": "Cá trích tươi đây cô Vy! Cá ế thôi, cho cô ăn giùm.",
-"cap": "Cá trích tươi đây cô Vy! | Cá ế thôi, cho cô ăn giùm.",
+"say": "Cá trích tươi nè, cô luật sư! Cá bán ế thôi, cho cô ăn giùm.",
+"cap": "Cá trích tươi nè cô luật sư! | Cá ế thôi, cho cô ăn giùm.",
 "style": "(shy, warm, cheerful)"
 },
 {
 "id": "b4",
 "who": "vy",
-"say": "Dì Năm, mười năm rồi, tuần nào cũng ế hả dì?",
-"cap": "Dì Năm, mười năm rồi… | tuần nào cũng ế hả dì?",
+"say": "Dì Năm ơi, mười năm rồi, tuần nào cá cũng bán ế hả dì?",
+"cap": "Dì Năm, mười năm rồi… | tuần nào cá cũng ế hả dì?",
 "style": "(amused, gentle)"
 },
 {
@@ -98,8 +98,8 @@
 {
 "id": "c4",
 "who": "khoa",
-"say": "Ủa cô ơi, rớt củ hành nè.",
-"cap": "Ủa cô… | rớt củ hành nè.",
+"say": "Ủa cô ơi, cô làm rớt củ hành nè!",
+"cap": "Ủa cô… | cô rớt củ hành nè.",
 "style": "(innocent, helpful)"
 },
 {
@@ -155,8 +155,8 @@
 {
 "id": "d2",
 "who": "nam",
-"say": "Khúc này nhiều thịt nè. Cô Vy ăn đi.",
-"cap": "Khúc này nhiều thịt. | Cô Vy ăn đi.",
+"say": "Khúc này nhiều thịt nè. Cô ăn đi cô.",
+"cap": "Khúc này nhiều thịt nè. | Cô ăn đi.",
 "style": "(tender, trying to sound casual)"
 },
 {
@@ -215,7 +215,7 @@
 {
 "id": "e1",
 "who": "vy",
-"say": "Dì Năm. Dì là ai vậy?",
+"say": "Dì Năm ơi. Dì là ai vậy dì?",
 "cap": "Dì Năm… | dì là ai vậy?",
 "style": "(barely audible, trembling)"
 },
@@ -236,8 +236,8 @@
 {
 "id": "e4",
 "who": "nam",
-"say": "Hai năm sau mới kiếm ra. Mà nhà người ta, cho con ăn no, cho con đi học.",
-"cap": "Hai năm sau mới kiếm ra. | Mà nhà người ta… | cho con ăn no, cho con đi học.",
+"say": "Tới hai năm sau, mới kiếm ra. Mà nhà người ta, cho con ăn no, cho con đi học.",
+"cap": "Tới hai năm sau mới kiếm ra. | Mà nhà người ta… | cho con ăn no, cho con đi học.",
 "style": "(crying quietly, ashamed)"
 },
 {
@@ -250,7 +250,7 @@
 {
 "id": "e6",
 "who": "vy",
-"say": "Con cũng, thích ăn đầu cá.",
+"say": "Con, cũng thích ăn đầu cá.",
 "cap": "Con cũng thích | ăn đầu cá.",
 "style": "(crying, smiling, soft)"
 },

@@ -67,3 +67,4 @@ export const quanTS = (t, c, r = 8) => lop(c, [[.5, () => { full('#f7c6d4'); fil
 export { VY as VY_ } from './chars.js';
 // the sounds every quiz of the season has (events q1, q2; shots quiz, rule)
 export const quizS = (ev, s, x, v, e, i) => { const go = e('q1') + .15; ev('whip', s('quiz') - .05); ev('titleHit2', s('quiz') + .06, { v: .6 }); for (let k = 0; k < 5; k++) ev('tick', go + k, { n: k }); ev('timeup', go + 5); for (let k = 0; k < 3; k++) ev('pop', Math.min(go - .9, s('quiz') + 1.1) + k * .28); ev('pop', go + .9, { v: .6 }); ev('ding', s('rule') + .05); };
+K.card.off = new URLSearchParams(location.search).has('poster');

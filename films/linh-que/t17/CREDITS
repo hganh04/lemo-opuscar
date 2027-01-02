@@ -1,0 +1,38 @@
+LINH ĐI THỰC TẬP · TẬP 17: RED HERRING
+Phim hoạt hình dựng hoàn toàn bằng mã. Nhạc viết riêng cho tập này. / Animated entirely in code. Original score, written for this episode.
+
+- Thuật ngữ tiếng Anh: giọng tổng hợp đọc, đổi màu giọng bằng OpenVoice V2 (MIT) · https://github.com/myshell-ai/OpenVoice
+
+Giọng nói / Voices
+- VoxCPM2 (openbmb/VoxCPM2), Apache-2.0 · https://huggingface.co/openbmb/VoxCPM2
+  Mọi giọng đều là giọng nhân tạo, tạo từ mô tả bằng chữ (cast/cast.json), không nhái giọng người thật.
+  All voices are synthetic, designed from written descriptions; none imitates a real person.
+
+Nhạc cụ lấy mẫu / Sampled instruments
+Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  Đàn dây gảy và hộp nhạc (nếu có), trầm 808, chuông, tiếng quét: tổng hợp bằng numpy. / Physical-model plucks, 808, bells and sweeps synthesised with numpy.
+
+Hiệu ứng thu thật, trộn với tiếng tổng hợp / Recorded effects, layered with synthesis
+- Kenney · CC0-1.0 · https://kenney.nl/assets/impact-sounds · 33 sounds: Footstep Concrete 000, Footstep Concrete 001, Footstep Concrete 002, Footstep Concrete 003, Footstep Concrete 004, Impact Bell Heavy 001, Impact Bell Heavy 003, Impact Glass Light 000, Impact Glass Light 001, Impact Glass Light 002, Impact Glass Light 003, Impact Metal Heavy 001 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/interface-sounds · 14 sounds: Click 001, Click 002, Click 003, Confirmation 002, Error 005, Glass 004, Minimize 005, Select 003, Switch 002, Switch 003, Switch 005, Switch 006 …
+- Kenney · CC0-1.0 · https://kenney.nl/assets/rpg-audio · 19 sounds: Belt Handle1, Book Flip1, Book Flip2, Book Flip3, Book Place1, Creak1, Creak2, Creak3, Door Close 1, Door Close 2, Door Close 3, Door Open 1 …
+- OwlishMedia · CC0-1.0 · https://opengameart.org/content/202-more-sound-effects · 16 sounds: Camera 01, Camera 02, Cloth 04, Cloth 07, Key Lock Door 04, Key Lock Door 11, Key Lock Door 30, Plastic 04, Plastic 05, Plastic 07, Plastic 08, Plastic 09 …
+- Ylmir · CC0-1.0 · https://opengameart.org/content/rain-loopable · 2 sounds: 1, 3
+- artisticdude · CC0-1.0 · https://opengameart.org/content/swishes-sound-pack · 5 sounds: Swish 12, Swish 6, Swish 7, Swish 8, Swish 9
+- bart · CC0-1.0 · https://opengameart.org/content/squeak-toy-sounds · 3 sounds: squeak toy   squeak1, squeak toy   squeak2, squeak toy   squeak3
+- isaiah658 · CC0-1.0 · https://opengameart.org/content/ambient-bird-sounds · 1 sounds: birds isaiah658 0
+- rubberduck · CC0-1.0 · https://opengameart.org/content/100-cc0-sfx-2 · 24 sounds: sfx100v2 footstep 01, sfx100v2 footstep 02, sfx100v2 footstep wet 01, sfx100v2 footstep wet 02, sfx100v2 footstep wet 03, sfx100v2 footstep wood 01, sfx100v2 glass 01, sfx100v2 glass 02, sfx100v2 glass 04, sfx100v2 hit 01, sfx100v2 lock open 01, sfx100v2 metal 01 …
+- rubberduck · CC0-1.0 · https://opengameart.org/content/40-cc0-water-splash-slime-sfx · 12 sounds: bubble 02, bubble 03, loop bubbles 1, loop water 01, loop water 02, loop water 03, splash 01, splash 03, splash 05, splash 07, splash 08, splash 11
+- pauliuw · CC0-1.0 · https://opengameart.org/content/dog-sounds · 2 sounds: Dog Bark 1, Dog Bark 2
+- looneybits · CC0-1.0 · https://opengameart.org/content/cardoorsfx · 1 sounds: door closing
+
+Phông chữ / Fonts (SIL Open Font License 1.1, Google Fonts)
+- Baloo 2 (Ek Type) · https://github.com/google/fonts/tree/main/ofl/baloo2
+- Bungee (David Jonathan Ross) · https://github.com/google/fonts/tree/main/ofl/bungee
+- VT323 (Peter Hull) · https://github.com/google/fonts/tree/main/ofl/vt323
+- Montserrat (Julieta Ulanovsky, chữ trên áo Khoa Luật / the lettering of the shirt) · https://github.com/google/fonts/tree/main/ofl/montserrat
+
+Bộ vẽ / Drawing engine
+- engine/toon.js chỉnh từ styles/scifi-toon của thư viện Lemo-Opuscar (xem LICENSE của thư viện) · MIT License, Copyright (c) 2026 SecondFirst Pty Ltd
+
+Nguồn nội dung pháp lý / Legal sources: FACTS.md

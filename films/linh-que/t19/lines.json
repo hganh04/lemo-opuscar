@@ -2,7 +2,7 @@
 {
 "id": "a1",
 "who": "khoa",
-"say": "Bà nội mình, mất một năm rồi.",
+"say": "Bà nội của mình, mất một năm rồi.",
 "cap": "Bà nội mình… | mất một năm rồi.",
 "style": "(quiet, sincere)"
 },
@@ -46,8 +46,8 @@
 {
 "id": "b4",
 "who": "khoa",
-"say": "Lỡ coi, mà không phải bà. Rồi sao?",
-"cap": "Lỡ coi… mà không phải bà. | Rồi sao?",
+"say": "Lỡ coi, mà không phải bà nội. Rồi sao?",
+"cap": "Lỡ coi… mà không phải bà nội. | Rồi sao?",
 "style": "(very quiet, sad)"
 },
 {
@@ -63,7 +63,7 @@
 {
 "id": "b6",
 "who": "minh",
-"say": "Luật chơi. Ai ngủ trước, người đó rửa chén.",
+"say": "Luật chơi nè. Ai ngủ trước, người đó rửa chén.",
 "cap": "Luật chơi: ai ngủ trước, | người đó rửa chén.",
 "style": "(serious, whispering)"
 },
@@ -105,7 +105,7 @@
 {
 "id": "c6",
 "who": "dn",
-"say": "Thứ ba, là tới tui!",
+"say": "Ngày thứ ba, là tới tui!",
 "cap": "Thứ Ba là tui!",
 "style": "(cheerful, calling from a window)"
 },
@@ -119,7 +119,7 @@
 {
 "id": "c8",
 "who": "tam",
-"say": "Thứ năm tới phiên tui nè!",
+"say": "Ngày thứ năm, là tới phiên tui nè!",
 "cap": "Thứ Năm tới tui nè!",
 "style": "(booming, cheerful)"
 },
@@ -140,7 +140,7 @@
 {
 "id": "c11",
 "who": "dn2",
-"say": "Chủ nhật thì nấu chung!",
+"say": "Chủ nhật, thì cả xóm nấu chung!",
 "cap": "Chủ Nhật nấu chung!",
 "style": "(cheerful, calling)"
 },
@@ -154,7 +154,7 @@
 {
 "id": "c13",
 "who": "tu",
-"say": "Thì, bà nội nó chớ ai.",
+"say": "Thì, bà nội của nó chớ ai.",
 "cap": "Thì… | bà nó chớ ai.",
 "style": "(quiet, warm)"
 },
@@ -190,8 +190,8 @@
 {
 "id": "e1",
 "who": "linh",
-"say": "Đừng nói Khoa nha chú. Nó tưởng, là bà.",
-"cap": "Đừng nói Khoa nha chú. | Nó tưởng… là bà.",
+"say": "Đừng nói Khoa nha chú. Nó tưởng, là bà nội.",
+"cap": "Đừng nói Khoa nha chú. | Nó tưởng… là bà nội.",
 "style": "(whispering, worried)"
 },
 {
@@ -204,15 +204,15 @@
 {
 "id": "e3",
 "who": "khoa",
-"say": "Vậy là, bà đi thiệt rồi hả?",
-"cap": "Vậy là… | bà đi thiệt rồi hả?",
+"say": "Vậy là, bà nội đi thiệt rồi hả?",
+"cap": "Vậy là… | bà nội đi thiệt rồi hả?",
 "style": "(voice breaking, like a little boy)"
 },
 {
 "id": "e4",
 "who": "tu",
-"say": "Bà đi rồi con. Mà lời bà dặn, thì còn.",
-"cap": "Bà đi rồi con. | Mà lời bà dặn… thì còn.",
+"say": "Bà đi rồi con. Mà lời bà dặn, thì vẫn còn.",
+"cap": "Bà đi rồi con. | Mà lời bà dặn… thì vẫn còn.",
 "style": "(gentle, moved)"
 },
 {
@@ -246,8 +246,8 @@
 {
 "id": "g2",
 "who": "khoa",
-"say": "Y chang bà nội nấu luôn.",
-"cap": "Y chang bà nội luôn.",
+"say": "Mặn, y chang bà nội nấu luôn.",
+"cap": "Mặn… y chang | bà nội nấu luôn.",
 "style": "(laughing and crying)"
 },
 {

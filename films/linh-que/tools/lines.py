@@ -93,20 +93,20 @@ l1 linh Red herring là… | con cá trích đỏ ạ? || {en:Red herring} là, 
 l2 narrator Đúng hay sai? | Hẹn bạn ở tập sau! || =t15/l2
 """
 T["t17"] = """
-a1 dn Tôi là mẹ của cô Vy! || Tôi là mẹ của cô Vy! || (loud, pushy, shouting)
+a1 dn Tôi là mẹ của luật sư Vy! || Tôi là mẹ của luật sư Vy! || (loud, pushy, shouting)
 a2 dn2 Tui mới là mẹ nó! || Tui nè, tui mới là mẹ nó! || (wailing, loud)
 a3 dn3 Nói láo! Con tui mà! || Nói láo! Con của tui mà! || (shrill, angry, shouting)
 a4 narrator Ba người mẹ. | Ai nói thật? || Ba người mẹ. Ai nói thật? || (low, mysterious)
 n0 narrator Linh đi thực tập! | Tập 17: Red herring! || Linh đi thực tập! Tập mười bảy! {en:Red herring}
 b1 vy Chị đăng tin tìm mẹ rồi. | Lụt năm 96… cái chậu đỏ. || Chị đăng tin tìm mẹ rồi. Trận lụt năm chín sáu, cái chậu đỏ. || (quiet, hiding her hope)
 b2 linh Vụ này để em! Red herring, | là lần theo con cá trích đỏ! || Vụ này để em! {en:Red herring} là lần theo con cá trích đỏ!
-b3 nam Cá trích tươi đây cô Vy! | Cá ế thôi, cho cô ăn giùm. || Cá trích tươi đây cô Vy! Cá ế thôi, cho cô ăn giùm. || (shy, warm, cheerful)
-b4 vy Dì Năm, mười năm rồi… | tuần nào cũng ế hả dì? || Dì Năm, mười năm rồi, tuần nào cũng ế hả dì? || (amused, gentle)
+b3 nam Cá trích tươi nè cô luật sư! | Cá ế thôi, cho cô ăn giùm. || Cá trích tươi nè, cô luật sư! Cá bán ế thôi, cho cô ăn giùm. || (shy, warm, cheerful)
+b4 vy Dì Năm, mười năm rồi… | tuần nào cá cũng ế hả dì? || Dì Năm ơi, mười năm rồi, tuần nào cá cũng bán ế hả dì? || (amused, gentle)
 b5 nam Thì… | tại tui bán dở quá mà. || Thì, tại tui bán dở quá mà. || (embarrassed, looking away, soft laugh)
 c1 dn Cái chậu đây! | Tui giữ ba chục năm rồi! || Cái chậu đây nè! Tui giữ ba chục năm rồi! || (loud, triumphant)
 c2 linh Còn nguyên tem nè cô. | Ba mươi chín ngàn. || Còn nguyên tem nè cô. Ba mươi chín ngàn. || (flat, deadpan)
 c3 dn2 Con ơi là con! | Mẹ khóc ba chục năm rồi! || Con ơi là con! Mẹ khóc ba chục năm rồi! || (wailing, sobbing theatrically)
-c4 khoa Ủa cô… | rớt củ hành nè. || Ủa cô ơi, rớt củ hành nè. || (innocent, helpful)
+c4 khoa Ủa cô… | cô rớt củ hành nè. || Ủa cô ơi, cô làm rớt củ hành nè! || (innocent, helpful)
 c5 dn3 Tui biết! Sau lưng nó | có nốt ruồi đen! || Tui biết! Sau lưng nó, có nốt ruồi đen! || (shrill, certain)
 c6 minh Cái đó là | hột trân châu mà cô. || Cái đó, là hột trân châu mà cô. || (calm, deadpan)
 c7 vy Chắc… không còn ai | chờ chị đâu. || Chắc là, không còn ai chờ chị đâu. || (quiet, sad, a tired smile)
@@ -114,7 +114,7 @@ q1 narrator Khoan! Vậy ai mới là mẹ thật? | Bạn có năm giây. || Kh
 q2 narrator Bạn đang nhìn ba người này, đúng không? | Vậy là bạn dính Red herring rồi! || Bạn đang nhìn ba người này, đúng không? Vậy là bạn dính {en:Red herring} rồi!
 q3 narrator Là chi tiết đánh lạc hướng, | làm mình nhìn sai chỗ. | Coi lại đi. Trong hình còn ai? || Là chi tiết đánh lạc hướng, làm mình nhìn sai chỗ. Coi lại đi. Trong hình, còn ai?
 d1 nam Trời mưa lớn. Mấy đứa ghé nhà dì, | ăn miếng cơm. || Trời mưa lớn quá. Mấy đứa ghé nhà dì, ăn miếng cơm. || (warm, inviting)
-d2 nam Khúc này nhiều thịt. | Cô Vy ăn đi. || Khúc này nhiều thịt nè. Cô Vy ăn đi. || (tender, trying to sound casual)
+d2 nam Khúc này nhiều thịt nè. | Cô ăn đi. || Khúc này nhiều thịt nè. Cô ăn đi cô. || (tender, trying to sound casual)
 d3 nam Còn tui… | tui thích ăn đầu cá. || Còn tui, tui thích ăn đầu cá. || (casual, smiling, lying)
 d4 linh Khoan. Câu này… | mình nghe ở đâu rồi ta? || Khoan. Câu này, mình nghe ở đâu rồi ta? || (slow, suspicious)
 d5 me Mẹ thích ăn đầu cá mà con! || Mẹ thích ăn đầu cá mà con! || (warm, cheerful) || phone
@@ -122,12 +122,12 @@ d6 mem Mẹ thích ăn đầu cá! || Ờ, mẹ thích ăn đầu cá mà! || (w
 d7 bn Bà thích ăn đầu cá! || Bà thích ăn đầu cá lắm con! || (old, warm, laughing)
 d8 linh Mẹ nào cũng nói dối | y chang nhau hết! || Mẹ nào cũng nói dối, y chang nhau hết! || (stunned, realising)
 d9 linh Cái đầu cá… | mới là Red herring! || Cái đầu cá, mới là {en:Red herring}
-e1 vy Dì Năm… | dì là ai vậy? || Dì Năm. Dì là ai vậy? || (barely audible, trembling)
+e1 vy Dì Năm… | dì là ai vậy? || Dì Năm ơi. Dì là ai vậy dì? || (barely audible, trembling)
 e2 nam Tui… tui bán cá mà. | Đâu có phải ai đâu. || Tui, tui bán cá mà. Đâu có phải ai đâu. || (frightened, stammering, denying)
 e3 nam Nước cuốn đi. Lúc bơi về được… | con đâu còn ở đó nữa. || Nước cuốn đi. Lúc bơi về được, con đâu còn ở đó nữa. || (crying quietly, remembering)
-e4 nam Hai năm sau mới kiếm ra. | Mà nhà người ta… | cho con ăn no, cho con đi học. || Hai năm sau mới kiếm ra. Mà nhà người ta, cho con ăn no, cho con đi học. || (crying quietly, ashamed)
+e4 nam Tới hai năm sau mới kiếm ra. | Mà nhà người ta… | cho con ăn no, cho con đi học. || Tới hai năm sau, mới kiếm ra. Mà nhà người ta, cho con ăn no, cho con đi học. || (crying quietly, ashamed)
 e5 nam Con mặc áo trắng đẹp quá. | Má… toàn mùi cá thôi. || Con mặc áo trắng, đẹp quá. Má, toàn mùi cá thôi. || (crying, smiling, ashamed)
-e6 vy Con cũng thích | ăn đầu cá. || Con cũng, thích ăn đầu cá. || (crying, smiling, soft)
+e6 vy Con cũng thích | ăn đầu cá. || Con, cũng thích ăn đầu cá. || (crying, smiling, soft)
 e7 nam Xạo! Hồi đó… | con đâu có răng! || Xạo! Hồi đó, con đâu có răng! || (laughing and crying at the same time)
 f1 vy Điều 90. Con có quyền | nhận mẹ của mình. || Điều chín mươi. Con có quyền, nhận mẹ của mình. || (formal, voice breaking)
 f2 nam Vậy mẹ… | có được nhận con không? || Vậy mẹ, có được nhận con không? || (timid, hopeful, whispering)
@@ -148,7 +148,7 @@ b3 linh Vậy… mười bốn năm | là quá lâu chưa chị? || Vậy, mư�
 b4 khoa Ủa? | Linh thiếu nợ ai hả? || Ủa? Linh thiếu nợ ai hả? || (surprised)
 b5 linh Mình thiếu… | một lời xin lỗi. || Mình thiếu, một lời xin lỗi. || (quiet, ashamed)
 c1 co Ai làm bể | đồng hồ của cô? || Ai làm bể đồng hồ của cô? || (calm, serious)
-c2 kid Chắc bạn An đó cô! || Chắc là bạn An đó cô! || (loud, accusing)
+c2 kid Chắc bạn An đó cô! || Chắc là bạn An làm đó cô! || (loud, accusing)
 c3 co Thôi. Cô tự làm rớt. | Không phải bạn nào hết. || Thôi. Cô tự làm rớt đó. Không phải bạn nào hết. || (kind, calm, protective)
 c4 linh Là mình làm. | Mà mình không dám nói. || Là mình làm. Mà mình, không dám nói. || (ashamed, quiet)
 c5 linh Hè đó, nhà mình chuyển đi. | Vậy là… mười bốn năm. || Hè đó, nhà mình chuyển đi. Vậy là, mười bốn năm. || (quiet, sad)
@@ -157,10 +157,10 @@ q2 narrator Ba năm, tính từ ngày bạn biết | quyền lợi của mình b
 d1 chu Trường dời lâu rồi con. | Cô quên hết mọi người rồi. || Trường dời lâu rồi con. Cô quên hết mọi người rồi. || (kind, sad, low)
 d2 chu Mà sáng nào cô cũng ra đây… | điểm danh. || Mà sáng nào, cô cũng ra đây, điểm danh. || (quiet, sad)
 d3 linh Cô ơi! | Em là Linh nè cô! || Cô ơi! Em là Linh nè cô! || (moved, hopeful)
-d4 co Con lộn rồi. | Linh của cô… nhỏ xíu à. || Con lộn rồi. Linh của cô, nhỏ xíu à. || (polite, kind, confused, smiling)
+d4 co Con nhầm rồi. | Linh của cô… nhỏ xíu à. || Con nhầm rồi. Em Linh của cô, nhỏ xíu à. || (polite, kind, confused, smiling)
 d5 linh Trễ rồi thầy ơi. | Hết thời hiệu thiệt rồi. || Trễ rồi thầy ơi. Hết thời hiệu thiệt rồi. || (crying, defeated)
 d6 thay Hết thời hiệu, | là không ai kiện em được nữa. || Hết thời hiệu, là không ai kiện em được nữa. || (calm, slow)
-d7 thay Chứ đâu có ai | cấm em trả. || Chứ đâu có ai, cấm em trả. || (warm, slow, a small smile)
+d7 thay Mà đâu có ai | cấm em trả. || Mà đâu có ai, cấm em trả. || (warm, slow, a small smile)
 e1 linh Khoa! Minh! | Kiếm giùm tao 31 người! || Khoa ơi! Minh ơi! Kiếm giùm tao, ba mươi mốt người! || (excited, shouting, determined)
 e2 ship An lớp 2B hả? | Anh nè! || An lớp hai bê hả? Anh nè! || (cheerful, surprised)
 e3 linh Anh… học chung | với em hả?! || Anh, học chung với em hả? || (shocked, disbelief)
@@ -182,41 +182,41 @@ l1 linh Survival clause là… | trò chơi sinh tồn ạ? || {en:Survival clau
 l2 narrator Đúng hay sai? | Hẹn bạn ở tập sau! || =t15/l2
 """
 T["t19"] = """
-a1 khoa Bà nội mình… | mất một năm rồi. || Bà nội mình, mất một năm rồi. || (quiet, sincere)
+a1 khoa Bà nội mình… | mất một năm rồi. || Bà nội của mình, mất một năm rồi. || (quiet, sincere)
 a2 khoa Mà chiều nào… | cơm của bà cũng tới. || Mà chiều nào, cơm của bà cũng tới. || (quiet, mysterious)
 n0 narrator Linh đi thực tập! | Tập 19: Survival clause! || Linh đi thực tập! Tập mười chín! {en:Survival clause}
 b1 linh Ngày nào cũng tới hả?! | Ai đem vậy? || Ngày nào cũng tới hả? Ai đem tới vậy? || (astonished)
 b2 khoa Khoa… chưa mở cửa coi | lần nào hết. || Khoa, chưa mở cửa coi lần nào hết. || (quiet, avoiding)
 b3 minh 365 ngày | mà không coi?! || Ba trăm sáu mươi lăm ngày, mà không coi? || (shocked)
-b4 khoa Lỡ coi… mà không phải bà. | Rồi sao? || Lỡ coi, mà không phải bà. Rồi sao? || (very quiet, sad)
+b4 khoa Lỡ coi… mà không phải bà nội. | Rồi sao? || Lỡ coi, mà không phải bà nội. Rồi sao? || (very quiet, sad)
 b5 linh Vậy để tụi này canh! | Survival clause! | Trò chơi sinh tồn! || Vậy để tụi này canh! {en:Survival clause} Trò chơi sinh tồn!
-b6 minh Luật chơi: ai ngủ trước, | người đó rửa chén. || Luật chơi. Ai ngủ trước, người đó rửa chén. || (serious, whispering)
+b6 minh Luật chơi: ai ngủ trước, | người đó rửa chén. || Luật chơi nè. Ai ngủ trước, người đó rửa chén. || (serious, whispering)
 c1 linh Đứng lại! | Ma hay là người?! || Đứng lại! Ma hay là người? || (shouting, scared and brave)
 c2 tu Trời đất ơi! | Tui! Tui Tư hủ tiếu đây! || Trời đất ơi! Tui nè! Tui là Tư hủ tiếu đây! || (terrified, shouting)
 c3 minh Vậy là chú nấu | cả năm nay luôn hả chú? || Vậy là chú nấu, cả năm nay luôn hả chú? || (amazed)
 c4 tu Đâu có! Tui… | tui có thứ Hai à. || Đâu có! Tui, tui có thứ hai à. || (shy, embarrassed)
 c5 linh Ủa? | Vậy còn thứ Ba? || Ủa? Vậy còn thứ ba? || (puzzled)
-c6 dn Thứ Ba là tui! || Thứ ba, là tới tui! || (cheerful, calling from a window)
+c6 dn Thứ Ba là tui! || Ngày thứ ba, là tới tui! || (cheerful, calling from a window)
 c7 chu Thứ Tư nhà tui! || Thứ tư là nhà tui nè! || (cheerful, calling)
-c8 tam Thứ Năm tới tui nè! || Thứ năm tới phiên tui nè! || (booming, cheerful)
+c8 tam Thứ Năm tới tui nè! || Ngày thứ năm, là tới phiên tui nè! || (booming, cheerful)
 c9 sau Thứ Sáu là tui đó! || Thứ sáu là tui đó nghen! || (sweet, proud, calling)
 c10 be Thứ Bảy nhà con! || Thứ bảy là nhà con nè! || (shy, proud child)
-c11 dn2 Chủ Nhật nấu chung! || Chủ nhật thì nấu chung! || (cheerful, calling)
+c11 dn2 Chủ Nhật nấu chung! || Chủ nhật, thì cả xóm nấu chung! || (cheerful, calling)
 c12 linh Ai biểu cả xóm | nấu vậy chú? || Ai biểu cả xóm nấu vậy chú? || (stunned, moved)
-c13 tu Thì… | bà nó chớ ai. || Thì, bà nội nó chớ ai. || (quiet, warm)
+c13 tu Thì… | bà nó chớ ai. || Thì, bà nội của nó chớ ai. || (quiet, warm)
 d1 bn “Tui bán cháo thiếu cho cả xóm, | ba chục năm. Khỏi ai trả.” || Tui bán cháo thiếu cho cả xóm, ba chục năm. Khỏi ai trả hết. || (old, warm, slow)
 d2 bn “Tui đi rồi, mỗi nhà nấu cho thằng Khoa | một bữa. Tới khi nó ra trường.” || Tui đi rồi, mỗi nhà nấu cho thằng Khoa một bữa. Tới khi nó ra trường. || (old, warm, slow, smiling)
 q1 narrator Khoan! Nghỉ việc rồi, | điều khoản nào vẫn theo bạn? | Bạn có năm giây. || Khoan! Nghỉ việc rồi, điều khoản nào, vẫn còn theo bạn? Bạn có năm giây.
 q2 narrator Giữ bí mật! Hợp đồng hết rồi, | mà điều khoản đó vẫn còn sống. | Đó là Survival clause. || Giữ bí mật! Hợp đồng hết rồi, mà điều khoản đó vẫn còn sống. Đó là {en:Survival clause}
-e1 linh Đừng nói Khoa nha chú. | Nó tưởng… là bà. || Đừng nói Khoa nha chú. Nó tưởng, là bà. || (whispering, worried)
+e1 linh Đừng nói Khoa nha chú. | Nó tưởng… là bà nội. || Đừng nói Khoa nha chú. Nó tưởng, là bà nội. || (whispering, worried)
 e2 khoa Khoa… nghe hết rồi. || Khoa, nghe hết rồi. || (quiet, numb)
-e3 khoa Vậy là… | bà đi thiệt rồi hả? || Vậy là, bà đi thiệt rồi hả? || (voice breaking, like a little boy)
-e4 tu Bà đi rồi con. | Mà lời bà dặn… thì còn. || Bà đi rồi con. Mà lời bà dặn, thì còn. || (gentle, moved)
+e3 khoa Vậy là… | bà nội đi thiệt rồi hả? || Vậy là, bà nội đi thiệt rồi hả? || (voice breaking, like a little boy)
+e4 tu Bà đi rồi con. | Mà lời bà dặn… thì vẫn còn. || Bà đi rồi con. Mà lời bà dặn, thì vẫn còn. || (gentle, moved)
 e5 linh Hợp đồng hết rồi. Mà điều này… | vẫn còn sống đó Khoa. || Hợp đồng hết rồi. Mà điều này, vẫn còn sống đó Khoa. || (soft, tender)
 f1 minh Khoan! Mặt sau… | còn một điều nữa. || Khoan! Mặt sau, còn một điều nữa nè. || (surprised, quiet)
 f2 bn “Điều cuối. Khoa ơi, con ăn no rồi… | thì nấu cho người khác nghen.” || Điều cuối. Khoa ơi, con ăn no rồi, thì nấu cho người khác nghen. || (old, very tender, smiling)
 g1 linh Mặn dữ vậy trời! || Trời ơi, mặn dữ vậy trời! || (choking, laughing)
-g2 khoa Y chang bà nội luôn. || Y chang bà nội nấu luôn. || (laughing and crying)
+g2 khoa Mặn… y chang | bà nội nấu luôn. || Mặn, y chang bà nội nấu luôn. || (laughing and crying)
 h1 be Anh ơi… | sao anh nấu cho em? || Anh ơi, sao anh nấu cho em? || (shy, curious)
 h2 khoa Tại vì… | anh có hợp đồng. || Tại vì, anh có hợp đồng. || (soft, warm, smiling through tears)
 k1 narrator Ai từng nấu cho bạn một bữa, | mà không đòi trả? | Nhắc tên người đó đi. || Ai từng nấu cho bạn một bữa, mà không đòi trả? Nhắc tên người đó đi. || (warm, gentle, soft)
@@ -225,7 +225,7 @@ l2 narrator Đúng hay sai? | Hẹn bạn ở tập sau! || =t15/l2
 """
 T["t20"] = """
 a1 nam Xóa tên rồi… | thì làng tui tên gì? || Xóa tên rồi, thì làng tui, tên gì? || (stunned, hurt, quiet)
-a2 ghe Tên này… | người ta mua mất rồi dì. || Tên này, người ta mua mất rồi dì ơi. || (ashamed, quiet)
+a2 ghe Tên này… | người ta mua mất rồi dì. || Cái tên này, người ta mua mất rồi dì ơi. || (ashamed, quiet)
 n0 narrator Linh đi thực tập! | Tập 20: Class action! || Linh đi thực tập! Tập hai mươi! {en:Class action}
 b1 vy Có công ty ở nước ngoài | đăng ký luôn cái tên Làng Cát. || Có công ty ở nước ngoài, đăng ký luôn cái tên Làng Cát. || (cold, angry, controlled)
 b2 nam Mắm tui, làng tui… mà tui phải | trả tiền mới được ghi tên hả? || Mắm của tui, làng của tui, mà tui phải trả tiền, mới được ghi tên hả? || (hurt, angry)

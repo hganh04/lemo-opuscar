@@ -186,3 +186,21 @@ Người dùng: "làm đến tập 20 luôn", "kịch bản phải có logic đ�
 **Đưa lên trang (29/12, 16 giờ UTC).** Người dùng nói "Đưa lên hết cho tôi". Trang cũ chỉ còn trống khoảng 0,9 MB nên sáu tập nằm ở trang riêng tư mới "Linh đi thực tập: tập 15 đến 20" (mã ở `trang2/`), không xóa gì ở trang cũ. Đã so từng byte: ghép các phần lại ra đúng sáu phim đã giao; đã bấm thử các nút xem, tải phim, đánh dấu trên bản chạy ở máy với đúng các file đó. Chưa bấm thử trên claude.ai bằng tài khoản người dùng.
 
 **Ảnh bìa 15–20 vẽ lại (29/12, 17 giờ 52 UTC).** Người dùng thấy bìa mùa này khác 15 tập đầu. Lỗi: chữ bị kéo xuống, bảng tên nhỏ, thiếu thuật ngữ, mỗi tập một màu bảng. Nay `A.cover` vẽ y như `cover.html`, bảng xanh cho cả sáu; bìa TikTok của tập 16–20 cũng đổi sang bảng xanh; tập 17 lấy khung khác để thấy mặt Linh và chữ trên áo. Đã thay trên trang, phim không đổi (kiem.sh sáu tập ra ALL-SAME).
+
+## 2/1/2027: tập 15 đến 20 viết lại, mùa "Đồng bào" (`films/linh-que`, nhánh `claude/trusting-curie-e4snhx`)
+
+Người dùng bỏ mùa nhại phim (lời đầy đủ ở cuối `YEU-CAU.md`). Kịch bản, hình, nhạc, giọng làm mới hết; `films/linh-phim` chỉ còn để xem lại. Cách làm: `linh-que/TREATMENT.md` và mục "From episode 15 on" trong `GUIDE.md`.
+
+**Lỗi đã thấy và sửa trước khi dựng**
+
+| Tập | Lỗi | Sửa |
+|---|---|---|
+| tất cả | hai tay đặt trước bụng che chữ trên áo Khoa | tay chắp thấp, dưới dòng chữ cuối: `armL: { h: [46, 106] }, armR: { h: [-46, 102] }`. Đặt `h: [8, 104]` thì thành chống nạnh |
+| 16, 18, 19 | điện thoại, sổ điểm danh, tờ giấy cầm ngay giữa: bàn tay như dán lên mặt trước, cánh tay bị che | vật dời lên để bàn tay nằm ở mép dưới, thấy cả cẳng tay |
+| 15, 16 | điện thoại to lấp màn hình, phụ đề đè lên ô nhắn tin | máy nhỏ và cao hơn: đáy máy trên y 1510 |
+| 15 | ba khúc xương "BA THƯƠNG CON" vẽ như cuộn giấy | xương thật bốn mấu, đủ rộng cho chữ (`xuongTo`) |
+| 15 | tờ giấy của chị Vy bị cắt ở mép phải | chị Vy dời sang trái, giấy nhỏ lại |
+| 18 | cô giáo năm 2013 tóc đã bạc, khó hiểu là chuyện cũ | `co0`: tóc đen |
+| bìa | thẻ chữ của cảnh lộ ra sau tiêu đề | `K.card.off` khi vẽ bìa |
+
+**Giọng.** "Con ăn cơm chưa con?" (câu chính của tập 15) bản đầu nghe thành "Còn này cung": thu bốn bản, chọn bản 4. "Ba" ở đầu câu hay thành "Bà". Câu nào sai nghĩa thì thu thêm hạt giống rồi cho máy nghe lại: danh sách đã chọn nằm ở `picks.json` của từng tập.

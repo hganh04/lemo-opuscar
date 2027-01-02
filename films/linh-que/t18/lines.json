@@ -76,7 +76,7 @@
 {
 "id": "c2",
 "who": "kid",
-"say": "Chắc là bạn An đó cô!",
+"say": "Chắc là bạn An làm đó cô!",
 "cap": "Chắc bạn An đó cô!",
 "style": "(loud, accusing)"
 },
@@ -137,8 +137,8 @@
 {
 "id": "d4",
 "who": "co",
-"say": "Con lộn rồi. Linh của cô, nhỏ xíu à.",
-"cap": "Con lộn rồi. | Linh của cô… nhỏ xíu à.",
+"say": "Con nhầm rồi. Em Linh của cô, nhỏ xíu à.",
+"cap": "Con nhầm rồi. | Linh của cô… nhỏ xíu à.",
 "style": "(polite, kind, confused, smiling)"
 },
 {
@@ -158,8 +158,8 @@
 {
 "id": "d7",
 "who": "thay",
-"say": "Chứ đâu có ai, cấm em trả.",
-"cap": "Chứ đâu có ai | cấm em trả.",
+"say": "Mà đâu có ai, cấm em trả.",
+"cap": "Mà đâu có ai | cấm em trả.",
 "style": "(warm, slow, a small smile)"
 },
 {
