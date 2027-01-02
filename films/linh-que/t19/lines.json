@@ -1,0 +1,290 @@
+[
+{
+"id": "a1",
+"who": "khoa",
+"say": "Bà nội mình, mất một năm rồi.",
+"cap": "Bà nội mình… | mất một năm rồi.",
+"style": "(quiet, sincere)"
+},
+{
+"id": "a2",
+"who": "khoa",
+"say": "Mà chiều nào, cơm của bà cũng tới.",
+"cap": "Mà chiều nào… | cơm của bà cũng tới.",
+"style": "(quiet, mysterious)"
+},
+{
+"id": "n0",
+"who": "narrator",
+"parts": [
+"vi:Linh đi thực tập! Tập mười chín!",
+"en3:Survival clause"
+],
+"cap": "Linh đi thực tập! | Tập 19: Survival clause!"
+},
+{
+"id": "b1",
+"who": "linh",
+"say": "Ngày nào cũng tới hả? Ai đem tới vậy?",
+"cap": "Ngày nào cũng tới hả?! | Ai đem vậy?",
+"style": "(astonished)"
+},
+{
+"id": "b2",
+"who": "khoa",
+"say": "Khoa, chưa mở cửa coi lần nào hết.",
+"cap": "Khoa… chưa mở cửa coi | lần nào hết.",
+"style": "(quiet, avoiding)"
+},
+{
+"id": "b3",
+"who": "minh",
+"say": "Ba trăm sáu mươi lăm ngày, mà không coi?",
+"cap": "365 ngày | mà không coi?!",
+"style": "(shocked)"
+},
+{
+"id": "b4",
+"who": "khoa",
+"say": "Lỡ coi, mà không phải bà. Rồi sao?",
+"cap": "Lỡ coi… mà không phải bà. | Rồi sao?",
+"style": "(very quiet, sad)"
+},
+{
+"id": "b5",
+"who": "linh",
+"parts": [
+"vi:Vậy để tụi này canh!",
+"en3:Survival clause",
+"vi:Trò chơi sinh tồn!"
+],
+"cap": "Vậy để tụi này canh! | Survival clause! | Trò chơi sinh tồn!"
+},
+{
+"id": "b6",
+"who": "minh",
+"say": "Luật chơi. Ai ngủ trước, người đó rửa chén.",
+"cap": "Luật chơi: ai ngủ trước, | người đó rửa chén.",
+"style": "(serious, whispering)"
+},
+{
+"id": "c1",
+"who": "linh",
+"say": "Đứng lại! Ma hay là người?",
+"cap": "Đứng lại! | Ma hay là người?!",
+"style": "(shouting, scared and brave)"
+},
+{
+"id": "c2",
+"who": "tu",
+"say": "Trời đất ơi! Tui nè! Tui là Tư hủ tiếu đây!",
+"cap": "Trời đất ơi! | Tui! Tui Tư hủ tiếu đây!",
+"style": "(terrified, shouting)"
+},
+{
+"id": "c3",
+"who": "minh",
+"say": "Vậy là chú nấu, cả năm nay luôn hả chú?",
+"cap": "Vậy là chú nấu | cả năm nay luôn hả chú?",
+"style": "(amazed)"
+},
+{
+"id": "c4",
+"who": "tu",
+"say": "Đâu có! Tui, tui có thứ hai à.",
+"cap": "Đâu có! Tui… | tui có thứ Hai à.",
+"style": "(shy, embarrassed)"
+},
+{
+"id": "c5",
+"who": "linh",
+"say": "Ủa? Vậy còn thứ ba?",
+"cap": "Ủa? | Vậy còn thứ Ba?",
+"style": "(puzzled)"
+},
+{
+"id": "c6",
+"who": "dn",
+"say": "Thứ ba, là tới tui!",
+"cap": "Thứ Ba là tui!",
+"style": "(cheerful, calling from a window)"
+},
+{
+"id": "c7",
+"who": "chu",
+"say": "Thứ tư là nhà tui nè!",
+"cap": "Thứ Tư nhà tui!",
+"style": "(cheerful, calling)"
+},
+{
+"id": "c8",
+"who": "tam",
+"say": "Thứ năm tới phiên tui nè!",
+"cap": "Thứ Năm tới tui nè!",
+"style": "(booming, cheerful)"
+},
+{
+"id": "c9",
+"who": "sau",
+"say": "Thứ sáu là tui đó nghen!",
+"cap": "Thứ Sáu là tui đó!",
+"style": "(sweet, proud, calling)"
+},
+{
+"id": "c10",
+"who": "be",
+"say": "Thứ bảy là nhà con nè!",
+"cap": "Thứ Bảy nhà con!",
+"style": "(shy, proud child)"
+},
+{
+"id": "c11",
+"who": "dn2",
+"say": "Chủ nhật thì nấu chung!",
+"cap": "Chủ Nhật nấu chung!",
+"style": "(cheerful, calling)"
+},
+{
+"id": "c12",
+"who": "linh",
+"say": "Ai biểu cả xóm nấu vậy chú?",
+"cap": "Ai biểu cả xóm | nấu vậy chú?",
+"style": "(stunned, moved)"
+},
+{
+"id": "c13",
+"who": "tu",
+"say": "Thì, bà nội nó chớ ai.",
+"cap": "Thì… | bà nó chớ ai.",
+"style": "(quiet, warm)"
+},
+{
+"id": "d1",
+"who": "bn",
+"say": "Tui bán cháo thiếu cho cả xóm, ba chục năm. Khỏi ai trả hết.",
+"cap": "“Tui bán cháo thiếu cho cả xóm, | ba chục năm. Khỏi ai trả.”",
+"style": "(old, warm, slow)"
+},
+{
+"id": "d2",
+"who": "bn",
+"say": "Tui đi rồi, mỗi nhà nấu cho thằng Khoa một bữa. Tới khi nó ra trường.",
+"cap": "“Tui đi rồi, mỗi nhà nấu cho thằng Khoa | một bữa. Tới khi nó ra trường.”",
+"style": "(old, warm, slow, smiling)"
+},
+{
+"id": "q1",
+"who": "narrator",
+"say": "Khoan! Nghỉ việc rồi, điều khoản nào, vẫn còn theo bạn? Bạn có năm giây.",
+"cap": "Khoan! Nghỉ việc rồi, | điều khoản nào vẫn theo bạn? | Bạn có năm giây."
+},
+{
+"id": "q2",
+"who": "narrator",
+"parts": [
+"vi:Giữ bí mật! Hợp đồng hết rồi, mà điều khoản đó vẫn còn sống. Đó là",
+"en3:Survival clause"
+],
+"cap": "Giữ bí mật! Hợp đồng hết rồi, | mà điều khoản đó vẫn còn sống. | Đó là Survival clause."
+},
+{
+"id": "e1",
+"who": "linh",
+"say": "Đừng nói Khoa nha chú. Nó tưởng, là bà.",
+"cap": "Đừng nói Khoa nha chú. | Nó tưởng… là bà.",
+"style": "(whispering, worried)"
+},
+{
+"id": "e2",
+"who": "khoa",
+"say": "Khoa, nghe hết rồi.",
+"cap": "Khoa… nghe hết rồi.",
+"style": "(quiet, numb)"
+},
+{
+"id": "e3",
+"who": "khoa",
+"say": "Vậy là, bà đi thiệt rồi hả?",
+"cap": "Vậy là… | bà đi thiệt rồi hả?",
+"style": "(voice breaking, like a little boy)"
+},
+{
+"id": "e4",
+"who": "tu",
+"say": "Bà đi rồi con. Mà lời bà dặn, thì còn.",
+"cap": "Bà đi rồi con. | Mà lời bà dặn… thì còn.",
+"style": "(gentle, moved)"
+},
+{
+"id": "e5",
+"who": "linh",
+"say": "Hợp đồng hết rồi. Mà điều này, vẫn còn sống đó Khoa.",
+"cap": "Hợp đồng hết rồi. Mà điều này… | vẫn còn sống đó Khoa.",
+"style": "(soft, tender)"
+},
+{
+"id": "f1",
+"who": "minh",
+"say": "Khoan! Mặt sau, còn một điều nữa nè.",
+"cap": "Khoan! Mặt sau… | còn một điều nữa.",
+"style": "(surprised, quiet)"
+},
+{
+"id": "f2",
+"who": "bn",
+"say": "Điều cuối. Khoa ơi, con ăn no rồi, thì nấu cho người khác nghen.",
+"cap": "“Điều cuối. Khoa ơi, con ăn no rồi… | thì nấu cho người khác nghen.”",
+"style": "(old, very tender, smiling)"
+},
+{
+"id": "g1",
+"who": "linh",
+"say": "Trời ơi, mặn dữ vậy trời!",
+"cap": "Mặn dữ vậy trời!",
+"style": "(choking, laughing)"
+},
+{
+"id": "g2",
+"who": "khoa",
+"say": "Y chang bà nội nấu luôn.",
+"cap": "Y chang bà nội luôn.",
+"style": "(laughing and crying)"
+},
+{
+"id": "h1",
+"who": "be",
+"say": "Anh ơi, sao anh nấu cho em?",
+"cap": "Anh ơi… | sao anh nấu cho em?",
+"style": "(shy, curious)"
+},
+{
+"id": "h2",
+"who": "khoa",
+"say": "Tại vì, anh có hợp đồng.",
+"cap": "Tại vì… | anh có hợp đồng.",
+"style": "(soft, warm, smiling through tears)"
+},
+{
+"id": "k1",
+"who": "narrator",
+"say": "Ai từng nấu cho bạn một bữa, mà không đòi trả? Nhắc tên người đó đi.",
+"cap": "Ai từng nấu cho bạn một bữa, | mà không đòi trả? | Nhắc tên người đó đi.",
+"style": "(warm, gentle, soft)"
+},
+{
+"id": "l1",
+"who": "linh",
+"parts": [
+"en3:Class action",
+"vi:là, cả lớp đóng phim hành động ạ?"
+],
+"cap": "Class action là… cả lớp | đóng phim hành động ạ?"
+},
+{
+"id": "l2",
+"who": "narrator",
+"copy": "t15/l2",
+"say": "",
+"cap": "Đúng hay sai? | Hẹn bạn ở tập sau!"
+}
+]

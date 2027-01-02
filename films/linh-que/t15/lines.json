@@ -1,0 +1,318 @@
+[
+{
+"id": "a1",
+"who": "linh",
+"say": "Mình đang cãi lộn, với một bộ xương.",
+"cap": "Mình đang cãi lộn… | với một bộ xương.",
+"style": "(whispering to the viewer, dead serious, secretive)"
+},
+{
+"id": "a2",
+"who": "linh",
+"say": "Và mình, đang thua.",
+"cap": "Và mình… | đang thua.",
+"style": "(whispering, embarrassed, deadpan)"
+},
+{
+"id": "n0",
+"who": "narrator",
+"parts": [
+"vi:Linh đi thực tập! Tập mười lăm!",
+"en3:Skeleton argument"
+],
+"cap": "Linh đi thực tập! | Tập 15: Skeleton argument!"
+},
+{
+"id": "b1",
+"who": "vy",
+"parts": [
+"vi:Mai ra tòa giả định rồi. Tối nay, nộp cho chị một bản",
+"en3:Skeleton argument"
+],
+"cap": "Tối nay nộp chị | một bản Skeleton argument."
+},
+{
+"id": "b2",
+"who": "linh",
+"say": "Dạ rõ! Em đi kiếm bộ xương liền!",
+"cap": "Dạ rõ! | Em đi kiếm bộ xương liền!",
+"style": "(bright, confident, cheerful)"
+},
+{
+"id": "c1",
+"who": "ba",
+"say": "Con ăn cơm chưa con?",
+"cap": "Con ăn cơm chưa con?",
+"style": "(gentle, soft, a caring father on the phone)",
+"fx": "phone"
+},
+{
+"id": "c2",
+"who": "linh",
+"say": "Dạ con ăn rồi ba!",
+"cap": "Dạ con ăn rồi ba!",
+"style": "(in a hurry, distracted)"
+},
+{
+"id": "c3",
+"who": "ba",
+"copy": "c1",
+"say": "",
+"cap": "Con ăn cơm chưa con?",
+"fx": "phone"
+},
+{
+"id": "c4",
+"who": "ba",
+"copy": "c1",
+"say": "",
+"cap": "Con ăn cơm chưa con?",
+"fx": "phone"
+},
+{
+"id": "c5",
+"who": "linh",
+"say": "Ngày nào ba cũng hỏi, có đúng một câu!",
+"cap": "Ngày nào ba cũng hỏi | có đúng một câu!",
+"style": "(annoyed, impatient)"
+},
+{
+"id": "c6",
+"who": "linh",
+"say": "Ba đâu có biết con đang làm gì đâu!",
+"cap": "Ba đâu có biết | con đang làm gì đâu!",
+"style": "(snapping, irritated, raising her voice)"
+},
+{
+"id": "c7",
+"who": "ba",
+"say": "Ờ, vậy thôi, con làm đi con.",
+"cap": "Ờ… | vậy thôi con làm đi.",
+"style": "(quiet, a little hurt, hiding it, slow)",
+"fx": "phone"
+},
+{
+"id": "d1",
+"who": "ship",
+"say": "Linh ơi! Ở nhà gửi đồ ăn vô nè!",
+"cap": "Linh ơi! | Ở nhà gửi đồ ăn vô nè!",
+"style": "(cheerful, shouting from the door)"
+},
+{
+"id": "d2",
+"who": "khoa",
+"say": "Ủa? Cái tấm đen thui này, là cái gì vậy?",
+"cap": "Ủa? Cái tấm đen thui này | là cái gì vậy?",
+"style": "(curious, puzzled)"
+},
+{
+"id": "d3",
+"who": "linh",
+"say": "Bộ xương! Có bộ xương để cãi rồi!",
+"cap": "Bộ xương! | Có bộ xương để cãi rồi!",
+"style": "(overjoyed, shouting)"
+},
+{
+"id": "e1",
+"who": "linh",
+"say": "Kính thưa quý tòa! Bài của em, bốn mươi bảy trang!",
+"cap": "Kính thưa quý tòa! | Bài của em… 47 trang!",
+"style": "(solemn, loud, proud)"
+},
+{
+"id": "e2",
+"who": "xba",
+"say": "Dài quá con ơi. Nói khúc xương thôi.",
+"cap": "Dài quá con ơi. | Nói khúc xương thôi.",
+"style": "(tired, dry, kind)",
+"fx": "bone"
+},
+{
+"id": "e3",
+"who": "linh",
+"say": "Khúc xương, là khúc nào hả ông?",
+"cap": "Khúc xương… | là khúc nào ông?",
+"style": "(confused, innocent)"
+},
+{
+"id": "e4",
+"who": "xba",
+"say": "Bỏ mỡ đi. Bỏ da đi. Cái gì đứng được, thì giữ lại.",
+"cap": "Bỏ mỡ. Bỏ da. | Cái gì đứng được… thì giữ.",
+"style": "(calm, slow, wise)",
+"fx": "bone"
+},
+{
+"id": "q1",
+"who": "narrator",
+"parts": [
+"vi:Khoan!",
+"en3:Skeleton argument",
+"vi:là gì? Bạn có năm giây."
+],
+"cap": "Khoan! | Skeleton argument là gì? | Bạn có năm giây."
+},
+{
+"id": "q2",
+"who": "narrator",
+"say": "Là bản tóm tắt những ý chính, nộp cho tòa trước khi tranh luận.",
+"cap": "Là bản tóm tắt những ý chính, | nộp cho tòa trước khi tranh luận."
+},
+{
+"id": "q3",
+"who": "narrator",
+"say": "Việt Nam không bắt buộc. Gần nhất, là bản luận cứ của luật sư.",
+"cap": "Việt Nam không bắt buộc. | Gần nhất là bản luận cứ của luật sư."
+},
+{
+"id": "f1",
+"who": "linh",
+"say": "Vậy ông cãi thử vụ này coi! Ba con, chỉ biết hỏi có một câu. Ba đâu có hiểu con!",
+"cap": "Vậy ông cãi thử vụ này coi! | Ba con chỉ biết hỏi một câu. | Ba đâu có hiểu con!",
+"style": "(cheeky at first, then a little hurt)"
+},
+{
+"id": "f2",
+"who": "xba",
+"say": "Vậy, để tui cãi giùm ổng.",
+"cap": "Vậy… | để tui cãi giùm ổng.",
+"style": "(quiet, slow, gentle)",
+"fx": "bone"
+},
+{
+"id": "g1",
+"who": "xba",
+"say": "Xương vai này, bị lệch. Năm con bốn tuổi, con đòi ngồi cao, coi múa lân.",
+"cap": "Xương vai này lệch. | Năm con bốn tuổi, | đòi ngồi cao coi múa lân.",
+"style": "(soft, slow, smiling, remembering)",
+"fx": "bone"
+},
+{
+"id": "g2",
+"who": "xba",
+"say": "Ngón tay này, kim đâm. Bữa đó, ngồi may áo cho con vô lớp một.",
+"cap": "Ngón tay này, kim đâm. | Bữa đó may áo | cho con vô lớp một.",
+"style": "(soft, slow, smiling, remembering)",
+"fx": "bone"
+},
+{
+"id": "g3",
+"who": "xba",
+"say": "Còn cái lưng này, cõng con qua nước lụt, ba cây số.",
+"cap": "Còn cái lưng này… | cõng con qua nước lụt, | ba cây số.",
+"style": "(soft, slow, tender, remembering)",
+"fx": "bone"
+},
+{
+"id": "g4",
+"who": "linh",
+"say": "Khoan đã. Sao ông biết, mấy chuyện đó?",
+"cap": "Khoan đã… | sao ông biết mấy chuyện đó?",
+"style": "(suddenly frightened, quiet)"
+},
+{
+"id": "g5",
+"who": "linh",
+"say": "Trần Văn Hai. Là tên của ba.",
+"cap": "Trần Văn Hai… | là tên của ba.",
+"style": "(whispering, shocked, about to cry)"
+},
+{
+"id": "g6",
+"who": "ba",
+"say": "Ba đâu có đau. Ba, trượt tay thôi.",
+"cap": "Ba đâu có đau. | Ba… trượt tay thôi.",
+"style": "(gentle, smiling, reassuring, lying)"
+},
+{
+"id": "h1",
+"who": "ba",
+"copy": "c1",
+"say": "",
+"cap": "Con ăn cơm chưa con?",
+"fx": "phone"
+},
+{
+"id": "h2",
+"who": "linh",
+"parts": [
+"en3:Skeleton argument",
+"vi:của ba. Bỏ hết đi, còn đúng một ý thôi."
+],
+"cap": "Skeleton argument của ba… | bỏ hết, còn đúng một ý.",
+"style": "(crying softly, understanding)"
+},
+{
+"id": "h3",
+"who": "linh",
+"say": "Dạ chưa. Ba ăn với con nha ba.",
+"cap": "Dạ chưa… | Ba ăn với con nha ba.",
+"style": "(voice breaking, crying and smiling)"
+},
+{
+"id": "i1",
+"who": "linh",
+"say": "Thưa ba, con xin cãi ba ý.",
+"cap": "Thưa ba… | con xin cãi ba ý.",
+"style": "(trying to sound solemn, voice trembling)"
+},
+{
+"id": "i2",
+"who": "linh",
+"say": "Một. Con thấy tấm phim rồi. Hai. Mai con về, chở ba đi khám.",
+"cap": "Một: con thấy tấm phim rồi. | Hai: mai con về, | chở ba đi khám.",
+"style": "(firm, gentle, holding back tears)"
+},
+{
+"id": "i3",
+"who": "linh",
+"say": "Ý thứ ba. Con thương ba.",
+"cap": "Ý thứ ba… | con thương BA.",
+"style": "(very soft, tender, shy)"
+},
+{
+"id": "i4",
+"who": "ba",
+"say": "Ờ, tại khói bếp, cay mắt thôi con.",
+"cap": "Ờ… tại khói bếp | cay mắt thôi con.",
+"style": "(choked up, sniffing, pretending)",
+"fx": "phone"
+},
+{
+"id": "i5",
+"who": "me",
+"say": "Bếp ga, mà khói gì hả ông!",
+"cap": "Bếp ga mà khói gì ông!",
+"style": "(teasing, laughing, calling from across the kitchen)",
+"fx": "phone"
+},
+{
+"id": "j1",
+"who": "thay",
+"say": "Mười điểm. Không có nhưng!",
+"cap": "Mười điểm. | Không có nhưng!",
+"style": "(loud, proud, dry)"
+},
+{
+"id": "k1",
+"who": "narrator",
+"say": "Ba mẹ bạn, hay nhắn câu gì nhất? Viết xuống đây. Rồi trả lời họ đi.",
+"cap": "Ba mẹ bạn hay nhắn câu gì nhất? | Viết xuống đây. | Rồi trả lời họ đi.",
+"style": "(warm, gentle, soft)"
+},
+{
+"id": "l1",
+"who": "linh",
+"parts": [
+"en3:Under duress",
+"vi:là, dưới cái đầm ạ?"
+],
+"cap": "Under duress là… | dưới cái đầm ạ?"
+},
+{
+"id": "l2",
+"who": "narrator",
+"say": "Đúng hay sai? Hẹn bạn ở tập sau!",
+"cap": "Đúng hay sai? | Hẹn bạn ở tập sau!"
+}
+]

@@ -1,0 +1,323 @@
+[
+{
+"id": "a1",
+"who": "can",
+"say": "Em mà tắt máy, là ba mẹ em đi tù.",
+"cap": "Em mà tắt máy… | là ba mẹ em đi tù.",
+"style": "(cold, low, threatening, slow)",
+"fx": "phone"
+},
+{
+"id": "n0",
+"who": "narrator",
+"parts": [
+"vi:Linh đi thực tập! Tập mười sáu!",
+"en3:Under duress"
+],
+"cap": "Linh đi thực tập! | Tập 16: Under duress!"
+},
+{
+"id": "b1",
+"who": "linh",
+"parts": [
+"en3:Under duress",
+"vi:là dưới cái đầm đó!"
+],
+"cap": "Under duress | là dưới cái đầm đó!",
+"style": "(proud, sure of herself)"
+},
+{
+"id": "b2",
+"who": "minh",
+"say": "Trời ơi, dưới cái đầm! Câu này tao nhớ tới già luôn!",
+"cap": "Dưới cái đầm! | Câu này tao nhớ tới già!",
+"style": "(laughing out loud, can hardly breathe)"
+},
+{
+"id": "b3",
+"who": "khoa",
+"say": "Trà sữa của Minh nè! Ủa, Minh đâu rồi?",
+"cap": "Trà sữa của Minh nè! | Ủa… Minh đâu rồi?",
+"style": "(cheerful, then puzzled)"
+},
+{
+"id": "c1",
+"who": "minh",
+"say": "Tao về quê rồi. Đừng tìm tao nữa.",
+"cap": "“Tao về quê rồi. | Đừng tìm tao.”",
+"style": "(flat, empty, lifeless)"
+},
+{
+"id": "c2",
+"who": "khoa",
+"say": "Ủa, nó giận tụi mình hả?",
+"cap": "Ủa… | nó giận tụi mình hả?",
+"style": "(hurt, confused)"
+},
+{
+"id": "c3",
+"who": "sau",
+"say": "Linh ơi! Phòng số chín, lại có tiếng khóc nữa nè con!",
+"cap": "Linh ơi! Phòng số 9 | lại có tiếng khóc nữa nè con!",
+"style": "(panicking, scared, loud)",
+"fx": "phone"
+},
+{
+"id": "c4",
+"who": "linh",
+"say": "Ma thì kệ ma đi cô! Tụi con đang kiếm người sống!",
+"cap": "Ma thì kệ ma đi cô! | Tụi con đang kiếm người sống!",
+"style": "(annoyed, in a hurry)"
+},
+{
+"id": "c5",
+"who": "minh",
+"say": "Cho tao mượn năm chục triệu. Gấp lắm.",
+"cap": "“Cho tao mượn 50 triệu. | Gấp lắm.”",
+"style": "(flat, empty, lifeless)"
+},
+{
+"id": "c6",
+"who": "khoa",
+"say": "Năm chục triệu? Nick của nó, bị hack rồi!",
+"cap": "Năm chục triệu?! | Nick nó bị hack rồi!",
+"style": "(shocked, loud)"
+},
+{
+"id": "d1",
+"who": "can",
+"say": "Nhắn cho bạn em câu cuối đi. Rồi cắt hết liên lạc.",
+"cap": "Nhắn cho bạn em câu cuối. | Rồi cắt hết liên lạc.",
+"style": "(cold, low, commanding)",
+"fx": "phone"
+},
+{
+"id": "d2",
+"who": "minh",
+"say": "Dạ, cho em giỡn một câu, để tụi nó khỏi nghi.",
+"cap": "Dạ… cho em giỡn một câu, | để tụi nó khỏi nghi.",
+"style": "(trembling, scared, trying to sound normal)"
+},
+{
+"id": "d3",
+"who": "can",
+"say": "Nhắn cái gì? Đọc lên, tôi nghe.",
+"cap": "Nhắn cái gì? | Đọc tôi nghe.",
+"style": "(suspicious, cold, slow)",
+"fx": "phone"
+},
+{
+"id": "d4",
+"who": "minh",
+"say": "Nói với Linh, tao đang ở dưới cái đầm.",
+"cap": "Nói với Linh… | tao đang ở dưới cái đầm.",
+"style": "(trembling, forcing a small laugh)"
+},
+{
+"id": "d5",
+"who": "can",
+"say": "Nhảm nhí quá. Thôi, gửi đi.",
+"cap": "Nhảm nhí. | Gửi đi.",
+"style": "(bored, contemptuous)",
+"fx": "phone"
+},
+{
+"id": "e1",
+"who": "khoa",
+"say": "Giờ này, mà nó còn giỡn được!",
+"cap": "Giờ này | mà nó còn giỡn được!",
+"style": "(annoyed, hurt)"
+},
+{
+"id": "e2",
+"who": "linh",
+"parts": [
+"vi:Khoan. Dưới cái đầm.",
+"en3:Under the dress",
+"en3:Under duress"
+],
+"cap": "Khoan. Dưới cái đầm… | Under the dress… | UNDER DURESS!"
+},
+{
+"id": "e3",
+"who": "vy",
+"parts": [
+"en3:Under duress",
+"vi:là bị ép buộc. Bị đe dọa, nên phải làm điều mình không muốn."
+],
+"cap": "Under duress là bị ép buộc. | Bị đe dọa, nên phải làm | điều mình không muốn."
+},
+{
+"id": "e4",
+"who": "linh",
+"say": "Minh không có giỡn! Minh đang kêu cứu!",
+"cap": "Minh không có giỡn! | Minh đang kêu cứu!",
+"style": "(shouting, urgent, frightened)"
+},
+{
+"id": "q1",
+"who": "narrator",
+"say": "Khoan! Bị dọa, nên ký giấy nợ năm chục triệu. Giấy đó, tính sao? Bạn có năm giây.",
+"cap": "Khoan! Bị dọa nên ký giấy nợ 50 triệu. | Giấy đó tính sao? | Bạn có năm giây."
+},
+{
+"id": "q2",
+"who": "narrator",
+"say": "Bị đe dọa mà ký, bạn có quyền xin tòa tuyên vô hiệu. Trong hai năm, kể từ lúc hết bị đe dọa.",
+"cap": "Bị đe dọa mà ký, | bạn có quyền xin tòa tuyên vô hiệu. | Trong hai năm, kể từ lúc hết bị đe dọa."
+},
+{
+"id": "f1",
+"who": "khoa",
+"say": "Nhưng mà nó ở đâu, mới được chứ?",
+"cap": "Nhưng mà nó ở đâu | mới được chứ?!",
+"style": "(desperate)"
+},
+{
+"id": "f2",
+"who": "linh",
+"say": "Có tiếng khóc. Phòng số chín!",
+"cap": "Có tiếng khóc… | PHÒNG SỐ 9!",
+"style": "(realising, then shouting)"
+},
+{
+"id": "f3",
+"who": "khoa",
+"say": "Lỡ, ma thiệt thì sao hả Linh?",
+"cap": "Lỡ… ma thiệt thì sao?",
+"style": "(scared, running, out of breath)"
+},
+{
+"id": "f4",
+"who": "linh",
+"say": "Ma thì chào. Bạn thì cứu!",
+"cap": "Ma thì chào. | Bạn thì cứu!",
+"style": "(fierce, determined, running)"
+},
+{
+"id": "g1",
+"who": "khoa",
+"say": "Minh ơi! Tụi tao tới rồi nè!",
+"cap": "Minh ơi! | Tụi tao tới rồi nè!",
+"style": "(shouting, bursting in)"
+},
+{
+"id": "g2",
+"who": "can",
+"say": "Ai đó? Cản trở điều tra, là tôi bắt hết!",
+"cap": "Ai đó? Cản trở điều tra, | tôi bắt hết!",
+"style": "(angry, loud, threatening)",
+"fx": "phone"
+},
+{
+"id": "g3",
+"who": "linh",
+"say": "Dạ chào anh. Công an, đâu có làm việc qua vi đi ô côn.",
+"cap": "Dạ chào anh. Công an | đâu có làm việc qua video call.",
+"style": "(calm, polite, cold, deadpan)"
+},
+{
+"id": "g4",
+"who": "linh",
+"say": "Với lại, cái tường sau lưng anh, sắp rớt kìa.",
+"cap": "Với lại… cái tường | sau lưng anh sắp rớt kìa.",
+"style": "(calm, deadpan, sweet)"
+},
+{
+"id": "g5",
+"who": "can",
+"say": "Em ơi. Cứu anh với.",
+"cap": "Em ơi… | cứu anh với.",
+"style": "(whispering, terrified, about to cry)",
+"fx": "phone"
+},
+{
+"id": "g6",
+"who": "can",
+"say": "Anh cũng bị ép. Ở đây, có hai mươi người.",
+"cap": "Anh cũng bị ép. | Ở đây có hai mươi người.",
+"style": "(whispering, crying, desperate)",
+"fx": "phone"
+},
+{
+"id": "g7",
+"who": "minh",
+"say": "Anh tên gì? Nhà anh ở đâu?",
+"cap": "Anh tên gì? | Nhà anh ở đâu?",
+"style": "(soft, urgent, kind)"
+},
+{
+"id": "g8",
+"who": "can",
+"say": "Anh tên Tuấn. Mẹ anh, chắc đang chờ cơm.",
+"cap": "Anh tên Tuấn. Mẹ anh… | chắc đang chờ cơm.",
+"style": "(whispering, crying)",
+"fx": "phone"
+},
+{
+"id": "h1",
+"who": "vy",
+"say": "Số máy, giờ gọi, khuôn mặt. Gửi hết, cho công an thật.",
+"cap": "Số máy, giờ gọi, khuôn mặt. | Gửi hết cho công an THẬT.",
+"style": "(firm, calm)"
+},
+{
+"id": "h2",
+"who": "me2",
+"say": "Con ơi, ăn cơm chưa con?",
+"cap": "Ăn cơm chưa con?",
+"style": "(crying with relief, trembling, tender)",
+"fx": "old"
+},
+{
+"id": "i1",
+"who": "linh",
+"say": "Sao mày không nói với tụi tao?",
+"cap": "Sao mày không nói | với tụi tao?",
+"style": "(hurt, gentle)"
+},
+{
+"id": "i2",
+"who": "minh",
+"say": "Nó nói, nói ra, là tụi bây bị bắt chung.",
+"cap": "Nó nói… nói ra | là tụi bây bị bắt chung.",
+"style": "(ashamed, quiet, sniffing)"
+},
+{
+"id": "i3",
+"who": "khoa",
+"say": "Thì bắt chung! Ký chung, chịu chung mà!",
+"cap": "Thì bắt chung! | Ký chung chịu chung mà!",
+"style": "(loud, warm, indignant)"
+},
+{
+"id": "i4",
+"who": "minh",
+"say": "Câu đoán sai của Linh, cứu mạng tao đó.",
+"cap": "Câu đoán sai của Linh… | cứu mạng tao đó.",
+"style": "(laughing and crying)"
+},
+{
+"id": "k1",
+"who": "narrator",
+"say": "Chọn một câu thật kỳ cục, làm mật khẩu với nhà mình. Lúc nguy, người thương sẽ hiểu.",
+"cap": "Chọn một câu thật kỳ cục, | làm mật khẩu với nhà mình. | Lúc nguy, người thương sẽ hiểu.",
+"style": "(warm, serious)"
+},
+{
+"id": "l1",
+"who": "linh",
+"parts": [
+"en3:Red herring",
+"vi:là, con cá trích đỏ ạ?"
+],
+"cap": "Red herring là… | con cá trích đỏ ạ?"
+},
+{
+"id": "l2",
+"who": "narrator",
+"copy": "t15/l2",
+"say": "",
+"cap": "Đúng hay sai? | Hẹn bạn ở tập sau!"
+}
+]

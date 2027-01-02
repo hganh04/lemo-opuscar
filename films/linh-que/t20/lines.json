@@ -1,0 +1,325 @@
+[
+{
+"id": "a1",
+"who": "nam",
+"say": "Xóa tên rồi, thì làng tui, tên gì?",
+"cap": "Xóa tên rồi… | thì làng tui tên gì?",
+"style": "(stunned, hurt, quiet)"
+},
+{
+"id": "a2",
+"who": "ghe",
+"say": "Tên này, người ta mua mất rồi dì ơi.",
+"cap": "Tên này… | người ta mua mất rồi dì.",
+"style": "(ashamed, quiet)"
+},
+{
+"id": "n0",
+"who": "narrator",
+"parts": [
+"vi:Linh đi thực tập! Tập hai mươi!",
+"en3:Class action"
+],
+"cap": "Linh đi thực tập! | Tập 20: Class action!"
+},
+{
+"id": "b1",
+"who": "vy",
+"say": "Có công ty ở nước ngoài, đăng ký luôn cái tên Làng Cát.",
+"cap": "Có công ty ở nước ngoài | đăng ký luôn cái tên Làng Cát.",
+"style": "(cold, angry, controlled)"
+},
+{
+"id": "b2",
+"who": "nam",
+"say": "Mắm của tui, làng của tui, mà tui phải trả tiền, mới được ghi tên hả?",
+"cap": "Mắm tui, làng tui… mà tui phải | trả tiền mới được ghi tên hả?",
+"style": "(hurt, angry)"
+},
+{
+"id": "b3",
+"who": "ghe",
+"say": "Thôi, đóng tiền cho rồi. Mình nhỏ xíu, cãi ai nghe.",
+"cap": "Thôi, đóng cho rồi. | Mình nhỏ xíu, cãi ai nghe.",
+"style": "(tired, defeated)"
+},
+{
+"id": "b4",
+"who": "linh",
+"parts": [
+"en3:Class action",
+"vi:Cả lớp đóng phim hành động!"
+],
+"cap": "Class action! Cả lớp | đóng phim hành động!"
+},
+{
+"id": "b5",
+"who": "vy",
+"parts": [
+"en3:Class action",
+"vi:là kiện tập thể. Nhiều người cùng bị thiệt, gộp lại thành một vụ."
+],
+"cap": "Class action là kiện tập thể. | Nhiều người cùng bị thiệt, | gộp lại thành một vụ."
+},
+{
+"id": "b6",
+"who": "linh",
+"say": "Một người thì nhỏ. Mà gộp lại, thì lớn!",
+"cap": "Một người thì nhỏ… | mà gộp lại thì lớn!",
+"style": "(realising, excited)"
+},
+{
+"id": "q1",
+"who": "narrator",
+"say": "Khoan! Một ngàn người, mỗi người mất năm chục ngàn. Kiện sao, cho đáng? Bạn có năm giây.",
+"cap": "Khoan! Một ngàn người, | mỗi người mất 50 ngàn. Kiện sao cho đáng? | Bạn có năm giây."
+},
+{
+"id": "q2",
+"who": "narrator",
+"parts": [
+"vi:Gộp lại! Ở Mỹ, đó là",
+"en3:Class action",
+"vi:Ở Việt Nam, nhiều người cũng được cùng khởi kiện một vụ."
+],
+"cap": "Gộp lại! Ở Mỹ, đó là Class action. | Ở Việt Nam, nhiều người | cũng được cùng khởi kiện một vụ."
+},
+{
+"id": "c1",
+"who": "doi",
+"say": "Làng Cát? Tên đó, do chúng tôi nghĩ ra. Bà có giấy tờ gì không?",
+"cap": "Làng Cát? Tên đó | do chúng tôi nghĩ ra. | Bà có giấy tờ gì không?",
+"style": "(smooth, arrogant, mocking)"
+},
+{
+"id": "c2",
+"who": "nam",
+"say": "Giấy tờ, trôi hết trong trận lụt năm chín sáu rồi.",
+"cap": "Giấy tờ… trôi hết | trong trận lụt năm 96 rồi.",
+"style": "(quiet, helpless)"
+},
+{
+"id": "c3",
+"who": "toa",
+"say": "Tám giờ sáng mai. Tòa cần bằng chứng.",
+"cap": "Tám giờ sáng mai. | Tòa cần bằng chứng.",
+"style": "(formal, deep, neutral)"
+},
+{
+"id": "c4",
+"who": "doi",
+"say": "Không có giấy tờ, thì không có làng.",
+"cap": "Không có giấy tờ… | thì không có làng.",
+"style": "(cold, smiling, cruel)"
+},
+{
+"id": "d1",
+"who": "linh",
+"say": "Nhà mình mất giấy. Mà người khác, đâu có mất!",
+"cap": "Nhà mình mất giấy. | Mà người khác… đâu có mất!",
+"style": "(slow, then excited)"
+},
+{
+"id": "d2",
+"who": "khoa",
+"say": "Ai mà giữ cái chai mắm, ba chục năm hả Linh?",
+"cap": "Ai mà giữ cái chai mắm | ba chục năm hả Linh?",
+"style": "(tired, doubtful)"
+},
+{
+"id": "d3",
+"who": "bhn",
+"say": "Bà còn giữ cái chai đây, cháu ơi!",
+"cap": "Bà còn giữ | cái chai đây cháu ơi!",
+"style": "(warm, excited, old)"
+},
+{
+"id": "d4",
+"who": "kieu",
+"say": "Ba tôi đem theo cái hũ này. Bốn chục năm rồi, ở xứ tuyết.",
+"cap": "Ba tôi đem theo cái hũ này. | Bốn chục năm rồi, ở xứ tuyết.",
+"style": "(moved, nostalgic)"
+},
+{
+"id": "d5",
+"who": "ship",
+"say": "Ủa, gì mà đông vậy? Côn sớt quốc gia hả?",
+"cap": "Ủa gì đông vậy? | Concert quốc gia hả?",
+"style": "(excited, shouting, laughing)"
+},
+{
+"id": "e1",
+"who": "linh",
+"say": "Họ đâu có quen mình. Sao họ giúp dữ vậy thầy?",
+"cap": "Họ đâu có quen mình. | Sao họ giúp dữ vậy thầy?",
+"style": "(soft, moved, wondering)"
+},
+{
+"id": "e2",
+"who": "thay",
+"say": "Em biết sao, người mình kêu nhau là đồng bào không?",
+"cap": "Em biết sao người mình | kêu nhau là đồng bào không?",
+"style": "(calm, warm, slow)"
+},
+{
+"id": "e3",
+"who": "thay",
+"say": "Một bọc, trăm trứng. Nên đâu có ai, là người lạ.",
+"cap": "Một bọc, trăm trứng. | Nên đâu có ai… là người lạ.",
+"style": "(warm, slow, like telling a legend)"
+},
+{
+"id": "e4",
+"who": "thay",
+"parts": [
+"en3:Class action",
+"vi:hả? Mình có, mấy ngàn năm rồi."
+],
+"cap": "Class action hả? | Mình có… mấy ngàn năm rồi.",
+"style": "(dry, proud, smiling)"
+},
+{
+"id": "f1",
+"who": "toa",
+"say": "Nguyên đơn, là những ai?",
+"cap": "Nguyên đơn… | là những ai?",
+"style": "(formal, deep, neutral)"
+},
+{
+"id": "f2",
+"who": "co",
+"say": "Để cô điểm danh. Hà Nội?",
+"cap": "Để cô điểm danh. | Hà Nội?",
+"style": "(an old teacher calling the roll, clear, strong)"
+},
+{
+"id": "f3",
+"who": "bhn",
+"say": "Dạ có! Dạ có cô ơi! Dạ có!",
+"cap": "Dạ có!",
+"style": "(strong, clear, proud, old)"
+},
+{
+"id": "f4",
+"who": "co",
+"say": "Huế đâu rồi?",
+"cap": "Huế?",
+"style": "(an old teacher calling the roll, clear, strong)"
+},
+{
+"id": "f5",
+"who": "chu",
+"say": "Dạ có! Dạ có cô ơi! Dạ có!",
+"cap": "Dạ có!",
+"style": "(loud, clear, proud)"
+},
+{
+"id": "f6",
+"who": "co",
+"say": "Sài Gòn đâu?",
+"cap": "Sài Gòn?",
+"style": "(an old teacher calling the roll, clear, strong)"
+},
+{
+"id": "f7",
+"who": "bong",
+"say": "Dạ có! Dạ có cô ơi! Dạ có!",
+"cap": "Dạ có!",
+"style": "(loud, bright, proud)"
+},
+{
+"id": "f8",
+"who": "co",
+"say": "Cần Thơ đâu?",
+"cap": "Cần Thơ?",
+"style": "(an old teacher calling the roll, clear, strong)"
+},
+{
+"id": "f9",
+"who": "tam",
+"say": "Dạ có! Dạ có cô ơi! Dạ có!",
+"cap": "Dạ có!",
+"style": "(booming, loud, proud)"
+},
+{
+"id": "f10",
+"who": "co",
+"say": "Người mình, ở xa nhà?",
+"cap": "Người mình… | ở xa nhà?",
+"style": "(tender, clear)"
+},
+{
+"id": "f11",
+"who": "kieu",
+"say": "Dạ có! Dạ có cô ơi! Dạ có!",
+"cap": "Dạ có!",
+"style": "(moved, loud, proud)"
+},
+{
+"id": "f12",
+"who": "co",
+"say": "Làng Cát đâu rồi?",
+"cap": "Làng Cát?",
+"style": "(strong, moved, loud)"
+},
+{
+"id": "f13",
+"who": "phu",
+"say": "Dạ. Em cũng, có ạ.",
+"cap": "Dạ… | em cũng có.",
+"style": "(shy, brave, soft)"
+},
+{
+"id": "g1",
+"who": "toa",
+"say": "Cái tên này, thuộc về người của nó.",
+"cap": "Cái tên này… | thuộc về người của nó.",
+"style": "(formal, deep, a little moved)"
+},
+{
+"id": "g2",
+"who": "nam",
+"say": "Làng mình, có tên lại rồi bà con ơi!",
+"cap": "Làng mình… | có tên lại rồi bà con ơi!",
+"style": "(crying with joy, shouting)"
+},
+{
+"id": "h1",
+"who": "linh",
+"parts": [
+"vi:Em đoán đúng rồi nha!",
+"en3:Class action",
+"vi:là cả lớp hành động!"
+],
+"cap": "Em đoán đúng rồi nha! Class action… | là cả lớp hành động!"
+},
+{
+"id": "h2",
+"who": "thay",
+"say": "Ừ. Lần này, em đúng.",
+"cap": "Ừ. Lần này… | em đúng.",
+"style": "(soft, proud, smiling)"
+},
+{
+"id": "k1",
+"who": "narrator",
+"say": "Một người, thì nhỏ. Đồng bào, thì chưa bao giờ nhỏ. Bạn đang ở đâu? Điểm danh đi!",
+"cap": "Một người thì nhỏ. | Đồng bào… thì chưa bao giờ nhỏ. | Bạn đang ở đâu? Điểm danh đi!",
+"style": "(warm, proud, moving)"
+},
+{
+"id": "l1",
+"who": "linh",
+"parts": [
+"en3:White knight",
+"vi:là, bạch mã hoàng tử ạ?"
+],
+"cap": "White knight là… | bạch mã hoàng tử ạ?"
+},
+{
+"id": "l2",
+"who": "narrator",
+"say": "Đúng hay sai? Hẹn bạn ở mùa sau nhé!",
+"cap": "Đúng hay sai? | Hẹn bạn ở mùa sau!"
+}
+]

@@ -1,0 +1,301 @@
+[
+{
+"id": "a1",
+"who": "co",
+"say": "Trần Khánh Linh?",
+"cap": "Trần Khánh Linh?",
+"style": "(an old teacher calling the roll, clear, gentle)"
+},
+{
+"id": "a2",
+"who": "co",
+"say": "Em Linh, lại vắng nữa rồi.",
+"cap": "Lại vắng nữa rồi.",
+"style": "(gentle, a little sad)"
+},
+{
+"id": "a3",
+"who": "co",
+"say": "Hôm nay, lớp mình vắng hết.",
+"cap": "Hôm nay… | lớp mình vắng hết.",
+"style": "(quiet, lonely)"
+},
+{
+"id": "n0",
+"who": "narrator",
+"parts": [
+"vi:Linh đi thực tập! Tập mười tám!",
+"en3:Time-barred"
+],
+"cap": "Linh đi thực tập! | Tập 18: Time-barred!"
+},
+{
+"id": "b1",
+"who": "linh",
+"say": "Ở quán bar đó, một ly trà sữa, là tính một giờ hả chị?",
+"cap": "Ở đó một ly trà sữa | là tính một giờ hả chị?",
+"style": "(dreamy, excited)"
+},
+{
+"id": "b2",
+"who": "vy",
+"parts": [
+"en3:Time-barred",
+"vi:là hết thời hiệu. Để quá lâu, thì hết quyền kiện."
+],
+"cap": "Time-barred là hết thời hiệu. | Để quá lâu, thì hết quyền kiện."
+},
+{
+"id": "b3",
+"who": "linh",
+"say": "Vậy, mười bốn năm, là quá lâu chưa chị?",
+"cap": "Vậy… mười bốn năm | là quá lâu chưa chị?",
+"style": "(suddenly quiet, worried)"
+},
+{
+"id": "b4",
+"who": "khoa",
+"say": "Ủa? Linh thiếu nợ ai hả?",
+"cap": "Ủa? | Linh thiếu nợ ai hả?",
+"style": "(surprised)"
+},
+{
+"id": "b5",
+"who": "linh",
+"say": "Mình thiếu, một lời xin lỗi.",
+"cap": "Mình thiếu… | một lời xin lỗi.",
+"style": "(quiet, ashamed)"
+},
+{
+"id": "c1",
+"who": "co",
+"say": "Ai làm bể đồng hồ của cô?",
+"cap": "Ai làm bể | đồng hồ của cô?",
+"style": "(calm, serious)"
+},
+{
+"id": "c2",
+"who": "kid",
+"say": "Chắc là bạn An đó cô!",
+"cap": "Chắc bạn An đó cô!",
+"style": "(loud, accusing)"
+},
+{
+"id": "c3",
+"who": "co",
+"say": "Thôi. Cô tự làm rớt đó. Không phải bạn nào hết.",
+"cap": "Thôi. Cô tự làm rớt. | Không phải bạn nào hết.",
+"style": "(kind, calm, protective)"
+},
+{
+"id": "c4",
+"who": "linh",
+"say": "Là mình làm. Mà mình, không dám nói.",
+"cap": "Là mình làm. | Mà mình không dám nói.",
+"style": "(ashamed, quiet)"
+},
+{
+"id": "c5",
+"who": "linh",
+"say": "Hè đó, nhà mình chuyển đi. Vậy là, mười bốn năm.",
+"cap": "Hè đó, nhà mình chuyển đi. | Vậy là… mười bốn năm.",
+"style": "(quiet, sad)"
+},
+{
+"id": "q1",
+"who": "narrator",
+"say": "Khoan! Tranh chấp hợp đồng, bạn có mấy năm để kiện? Bạn có năm giây.",
+"cap": "Khoan! Tranh chấp hợp đồng, | bạn có mấy năm để kiện? | Bạn có năm giây."
+},
+{
+"id": "q2",
+"who": "narrator",
+"say": "Ba năm, tính từ ngày bạn biết, quyền lợi của mình bị xâm phạm.",
+"cap": "Ba năm, tính từ ngày bạn biết | quyền lợi của mình bị xâm phạm."
+},
+{
+"id": "d1",
+"who": "chu",
+"say": "Trường dời lâu rồi con. Cô quên hết mọi người rồi.",
+"cap": "Trường dời lâu rồi con. | Cô quên hết mọi người rồi.",
+"style": "(kind, sad, low)"
+},
+{
+"id": "d2",
+"who": "chu",
+"say": "Mà sáng nào, cô cũng ra đây, điểm danh.",
+"cap": "Mà sáng nào cô cũng ra đây… | điểm danh.",
+"style": "(quiet, sad)"
+},
+{
+"id": "d3",
+"who": "linh",
+"say": "Cô ơi! Em là Linh nè cô!",
+"cap": "Cô ơi! | Em là Linh nè cô!",
+"style": "(moved, hopeful)"
+},
+{
+"id": "d4",
+"who": "co",
+"say": "Con lộn rồi. Linh của cô, nhỏ xíu à.",
+"cap": "Con lộn rồi. | Linh của cô… nhỏ xíu à.",
+"style": "(polite, kind, confused, smiling)"
+},
+{
+"id": "d5",
+"who": "linh",
+"say": "Trễ rồi thầy ơi. Hết thời hiệu thiệt rồi.",
+"cap": "Trễ rồi thầy ơi. | Hết thời hiệu thiệt rồi.",
+"style": "(crying, defeated)"
+},
+{
+"id": "d6",
+"who": "thay",
+"say": "Hết thời hiệu, là không ai kiện em được nữa.",
+"cap": "Hết thời hiệu, | là không ai kiện em được nữa.",
+"style": "(calm, slow)"
+},
+{
+"id": "d7",
+"who": "thay",
+"say": "Chứ đâu có ai, cấm em trả.",
+"cap": "Chứ đâu có ai | cấm em trả.",
+"style": "(warm, slow, a small smile)"
+},
+{
+"id": "e1",
+"who": "linh",
+"say": "Khoa ơi! Minh ơi! Kiếm giùm tao, ba mươi mốt người!",
+"cap": "Khoa! Minh! | Kiếm giùm tao 31 người!",
+"style": "(excited, shouting, determined)"
+},
+{
+"id": "e2",
+"who": "ship",
+"say": "An lớp hai bê hả? Anh nè!",
+"cap": "An lớp 2B hả? | Anh nè!",
+"style": "(cheerful, surprised)"
+},
+{
+"id": "e3",
+"who": "linh",
+"say": "Anh, học chung với em hả?",
+"cap": "Anh… học chung | với em hả?!",
+"style": "(shocked, disbelief)"
+},
+{
+"id": "e4",
+"who": "ship",
+"say": "Anh học lớp hai, tới ba năm lận!",
+"cap": "Anh học lớp hai… | tới ba năm lận!",
+"style": "(proud, laughing)"
+},
+{
+"id": "f1",
+"who": "co",
+"say": "Lê Văn An?",
+"cap": "Lê Văn An?",
+"style": "(an old teacher calling the roll, gentle, tired)"
+},
+{
+"id": "f2",
+"who": "ship",
+"say": "Dạ có! Dạ có cô ơi! Dạ có!",
+"cap": "Dạ có!",
+"style": "(loud, clear, moved)"
+},
+{
+"id": "f3",
+"who": "co",
+"say": "Nguyễn Thị Bông?",
+"cap": "Nguyễn Thị Bông?",
+"style": "(surprised, trembling)"
+},
+{
+"id": "f4",
+"who": "bong",
+"say": "Dạ có! Dạ có cô ơi! Dạ có!",
+"cap": "Dạ có!",
+"style": "(bright, clear, happy)"
+},
+{
+"id": "f5",
+"who": "co",
+"say": "Phạm Quốc Tí?",
+"cap": "Phạm Quốc Tí?",
+"style": "(moved, voice trembling)"
+},
+{
+"id": "f6",
+"who": "ti",
+"say": "Dạ có! Em đang ở Nhật nè cô ơi!",
+"cap": "Dạ có! Em đang ở Nhật | nè cô ơi!",
+"style": "(shouting happily)",
+"fx": "phone"
+},
+{
+"id": "f7",
+"who": "co",
+"say": "Trần Khánh Linh?",
+"cap": "Trần… Khánh Linh?",
+"style": "(very quiet, trembling, hopeful)"
+},
+{
+"id": "f8",
+"who": "linh",
+"say": "Dạ, có ạ.",
+"cap": "Dạ… có.",
+"style": "(crying, very soft)"
+},
+{
+"id": "f9",
+"who": "linh",
+"say": "Thưa cô. Đồng hồ của cô, là em làm bể.",
+"cap": "Thưa cô. Đồng hồ của cô… | là em làm bể.",
+"style": "(crying, brave)"
+},
+{
+"id": "f10",
+"who": "co",
+"say": "Em trễ, mười bốn năm.",
+"cap": "Em trễ… | mười bốn năm.",
+"style": "(soft, slow, a smile in the voice)"
+},
+{
+"id": "f11",
+"who": "co",
+"say": "Cô biết là em, lâu rồi. Cô chờ em nói thôi.",
+"cap": "Cô biết là em lâu rồi. | Cô chờ em nói thôi.",
+"style": "(tender, forgiving, old)"
+},
+{
+"id": "f12",
+"who": "co",
+"say": "Vô chỗ ngồi đi em. Hôm nay, lớp mình đủ rồi.",
+"cap": "Vô chỗ ngồi đi em. | Hôm nay… lớp mình đủ rồi.",
+"style": "(happy, moved, tender)"
+},
+{
+"id": "k1",
+"who": "narrator",
+"say": "Thầy cô đầu tiên của bạn, tên gì? Điểm danh ở dưới đi. Thầy cô, vẫn đang chờ đó.",
+"cap": "Thầy cô đầu tiên của bạn tên gì? | Điểm danh ở dưới đi. | Thầy cô vẫn đang chờ đó.",
+"style": "(warm, gentle, soft)"
+},
+{
+"id": "l1",
+"who": "linh",
+"parts": [
+"en3:Survival clause",
+"vi:là, trò chơi sinh tồn ạ?"
+],
+"cap": "Survival clause là… | trò chơi sinh tồn ạ?"
+},
+{
+"id": "l2",
+"who": "narrator",
+"copy": "t15/l2",
+"say": "",
+"cap": "Đúng hay sai? | Hẹn bạn ở tập sau!"
+}
+]

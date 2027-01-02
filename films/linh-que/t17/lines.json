@@ -1,0 +1,315 @@
+[
+{
+"id": "a1",
+"who": "dn",
+"say": "Tôi là mẹ của cô Vy!",
+"cap": "Tôi là mẹ của cô Vy!",
+"style": "(loud, pushy, shouting)"
+},
+{
+"id": "a2",
+"who": "dn2",
+"say": "Tui nè, tui mới là mẹ nó!",
+"cap": "Tui mới là mẹ nó!",
+"style": "(wailing, loud)"
+},
+{
+"id": "a3",
+"who": "dn3",
+"say": "Nói láo! Con của tui mà!",
+"cap": "Nói láo! Con tui mà!",
+"style": "(shrill, angry, shouting)"
+},
+{
+"id": "a4",
+"who": "narrator",
+"say": "Ba người mẹ. Ai nói thật?",
+"cap": "Ba người mẹ. | Ai nói thật?",
+"style": "(low, mysterious)"
+},
+{
+"id": "n0",
+"who": "narrator",
+"parts": [
+"vi:Linh đi thực tập! Tập mười bảy!",
+"en3:Red herring"
+],
+"cap": "Linh đi thực tập! | Tập 17: Red herring!"
+},
+{
+"id": "b1",
+"who": "vy",
+"say": "Chị đăng tin tìm mẹ rồi. Trận lụt năm chín sáu, cái chậu đỏ.",
+"cap": "Chị đăng tin tìm mẹ rồi. | Lụt năm 96… cái chậu đỏ.",
+"style": "(quiet, hiding her hope)"
+},
+{
+"id": "b2",
+"who": "linh",
+"parts": [
+"vi:Vụ này để em!",
+"en3:Red herring",
+"vi:là lần theo con cá trích đỏ!"
+],
+"cap": "Vụ này để em! Red herring, | là lần theo con cá trích đỏ!"
+},
+{
+"id": "b3",
+"who": "nam",
+"say": "Cá trích tươi đây cô Vy! Cá ế thôi, cho cô ăn giùm.",
+"cap": "Cá trích tươi đây cô Vy! | Cá ế thôi, cho cô ăn giùm.",
+"style": "(shy, warm, cheerful)"
+},
+{
+"id": "b4",
+"who": "vy",
+"say": "Dì Năm, mười năm rồi, tuần nào cũng ế hả dì?",
+"cap": "Dì Năm, mười năm rồi… | tuần nào cũng ế hả dì?",
+"style": "(amused, gentle)"
+},
+{
+"id": "b5",
+"who": "nam",
+"say": "Thì, tại tui bán dở quá mà.",
+"cap": "Thì… | tại tui bán dở quá mà.",
+"style": "(embarrassed, looking away, soft laugh)"
+},
+{
+"id": "c1",
+"who": "dn",
+"say": "Cái chậu đây nè! Tui giữ ba chục năm rồi!",
+"cap": "Cái chậu đây! | Tui giữ ba chục năm rồi!",
+"style": "(loud, triumphant)"
+},
+{
+"id": "c2",
+"who": "linh",
+"say": "Còn nguyên tem nè cô. Ba mươi chín ngàn.",
+"cap": "Còn nguyên tem nè cô. | Ba mươi chín ngàn.",
+"style": "(flat, deadpan)"
+},
+{
+"id": "c3",
+"who": "dn2",
+"say": "Con ơi là con! Mẹ khóc ba chục năm rồi!",
+"cap": "Con ơi là con! | Mẹ khóc ba chục năm rồi!",
+"style": "(wailing, sobbing theatrically)"
+},
+{
+"id": "c4",
+"who": "khoa",
+"say": "Ủa cô ơi, rớt củ hành nè.",
+"cap": "Ủa cô… | rớt củ hành nè.",
+"style": "(innocent, helpful)"
+},
+{
+"id": "c5",
+"who": "dn3",
+"say": "Tui biết! Sau lưng nó, có nốt ruồi đen!",
+"cap": "Tui biết! Sau lưng nó | có nốt ruồi đen!",
+"style": "(shrill, certain)"
+},
+{
+"id": "c6",
+"who": "minh",
+"say": "Cái đó, là hột trân châu mà cô.",
+"cap": "Cái đó là | hột trân châu mà cô.",
+"style": "(calm, deadpan)"
+},
+{
+"id": "c7",
+"who": "vy",
+"say": "Chắc là, không còn ai chờ chị đâu.",
+"cap": "Chắc… không còn ai | chờ chị đâu.",
+"style": "(quiet, sad, a tired smile)"
+},
+{
+"id": "q1",
+"who": "narrator",
+"say": "Khoan! Vậy ai, mới là mẹ thật? Bạn có năm giây.",
+"cap": "Khoan! Vậy ai mới là mẹ thật? | Bạn có năm giây."
+},
+{
+"id": "q2",
+"who": "narrator",
+"parts": [
+"vi:Bạn đang nhìn ba người này, đúng không? Vậy là bạn dính",
+"en3:Red herring",
+"vi:rồi!"
+],
+"cap": "Bạn đang nhìn ba người này, đúng không? | Vậy là bạn dính Red herring rồi!"
+},
+{
+"id": "q3",
+"who": "narrator",
+"say": "Là chi tiết đánh lạc hướng, làm mình nhìn sai chỗ. Coi lại đi. Trong hình, còn ai?",
+"cap": "Là chi tiết đánh lạc hướng, | làm mình nhìn sai chỗ. | Coi lại đi. Trong hình còn ai?"
+},
+{
+"id": "d1",
+"who": "nam",
+"say": "Trời mưa lớn quá. Mấy đứa ghé nhà dì, ăn miếng cơm.",
+"cap": "Trời mưa lớn. Mấy đứa ghé nhà dì, | ăn miếng cơm.",
+"style": "(warm, inviting)"
+},
+{
+"id": "d2",
+"who": "nam",
+"say": "Khúc này nhiều thịt nè. Cô Vy ăn đi.",
+"cap": "Khúc này nhiều thịt. | Cô Vy ăn đi.",
+"style": "(tender, trying to sound casual)"
+},
+{
+"id": "d3",
+"who": "nam",
+"say": "Còn tui, tui thích ăn đầu cá.",
+"cap": "Còn tui… | tui thích ăn đầu cá.",
+"style": "(casual, smiling, lying)"
+},
+{
+"id": "d4",
+"who": "linh",
+"say": "Khoan. Câu này, mình nghe ở đâu rồi ta?",
+"cap": "Khoan. Câu này… | mình nghe ở đâu rồi ta?",
+"style": "(slow, suspicious)"
+},
+{
+"id": "d5",
+"who": "me",
+"say": "Mẹ thích ăn đầu cá mà con!",
+"cap": "Mẹ thích ăn đầu cá mà con!",
+"style": "(warm, cheerful)",
+"fx": "phone"
+},
+{
+"id": "d6",
+"who": "dn",
+"say": "Ờ, mẹ thích ăn đầu cá mà!",
+"cap": "Mẹ thích ăn đầu cá!",
+"style": "(warm, casual, gentle)",
+"fx": "phone"
+},
+{
+"id": "d7",
+"who": "bn",
+"say": "Bà thích ăn đầu cá lắm con!",
+"cap": "Bà thích ăn đầu cá!",
+"style": "(old, warm, laughing)"
+},
+{
+"id": "d8",
+"who": "linh",
+"say": "Mẹ nào cũng nói dối, y chang nhau hết!",
+"cap": "Mẹ nào cũng nói dối | y chang nhau hết!",
+"style": "(stunned, realising)"
+},
+{
+"id": "d9",
+"who": "linh",
+"parts": [
+"vi:Cái đầu cá, mới là",
+"en3:Red herring"
+],
+"cap": "Cái đầu cá… | mới là Red herring!"
+},
+{
+"id": "e1",
+"who": "vy",
+"say": "Dì Năm. Dì là ai vậy?",
+"cap": "Dì Năm… | dì là ai vậy?",
+"style": "(barely audible, trembling)"
+},
+{
+"id": "e2",
+"who": "nam",
+"say": "Tui, tui bán cá mà. Đâu có phải ai đâu.",
+"cap": "Tui… tui bán cá mà. | Đâu có phải ai đâu.",
+"style": "(frightened, stammering, denying)"
+},
+{
+"id": "e3",
+"who": "nam",
+"say": "Nước cuốn đi. Lúc bơi về được, con đâu còn ở đó nữa.",
+"cap": "Nước cuốn đi. Lúc bơi về được… | con đâu còn ở đó nữa.",
+"style": "(crying quietly, remembering)"
+},
+{
+"id": "e4",
+"who": "nam",
+"say": "Hai năm sau mới kiếm ra. Mà nhà người ta, cho con ăn no, cho con đi học.",
+"cap": "Hai năm sau mới kiếm ra. | Mà nhà người ta… | cho con ăn no, cho con đi học.",
+"style": "(crying quietly, ashamed)"
+},
+{
+"id": "e5",
+"who": "nam",
+"say": "Con mặc áo trắng, đẹp quá. Má, toàn mùi cá thôi.",
+"cap": "Con mặc áo trắng đẹp quá. | Má… toàn mùi cá thôi.",
+"style": "(crying, smiling, ashamed)"
+},
+{
+"id": "e6",
+"who": "vy",
+"say": "Con cũng, thích ăn đầu cá.",
+"cap": "Con cũng thích | ăn đầu cá.",
+"style": "(crying, smiling, soft)"
+},
+{
+"id": "e7",
+"who": "nam",
+"say": "Xạo! Hồi đó, con đâu có răng!",
+"cap": "Xạo! Hồi đó… | con đâu có răng!",
+"style": "(laughing and crying at the same time)"
+},
+{
+"id": "f1",
+"who": "vy",
+"say": "Điều chín mươi. Con có quyền, nhận mẹ của mình.",
+"cap": "Điều 90. Con có quyền | nhận mẹ của mình.",
+"style": "(formal, voice breaking)"
+},
+{
+"id": "f2",
+"who": "nam",
+"say": "Vậy mẹ, có được nhận con không?",
+"cap": "Vậy mẹ… | có được nhận con không?",
+"style": "(timid, hopeful, whispering)"
+},
+{
+"id": "f3",
+"who": "vy",
+"say": "Điều chín mươi mốt. Được chứ, má.",
+"cap": "Điều 91. | Được chứ… má.",
+"style": "(crying, smiling, very soft)"
+},
+{
+"id": "g1",
+"who": "nam",
+"say": "Bà con ơi! Cá hôm nay, hết ế rồi!",
+"cap": "Bà con ơi! | Cá hôm nay hết ế rồi!",
+"style": "(joyful, shouting across the beach)"
+},
+{
+"id": "k1",
+"who": "narrator",
+"say": "Mẹ bạn, hay nói dối câu gì nhất? Viết xuống đi. Rồi gắp cho mẹ, khúc ngon.",
+"cap": "Mẹ bạn hay nói dối câu gì nhất? | Viết xuống đi. | Rồi gắp cho mẹ khúc ngon.",
+"style": "(warm, gentle, soft)"
+},
+{
+"id": "l1",
+"who": "linh",
+"parts": [
+"en3:Time-barred",
+"vi:là, quán bar tính giờ ạ?"
+],
+"cap": "Time-barred là… | quán bar tính giờ ạ?"
+},
+{
+"id": "l2",
+"who": "narrator",
+"copy": "t15/l2",
+"say": "",
+"cap": "Đúng hay sai? | Hẹn bạn ở tập sau!"
+}
+]
